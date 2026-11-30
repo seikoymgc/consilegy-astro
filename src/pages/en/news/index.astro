@@ -29,7 +29,7 @@ import { newsEn as news, formatNewsDateEn as formatNewsDate } from '../../../dat
 							</p>
 							<p class="news-item__title">{item.title}</p>
 							<p class="news-item__summary">{item.summary}</p>
-							{item.url && !item.slug && <p class="news-item__ext">{external ? 'Read the article ↗' : 'View the page →'}</p>}
+							{item.url && !item.slug && <p class="news-item__ext">{item.linkLabel ?? (external ? 'Read the article ↗' : 'View the page →')}</p>}
 							{item.host && <p class="news-item__host">{item.category === 'Media' ? 'Published by' : 'Hosted by'} {item.host}</p>}
 						</Tag>
 					</li>

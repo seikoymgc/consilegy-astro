@@ -10,6 +10,7 @@ export interface NewsItem {
 	image?: string; // 登壇写真など。/images/news/ 配下
 	imageAlt?: string;
 	imageFit?: 'logo'; // ロゴは切り抜かず、縮小だけして全体を見せる（SECURITY ACTION の使用規定）
+	linkLabel?: string; // リンクの表示（既定は「記事を読む ↗」）。動画など記事でないもの用
 	url?: string; // 外部の掲載記事、またはサイト内のページ（/ で始まるものは同じタブで開く）。slug より後に見る
 }
 
@@ -19,7 +20,8 @@ export const news: NewsItem[] = [
 		category: 'お知らせ',
 		title: '代表の山口聖子が参加したチームが、AIハッカソン「Hack × Hokkaido Build Week 2026」で総合優勝',
 		summary: '2026年11月23日から27日に札幌で開かれたAIのビルドウィーク「Hack × Hokkaido Build Week 2026」で、代表の山口聖子が参加したTeam Data Centerが総合1位に選ばれました。海外のエンジニアと北海道の参加者がオープンデータを使い、北海道の課題の試作品を作るイベントです。チームは、石狩湾新港のデータセンターの排熱を、近くのプール・学校・温室・融雪などにどう届けるかを最適化するモデルを作りました。総合1位のほか、協賛企業の賞を4つ受けています。',
-		url: 'https://github.com/ggnsjp/team-data-center',
+		linkLabel: 'チームの成果物の動画を見る ↗',
+		url: 'https://youtu.be/Li4JpvjNKig',
 	},
 	{
 		date: '2026-11-18',

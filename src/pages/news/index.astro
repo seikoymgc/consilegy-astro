@@ -29,7 +29,7 @@ import { news, formatNewsDate } from '../../data/news';
 							</p>
 							<p class="news-item__title">{item.title}</p>
 							<p class="news-item__summary">{item.summary}</p>
-							{item.url && !item.slug && <p class="news-item__ext">{external ? '記事を読む ↗' : 'ページを見る →'}</p>}
+							{item.url && !item.slug && <p class="news-item__ext">{item.linkLabel ?? (external ? '記事を読む ↗' : 'ページを見る →')}</p>}
 							{item.host && <p class="news-item__host">{item.category === 'メディア掲載' ? '掲載媒体' : '主催'}：{item.host}</p>}
 						</Tag>
 					</li>

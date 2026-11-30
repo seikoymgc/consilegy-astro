@@ -8,6 +8,13 @@ export type NewsItemEn = Omit<NewsItem, 'category'> & {
 
 export const newsEn: NewsItemEn[] = [
 	{
+		date: '2026-11-27',
+		category: 'Announcement',
+		title: 'Team with our CEO Seiko Yamaguchi wins overall 1st place at Hack × Hokkaido Build Week 2026',
+		summary: 'Team Data Center, with our CEO Seiko Yamaguchi, won overall 1st place at Hack × Hokkaido Build Week 2026, an AI build week held in Sapporo from November 23 to 27, 2026. At the event, international engineers and people from Hokkaido build prototypes for Hokkaido’s problems from open data. The team built an optimization model that decides how to deliver waste heat from data centers in the Ishikari Bay New Port to nearby pools, schools, greenhouses, road heating and other sites. The team also received four sponsor awards.',
+		url: 'https://github.com/ggnsjp/team-data-center',
+	},
+	{
 		date: '2026-11-18',
 		category: 'Announcement',
 		title: 'Revenue CRM is now listed in the Zapier app directory',

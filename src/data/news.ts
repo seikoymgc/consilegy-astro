@@ -15,6 +15,13 @@ export interface NewsItem {
 
 export const news: NewsItem[] = [
 	{
+		date: '2026-11-27',
+		category: 'お知らせ',
+		title: '代表の山口聖子が参加したチームが、AIハッカソン「Hack × Hokkaido Build Week 2026」で総合優勝',
+		summary: '2026年11月23日から27日に札幌で開かれたAIのビルドウィーク「Hack × Hokkaido Build Week 2026」で、代表の山口聖子が参加したTeam Data Centerが総合1位に選ばれました。海外のエンジニアと北海道の参加者がオープンデータを使い、北海道の課題の試作品を作るイベントです。チームは、石狩湾新港のデータセンターの排熱を、近くのプール・学校・温室・融雪などにどう届けるかを最適化するモデルを作りました。総合1位のほか、協賛企業の賞を4つ受けています。',
+		url: 'https://github.com/ggnsjp/team-data-center',
+	},
+	{
 		date: '2026-11-18',
 		category: 'お知らせ',
 		title: 'Revenue CRMが、Zapierのアプリ一覧に掲載されました',

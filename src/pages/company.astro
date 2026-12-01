@@ -498,6 +498,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 					</dd>
 				</div>
 				<div class="company-row">
+					<dt>DX認定</dt>
+					<dd class="company-security company-dx">
+						<img src="/images/common/dx-certified-ja-2026.png" alt="DX認定" width="141" height="40" loading="lazy" />
+						<span>経済産業省「DX認定事業者」に認定（2026年12月1日、手続番号 DX-2026-12-0008-01）／<a href="/company/dx-policy/">DX推進の取り組み</a></span>
+					</dd>
+				</div>
+				<div class="company-row">
 					<dt>連絡先</dt>
 					<dd><a href="mailto:info@consilegy.com">info@consilegy.com</a></dd>
 				</div>
@@ -858,6 +865,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 .company-row dd a { color: var(--color-primary); }
 .company-security { display: flex; align-items: center; gap: 1rem; }
 .company-security img { width: 64px; height: 64px; flex-shrink: 0; }
+/* DX認定ロゴは横長。比率を変えずに高さだけ揃える（ロゴマニュアルで比率変更は禁止） */
+.company-dx { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+.company-dx img { width: auto; height: 40px; }
 
 /* ── Final CTA ───────────────────────────────────────── */
 .final-cta {

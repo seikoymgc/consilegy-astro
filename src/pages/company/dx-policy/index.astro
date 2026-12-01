@@ -16,6 +16,11 @@ const decided = '2026年10月21日';
 
 	<article class="container prose legal-body">
 
+		<div class="certified">
+			<img src="/images/common/dx-certified-ja-2026.png" alt="DX認定" width="169" height="48" />
+			<p>当社は2026年12月1日、本ページの取り組みにより、情報処理の促進に関する法律第28条に基づく経済産業大臣の認定（DX認定）を受けました。<br />手続番号：DX-2026-12-0008-01<br />認定期間：2026年12月1日〜2028年11月30日</p>
+		</div>
+
 		<p class="intro">
 			本ページの方針は、{decided}、当社の意思決定機関である代表社員の決定により定めたものです。当社は取締役会を置かない合同会社のため、取締役会に準ずる機関として、業務を執行する代表社員が決定しています。
 		</p>
@@ -106,6 +111,14 @@ const decided = '2026年10月21日';
 	padding-bottom: var(--space-2xl);
 	max-width: 800px;
 }
+.certified {
+	display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap;
+	margin-bottom: 2rem; padding: 1.25rem 1.5rem;
+	border: 1px solid var(--color-border-strong);
+}
+/* ロゴは比率を変えずに高さだけ指定する（ロゴマニュアルで比率変更・加工は禁止） */
+.certified img { width: auto; height: 48px; flex-shrink: 0; }
+.certified p { margin: 0; font-size: 0.9375rem; line-height: 1.75; }
 .intro {
 	font-size: 0.9875rem; line-height: 1.85; color: var(--color-text-muted);
 	margin-bottom: 2.5rem;

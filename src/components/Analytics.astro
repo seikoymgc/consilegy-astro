@@ -23,7 +23,7 @@
 	function push(event, params) {
 		try {
 			dl.push(Object.assign({ event: event }, params || {}));
-			if (/^lead_form_/.test(event) || /^(contact|consultation|download)_cta_click$/.test(event) || event === 'crm_trial_click' || event === 'partner_submit') {
+			if (/^lead_form_/.test(event) || /^(contact|consultation|download)_cta_click$/.test(event) || event === 'crm_trial_click' || event === 'crm_demo_click' || event === 'partner_submit') {
 				googleEvent('event', event, Object.assign({}, params, { send_to: 'G-EZS96GZ6K7' }));
 			}
 		} catch (err) { /* 計測の障害でフォーム受付を止めない。 */ }
@@ -41,6 +41,23 @@
 		// 自サイト内遷移は入口扱いしない
 		if (ref && ref.indexOf(location.origin) === 0) ref = '';
 		set('cslg_entry_referrer', ref || '(direct)');
+	}
+
+	// 広告から来た印（gclid・utm）をセッションの間だけ覚え、Revenue CRM（crm.consilegy.com）へのリンクに引き継ぐ。
+	// デモ登録・無料登録が広告経由かどうかを、登録側で確かめられるようにするため（2026-11-30 代表了承）。
+	var CARRY = ['gclid', 'gbraid', 'wbraid', 'fbclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+	try {
+		var qs = new URLSearchParams(location.search);
+		CARRY.forEach(function (k) { var v = qs.get(k); if (v) set('cslg_' + k, v); });
+	} catch (e) {}
+	function carryParams(a) {
+		try {
+			var u = new URL(a.href, location.href);
+			if (u.hostname !== 'crm.consilegy.com') return;
+			var changed = false;
+			CARRY.forEach(function (k) { var v = get('cslg_' + k); if (v && !u.searchParams.has(k)) { u.searchParams.set(k, v); changed = true; } });
+			if (changed) a.href = u.toString();
+		} catch (e) {}
 	}
 
 	function attribution() {
@@ -100,6 +117,7 @@
 	document.addEventListener('click', function (e) {
 		var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
 		if (!a) return;
+		carryParams(a);
 		var url;
 		try { url = new URL(a.href, location.href); } catch (err) { return; }
 		var event;
@@ -112,6 +130,7 @@
 			else if (path === '/free-consultation/' || (path === location.pathname && url.hash === '#booking')) event = 'consultation_cta_click';
 			else if (/\/download\/$/.test(path)) event = 'download_cta_click';
 		} else if (url.hostname === 'crm.consilegy.com' && url.pathname === '/signup') event = 'crm_trial_click';
+		else if (url.hostname === 'crm.consilegy.com' && url.pathname.indexOf('/demos') === 0) event = 'crm_demo_click';
 		else if (url.hostname === 'calendar.google.com' && url.pathname.indexOf('/calendar/appointments/') === 0) event = 'consultation_cta_click';
 		if (event) push(event, Object.assign({}, attribution(), { source_page: location.pathname, destination_path: url.pathname }));
 	}, true);

@@ -16,6 +16,16 @@ export interface NewsItem {
 
 export const news: NewsItem[] = [
 	{
+		date: '2026-12-01',
+		category: 'お知らせ',
+		title: '経済産業省の「DX認定」を取得しました',
+		summary: '情報処理の促進に関する法律第28条に基づき、経済産業大臣から「DX認定事業者」の認定を受けました（手続番号 DX-2026-12-0008-01、認定期間は2026年12月1日から2028年11月30日まで）。DX認定は、デジタル技術で事業を変える準備ができている事業者を国が認定する制度です。当社の経営ビジョン、DX戦略、推進体制、成果指標は「DX推進の取り組み」のページで公表しています。',
+		image: '/images/news/dx-certified-2026-12-01.png',
+		imageAlt: 'DX認定のロゴマーク',
+		imageFit: 'logo',
+		url: '/company/dx-policy/',
+	},
+	{
 		date: '2026-11-27',
 		category: 'お知らせ',
 		title: '代表の山口聖子が参加したチームが、AIハッカソン「Hack × Hokkaido Build Week 2026」で総合優勝',

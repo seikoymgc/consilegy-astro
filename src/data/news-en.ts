@@ -8,6 +8,15 @@ export type NewsItemEn = Omit<NewsItem, 'category'> & {
 
 export const newsEn: NewsItemEn[] = [
 	{
+		date: '2026-12-01',
+		category: 'Announcement',
+		title: 'Consilegy is certified under Japan’s DX Certification program',
+		summary: 'Consilegy has been certified by Japan’s Minister of Economy, Trade and Industry under the DX Certification program (Article 28 of the Act on Facilitation of Information Processing; No. DX-2026-12-0008-01, valid from December 1, 2026 to November 30, 2028). The program certifies companies that are ready to transform their business with digital technology.',
+		image: '/images/news/dx-certified-en-2026-12-01.png',
+		imageAlt: 'Digital Transformation Certification logo',
+		imageFit: 'logo',
+	},
+	{
 		date: '2026-11-27',
 		category: 'Announcement',
 		title: 'Team with our CEO Seiko Yamaguchi wins overall 1st place at Hack × Hokkaido Build Week 2026',

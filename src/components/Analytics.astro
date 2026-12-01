@@ -96,7 +96,14 @@
 			]);
 			var submitted = {};
 			try { submitted = JSON.parse(options.body || '{}'); } catch (err) {}
-			if (meta.event && !submitted.hp) push(meta.event, params);
+			if (meta.event && !submitted.hp) {
+				push(meta.event, params);
+				// Google広告のコンバージョン「リードフォームの送信」(ctId 7898174803)。
+				// 受付が確認できたお問い合わせと資料請求だけを数える（ニュースレター登録は数えない）。2026-12-01
+				if (meta.event === 'contact_submit' || meta.event === 'download_submit') {
+					try { googleEvent('event', 'conversion', { send_to: 'AW-18562774214/7FLhCNOqkrYdEMbptZNF' }); } catch (err) {}
+				}
+			}
 			return response;
 		} catch (error) {
 			push('lead_form_error', Object.assign({}, params, { error_type: reason }));

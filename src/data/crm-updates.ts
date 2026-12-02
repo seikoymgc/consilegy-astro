@@ -47,6 +47,19 @@ export const CRM_UPDATES: CrmUpdate[] = [
     date: '2026-11-25',
     editions: ['b2b', 'contractor', 'reseller'],
     title: {
+      ja: 'Outlookで送ったメールが、すぐCRMに残ります',
+      en: 'Emails sent from Outlook show up in the CRM right away',
+    },
+    body: {
+      ja: 'Outlookをつないでいると、送受信したメールが翌朝を待たずにCRMへ取り込まれます。GmailとOutlookのどちらも、宛先・CC・BCCに入れた社外の全員の記録に残り、取り込んだメールは会社と進行中の商談のアクティビティにも並びます。',
+      en: 'With Outlook connected, sent and received emails reach the CRM without waiting for the next morning. For both Gmail and Outlook, an email is recorded for every external recipient in To, CC and BCC, and it also appears in the activities of the company and its open deal.',
+    },
+    prs: [479, 483],
+  },
+  {
+    date: '2026-11-25',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
       ja: '予定表の取り込みだけを、ワークスペースごとに止められます',
       en: 'Turn off calendar import for the whole workspace',
     },

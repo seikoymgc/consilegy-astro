@@ -100,7 +100,7 @@ const screens = [
 ---
 
 <BaseLayout
-	title="名刺をまとめて撮るだけで、お礼メールの下書きまで。| Revenue CRM"
+	title="名刺10枚を、1回撮るだけ。お礼メールの下書きまで | Revenue CRM"
 	description="名刺を撮るだけで、AIが読み取って連絡先を作る顧客管理システム。10枚まとめて読み取り、チームで共有、お礼メールの下書きまで。専用アプリ不要でスマートフォンのブラウザから使えます。Sansan・Eightからの取り込みにも対応。1人あたり月額3,000円から、30日間無料。"
 	lang="ja"
 >
@@ -121,9 +121,10 @@ const screens = [
 	<div class="container hero-grid">
 		<div class="hero-copy">
 			<p class="eyebrow">Business Cards</p>
-			<h1><span class="nw">名刺をまとめて撮るだけで、</span><br /><span class="nw">お礼メールの下書きまで。</span></h1>
+			<h1><span class="nw">名刺10枚を、</span><br /><span class="nw">1回撮るだけ。</span></h1>
+			<p class="hero-sub"><span class="nw">AIが読み取って連絡先を作り、</span><span class="nw">お礼メールの下書きまで用意します。</span></p>
 			<p class="hero-lead">
-				10枚まで並べて撮れば、AIが読み取って連絡先を作り、1通目のメールを下書きします。送るのは、確かめてから。登録した名刺は、チームで同じリストを見られます。
+				交流会でもらった名刺を、机に10枚まで並べてスマホで1回撮るだけ。1枚ずつ撮る必要はありません。メールは確かめてから送ります。登録した名刺は、チームで同じリストを見られます。
 			</p>
 			<div class="hero-actions">
 				<a href={DEMO_URL} class="btn btn--primary" target="_blank" rel="noopener">デモを見る（メールアドレスだけ）</a>
@@ -138,15 +139,45 @@ const screens = [
 			</ul>
 		</div>
 		<figure class="hero-media">
-			<img
-				src="/images/crm/media/screens/business-cards-stay-in-the-drawer-2-2026-10.webp"
-				alt="名刺を読み取る画面。どこで会ったかの入力欄と、カメラで撮る・画像を選ぶのボタン。"
-				width="1456"
-				height="430"
-				decoding="async"
-			/>
-			<figcaption>名刺の読み取り：撮るか画像を選ぶと、連絡先の下書きができます</figcaption>
+			<!-- 実際の操作動画（YouTube限定公開 DjTulYFd-2U）。押したときだけ YouTube を読み込む。CSP の frame-src に youtube-nocookie を追加済み（2026-12-02） -->
+			<div class="hero-video" data-yt="DjTulYFd-2U">
+				<button type="button" class="hero-video__play" aria-label="動画を再生する：名刺から登録して、1通目のメールを送るまで">
+					<img
+						src="/images/crm/meishi/meishi-ten-cards-2026-12.webp"
+						srcset="/images/crm/meishi/meishi-ten-cards-2026-12-720.webp 720w, /images/crm/meishi/meishi-ten-cards-2026-12.webp 1280w"
+						sizes="(max-width: 1020px) 100vw, 640px"
+						alt=""
+						width="1280"
+						height="832"
+						fetchpriority="high"
+						decoding="async"
+					/>
+					<span class="hero-video__btn" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+					<span class="hero-video__label">実際の画面を動画で見る</span>
+				</button>
+			</div>
+			<figcaption>名刺を撮って登録し、1通目のメールを送るまでの実際の画面です</figcaption>
 		</figure>
+	</div>
+</section>
+
+<!-- ===================== SCENE（交流会→机で1回撮る） ===================== -->
+<section class="scene">
+	<div class="container">
+		<div class="scene-grid">
+			<figure class="scene-item">
+				<img src="/images/crm/meishi/meishi-exchange-2026-12-720.webp" srcset="/images/crm/meishi/meishi-exchange-2026-12-720.webp 720w, /images/crm/meishi/meishi-exchange-2026-12.webp 1280w" sizes="(max-width: 760px) 100vw, 50vw" alt="交流会で日本人のビジネスパーソンが名刺を交換している場面のイメージ" width="1280" height="832" loading="lazy" decoding="async" />
+			</figure>
+			<div class="scene-copy">
+				<p class="section-eyebrow">After the event</p>
+				<h2 class="scene-title">交流会の翌日、<br />名刺の山を前に手が止まる。</h2>
+				<ol class="scene-steps">
+					<li><span class="scene-step">01</span>もらった名刺を、机に10枚まで並べる</li>
+					<li><span class="scene-step">02</span>スマホで1回撮る。AIが読み取って連絡先を作る</li>
+					<li><span class="scene-step">03</span>お礼メールの下書きを確かめて、送る</li>
+				</ol>
+			</div>
+		</div>
 	</div>
 </section>
 
@@ -1033,4 +1064,46 @@ const screens = [
 	.hero-badges li { padding: 0.35rem 0.75rem; border: 1px solid var(--color-border-strong); border-radius: 4px; background: #fff; color: var(--color-navy); font-size: var(--fs-small); font-weight: 600; line-height: 1.5; }
 	.hero-download a { color: var(--color-primary); text-decoration: underline; text-underline-offset: 3px; }
 	.hero-lead { line-height: 1.85; text-wrap: pretty; }
+	.hero-sub { margin: var(--space-sm, 0.75rem) 0 0; color: var(--color-navy); font-size: var(--fs-h3); font-weight: 600; line-height: 1.5; }
+	.hero-video { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--color-border); border-radius: 6px; background: #0f172a; }
+	.hero-video :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+	.hero-video__play { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; cursor: pointer; background: none; }
+	.hero-video__play img { width: 100%; height: 100%; object-fit: cover; display: block; border: 0; }
+	.hero-video__btn { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; background: var(--color-primary); color: #fff; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.25); }
+	.hero-video__label { position: absolute; left: 50%; bottom: 1rem; transform: translateX(-50%); padding: 0.4rem 0.9rem; border-radius: 4px; background: #fff; color: var(--color-navy); font-size: var(--fs-small); font-weight: 600; white-space: nowrap; }
+	.hero-video__play:hover .hero-video__btn, .hero-video__play:focus-visible .hero-video__btn { transform: translate(-50%, -50%) scale(1.06); }
+	.scene { padding: var(--space-lg) 0; background: #fff; border-bottom: 1px solid var(--color-border); }
+	.scene-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
+	.scene-item { margin: 0; }
+	.scene-item img { width: 100%; height: auto; display: block; border-radius: 6px; }
+	.scene-grid { align-items: center; }
+	.scene-title { margin: 0.5rem 0 0; color: var(--color-text); font-size: var(--fs-h2); font-weight: 500; line-height: 1.4; }
+	.scene-steps { margin: var(--space-md) 0 0; padding: 0; list-style: none; border-top: 1px solid var(--color-border); }
+	.scene-steps li { padding: 0.9rem 0; border-bottom: 1px solid var(--color-border); color: var(--color-text); font-size: 1.0625rem; line-height: 1.6; }
+	.scene-step { display: inline-block; min-width: 2.25rem; color: var(--color-navy); font-weight: 700; }
+	@media (max-width: 760px) { .scene-grid { grid-template-columns: 1fr; } }
+	@media (max-width: 1020px) {
+		.hero-copy { display: contents; }
+		.hero-copy > * { order: 3; }
+		.hero-copy > .eyebrow, .hero-copy > h1, .hero-copy > .hero-sub { order: 1; }
+		.hero-media { order: 2; margin-top: var(--space-md); }
+		.hero-grid { row-gap: 0 !important; }
+	}
 </style>
+
+<script>
+	// 動画は押したときだけ読み込む（ページを軽く保つため）
+	document.querySelectorAll<HTMLElement>('.hero-video[data-yt]').forEach((box) => {
+		const btn = box.querySelector('button');
+		btn?.addEventListener('click', () => {
+			const id = box.dataset.yt;
+			const f = document.createElement('iframe');
+			f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
+			f.title = '名刺から登録して、1通目のメールを送る（Revenue CRM）';
+			f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+			f.allowFullscreen = true;
+			box.replaceChildren(f);
+			try { (window as any).dataLayer?.push({ event: 'crm_video_play', video_id: id, page_path: location.pathname }); } catch (e) {}
+		});
+	});
+</script>

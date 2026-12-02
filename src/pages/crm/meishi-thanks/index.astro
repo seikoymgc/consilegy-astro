@@ -61,16 +61,25 @@ const faqs = [
 			<p class="hero-status">App Store・Google Play で近日公開予定です。</p>
 		</div>
 		<figure class="hero-media">
-			<img
-				src="/images/crm/meishi/meishi-ten-cards-2026-12.webp"
-				srcset="/images/crm/meishi/meishi-ten-cards-2026-12-720.webp 720w, /images/crm/meishi/meishi-ten-cards-2026-12.webp 1280w"
-				sizes="(max-width: 1020px) 100vw, 640px"
-				alt="机に並べた10枚の名刺をスマートフォンで撮っている場面のイメージ"
-				width="1280"
-				height="832"
-				fetchpriority="high"
-				decoding="async"
-			/>
+			<!-- 操作動画（YouTube限定公開 DjTulYFd-2U、/crm/meishi/ と同じもの。2026-12-03 代表指示）。押したときだけ読み込む。
+			     映っているのは Revenue CRM の画面なので、下の説明で「アプリでも同じ流れ」と添える。 -->
+			<div class="hero-video" data-yt="DjTulYFd-2U">
+				<button type="button" class="hero-video__play" aria-label="動画を再生する：名刺を撮って、1通目のお礼のメールを送るまで">
+					<img
+						src="/images/crm/meishi/meishi-ten-cards-2026-12.webp"
+						srcset="/images/crm/meishi/meishi-ten-cards-2026-12-720.webp 720w, /images/crm/meishi/meishi-ten-cards-2026-12.webp 1280w"
+						sizes="(max-width: 1020px) 100vw, 640px"
+						alt=""
+						width="1280"
+						height="832"
+						fetchpriority="high"
+						decoding="async"
+					/>
+					<span class="hero-video__btn" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+					<span class="hero-video__label">動画で流れを見る</span>
+				</button>
+			</div>
+			<figcaption>名刺を撮って、1通目のお礼のメールを送るまでの流れです（Revenue CRM の画面。アプリでも同じ流れで使えます）</figcaption>
 		</figure>
 	</div>
 </section>
@@ -263,7 +272,15 @@ const faqs = [
 	.hero-status { margin: 1rem 0 0; color: var(--color-text-muted); }
 
 	.hero-media { margin: 0; }
-	.hero-media img,
+	.hero-media figcaption { margin-top: 0.75rem; color: var(--color-text-muted); font-size: 0.875rem; line-height: 1.6; }
+	.hero-video { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--color-border); border-radius: 6px; background: #0f172a; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12); }
+	.hero-video :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+	.hero-video__play { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; cursor: pointer; background: none; }
+	.hero-video__play img { width: 100%; height: 100%; object-fit: cover; display: block; }
+	.hero-video__btn { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; background: var(--color-primary); color: #fff; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.25); }
+	.hero-video__label { position: absolute; left: 50%; bottom: 1rem; transform: translateX(-50%); padding: 0.4rem 0.9rem; border-radius: 4px; background: #fff; color: var(--color-navy); font-size: 0.875rem; font-weight: 600; white-space: nowrap; }
+	.hero-video__play:hover .hero-video__btn,
+	.hero-video__play:focus-visible .hero-video__btn { transform: translate(-50%, -50%) scale(1.06); }
 	.scene-media img {
 		display: block;
 		width: 100%;
@@ -381,3 +398,20 @@ const faqs = [
 		.compare td { width: auto; }
 	}
 </style>
+
+<script>
+	// 動画は押したときだけ読み込む（/crm/meishi/ と同じ作り。再生数は crm_video_play で数える）
+	document.querySelectorAll<HTMLElement>('.hero-video[data-yt]').forEach((box) => {
+		const btn = box.querySelector('button');
+		btn?.addEventListener('click', () => {
+			const id = box.dataset.yt;
+			const f = document.createElement('iframe');
+			f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
+			f.title = '名刺を撮って、1通目のお礼のメールを送るまで';
+			f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+			f.allowFullscreen = true;
+			box.replaceChildren(f);
+			try { (window as any).dataLayer?.push({ event: 'crm_video_play', video_id: id, page_path: location.pathname }); } catch (e) {}
+		});
+	});
+</script>

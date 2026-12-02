@@ -30,6 +30,47 @@ export const EDITION_LABEL: Record<UpdateEdition, { ja: string; en: string }> = 
 
 export const CRM_UPDATES: CrmUpdate[] = [
   {
+    date: '2026-11-29',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'ヘルプ記事に操作動画を付けました',
+      en: 'Help articles now include how-to videos',
+    },
+    body: {
+      ja: '名刺の読み取り、タスク、週次レビュー、フォーム、リスト、メール配信、ステップメールなどのヘルプ記事に、実際の画面で操作を見せる動画を付けました。',
+      en: 'Help articles for business card scanning, tasks, weekly reviews, forms, lists, email campaigns, sequences and more now include videos that walk through the real screens.',
+    },
+    prs: [481, 487, 490],
+    jaOnly: true,
+  },
+  {
+    date: '2026-11-25',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '予定表の取り込みだけを、ワークスペースごとに止められます',
+      en: 'Turn off calendar import for the whole workspace',
+    },
+    body: {
+      ja: 'GoogleやOutlookをつなぐとメールと予定表の両方を取り込みますが、予定表だけを止められるスイッチを付けました。設定 → Google連携／Outlook連携 で、管理者がワークスペース全体に対して切り替えます。メールだけ使いたい会社に向けた設定です。',
+      en: 'Connecting Google or Outlook imports both mail and calendar. Admins can now turn off calendar import for the whole workspace in Settings → Google / Outlook, and keep using mail only.',
+    },
+    prs: [478, 480],
+  },
+  {
+    date: '2026-11-20',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'Sansan・Eightの名刺を取り込めます',
+      en: 'Import business cards from Sansan and Eight',
+    },
+    body: {
+      ja: 'SansanやEightから書き出した名刺のCSVを、コンタクトのCSV取り込みにそのまま入れられます。見出しから自動で判別し、会社も作ります。同じ人は重ねて作らず、空いている項目だけを埋めます。Sansanは 設定 → 連携 → Sansan でAPIキーをつなぐと、毎晩自動で取り込みます。',
+      en: 'Drop a business card CSV exported from Sansan or Eight into the contact CSV import. The format is detected from the headers, companies are created, duplicates are skipped and only empty fields are filled. Connect a Sansan API key in Settings → Integrations → Sansan to import every night.',
+    },
+    prs: [468],
+    jaOnly: true,
+  },
+  {
     date: '2026-11-19',
     editions: ['b2b', 'contractor', 'reseller'],
     title: {

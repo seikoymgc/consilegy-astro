@@ -28,7 +28,7 @@ author: "山口聖子"
 
 レッスンの編集権限を持つ人が「レッスン」を開き、履歴の下にある「🎓 種別ごとの担当」まで進みます。対象の行の「☑ 課題あり」が、現在の対象指定です。
 
-![レッスン種別ごとの課題あり設定](/images/crm/media/screens/homework-reminders-for-lessons-with-no-homework-2-ja-2026-12.webp)
+![レッスン種別ごとの課題あり設定](/images/crm/media/screens/homework-reminders-for-lessons-with-no-homework-3-ja-2026-12.webp)
 
 *共有デモの架空のサンプルです。「課題あり」の印を閲覧した画面で、撮影時に設定は変更していません。*
 

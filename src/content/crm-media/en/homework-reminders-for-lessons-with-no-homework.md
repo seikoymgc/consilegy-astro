@@ -28,7 +28,7 @@ For an individual reminder exception, use the homework reminder setting on that 
 
 Someone with lesson-edit permission can open **Lessons** and scroll past the history to **Teachers by lesson type**. A checked **Homework** button marks a type as requiring submissions.
 
-![Homework flags for the sample lesson types](/images/crm/media/screens/homework-reminders-for-lessons-with-no-homework-2-en-2026-12.webp)
+![Homework flags for the sample lesson types](/images/crm/media/screens/homework-reminders-for-lessons-with-no-homework-3-en-2026-12.webp)
 
 *A shared-demo screen with fictional sample records. The flags were viewed without changing any settings.*
 

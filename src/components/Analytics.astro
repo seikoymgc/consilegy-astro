@@ -56,6 +56,9 @@
 			if (u.hostname !== 'crm.consilegy.com') return;
 			var changed = false;
 			CARRY.forEach(function (k) { var v = get('cslg_' + k); if (v && !u.searchParams.has(k)) { u.searchParams.set(k, v); changed = true; } });
+			// どのページから Revenue CRM へ移ったか。別サイトにはドメインしか渡らない（Referrer-Policy）ので、
+			// リンクに自分のパスを付けて、デモ登録の通知で記事単位まで分かるようにする（2026-12-02 代表了承）。
+			if (!u.searchParams.has('from')) { u.searchParams.set('from', location.pathname); changed = true; }
 			if (changed) a.href = u.toString();
 		} catch (e) {}
 	}

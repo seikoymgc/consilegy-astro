@@ -302,3 +302,10 @@
 調査の誤読、未確認の経験帰属、一律の運用ルールを訂正。導入・理由・適用条件を補足。講師通知は既存連携済みの範囲に限定。既存画像を維持、画像差し替えなし。日英の比較メモ・原典・仕様照合・確認限界は同レビュー記録を参照。本人の公開指示を、全文読了・独立した人の審査の実施証拠には置き換えない。v3の人の未実施項目は合格にせず、今回の明示的な公開指示を例外として記録する。今後の日次運用の基準緩和ではない。
 
 公開前ビルド・push・デプロイ・本番反映は `publication-status.json` に実測を記録する。
+
+
+## 2026-12-02：既刊の通常訂正2本
+
+- JA `more-meetings-same-waiting-room`（sales）：商談数を増やしても受注が伸びないとき、どこを見るか。最終送信者ではなく未完了の仕事・担当・根拠を確認する説明へ訂正。IDEATECH 2026-05-25〜26調査、全体330名/長期化239名、63.6%・45.2%。出典 https://prtimes.jp/main/html/rd/p/000000657.000045863.html / https://ideatech.jp 。
+- EN `rehearsal-tests-people-not-data`（crm）：Global CRM rollouts: what Japan’s go-live sign-off covers。仮定の例、実際のユーザーと権限・引継ぎの検証、重複テストを増やさない条件へ訂正。一律の1週間と無条件の本番操作指示を削除。Microsoft Learn testing-strategy-test-types / prepare-go-live-checklist を出典とし、統計なし。
+- 画像は既存カテゴリ写真を維持。新規生成なし。Claude結果、指摘対応、ビルド・表示確認は `reviews/2026-12-02-publication/`。本番反映の結果は同ディレクトリへ実測を別記。

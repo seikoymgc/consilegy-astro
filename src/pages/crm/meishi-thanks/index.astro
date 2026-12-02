@@ -1,0 +1,383 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+// Meishi Thanks（名刺アプリ）の紹介・サポートページ（2026-12-03 代表依頼）。
+// 位置づけ：Revenue CRM を使ってくれる人を集める入口。アプリ単体の売上づくりではない。
+// アプリは「名刺を10枚まとめて読み取る → 1通目のお礼の連絡を下書きして送る」まで。
+// そのあとの追いかけ・議事録・チームでの共有・商談の管理は Revenue CRM 本体。
+// 無料は月20人まで（名刺1枚の読み取り＋その人への1通目の連絡で1人）。上限を超えたら本体の30日無料へ案内。
+// 名前：正式名は Meishi Thanks、ロゴ・画面では meishi>thanks。URL は meishi-thanks（代表指定）。別ドメインは取らない。
+// ストア公開前なので noindex。公開したらストアのリンクを入れて noindex を外す。
+// ストアに出すときの「プライバシーポリシーURL」は /privacy-policy/、「サポートURL」はこのページの #support。
+
+const CRM_URL = '/crm/meishi/';
+const SIGNUP_URL = 'https://crm.consilegy.com/signup';
+
+const steps = [
+	{ no: '01', title: '名刺を10枚まで並べて、1回撮る', text: '交流会でもらった名刺を机に並べて、スマートフォンで1回撮るだけ。AIがまとめて読み取って、相手の名前・会社・連絡先を入れます。' },
+	{ no: '02', title: 'どこで会ったかを1回入れる', text: '交流会の名前を1回入れれば、撮った全員分に残ります。あとから「どこで会った人だっけ」と迷いません。' },
+	{ no: '03', title: 'お礼の連絡を確かめて、送る', text: '一人ずつ、1通目のお礼のメールを下書きします。読んで、直したいところだけ直して送るだけ。その画面で翻訳もできます。' },
+];
+
+const compare = [
+	{ label: '名刺を10枚まとめて読み取る', app: true, crm: true },
+	{ label: '会った場所を全員分に残す', app: true, crm: true },
+	{ label: '1通目のお礼の連絡の下書き・翻訳', app: true, crm: true },
+	{ label: '返事がない人・次に連絡すべき人を教えてくれる', app: false, crm: true },
+	{ label: '会議の議事録から、連絡先とタスクを作る', app: false, crm: true },
+	{ label: 'チームで名刺と商談を共有して管理する', app: false, crm: true },
+];
+
+const faqs = [
+	{ q: '無料で使えるのは何人までですか？', a: '月20人までです。名刺1枚の読み取りと、その人への1通目の連絡で1人と数えます。上限は毎月リセットされます。' },
+	{ q: '20人を超えたらどうなりますか？', a: 'その月は新しい名刺を読み取れなくなります。もっと使いたい方は、Revenue CRM を30日間無料でお試しいただけます。アプリで入れた名刺と送った連絡は、そのまま引き継げます。' },
+	{ q: '読み取った名刺のデータは、AIの学習に使われますか？', a: '使われません。読み取りと下書きに使うAI事業者は、契約上、お客様のデータをモデルの学習に使用しません。詳しくはプライバシーポリシーをご覧ください。' },
+	{ q: '送るときに、勝手に送られることはありますか？', a: 'ありません。下書きを確かめて、送るボタンを押したときだけ送ります。' },
+];
+---
+
+<BaseLayout
+	title="Meishi Thanks｜名刺を撮って、お礼の連絡まで"
+	description="Meishi Thanks（meishi>thanks）は、名刺を10枚まとめて読み取り、1通目のお礼の連絡まで下書きする名刺アプリです。月20人まで無料。Consilegy の Revenue CRM の入口として提供します。"
+	lang="ja"
+	noindex={true}
+>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+	<div class="container hero-grid">
+		<div class="hero-copy">
+			<p class="eyebrow">Meishi Thanks</p>
+			<p class="wordmark" aria-label="Meishi Thanks">meishi<span class="wordmark__arrow">&gt;</span>thanks</p>
+			<h1><span class="nw">名刺を撮って、</span><br /><span class="nw">その日のうちに</span><span class="nw">お礼まで。</span></h1>
+			<p class="hero-lead">
+				交流会の帰りに、もらった名刺を10枚まで並べて1回撮るだけ。AIが読み取って、一人ずつお礼のメールを下書きします。確かめて送れば、その日のうちにお礼まで終わります。
+			</p>
+			<ul class="hero-badges">
+				<li>月20人まで無料</li>
+				<li>10枚まとめて読み取り</li>
+				<li>お礼のメールを下書き・翻訳</li>
+			</ul>
+			<p class="hero-status">App Store・Google Play で近日公開予定です。</p>
+		</div>
+		<figure class="hero-media">
+			<img
+				src="/images/crm/meishi/meishi-ten-cards-2026-12.webp"
+				srcset="/images/crm/meishi/meishi-ten-cards-2026-12-720.webp 720w, /images/crm/meishi/meishi-ten-cards-2026-12.webp 1280w"
+				sizes="(max-width: 1020px) 100vw, 640px"
+				alt="机に並べた10枚の名刺をスマートフォンで撮っている場面のイメージ"
+				width="1280"
+				height="832"
+				fetchpriority="high"
+				decoding="async"
+			/>
+		</figure>
+	</div>
+</section>
+
+<!-- ===================== STEPS ===================== -->
+<section class="steps band">
+	<div class="container">
+		<div class="section-head">
+			<p class="section-eyebrow">How it works</p>
+			<h2>3つの手順で、お礼まで終わる</h2>
+		</div>
+		<ol class="step-grid">
+			{steps.map(s => (
+				<li class="card">
+					<span class="step-no">{s.no}</span>
+					<h3>{s.title}</h3>
+					<p>{s.text}</p>
+				</li>
+			))}
+		</ol>
+	</div>
+</section>
+
+<!-- ===================== SCENE ===================== -->
+<section class="scene">
+	<div class="container scene-grid">
+		<figure class="scene-media">
+			<img src="/images/crm/meishi/meishi-exchange-2026-12-720.webp" srcset="/images/crm/meishi/meishi-exchange-2026-12-720.webp 720w, /images/crm/meishi/meishi-exchange-2026-12.webp 1280w" sizes="(max-width: 760px) 100vw, 50vw" alt="交流会で日本人のビジネスパーソンが名刺を交換している場面のイメージ" width="1280" height="832" loading="lazy" decoding="async" />
+		</figure>
+		<div class="scene-copy">
+			<p class="section-eyebrow">Free plan</p>
+			<h2>月20人まで、無料で使えます</h2>
+			<p>名刺1枚の読み取りと、その人への1通目のお礼の連絡で1人と数えます。月に1〜2回、交流会に行く方なら、無料のまま続けられます。</p>
+			<p>もっとたくさんの人と会う方は、送ったあとの追いかけまでできる Revenue CRM をお試しください。</p>
+		</div>
+	</div>
+</section>
+
+<!-- ===================== NEXT（本体へ） ===================== -->
+<section class="next band">
+	<div class="container">
+		<div class="section-head">
+			<p class="section-eyebrow">What comes next</p>
+			<h2>お礼のあとは、Revenue CRM で</h2>
+			<p class="section-lead">Meishi Thanks は、お礼を送るところまで。そのあと関係を育てて商談にするところは、顧客管理システム Revenue CRM が受け持ちます。アプリで入れた名刺と送った連絡は、そのまま引き継げます。</p>
+		</div>
+		<div class="table-wrap">
+			<table class="compare">
+				<thead>
+					<tr><th scope="col">できること</th><th scope="col">Meishi Thanks</th><th scope="col">Revenue CRM</th></tr>
+				</thead>
+				<tbody>
+					{compare.map(row => (
+						<tr>
+							<th scope="row">{row.label}</th>
+							<td>{row.app ? '○' : '—'}</td>
+							<td>{row.crm ? '○' : '—'}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</div>
+		<div class="actions">
+			<a href={CRM_URL} class="btn btn--primary">Revenue CRM の名刺の機能を見る</a>
+			<a href={SIGNUP_URL} class="btn btn--secondary" target="_blank" rel="noopener">30日間無料で始める</a>
+		</div>
+	</div>
+</section>
+
+<!-- ===================== SUPPORT / FAQ ===================== -->
+<section class="support" id="support">
+	<div class="container">
+		<div class="section-head">
+			<p class="section-eyebrow">Support</p>
+			<h2>よくある質問とお問い合わせ</h2>
+		</div>
+		<dl class="faq">
+			{faqs.map(f => (
+				<div class="faq-item card">
+					<dt>{f.q}</dt>
+					<dd>{f.a}</dd>
+				</div>
+			))}
+		</dl>
+		<div class="support-box card">
+			<h3>お問い合わせ</h3>
+			<p>使い方のご質問や不具合は、<a href="/contact/">お問い合わせフォーム</a>からご連絡ください。運営は Consilegy合同会社です。</p>
+			<p>個人情報の取り扱いは、<a href="/privacy-policy/">プライバシーポリシー</a>をご覧ください。</p>
+		</div>
+	</div>
+</section>
+
+</BaseLayout>
+
+<style>
+	.nw { display: inline-block; }
+
+	.eyebrow,
+	.section-eyebrow {
+		margin: 0;
+		color: var(--color-text-muted);
+		font-size: var(--fs-small);
+		font-weight: 600;
+		letter-spacing: 0.12em;
+		line-height: 1.4;
+		text-transform: uppercase;
+	}
+
+	.eyebrow {
+		display: block;
+		margin-bottom: var(--space-sm, 1rem);
+		padding-top: 0.875rem;
+		border-top: 1px solid var(--color-border);
+	}
+
+	h2 {
+		margin: 0.5rem 0 0;
+		color: var(--color-text);
+		font-size: var(--fs-h2);
+		font-weight: 500;
+		line-height: 1.4;
+		text-wrap: balance;
+	}
+
+	h3 {
+		margin: 0 0 0.5rem;
+		color: var(--color-navy);
+		font-size: 1.125rem;
+		font-weight: 600;
+		line-height: 1.5;
+	}
+
+	p, dd, li { font-size: 1rem; line-height: 1.8; color: var(--color-text); }
+
+	.hero {
+		padding: var(--space-lg) 0;
+		background:
+			radial-gradient(60% 80% at 85% 20%, rgba(59, 130, 246, 0.10), transparent 70%),
+			radial-gradient(50% 70% at 10% 90%, rgba(135, 88, 201, 0.08), transparent 70%),
+			#fff;
+		border-bottom: 1px solid var(--color-border);
+	}
+
+	.hero-grid {
+		display: grid;
+		grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+		gap: var(--space-lg);
+		align-items: center;
+	}
+
+	.wordmark {
+		margin: 0 0 1rem;
+		color: var(--color-navy);
+		font-size: clamp(1.75rem, 3vw, 2.25rem);
+		font-weight: 600;
+		letter-spacing: 0.01em;
+	}
+
+	.wordmark__arrow { color: var(--color-blue); padding: 0 0.1em; }
+
+	.hero h1 {
+		margin: 0;
+		color: var(--color-text);
+		font-size: var(--fs-h1);
+		font-weight: 500;
+		line-height: 1.25;
+	}
+
+	.hero-lead { margin: 1.25rem 0 0; }
+
+	.hero-badges {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin: 1.25rem 0 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.hero-badges li {
+		padding: 0.35rem 0.75rem;
+		border: 1px solid var(--color-border-strong);
+		border-radius: 999px;
+		background: #fff;
+		color: var(--color-navy);
+		font-size: 0.875rem;
+		font-weight: 600;
+	}
+
+	.hero-status { margin: 1rem 0 0; color: var(--color-text-muted); }
+
+	.hero-media { margin: 0; }
+	.hero-media img,
+	.scene-media img {
+		display: block;
+		width: 100%;
+		height: auto;
+		border-radius: 6px;
+		box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+	}
+
+	section { padding: var(--space-lg) 0; }
+	.band { background: #F1F5F9; }
+
+	.section-head { max-width: 760px; margin-bottom: var(--space-md); }
+	.section-lead { margin: 1rem 0 0; }
+
+	.card {
+		background: #fff;
+		border: 1px solid var(--color-border);
+		border-radius: 6px;
+		box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+		padding: 1.5rem;
+	}
+
+	.step-grid {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 1rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.step-no {
+		display: inline-block;
+		margin-bottom: 0.5rem;
+		color: var(--color-navy);
+		font-size: 0.875rem;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+	}
+
+	.step-grid p { margin: 0; }
+
+	.scene-grid {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+		gap: var(--space-lg);
+		align-items: center;
+	}
+
+	.scene-media { margin: 0; }
+	.scene-copy p { margin: 1rem 0 0; }
+
+	.table-wrap { overflow-x: auto; }
+
+	.compare {
+		width: 100%;
+		border-collapse: collapse;
+		background: #fff;
+		border: 1px solid var(--color-border);
+		border-radius: 6px;
+	}
+
+	.compare th,
+	.compare td {
+		padding: 0.9rem 1rem;
+		border-bottom: 1px solid var(--color-border);
+		font-size: 1rem;
+		text-align: left;
+	}
+
+	.compare thead th { color: var(--color-navy); font-weight: 600; background: #fff; }
+	.compare td { text-align: center; color: var(--color-navy); font-weight: 600; width: 9.5em; }
+	.compare tbody th { font-weight: 400; color: var(--color-text); }
+
+	.actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+		margin-top: var(--space-md);
+	}
+
+	.btn {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 46px;
+		padding: 0.8rem 1.35rem;
+		border: 1px solid var(--color-navy);
+		border-radius: 4px;
+		font-size: 1rem;
+		font-weight: 600;
+		text-decoration: none;
+	}
+
+	.btn--primary { background: var(--color-primary); border-color: var(--color-primary); color: #fff; }
+	.btn--primary:hover { background: var(--color-primary-dark); border-color: var(--color-primary-dark); color: #fff; }
+	.btn--secondary { background: transparent; color: var(--color-navy); }
+	.btn--secondary:hover { background: #fff; }
+
+	.faq { display: grid; gap: 1rem; margin: 0; }
+	.faq dt { color: var(--color-navy); font-weight: 600; font-size: 1.0625rem; }
+	.faq dd { margin: 0.5rem 0 0; }
+
+	.support-box { margin-top: var(--space-md); }
+	.support-box p { margin: 0.5rem 0 0; }
+	.support-box a { color: var(--color-primary); }
+
+	@media (max-width: 1020px) {
+		.hero-grid,
+		.scene-grid { grid-template-columns: 1fr; }
+	}
+
+	@media (max-width: 760px) {
+		.step-grid { grid-template-columns: 1fr; }
+		.compare td { width: auto; }
+	}
+</style>

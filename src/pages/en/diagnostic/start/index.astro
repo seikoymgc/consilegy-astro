@@ -179,8 +179,9 @@ import BaseLayout from '../../../../layouts/BaseLayout.astro';
 		const band = bandOf(activeScores());
 		const lines = CATEGORIES.map((c, i) => {
 			const s = scores[i];
-			if (s === null) return `- ${c.name}: ${EXCLUDED_LABEL}`;
-			return `${SIGNAL_META[signalOf(s)].emoji} ${c.name}: ${s}/4`;
+			// Words, not emoji: older Outlook shows emoji as boxes.
+			if (s === null) return `${c.name}: ${EXCLUDED_LABEL}`;
+			return `${c.name}: ${SIGNAL_META[signalOf(s)].label} (${s}/4)`;
 		});
 		const painName = state.painCat
 			? CATEGORIES.find((c) => c.id === state.painCat)?.name ?? state.painCat
@@ -192,8 +193,6 @@ import BaseLayout from '../../../../layouts/BaseLayout.astro';
 			`Total score: ${total}/${maxScore()} (${band.label})`,
 			...lines,
 			`Most painful (self-reported): ${painName}`,
-			'',
-			'* This message was auto-filled from the diagnostic result.',
 		].join('\n');
 	}
 

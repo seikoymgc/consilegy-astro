@@ -377,3 +377,9 @@ B2B記事は `b2b_categories` に対象を1つ以上指定する。`standard`＝
 
 - B2B: new-project-promised-before-checking-team-capacity（operate、contractor/services）。約束前に担当者の週次稼働を見て、合意済みの案件・期間・人日を割当に登録する。昨日のログインアカウント連携とは別の操作。既存の稼働サジェスト紹介と違い、手動の登録、重複追加、実計画への反映、部分週按分、キャパ超過が保存を止めない点を扱う。
 - スクール: homework-reminders-for-lessons-with-no-homework（setup）。課題のない種別に印が付いている場合に、その種別全体を提出対象から外す。既刊の新種別追加/課題ONや生徒単位の通知停止とは判断と操作範囲が異なる。過去の保留は恒久扱いせず、最新mainの保存・LINE選択肢・自動検知の実装で再確認した。周辺の講師通知機能を理由に、この設定全体を保留にはしない。
+
+
+## 2026-12-04 追加選定
+
+- B2B: linkedin-prospects-stay-in-personal-bookmarks（input、standard/contractor/services/reseller）。CRM #505のChrome拡張による選択保存。既刊の名刺やファイル取り込みとは、LinkedIn閲覧中に選んだ相手を保存し結果を確認する操作が異なる。導入済み/書き込みキー設定済みの読者が対象で、Store公開状況は断定しない。相手別の結果、情報取得範囲、空欄補完、ゴミ箱見送り、同意とは別である点を扱う。
+- スクール: unconfirmed-line-friends-mixed-with-trial-bookings（operate）。生徒一覧の未確認/体験予定/すべて。LINEメッセージ等から入った未確認行の確認と、名簿分類を確定予約数にしない判断。既刊の体験フォーム設定・LINE接続確認とは、見る画面と操作が違う。最新mainのisUnconfirmedLineFriend、webhook分岐、DOMフィルター、日英ラベルを確認。過去の保留を恒久的に踏襲せず、現在の実装の範囲で選ぶ。

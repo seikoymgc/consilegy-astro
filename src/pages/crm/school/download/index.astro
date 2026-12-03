@@ -69,8 +69,8 @@ const contents = [
 							<input name="hp" type="text" tabindex="-1" autocomplete="off" />
 						</label>
 						<label class="dl-check">
-							<input name="consent" type="checkbox" />
-							<span>Consilegyからのお知らせ（メールマガジン）を受け取る</span>
+							<input name="consent" type="checkbox" checked />
+							<span>Consilegyのニュースレターを受け取る（いつでも配信停止できます）</span>
 						</label>
 						<p class="dl-error" id="dl-error" role="alert" hidden></p>
 						<button type="submit" class="btn">資料をダウンロードする</button>
@@ -157,6 +157,16 @@ const contents = [
 			var done = function () {
 				document.getElementById('dl-form-wrap').hidden = true;
 				document.getElementById('dl-done').hidden = false;
+				// メルマガのチェック（最初からチェックあり）があれば、メルマガ登録フォームにも送る（配信リストに入る）。
+				if (form.querySelector('input[name="consent"]') && form.querySelector('input[name="consent"]').checked && !fd.get('hp')) {
+					window.cslgSubmitForm('https://crm.consilegy.com/api/forms/2b363cc1-b135-4175-9ccc-76e8f2e6c144/submit', {
+						method: 'POST',
+						mode: 'cors',
+						headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+						body: JSON.stringify({ values: { email: values.email, first_name: values.first_name || '', last_name: values.last_name || '' }, utm: utm, referrer: document.referrer || location.href, consent: true, hp: '' }),
+						keepalive: true,
+					}, { name: 'newsletter', kind: 'secondary', event: 'newsletter_submit' }).catch(function () {});
+				}
 			};
 			window.cslgSubmitForm(SUBMIT_URL, {
 				method: 'POST',

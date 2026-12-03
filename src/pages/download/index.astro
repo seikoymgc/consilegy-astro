@@ -185,7 +185,8 @@ const faqSchema = {
 						<label class="dlf-field"><span>メッセージ（任意）</span><textarea name="message" rows="3"></textarea></label>
 						<label class="dlf-hp" aria-hidden="true"><span>このフィールドは空のままにしてください</span><input name="hp" type="text" tabindex="-1" autocomplete="off" /></label>
 						<p class="dlf-error" id="dl-error" role="alert" hidden></p>
-						<p class="dlf-privacy">ご入力いただいたメールアドレスに、ニュースレターやお知らせをお送りすることがあります（いつでも停止できます）。ご入力いただいた情報は、<a href="/privacy-policy/">プライバシーポリシー</a>に沿って取り扱います。</p>
+						<label class="dlf-optin"><input name="consent" type="checkbox" checked /> Consilegyのニュースレターを受け取る（いつでも配信停止できます）</label>
+						<p class="dlf-privacy">ご入力いただいた情報は、<a href="/privacy-policy/">プライバシーポリシー</a>に沿って取り扱います。</p>
 						<button type="submit" class="btn btn--primary btn--lg">資料を見る</button>
 					</form>
 				</div>
@@ -293,6 +294,16 @@ const faqSchema = {
 			var done = function () {
 				document.getElementById('dl-form-wrap').hidden = true;
 				document.getElementById('dl-done').hidden = false;
+				// メルマガのチェック（最初からチェックあり）があれば、メルマガ登録フォームにも送る（配信リストに入る）。
+				if (form.querySelector('input[name="consent"]') && form.querySelector('input[name="consent"]').checked && !fd.get('hp')) {
+					window.cslgSubmitForm('https://crm.consilegy.com/api/forms/2b363cc1-b135-4175-9ccc-76e8f2e6c144/submit', {
+						method: 'POST',
+						mode: 'cors',
+						headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+						body: JSON.stringify({ values: { email: values.email, first_name: values.first_name || '', last_name: values.last_name || '' }, utm: utm, referrer: document.referrer || location.href, consent: true, hp: '' }),
+						keepalive: true,
+					}, { name: 'newsletter', kind: 'secondary', event: 'newsletter_submit' }).catch(function () {});
+				}
 			};
 			window.cslgSubmitForm(SUBMIT_URL, {
 				method: 'POST',
@@ -311,6 +322,8 @@ const faqSchema = {
 	.deck-previews figure { margin: 0; }
 	.deck-previews img { width: 100%; height: auto; display: block; border: 1px solid #e2e8f0; border-radius: 6px; background: #fff; }
 	.deck-previews figcaption { margin-top: 0.5rem; font-size: 0.85rem; color: var(--color-text-muted); }
+	.dlf-optin { display: flex; align-items: center; gap: 0.5rem; font-size: 1rem; color: var(--color-text); cursor: pointer; }
+	.dlf-optin input { width: 18px; height: 18px; flex: none; accent-color: var(--color-primary); }
 	.dlf { display: grid; gap: 0.85rem; background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.5rem; }
 	.dlf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
 	.dlf-field { display: grid; gap: 0.3rem; font-size: 0.85rem; color: #334155; }

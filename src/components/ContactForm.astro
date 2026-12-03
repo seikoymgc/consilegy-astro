@@ -2,7 +2,8 @@
 // お問い合わせフォーム。受け口は Revenue CRM 自身のフォーム（Consilegy合同会社の組織）で、
 // 送信するとワークフローが担当者にメールで知らせる（回答の中身つき）。
 // text/plain の単純リクエストで送り、応答を読んで受け付けられたかを確かめる（受け口は CORS を返す）。
-// 問い合わせはメルマガの同意ではないので consent は送らない。
+// 問い合わせ自体はメルマガの同意ではないので consent は送らない。メルマガは下のチェック欄（最初からチェックあり）で
+// 同意を取り、チェックがあるときだけ、送信のあとメルマガ登録フォームにも送る（配信リストに入るのはそちらのワークフロー）。
 // 英語版は項目名に _en を付ける（通知のラベルを英語で出すため。日本語版と項目定義を分ける）。
 interface Props {
 	lang?: 'ja' | 'en';
@@ -15,6 +16,11 @@ const FORMS = {
 	en: '48ed697e-1a4f-4dc0-a7cf-64b5beb57b4b',
 };
 const submitUrl = `https://crm.consilegy.com/api/forms/${FORMS[lang]}/submit`;
+const NEWSLETTER_FORMS = {
+	ja: '2b363cc1-b135-4175-9ccc-76e8f2e6c144',
+	en: 'a79cf8a9-38d8-4304-859b-c625a9ff401d',
+};
+const newsletterUrl = `https://crm.consilegy.com/api/forms/${NEWSLETTER_FORMS[lang]}/submit`;
 
 type Field = { key: string; label: string; type: 'text' | 'email' | 'select' | 'textarea'; required: boolean; auto?: string; options?: string[]; half?: boolean };
 
@@ -52,6 +58,7 @@ const t =
 				missing: 'Please fill in all required fields.',
 				invalid: 'Please enter a valid email address.',
 				privacy: 'By sending this form, you agree to our <a href="/en/privacy-policy/">privacy policy</a>.',
+				newsletter: 'Send me the Consilegy newsletter (unsubscribe anytime)',
 				done: 'Thank you for reaching out. We will get back to you shortly.',
 				failed: 'We could not confirm receipt. Please contact info@consilegy.com before resending.',
 			}
@@ -65,12 +72,13 @@ const t =
 				missing: '必須の項目をすべて入力してください。',
 				invalid: 'メールアドレスの形式をご確認ください。',
 				privacy: '送信により、<a href="/privacy-policy/">プライバシーポリシー</a>に同意したものとみなします。',
+				newsletter: 'Consilegyのニュースレターを受け取る（いつでも配信停止できます）',
 				done: 'お問い合わせいただき、ありがとうございます。内容を拝見し、担当者よりご連絡します。3営業日たっても連絡がない場合は、info@consilegy.comへお知らせください。',
 				failed: '受付を確認できませんでした。重複送信を避けるため、再送前に info@consilegy.com へご連絡ください。',
 			};
 ---
 
-<div class="cf" data-contact-form data-submit-url={submitUrl} data-sending={t.sending} data-missing={t.missing} data-invalid={t.invalid} data-failed={t.failed}>
+<div class="cf" data-contact-form data-submit-url={submitUrl} data-newsletter-url={newsletterUrl} data-sending={t.sending} data-missing={t.missing} data-invalid={t.invalid} data-failed={t.failed}>
 	<form data-form-name="contact" data-hs-do-not-collect="true" onsubmit="return false" novalidate>
 		<p class="cf-intro">{t.intro}</p>
 		<div class="cf-grid">
@@ -95,6 +103,7 @@ const t =
 			<input name="hp" type="text" tabindex="-1" autocomplete="off" />
 		</label>
 		<p class="cf-error" role="alert" hidden></p>
+		<label class="cf-optin"><input type="checkbox" name="newsletter_optin" checked /> {t.newsletter}</label>
 		<p class="cf-privacy" set:html={t.privacy} />
 		<button type="submit" class="cf-button">{t.button}</button>
 	</form>
@@ -115,7 +124,7 @@ const t =
 				var values = {};
 				var missing = false;
 				form.querySelectorAll('input[name], textarea[name], select[name]').forEach(function (el) {
-					if (el.name === 'hp') return;
+					if (el.name === 'hp' || el.name === 'newsletter_optin') return;
 					var v = String(fd.get(el.name) || '').trim();
 					values[el.name] = v;
 					if (el.required && !v) missing = true;
@@ -143,11 +152,21 @@ const t =
 					err.textContent = root.dataset.failed;
 					err.hidden = false;
 				};
+				var optin = form.querySelector('input[name="newsletter_optin"]');
 				var done = function () {
 					if (finished) return;
 					finished = true;
 					form.hidden = true;
 					root.querySelector('.cf-done').hidden = false;
+					if (optin && optin.checked && !fd.get('hp')) {
+						window.cslgSubmitForm(root.dataset.newsletterUrl, {
+							method: 'POST',
+							mode: 'cors',
+							headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+							body: JSON.stringify({ values: { email: values.email, first_name: values.first_name || '', last_name: values.last_name || '' }, utm: utm, referrer: document.referrer || location.href, consent: true, hp: '' }),
+							keepalive: true,
+						}, { name: 'newsletter', kind: 'secondary', event: 'newsletter_submit' }).catch(function () {});
+					}
 				};
 				window.cslgSubmitForm(root.dataset.submitUrl, {
 					method: 'POST',
@@ -166,6 +185,8 @@ const t =
 	.cf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 0.9rem; }
 	.cf-field { grid-column: 1 / -1; display: grid; gap: 0.35rem; font-size: 0.9rem; color: #334155; }
 	.cf-field--half { grid-column: auto; }
+	.cf-optin { display: flex; align-items: center; gap: 0.5rem; font-size: 1rem; color: var(--color-text); cursor: pointer; }
+	.cf-optin input { width: 18px; height: 18px; flex: none; accent-color: var(--color-primary); }
 	.cf-intro { margin: 0; font-size: 1rem; line-height: 1.8; color: var(--color-text-muted); }
 	.cf-status { display: inline-block; vertical-align: middle; font-style: normal; font-size: 0.875rem; line-height: 1.4; color: #fff; background: var(--color-navy); border: 1px solid var(--color-navy); border-radius: 4px; padding: 0.05rem 0.35rem; margin-left: 0.5rem; }
 	.cf-status--optional { color: var(--color-text-muted); background: #fff; border-color: var(--color-border-strong, #CBD5E1); }

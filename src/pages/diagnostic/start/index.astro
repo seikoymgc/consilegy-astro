@@ -396,6 +396,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 					</div>
 				</fieldset>
 				<p class="rd-lead-error" id="rd-lead-error" role="alert" hidden></p>
+				<label class="rd-check rd-optin"><input type="checkbox" name="newsletter_optin" checked /> Consilegyのニュースレターを受け取る（いつでも配信停止できます）</label>
 				<button type="submit" class="rd-lead-submit">結果を見る →</button>
 			</form>
 			<p class="rd-privacy">
@@ -442,6 +443,17 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 			btn.textContent = '送信中…';
 			try {
 				await submitLead(email, extra);
+				// メルマガのチェック（最初からチェックあり）が入っていれば、メルマガ登録フォームにも送る。
+				// 配信リストに入れるのはメルマガ登録のワークフロー。失敗しても診断の結果は出す。
+				if (form.querySelector<HTMLInputElement>('input[name="newsletter_optin"]')?.checked) {
+					(window as any).cslgSubmitForm('https://crm.consilegy.com/api/forms/2b363cc1-b135-4175-9ccc-76e8f2e6c144/submit', {
+						method: 'POST',
+						mode: 'cors',
+						headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+						body: JSON.stringify({ values: { email, first_name: '', last_name: '' }, utm: { utm_source: 'consilegy.com' + location.pathname }, referrer: location.href, consent: true, hp: '' }),
+						keepalive: true,
+					}, { name: 'newsletter', kind: 'secondary', event: 'newsletter_submit' }).catch(() => {});
+				}
 				const TIER1 = ['saas', 'retail_ec'];
 				const attr = (window as any).cslgAttribution ? (window as any).cslgAttribution() : {};
 				const payload = {
@@ -855,6 +867,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 :global(.rd-select) { cursor: pointer; }
 :global(.rd-check-grid) { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 1rem; }
 :global(.rd-check) { display: flex; align-items: center; gap: 0.5rem; font-size: 1rem; color: var(--color-text); line-height: 1.4; cursor: pointer; }
+:global(.rd-optin) { margin: 1.25rem 0 1.25rem; padding-top: 1rem; border-top: 1px solid var(--color-border); }
 :global(.rd-check input) { width: 16px; height: 16px; flex-shrink: 0; accent-color: var(--color-primary); margin: 0; }
 :global(.rd-input) {
 	display: block; width: 100%; box-sizing: border-box;

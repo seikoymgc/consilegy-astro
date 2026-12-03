@@ -7,11 +7,11 @@ import { CATEGORIES } from '../../lib/diagnostic-data';
 const pains = [
 	{
 		title: 'リードはあるのに、商談につながらない',
-		desc: 'マーケは「渡している」、営業は「使えない」。境目でリードが静かに消えていく。',
+		desc: 'マーケは「渡している」、営業は「使えない」。展示会の名刺も、担当者の手元に残ったまま。境目で見込み客が静かに消えていく。',
 	},
 	{
 		title: '営業が属人化して、売上が読めない',
-		desc: 'トップ営業の頭の中にしかない基準。抜けたら数字が崩れる構造のまま。',
+		desc: 'トップ営業の頭の中にしかない基準。異動や退職のたびに、お客様との経緯も一緒に消えていく。',
 	},
 	{
 		title: 'マーケに投資しても、成果が見えない',
@@ -22,7 +22,7 @@ const pains = [
 
 <BaseLayout
 	title="売上の取りこぼし診断（無料・3分）| あなたの会社は、どこで売上を取りこぼしているか？ | Consilegy"
-	description="マーケ・営業・CSの「境目」を6つの観点で3分セルフ診断。取りこぼしマップで、売上をどこで取りこぼしているかを可視化します。無料。"
+	description="マーケ・営業・受注後のフォローの「境目」を6つの観点で3分セルフ診断。名刺のフォロー、稟議、人事異動、年度予算など日本の会社の進め方も踏まえています。取りこぼしマップで、売上をどこで取りこぼしているかを可視化します。無料。"
 	lang="ja"
 	ogImage="https://consilegy.com/images/og-diagnostic-ja.png"
 >
@@ -30,9 +30,9 @@ const pains = [
 <!-- ===== HERO ===== -->
 <section class="dx-hero">
 	<div class="container">
-		<p class="dx-eyebrow">Revenue Diagnostic／無料セルフ診断</p>
+		<p class="dx-eyebrow">Revenue Diagnostic</p>
 		<h1>あなたの会社は、<br />どこで売上を取りこぼしているか？</h1>
-		<p class="dx-sub">中堅B2B（おおむね50〜300名）向け｜マーケ・営業・CSの「境目」を6つの観点で3分診断。無料。</p>
+		<p class="dx-sub">法人向けに売る会社（おおむね20〜300名）向け｜マーケ・営業・受注後のフォローの「境目」を6つの観点で3分診断。無料。</p>
 		<div class="dx-hero-actions">
 			<a href="/diagnostic/start/" class="btn dx-btn-primary">収益を自己診断</a>
 		</div>
@@ -163,12 +163,16 @@ const pains = [
 			<p class="section-eyebrow">Behind It</p>
 			<h2>レベニューアーキテクチャの<br />実務フレームで設計</h2>
 			<p>
-				この診断は、代表が40社以上のCRM / MA / SFA導入支援で繰り返し見てきた
+				この診断は、代表が40社以上の顧客管理やマーケ・営業の仕組みづくりで繰り返し見てきた
 				「売上を取りこぼす境目」のパターンをもとに設計しています。
-				ツール起点ではなく、収益プロセス全体の構造から取りこぼしを特定します。
+				システム起点ではなく、収益の流れ全体の構造から取りこぼしを特定します。
+			</p>
+			<p>
+				展示会や交流会の名刺のフォロー、稟議と決裁、人事異動による担当替え、年度ごとの予算取り。
+				日本の会社の進め方で起きやすい取りこぼしも、設問に入れています。
 			</p>
 			<p class="dx-scope-note">
-				※ 見るのは「リードはあるのに商談化しない／売上が読めない」など、マーケ→営業→CSの<strong>"境目"の漏れ</strong>です。リード獲得の量そのものは対象外です。
+				※ 見るのは「リードはあるのに商談化しない／売上が読めない」など、マーケ→営業→受注後のフォローの<strong>"境目"の漏れ</strong>です。リード獲得の量そのものは対象外です。
 			</p>
 			<p class="dx-scope-note">
 				※ 最初に案件の主な経路をうかがいます。紹介・代理店が中心の場合など、<strong>前提が合わない境目は診断の対象から外します</strong>。当てはまらない設問には答えていただきません。
@@ -178,7 +182,7 @@ const pains = [
 		<div class="dx-trust-stats">
 			<div class="dx-stat">
 				<span class="dx-stat-num">40<span class="dx-stat-unit">社+</span></span>
-				<span class="dx-stat-label">代表のCRM / MA / SFA導入支援</span>
+				<span class="dx-stat-label">代表が仕組みづくりを支援した会社</span>
 			</div>
 			<div class="dx-stat">
 				<span class="dx-stat-num">6<span class="dx-stat-unit">観点</span></span>
@@ -239,7 +243,7 @@ section { padding-block: var(--space-2xl); }
 }
 .dx-sub { font-size: clamp(1rem, 2.5vw, 1.1875rem); color: var(--color-text-muted); margin: 0 0 2rem; line-height: 1.7; }
 .dx-hero-actions { margin-bottom: 1rem; }
-.dx-hero-note { font-size: 0.8125rem; color: var(--color-text-muted); margin: 0 0 0.4rem; line-height: 1.8; }
+.dx-hero-note { font-size: 0.875rem; color: var(--color-text-muted); margin: 0 0 0.4rem; line-height: 1.8; }
 .dx-hero-note:last-of-type { margin-bottom: 0; }
 .dx-hero-note a { color: var(--color-primary); text-decoration: underline; text-underline-offset: 3px; }
 
@@ -266,8 +270,8 @@ section { padding-block: var(--space-2xl); }
 	box-shadow: var(--glass-shadow);
 	padding: 1.75rem;
 }
-.dx-pain-card h3 { font-size: 1rem; font-weight: 600; color: var(--color-text); margin: 0 0 0.625rem; line-height: 1.55; }
-.dx-pain-card p { font-size: 0.875rem; color: var(--color-text-muted); margin: 0; line-height: 1.75; }
+.dx-pain-card h3 { font-size: 1.0625rem; font-weight: 600; color: var(--color-text); margin: 0 0 0.625rem; line-height: 1.55; }
+.dx-pain-card p { font-size: 1rem; color: var(--color-text-muted); margin: 0; line-height: 1.75; }
 
 /* What */
 .dx-what {
@@ -281,11 +285,11 @@ section { padding-block: var(--space-2xl); }
 	font-size: clamp(1.5rem, 3.5vw, 2.5rem); font-weight: 500;
 	line-height: 1.25; letter-spacing: -0.02em; margin: 0 0 1rem; color: var(--color-text);
 }
-.dx-what-lead { font-size: 0.9375rem; color: var(--color-text-muted); line-height: 1.85; max-width: 560px; margin: 0 0 1.5rem; }
+.dx-what-lead { font-size: 1rem; color: var(--color-text-muted); line-height: 1.85; max-width: 560px; margin: 0 0 1.5rem; }
 .dx-benefits { list-style: none; padding: 0; margin: 0 0 1.25rem; display: flex; flex-direction: column; gap: 0.75rem; max-width: 600px; }
 .dx-benefits li {
 	position: relative; padding-left: 1.75rem;
-	font-size: 0.9375rem; color: var(--color-text); line-height: 1.7;
+	font-size: 1rem; color: var(--color-text); line-height: 1.7;
 }
 .dx-benefits li::before {
 	content: ""; position: absolute; left: 0; top: 0.5em;
@@ -293,7 +297,7 @@ section { padding-block: var(--space-2xl); }
 	background: var(--color-navy); opacity: 0.55;
 }
 .dx-benefits strong { font-weight: 600; color: var(--color-text); }
-.dx-what-sub { font-size: 0.9375rem; color: var(--color-text-muted); margin: 0 0 2.5rem; }
+.dx-what-sub { font-size: 1rem; color: var(--color-text-muted); margin: 0 0 2.5rem; }
 .dx-what-sub strong { color: var(--color-text); font-weight: 600; }
 .dx-cat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
 .dx-cat-card {
@@ -306,7 +310,7 @@ section { padding-block: var(--space-2xl); }
 	padding: 1.125rem 1.25rem;
 }
 .dx-cat-num { font-size: 1.375rem; font-weight: 500; color: var(--color-navy); opacity: 0.35; letter-spacing: -0.03em; }
-.dx-cat-name { font-size: 0.875rem; font-weight: 600; color: var(--color-text); line-height: 1.5; }
+.dx-cat-name { font-size: 1rem; font-weight: 600; color: var(--color-text); line-height: 1.5; }
 
 /* Trust */
 .dx-trust { background: var(--color-bg); }
@@ -315,10 +319,10 @@ section { padding-block: var(--space-2xl); }
 	font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: 500;
 	line-height: 1.3; letter-spacing: -0.02em; margin: 0 0 1.25rem; color: var(--color-text);
 }
-.dx-trust p { font-size: 0.9375rem; color: var(--color-text-muted); line-height: 1.85; margin: 0 0 1.5rem; }
-.dx-trust-link { font-size: 0.875rem; font-weight: 600; color: var(--color-primary); text-decoration: none; }
+.dx-trust p { font-size: 1rem; color: var(--color-text-muted); line-height: 1.85; margin: 0 0 1.5rem; }
+.dx-trust-link { font-size: 1rem; font-weight: 600; color: var(--color-primary); text-decoration: none; }
 .dx-trust-link:hover { text-decoration: underline; }
-.dx-scope-note { font-size: 0.8125rem; color: var(--color-text-muted); line-height: 1.75; margin: 1rem 0 0; }
+.dx-scope-note { font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.75; margin: 1rem 0 0; }
 .dx-trust-stats { display: flex; flex-direction: column; gap: 0.75rem; }
 .dx-stat {
 	background: var(--glass-bg);
@@ -329,20 +333,18 @@ section { padding-block: var(--space-2xl); }
 }
 .dx-stat-num { font-size: 1.875rem; font-weight: 500; color: var(--color-navy); letter-spacing: -0.02em; }
 .dx-stat-unit { font-size: 0.9375rem; margin-left: 0.125rem; }
-.dx-stat-label { font-size: 0.8125rem; color: var(--color-text-muted); }
+.dx-stat-label { font-size: 0.875rem; color: var(--color-text-muted); }
 
 /* CTA */
 .dx-cta {
-	background:
-		radial-gradient(700px 380px at 85% 0%, rgba(167,139,250,0.28), transparent 60%),
-		linear-gradient(135deg, #1e40af 0%, #1d4ed8 100%);
+	background: var(--color-navy);
 	text-align: center;
 }
 .dx-cta h2 {
 	color: #fff; font-size: clamp(1.5rem, 3.5vw, 2.5rem); font-weight: 500;
 	letter-spacing: -0.02em; margin: 0 0 0.875rem;
 }
-.dx-cta p { color: rgba(255,255,255,0.7); font-size: 0.9375rem; margin: 0 0 2rem; }
+.dx-cta p { color: rgba(255,255,255,0.85); font-size: 1rem; margin: 0 0 2rem; }
 .dx-cta .dx-btn-primary { background: #fff; color: var(--color-primary); }
 .dx-cta .dx-btn-primary:hover { background: #F5F5F4; }
 
@@ -353,5 +355,5 @@ section { padding-block: var(--space-2xl); }
 }
 	.dx-figure { margin: var(--space-lg) 0 0; }
 	.dx-figure svg { display: block; width: 100%; height: auto; }
-	.dx-figure figcaption { margin-top: 0.75rem; font-size: 0.875rem; color: var(--color-text-muted); }
+	.dx-figure figcaption { margin-top: 0.75rem; font-size: 1rem; color: var(--color-text-muted); }
 </style>

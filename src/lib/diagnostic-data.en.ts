@@ -22,12 +22,11 @@ export const CATEGORIES: DiagnosticCategory[] = [
 				],
 			},
 			{
-				text: 'Of the leads marketing passes to the Japan team, what share do they judge worth pursuing?',
+				text: 'Business cards (meishi) exchanged at Japanese trade shows, networking events and seminars: how fast do they turn into a sales follow-up?',
 				options: [
-					{ label: "We track it, and it's generally high", score: 0 },
-					{ label: "We track it, and it's low", score: 2 },
-					{ label: 'We only know by gut feel', score: 1 },
-					{ label: 'We hand them off and lose track', score: 2 },
+					{ label: 'Within a few days, with an owner assigned', score: 0 },
+					{ label: 'They stay with whoever collected them, so it depends on the person', score: 1 },
+					{ label: 'Most never get followed up, and nobody counts them', score: 2 },
 				],
 			},
 		],
@@ -37,6 +36,7 @@ export const CATEGORIES: DiagnosticCategory[] = [
 		actions: [
 			'Define a Japan MQL on one page, agreed jointly by the Japan team and global marketing',
 			'Redesign the lead lifecycle stages for Japan in your CRM (Lead → MQL → SQL → Opportunity)',
+			'Capture trade-show business cards the same day, with an owner and a thank-you email assigned',
 			'Log every "accepted / rejected" decision after handoff so the Japan conversion rate is visible to HQ',
 		],
 	},
@@ -170,11 +170,11 @@ export const CATEGORIES: DiagnosticCategory[] = [
 		shortName: 'Expansion',
 		questions: [
 			{
-				text: 'In Japan, who owns the account after the close, and from when?',
+				text: 'Do you time renewals and expansion proposals to your Japanese customers\' budget cycle (fiscal year, half year)?',
 				options: [
-					{ label: 'Roles and the handoff point are defined', score: 0 },
-					{ label: 'Left to whoever closed it', score: 1 },
-					{ label: 'Nothing is defined. The closer keeps it indefinitely', score: 2 },
+					{ label: 'Yes, we know each budget window and move ahead of it', score: 0 },
+					{ label: 'We move just before the renewal date', score: 1 },
+					{ label: 'Nothing is defined', score: 2 },
 				],
 			},
 			{
@@ -190,6 +190,7 @@ export const CATEGORIES: DiagnosticCategory[] = [
 		quant: 'Japan is slow to let you in and slow to remove you. That stability is the market\'s biggest advantage, and it is also why nobody feels urgency about the account after the close. Renewal happens on its own, expansion does not, and the retention number looks healthy while the growth it should have produced never arrives.',
 		firstStep: 'Create a sales → account-owner handoff checklist for Japan, with a named owner and a date.',
 		actions: [
+			'Record each customer\'s budget window and work back from it to time renewals and expansion proposals',
 			'Design a sales → CS handoff checklist and a defined handoff point for Japan accounts',
 			'Define upsell / renewal triggers and owners in the CRM rather than leaving them to the relationship',
 			'Surface health scores and renewal forecasts so a quiet account is not read as a healthy one',

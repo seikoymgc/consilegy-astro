@@ -1,0 +1,60 @@
+---
+// Chrome拡張「Revenue CRMに保存」の説明ページ。Chromeウェブストアのホームページ・サポートURLを兼ねる。
+// 中身は crm リポジトリ integrations/chrome-extension と /api/v1/contacts/linkedin に合わせる。
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CrmSubnav from '../../../components/CrmSubnav.astro';
+const can = [
+  'LinkedInのプロフィールの画面：名前・会社・見出し・地域・プロフィールURLを保存',
+  'Sales Navigatorのリードの画面：名前・役職・会社・見出し・プロフィールURLを保存',
+  'Sales Navigatorのリスト・検索結果：チェックを入れた人をまとめて保存（一度に100人まで）',
+];
+const rules = [
+  'すでにRevenue CRMにいる人は二重に作らず、空いている欄だけを埋めます。',
+  '会社は自動で作成し、連絡先とひもづけます。',
+  '流入元は「ソーシャルメディア」、メモには「LinkedInから保存」と見出し・地域が入ります。',
+  '保存するのは、ボタンを押した人だけです。ページを自動でめくって集めることはしません。',
+];
+const steps = [
+  'Chromeウェブストアから「Revenue CRMに保存」を追加します。',
+  'Revenue CRMの「設定」→「APIキー」で、書き込みのできるキーを作ります。',
+  'Chromeのツールバーで拡張機能のアイコンを押すと設定画面が開きます。作ったキーを貼り付けて「保存」を押し、「接続を確かめる」で組織名が出れば準備完了です。',
+  'LinkedInのプロフィールやSales Navigatorの画面の右下に出る「Revenue CRMに保存」を押します。',
+];
+const data = [
+  '画面から読むのは、ボタンを押したとき（リストではチェックを入れた人）の、名前・会社・役職・見出し・地域・URLだけです。閲覧履歴は取りません。',
+  '読んだ情報は、設定したAPIキーの組織のRevenue CRMにだけ送ります。',
+  '拡張の中に保存するのは、APIキーと接続先のURLだけです。APIキーはLinkedInのページには渡しません。',
+];
+---
+<BaseLayout
+  title="Chrome拡張「Revenue CRMに保存」 | Consilegy"
+  description="LinkedInのプロフィールやSales Navigatorのリード・リストから、押した人だけをRevenue CRMに保存するChrome拡張。できること、使い方、データの扱い、お問い合わせ。"
+  lang="ja"
+>
+  <CrmSubnav lang="ja" />
+  <div class="ce-page">
+    <header class="ce-head">
+      <p class="kicker">Revenue CRM</p>
+      <h1>Chrome拡張「Revenue CRMに保存」</h1>
+      <p class="lead">LinkedInで会った人や、Sales Navigatorで見つけた人を、ボタン1つでRevenue CRMの連絡先に入れられます。</p>
+    </header>
+    <section><h2>できること</h2><ul>{can.map(s => <li>{s}</li>)}</ul></section>
+    <section><h2>保存のしかた</h2><ul>{rules.map(s => <li>{s}</li>)}</ul></section>
+    <section id="setup"><h2>使い方</h2><ol>{steps.map(s => <li>{s}</li>)}</ol></section>
+    <section id="data"><h2>データの扱い</h2><ul>{data.map(s => <li>{s}</li>)}</ul><p><a href="/privacy-policy/">プライバシーポリシー（12.5 Chrome拡張「Revenue CRMに保存」）</a></p></section>
+    <section id="support"><h2>お問い合わせ</h2><p>うまく保存できないときや、ご不明な点は、<a href="mailto:info@consilegy.com">info@consilegy.com</a> または<a href="/contact/">お問い合わせフォーム</a>からご連絡ください。</p></section>
+  </div>
+</BaseLayout>
+
+<style>
+  .ce-page { max-width: 46rem; margin: 0 auto; padding: 4rem 1rem 5rem; }
+  .ce-head { margin-bottom: 2rem; }
+  .kicker { font-size: 0.8rem; letter-spacing: 0.12em; color: var(--color-navy); margin: 0 0 0.5rem; }
+  .ce-head h1 { font-size: clamp(1.6rem, 4vw, 2.3rem); margin: 0 0 0.75rem; line-height: 1.4; }
+  .lead { color: var(--color-text-muted); line-height: 1.9; margin: 0; }
+  section { margin-top: 2.25rem; }
+  h2 { font-size: 1.15rem; margin: 0 0 0.75rem; padding-bottom: 0.5rem; border-bottom: 1px solid #E2E8F0; }
+  ul, ol { margin: 0; padding-left: 1.3rem; }
+  li { line-height: 1.9; color: var(--color-text); margin-bottom: 0.35rem; }
+  p { line-height: 1.9; color: var(--color-text); margin: 0.5rem 0 0; }
+</style>

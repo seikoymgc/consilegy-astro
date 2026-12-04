@@ -403,7 +403,7 @@ export const CRM_UPDATES: CrmUpdate[] = [
       en: 'Name your custom fields and stages in each language',
     },
     body: {
-      ja: '設定の商談ステージとカスタムフィールドで、日本語・英語・繁體中文の名前を入れられます。見る人の画面の言語で表示し、空欄の言語は元の名前のままです。',
+      ja: '設定の商談ステージとカスタムフィールドで、日本語・英語・中国語（繁体字）の名前を入れられます。見る人の画面の言語で表示し、空欄の言語は元の名前のままです。',
       en: 'In Settings, add Japanese, English and Traditional Chinese names to deal stages and custom fields. Each person sees the names in their display language; any left blank show the original.',
     },
     prs: [359, 360],

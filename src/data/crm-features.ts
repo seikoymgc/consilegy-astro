@@ -766,7 +766,7 @@ export const CRM_FEATURES: FeatureGroup[] = [
       {
         name: { ja: '3言語対応', en: 'Trilingual' },
         desc: {
-          ja: '日本語 / English / 繁體中文。UI全体が切り替わる。',
+          ja: '日本語 / 英語 / 中国語（繁体字）。UI全体が切り替わる。',
           en: 'Japanese, English, and Traditional Chinese. The whole UI switches.',
         },
       },

@@ -8,6 +8,14 @@ export type NewsItemEn = Omit<NewsItem, 'category'> & {
 
 export const newsEn: NewsItemEn[] = [
 	{
+		date: '2026-12-03',
+		category: 'Announcement',
+		title: 'Consilegy signs a sales partnership with CIPHER-CORE Co, Ltd. for information security training',
+		summary: 'Consilegy has signed a sales partnership agreement with CIPHER-CORE Co, Ltd. and now introduces two of its information security training courses: "AI-Era Productivity Training: Protecting Information Itself with Advanced Encryption" (eligible for Japan\'s reskilling subsidy) and "Practical Information Security Course" (3 hours). Clients can consult us on information security training for their employees alongside a CRM implementation.',
+		url: '/en/contact/',
+		linkLabel: 'Ask about the training →',
+	},
+	{
 		date: '2026-12-01',
 		category: 'Announcement',
 		title: 'Consilegy is certified under Japan’s DX Certification program',

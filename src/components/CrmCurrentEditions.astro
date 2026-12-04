@@ -5,7 +5,8 @@ const en = lang === 'en';
 const prefix = en ? '/en' : '';
 // 公開中の各紹介ページを2026-10-26に照合。製品のリリース日ではなく情報の確認日。
 const editions = [
-  { path: 'standard', ja: 'スタートアップ・中小企業向け', en: 'Startups and small businesses', jaBody: '顧客・商談・タスクをまとめ、名刺や商談メモからAIが記録の下書きを作ります。', enBody: 'Manage contacts, deals and tasks, with AI-drafted records from business cards and meeting notes.' },
+  { path: 'startups', ja: 'スタートアップ版', en: 'Startups', jaBody: '交流会の名刺は撮るだけで、AIが連絡先と1通目のメールを下書きします。LinkedInでのやり取りも同じ顧客の記録に残し、フォローは175本の自動化から選んでONにします。', enBody: 'Snap business cards from networking events and AI drafts the contact and a first email. LinkedIn conversations stay on the same customer record, and follow-ups come from 175 automations you switch on.' },
+  { path: 'standard', ja: '中小企業向け（標準版）', en: 'Small and mid-sized businesses (standard)', jaBody: '顧客・商談・タスクをまとめ、名刺や商談メモからAIが記録の下書きを作ります。', enBody: 'Manage contacts, deals and tasks, with AI-drafted records from business cards and meeting notes.' },
   { path: 'contractor', ja: '受託開発・制作版', en: 'Development and production', jaBody: '営業案件・見積・納品の進み具合と、メンバー×週の割り当て・空きを確認し、見積前に着手できる時期を判断します。', enBody: 'Review deals, quotes, delivery progress and weekly team capacity to assess a start date before quoting.' },
   { path: 'services', ja: '支援会社版', en: 'Consulting and marketing agencies', jaBody: '継続支援の案件、担当者の稼働・空き、月額契約と更新を管理します。定例会・成果レポートの骨子・更新準備を自動化で支援します。', enBody: 'Manage ongoing client work, team capacity, monthly contracts and renewals, with automation for review meetings, report outlines and renewal preparation.' },
   { path: 'reseller', ja: '代理店版', en: 'SaaS resellers', jaBody: '販売先の顧客、契約更新と継続収益を管理します。契約と新規・追加販売の案件を顧客ごとに確認できます。', enBody: 'Manage customers, renewals and recurring revenue, and review contracts alongside new and expansion deals.' },
@@ -14,9 +15,9 @@ const editions = [
 ---
 <section class="current-editions" id="current-editions" aria-labelledby="current-editions-title">
   <p class="eyebrow">Current editions</p>
-  <h2 id="current-editions-title">{en ? 'Five editions for different types of work' : '現在の5つのエディションと対象業務'}</h2>
+  <h2 id="current-editions-title">{en ? 'Six editions for different types of work' : '現在の6つのエディションと対象業務'}</h2>
   <p class="checked">{en ? 'Information checked: October 26, 2026' : '情報確認日：2026年10月26日'}</p>
-  <p>{en ? 'Revenue CRM provides the following five editions. Follow each link for the current screens, scope and conditions.' : 'Revenue CRMは、次の5つの業務向けにエディションを用意しています。現在の画面・対応範囲・提供条件は、各紹介ページで確認できます。'}</p>
+  <p>{en ? 'Revenue CRM provides the following six editions. Follow each link for the current screens, scope and conditions.' : 'Revenue CRMは、次の6つの業務向けにエディションを用意しています。現在の画面・対応範囲・提供条件は、各紹介ページで確認できます。'}</p>
   <ul>
     {editions.map(edition => <li>
       <h3><a href={en && edition.path === 'standard' ? '/en/crm/#use-cases' : `${prefix}/crm/${edition.path}/`}>{en ? edition.en : edition.ja}</a></h3>

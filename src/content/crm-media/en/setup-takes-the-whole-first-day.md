@@ -15,7 +15,7 @@ draft: true
 ---
 Sunday evening. The owner of a small school opens the new management tool for the first time, and the first thing it asks for is configuration. Register every course. Enter the fee for each one. Type in a year of closure dates. Add the teachers one by one. Three hours later there is still not a single student in it. Classes start again on Monday, and the rest is left for "next Sunday", which never comes.
 
-In eight years of CRM implementation work, most of the rollouts I saw stall did so in setup, before anyone had used the thing. Companies and schools stall in the same place.
+Across the CRM rollouts I have supported, most of the rollouts I saw stall did so in setup, before anyone had used the thing. Companies and schools stall in the same place.
 
 ## The loss is not the three hours. It is that week's inquiries going back to where they were
 

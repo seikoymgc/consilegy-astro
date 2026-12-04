@@ -33,12 +33,12 @@ const mobilePoints = [
 // Left: how a rollout usually slides back. Right: what Revenue CRM does about it.
 const problems = [
 	{ topic: 'Data entry', problem: 'No time to write up<br />the record after a meeting.', answer: 'AI drafts the record. After a call, just speak. Snap a business card, paste the meeting notes, and the contacts and tasks are made. The person in charge checks it and saves.' },
-	{ topic: 'Getting started', problem: 'Learning the system<br />takes too long.', answer: 'Screens and automations that fit your business, from day one. Choose an edition and start with screens built around what you manage: deals, projects, capacity, contracts, or enrollment.' },
-	{ topic: 'Knowledge silos', problem: 'When the one person who set it up leaves, nobody can fix it.', answer: 'Settings stay visible in the screens, so whoever takes over can see exactly how it works. Automations are picked from a library of 175 and switched on. How-to videos and help articles are free on every plan.' },
+	{ topic: 'Getting started', problem: 'Learning the system<br />takes too long.', answer: 'The screens speak your business from day one. Choose an edition and the screens open with the names of what you manage: projects, capacity, contracts, or enrollment. Nothing to translate in your head. How-to videos and help articles are free on every plan.' },
+	{ topic: 'Knowledge silos', problem: 'When the one person who set it up leaves, nobody can fix it.', answer: 'Settings stay visible in the screens, so whoever takes over can see exactly how it works. Automations are not built from scratch. You switch them on from a library of 175, so anyone can turn them on or off, even after the person who set them up has left.' },
 ];
 
 const afters = [
-	{ title: 'Revenue grows', figure: '175', unit: 'automations', note: 'Watching for stalled deals and due dates', text: 'AI suggests the next action for each customer. You can follow what happened to every lead marketing handed over. Deals waiting on sign-off, or won now but booked next period, stay tracked as they are.' },
+	{ title: 'Revenue grows', figure: '175', unit: 'automations', note: 'Watching for stalled deals and due dates', text: 'AI suggests the next action for each customer. You can follow what happened to every lead marketing handed over.' },
 	{ title: 'Time comes back', figure: '3', unit: 'ways in', note: 'Snap a card, speak, or paste notes. AI drafts the record', text: 'Less time spent asking around: “Did anyone call them?” “Who owns this account?”' },
 	{ title: 'Friction between teams fades', figure: '1', unit: 'record', note: 'Marketing, sales, and customer success on one customer record', text: 'Marketing and sales see the same customer, so nobody has to explain the history again at every handoff.' },
 ];
@@ -80,6 +80,7 @@ const faqs = [
 	{ q: 'How do we cancel?', a: 'The User and Student plans run for 1 year and renew automatically each year. They cannot be cancelled mid-term; to end one, let us know at least 1 month before the term ends. The Prepaid plan renews monthly and ends if you tell us at least 14 days before the next renewal date. Payment is monthly in advance, and fees already paid are not refunded.' },
 	{ q: 'Can we take our data out?', a: 'Export contacts, companies, and deals, plus activities, notes, tasks, emails, and attachments, to CSV from Settings at any time, and for 30 days after the contract ends. Your data is yours.' },
 	{ q: 'Can we migrate from Salesforce, HubSpot, or our current system?', a: 'Yes. We can review your current fields and workflows and explain what Revenue CRM can support. Customer lists kept in spreadsheets can be imported as CSV, and HubSpot data can be read in. Data migration and integrations are quoted separately based on the data volume and services involved.' },
+	{ q: 'Can we work with it from other tools?', a: 'Yes. Revenue CRM has a public API, so you can work with it directly from Claude Code and other tools. Bring your own API key for the AI (Anthropic / OpenAI / Gemini / Azure OpenAI).' },
 ];
 
 const readings = [
@@ -297,7 +298,7 @@ const readings = [
 			<div class="why-head">
 				<p class="section-eyebrow">Common Problems</p>
 				<h2>Three months after rollout,<br /><span class="text-emph">the team is back in spreadsheets.</span></h2>
-				<p class="section-lead">The number one reason a CRM stops being used is the effort of entering data.</p>
+				<p class="section-lead">A CRM stops being used for three reasons: entering data takes effort, learning it takes effort, and nobody else can take it over.</p>
 			</div>
 			<blockquote class="problem-example">
 				<p>Meeting notes stay in a notebook and on a phone.<br />Before Monday's meeting, someone is <strong>pulling the numbers together in a spreadsheet by hand</strong>.</p>
@@ -328,6 +329,7 @@ const readings = [
 			<p>The people who stopped using it were not the problem. The problem was a design that made people adapt to the system.</p>
 			<p>Revenue CRM is designed around the system adapting to people. AI drafts the records, and people check them and make the calls. Each business gets screens and automations that fit what it manages. Not people fitting the system, but a system that fits people. That is the idea behind this product.</p>
 			<p class="founder-sign">Seiko Yamaguchi, Founder, Consilegy LLC</p>
+			<p class="supported-tools"><span>By the numbers</span>40+ CRM rollouts supported by our founder (including her years as an independent consultant) · 175 automations · 3 languages (日本語 / English / 繁體中文) · <a href="https://www.seenews.com.tw/news_data.php?news_id=2325&amp;k_code=A" target="_blank" rel="noopener noreferrer">Covered by See News (花蓮視新聞)</a></p>
 		</div>
 	</div>
 </section>
@@ -413,13 +415,6 @@ const readings = [
 			/>
 			<figcaption>Walkthrough: dashboard, deal kanban, automation library, AI agent, language switch</figcaption>
 		</figure>
-		<div class="track-founder">
-			<p>
-				<strong>Work with it from other tools through the API.</strong>
-				Revenue CRM has a public API, so you can work with it directly from Claude Code and other tools. Bring your own API key for the AI (Anthropic / OpenAI / Gemini / Azure OpenAI).
-			</p>
-		</div>
-		<p class="supported-tools"><span>By the numbers</span>40+ CRM rollouts supported by our founder (including her years as an independent consultant) · 175 automations · 3 languages (日本語 / English / 繁體中文) · <a href="https://www.seenews.com.tw/news_data.php?news_id=2325&amp;k_code=A" target="_blank" rel="noopener noreferrer">Covered by See News (花蓮視新聞)</a></p>
 	</div>
 </section>
 
@@ -837,6 +832,7 @@ section#support .row-list__foot { font-size: 0.875rem; }
 .founder-photo img { display: block; width: 100%; max-width: 360px; height: auto; border-radius: 6px; border: 1px solid var(--color-border); }
 .founder-body h2 { margin: 0 0 1.25rem; font-size: var(--fs-h2); color: var(--color-navy); line-height: 1.4; }
 .founder-body p { margin: 0 0 1rem; font-size: var(--fs-body); line-height: 1.9; color: var(--color-text); }
+.founder-body .supported-tools { margin: 1.5rem 0 0; font-size: var(--fs-small); line-height: 1.9; color: var(--color-text-muted); }
 .founder-sign { margin-top: 1.5rem !important; font-size: var(--fs-small) !important; font-weight: 600; color: var(--color-navy) !important; }
 @media (max-width: 760px) { .founder { padding: var(--space-xl) 0; } .founder-inner { grid-template-columns: 1fr; gap: 1.5rem; } .founder-photo img { max-width: 240px; } }
 .features .feature-list { margin-top: 2rem; }

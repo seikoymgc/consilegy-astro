@@ -31,7 +31,7 @@ const problems = [
 ];
 
 const afters = [
-	{ title: '売上が伸びる', figure: '175', unit: '本', note: '止まった商談や期日を知らせる自動化', text: '顧客ごとに、AIが次の行動を提案します。マーケティングから渡した見込み客が、そのあとどうなったかを追えます。稟議待ちの商談も、決まったのに計上は来期の商談も、そのまま追えます。' },
+	{ title: '売上が伸びる', figure: '175', unit: '本', note: '止まった商談や期日を知らせる自動化', text: '顧客ごとに、AIが次の行動を提案します。マーケティングから渡した見込み客が、そのあとどうなったかを追えます。' },
 	{ title: '時間が戻る', figure: '3', unit: 'つ', note: '名刺の撮影・音声・議事録から、AIが記録を下書き', text: '「あの件、電話した？」「誰が持ってる？」と聞いて回る時間が減ります。' },
 	{ title: '部門の摩擦が消える', figure: '1', unit: 'つ', note: 'マーケ・営業・顧客管理を一つの顧客データに', text: 'マーケティングと営業が同じ顧客の情報を見るので、引き継ぎのたびに経緯を説明し直す必要がありません。' },
 ];
@@ -76,13 +76,14 @@ const safeguards = [
 	{ label: '東京に置いてある', text: 'データは東京リージョンに置いています。AIの処理はAnthropic・OpenAI・Google（米国）を通りますが、送った内容を学習に使わせない契約です。' },
 ];
 
-// 全件は src/data/crm-faq.ts（/crm/faq/）。ここは購入前に最も聞かれる5問だけ。
+// 全件は src/data/crm-faq.ts（/crm/faq/）。ここは購入前に最も聞かれる5問と、API連携の1問だけ。
 const faqs = [
 	{ q: '料金はいくらですか。', a: 'プランは3つです。ユーザープランは1人あたり月額3,000円、スクール向けの生徒数プランは在籍生徒50人まで月額9,800円からです。使う頻度が低い会社には、月額3,000円（燃料100付き）に必要な分だけ追加するプリペイドプランがあります。初期費用はありません。どのプランも30日間の無料トライアル付きで、カード登録なしで始められます。価格はすべて税抜です。' },
 	{ q: 'ユーザー数はどう数えますか。', a: 'ワークスペースに参加しているメンバーの数です。招待したまま使っていないアカウントも含みます。人数の増減は、次回の請求から反映されます。' },
 	{ q: '解約はどうすればいいですか。', a: 'ユーザープランと生徒数プランの契約期間は1年で、以後1年ごとに自動更新します。契約期間の途中で解約することはできません。終了する場合は、契約期間の満了日の1か月前までにご連絡ください。プリペイドプランは1か月ごとの自動更新で、次の契約更新日の14日前までのご連絡で終了できます。お支払いは毎月の前払いで、お支払い済みの料金は返金しません。' },
 	{ q: 'データを取り出せますか。', a: 'コンタクト、会社、商談に加えて、活動・メモ・タスク・メール・添付ファイルまで、設定画面からCSVで書き出せます。ご契約終了日から30日間も書き出せます。自社のデータは自社のものです。' },
 	{ q: 'HubSpot・Salesforceから乗り換えられますか。', a: 'はい。HubSpotやSalesforceなど、いまお使いのシステムからの乗り換えもご検討いただけます。現在の管理項目や業務フローを確認し、Revenue CRMで実現できることをご案内します。表計算で管理している顧客リストはCSVで取り込めます。HubSpotのデータは読み取って取り込めます。データ移行や外部サービスとの連携設定は、件数や連携先によって工数が変わるため、別途お見積りします。' },
+	{ q: 'ほかのツールから操作できますか。', a: 'はい。Revenue CRMはAPIを公開しているので、Claude Codeなどのツールから直接操作できます。AIに使うAPIキーは、自社のもの（Anthropic / OpenAI / Gemini / Azure OpenAI）を持ち込めます。' },
 ];
 
 const readings = [
@@ -291,7 +292,7 @@ const readings = [
 			<div class="why-head">
 				<p class="section-eyebrow">Common Problems</p>
 				<h2>システムを入れて3か月。<br /><span class="text-emph">チームは、スプレッドシートに戻る。</span></h2>
-				<p class="section-lead">顧客管理システムが使われなくなる一番の理由は、入力の手間です。</p>
+				<p class="section-lead">顧客管理システムが使われなくなる理由は、入力の手間、覚える手間、引き継げないことの3つです。</p>
 			</div>
 			<blockquote class="problem-example">
 				<p>商談のメモは、手帳とスマホに残ったまま。<br />月曜の会議の前に、<strong>スプレッドシートの数字を手で集め直している</strong>。</p>
@@ -322,6 +323,7 @@ const readings = [
 			<p>使わなくなった現場の人が悪いのではありません。人がシステムに合わせなければいけない作りに、無理があると考えました。</p>
 			<p>Revenue CRMは、システムのほうが人に合わせることを中心に設計しています。記録はAIが下書きし、人は確かめて判断する。業態ごとに、扱うものに合った画面と自動化を用意する。人がシステムに合わせるのではなく、システムが人に合わせる時代へ。その考えで、この製品をつくっています。</p>
 			<p class="founder-sign">Consilegy合同会社 代表　山口 聖子</p>
+			<p class="supported-tools"><span>数字で見る</span>代表の導入支援 40社以上（個人事業時代からの累計）・自動化 175本・3言語（日本語 / 英語 / 中国語〈繁体字〉）・<a href="https://www.seenews.com.tw/news_data.php?news_id=2325&amp;k_code=A" target="_blank" rel="noopener noreferrer">See News（花蓮視新聞）掲載</a></p>
 		</div>
 	</div>
 </section>
@@ -388,7 +390,7 @@ const readings = [
 	</div>
 </section>
 
-<!-- ===================== DEMO（操作デモ）＋API＋数字 ===================== -->
+<!-- ===================== DEMO（操作デモ。APIはFAQ、数字は創業の節へ移した） ===================== -->
 <section class="track" id="use-cases">
 	<div class="container">
 		<header class="section-head track-head">
@@ -407,13 +409,6 @@ const readings = [
 			/>
 			<figcaption>操作デモ：ダッシュボード・商談カンバン・自動化ライブラリ・AIエージェント・3言語切替</figcaption>
 		</figure>
-		<div class="track-founder">
-			<p>
-				<strong>APIで、ほかのツールから操作できます。</strong>
-				Revenue CRMはAPIを公開しているので、Claude Codeなどのツールから直接操作できます。AIに使うAPIキーは、自社のもの（Anthropic / OpenAI / Gemini / Azure OpenAI）を持ち込めます。
-			</p>
-		</div>
-		<p class="supported-tools"><span>数字で見る</span>代表の導入支援 40社以上（個人事業時代からの累計）・自動化 175本・3言語（日本語 / 英語 / 中国語〈繁体字〉）・<a href="https://www.seenews.com.tw/news_data.php?news_id=2325&amp;k_code=A" target="_blank" rel="noopener noreferrer">See News（花蓮視新聞）掲載</a></p>
 	</div>
 </section>
 
@@ -832,6 +827,7 @@ section#support .row-list__foot { font-size: 0.875rem; }
 .founder-photo img { display: block; width: 100%; max-width: 360px; height: auto; border-radius: 6px; border: 1px solid var(--color-border); }
 .founder-body h2 { margin: 0 0 1.25rem; font-size: var(--fs-h2); color: var(--color-navy); line-height: 1.4; }
 .founder-body p { margin: 0 0 1rem; font-size: var(--fs-body); line-height: 1.9; color: var(--color-text); }
+.founder-body .supported-tools { margin: 1.5rem 0 0; font-size: var(--fs-small); line-height: 1.9; color: var(--color-text-muted); }
 .founder-sign { margin-top: 1.5rem !important; font-size: var(--fs-small) !important; font-weight: 600; color: var(--color-navy) !important; }
 @media (max-width: 760px) { .founder { padding: var(--space-xl) 0; } .founder-inner { grid-template-columns: 1fr; gap: 1.5rem; } .founder-photo img { max-width: 240px; } }
 .features .feature-list { margin-top: 2rem; }

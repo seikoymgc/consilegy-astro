@@ -99,13 +99,11 @@
 			]);
 			var submitted = {};
 			try { submitted = JSON.parse(options.body || '{}'); } catch (err) {}
-			if (!submitted.hp) {
-				if (meta.event) push(meta.event, params);
+			if (meta.event && !submitted.hp) {
+				push(meta.event, params);
 				// Google広告のコンバージョン「リードフォームの送信」(ctId 7898174803)。
-				// 受付が確認できたお問い合わせ・資料請求・収益診断を数える（ニュースレター登録は数えない）。
-				// 収益診断は完了イベントを診断ページ側で出すため meta.event を持たない。form_name で見分ける（2026-12-05 追加）。
-				// 30分相談はGoogleカレンダーの予約画面の中で完了するため、ここでは数えられない。
-				if (meta.event === 'contact_submit' || meta.event === 'download_submit' || meta.name === 'revenue_diagnostic') {
+				// 受付が確認できたお問い合わせと資料請求だけを数える（ニュースレター登録は数えない）。2026-12-01
+				if (meta.event === 'contact_submit' || meta.event === 'download_submit') {
 					try { googleEvent('event', 'conversion', { send_to: 'AW-18562774214/7FLhCNOqkrYdEMbptZNF' }); } catch (err) {}
 				}
 			}

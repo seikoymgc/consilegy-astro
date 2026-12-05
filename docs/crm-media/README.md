@@ -389,3 +389,11 @@ B2B記事は `b2b_categories` に対象を1つ以上指定する。`standard`＝
 
 - B2B: partner-referrals-lost-after-the-introduction（operate、対象4カテゴリ）。CRM #503の「紹介し合う相手」と#523の商談との紐付けから選定。会社/人のタブで紹介元と紹介された顧客を分けて記録し、商談の状態または手動状態で追う。紹介制度のコミッションとは別機能。既刊に同機能の主題記事なし。
 - スクール: morning-booking-slots-for-an-afternoon-only-teacher（setup）。講師の既定値「平日10-20」のまま午前候補が出る場合に、午後の曜日/開始時刻を設定する。既刊next-lesson-booked-over-line-back-and-forthは生徒側の予約導入全体、teacher-stops-taking-line-bookings-without-cancelling-lessonsは新規受付ON/OFF。今回は初期の時間帯の見直しを主題にし、共通1時間帯/曜日別不可/JST/終了保証ではない/既存予約維持を説明。過去のカレンダー購読などの保留はこの操作の保留理由にしない。
+
+
+## 2026-12-06 追加選定
+
+- B2B: sales-call-starts-before-support-history-is-checked（operate、対象4カテゴリ）。CRM #503のコンタクトの問い合わせタブから選定。追加提案前に本人の未解決記録を読む。既刊の共有受信箱の分担やチケット一覧ではなく、営業の電話準備を扱う。contact_idに紐付く閲覧可能な履歴、最大50件ずつ、日付の意味、チケット詳細と会話の入口の違い、空欄の解釈を説明。
+- スクール: term-end-lesson-records-copied-profile-by-profile（operate）。期末にカルテから授業記録を転記する作業を、学校のレッスンCSVへ。B2Bの8種類のデータ書き出しとは読者・画面・項目が異なる。同じ学校のschool-data-locked-inside-the-appはデータ持ち出し全般で、今回は既刊へ共通説明を譲り、期末会議の授業記録6列、運営/マネージャーの権限、出力後の期間絞り込みが中心。写真・音声の確認候補は既刊が具体的に説明済みのため不採用。過去の候補なしを踏襲せず、現行のexport実装で再検証。
+
+実行・画像・実Claudeレビューと公開判定は [runs/2026-12-06.md](./runs/2026-12-06.md)。

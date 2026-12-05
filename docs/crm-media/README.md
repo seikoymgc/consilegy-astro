@@ -383,3 +383,9 @@ B2B記事は `b2b_categories` に対象を1つ以上指定する。`standard`＝
 
 - B2B: linkedin-prospects-stay-in-personal-bookmarks（input、standard/contractor/services/reseller）。CRM #505のChrome拡張による選択保存。既刊の名刺やファイル取り込みとは、LinkedIn閲覧中に選んだ相手を保存し結果を確認する操作が異なる。導入済み/書き込みキー設定済みの読者が対象で、Store公開状況は断定しない。相手別の結果、情報取得範囲、空欄補完、ゴミ箱見送り、同意とは別である点を扱う。
 - スクール: unconfirmed-line-friends-mixed-with-trial-bookings（operate）。生徒一覧の未確認/体験予定/すべて。LINEメッセージ等から入った未確認行の確認と、名簿分類を確定予約数にしない判断。既刊の体験フォーム設定・LINE接続確認とは、見る画面と操作が違う。最新mainのisUnconfirmedLineFriend、webhook分岐、DOMフィルター、日英ラベルを確認。過去の保留を恒久的に踏襲せず、現在の実装の範囲で選ぶ。
+
+
+## 2026-12-05 追加選定
+
+- B2B: partner-referrals-lost-after-the-introduction（operate、対象4カテゴリ）。CRM #503の「紹介し合う相手」と#523の商談との紐付けから選定。会社/人のタブで紹介元と紹介された顧客を分けて記録し、商談の状態または手動状態で追う。紹介制度のコミッションとは別機能。既刊に同機能の主題記事なし。
+- スクール: morning-booking-slots-for-an-afternoon-only-teacher（setup）。講師の既定値「平日10-20」のまま午前候補が出る場合に、午後の曜日/開始時刻を設定する。既刊next-lesson-booked-over-line-back-and-forthは生徒側の予約導入全体、teacher-stops-taking-line-bookings-without-cancelling-lessonsは新規受付ON/OFF。今回は初期の時間帯の見直しを主題にし、共通1時間帯/曜日別不可/JST/終了保証ではない/既存予約維持を説明。過去のカレンダー購読などの保留はこの操作の保留理由にしない。

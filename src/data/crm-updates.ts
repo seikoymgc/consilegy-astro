@@ -30,6 +30,84 @@ export const EDITION_LABEL: Record<UpdateEdition, { ja: string; en: string }> = 
 
 export const CRM_UPDATES: CrmUpdate[] = [
   {
+    date: '2026-12-04',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '紹介し合う相手との貸し借りを記録できます',
+      en: 'Track referrals you give and receive with partners',
+    },
+    body: {
+      ja: '会社とコンタクトの画面に「紹介し合う」タブを足しました。こちらから紹介した件と紹介された件を記録し、貸し借りを集計します。一覧はサイドバーの 集客 →「紹介し合う相手」で見られます。商談の画面の「紹介」タブから記録すると、流入元が空の商談は自動で「紹介」になります。',
+      en: 'Companies and contacts now have a Referrals tab that records referrals you gave and received, with a running balance. See them all under Acquire → Referral partners in the sidebar. Record one from the Referrals tab on a deal, and the deal source is set to Referral if it was empty.',
+    },
+    prs: [503, 523],
+  },
+  {
+    date: '2026-12-04',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '受信箱の問い合わせを、AIが仕分けて返信の下書きを作ります',
+      en: 'AI sorts inbox messages and drafts replies',
+    },
+    body: {
+      ja: '受信箱ごとに「AIで仕分ける」をオンにすると、よくある質問には社内Wikiの公開記事をもとに返信の下書きを作ります。送るのは人で、下書きを直してから送れます。怒っている・困っている・解約を考えていそうな問い合わせは、下書きを作らずに担当者へ知らせます。1件ごとに燃料を使います（初期値はオフ）。',
+      en: 'Turn on AI triage for an inbox, and common questions get a reply draft based on your published internal wiki articles. A person always sends the reply, after editing the draft. Messages that sound upset, stuck or close to cancelling get no draft and go straight to the owner as an alert. Each message uses fuel. Off by default.',
+    },
+    prs: [503],
+  },
+  {
+    date: '2026-12-04',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'スプレッドシートのサポート記録を取り込めます',
+      en: 'Import support logs from a spreadsheet',
+    },
+    body: {
+      ja: 'チケット一覧のCSV取り込みで、スプレッドシートで管理していた問い合わせの記録を取り込めます。お客様はメールで、メールが空の行は名前と会社で紐づけます。お客様の画面には「問い合わせ」タブを足し、チケットと受信箱の会話を新しい順に並べます。',
+      en: 'Use CSV import on the Tickets page to bring in support records you kept in a spreadsheet. Rows are matched to customers by email, or by name and company when the email is blank. A new Inquiries tab on each customer lists their tickets and inbox conversations, newest first.',
+    },
+    prs: [503, 522],
+  },
+  {
+    date: '2026-12-04',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'LinkedInのつながりの一覧を取り込めます',
+      en: 'Import your LinkedIn connections',
+    },
+    body: {
+      ja: 'LinkedInの「データのコピーをダウンロード」で出したConnections.csvを、コンタクトのCSV取り込みにそのまま入れられます。会社も作り、LinkedInのURLとつながった日を残します。同じ人は重ねて作らず、取り込み直しても重複しません。',
+      en: 'Drop the Connections.csv from LinkedIn’s data export straight into contact CSV import. Companies are created, and each profile URL and connection date are kept. Existing people are not duplicated, even if you import again.',
+    },
+    prs: [504],
+  },
+  {
+    date: '2026-12-04',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'ChatGPT・Claudeから、商談を会社とコンタクトに紐づけられます',
+      en: 'Link deals to companies and contacts from ChatGPT and Claude',
+    },
+    body: {
+      ja: 'つないだAIから商談を作る・直すときに、会社とコンタクトを指定できます。コンタクトを作るときは、役職と会社も入れられます。',
+      en: 'When the connected AI creates or edits a deal, it can now set the company and contact. New contacts can include a job title and company.',
+    },
+    prs: [516, 517, 521],
+  },
+  {
+    date: '2026-12-03',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'ワークフローのメールに、相手ごとの値を差し込めます',
+      en: 'Personalize workflow emails with contact fields',
+    },
+    body: {
+      ja: 'ワークフローの「メール送信」の件名と本文に {{first_name}} のように書くと、そのコンタクトの値が入ります。基本項目とカスタム項目が使えます。フォームに答えた人へ、答えに合わせた結果メールを自動で送れます。',
+      en: 'Write {{first_name}} and similar tags in the subject or body of a workflow email, and each contact’s own values are filled in. Standard and custom fields both work, so you can send form respondents an automatic email based on their answers.',
+    },
+    prs: [498],
+  },
+  {
     date: '2026-11-29',
     editions: ['b2b', 'contractor', 'reseller'],
     title: {

@@ -1,5 +1,5 @@
 ---
-title: HubSpotとSalesforceのどちらを勧めるかは、3つの前提で決まります
+title: "HubSpotとSalesforceの選び方｜3つの前提で決める"
 description: "CRMの比較前に、入力者、正とするデータ、運用の担当者を決める。その条件で必要な機能と費用を比べる。"
 publishedAt: 2026-08-06
 updatedAt: 2026-10-17

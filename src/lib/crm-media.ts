@@ -236,10 +236,14 @@ export function eyecatchPath(lang: Lang, slug: string): string {
  * 一覧のカードとOGに使うサムネイル（見出し入り）。scripts/generate-crm-media-thumbs.py が作る。
  * 無い記事（場面の写真がまだ無い記事）は eyecatchPath に落ちる。見た目を変えたら接尾辞を上げる。
  */
-const THUMB_SUFFIX = '-2026a';
+// 新しい順に探す。作り直すときは同名で上書きせず、1つ上の接尾辞で作る（Cloudflareが旧画像を返すため）
+const THUMB_SUFFIXES = ['-2026c', '-2026b', '-2026a'];
 function thumbFile(lang: Lang, slug: string): string | null {
-  const thumb = `/images/crm/media/thumb/${lang}/${slug}${THUMB_SUFFIX}.webp`;
-  return existsSync(join(process.cwd(), 'public', thumb)) ? thumb : null;
+  for (const suffix of THUMB_SUFFIXES) {
+    const thumb = `/images/crm/media/thumb/${lang}/${slug}${suffix}.webp`;
+    if (existsSync(join(process.cwd(), 'public', thumb))) return thumb;
+  }
+  return null;
 }
 
 export function thumbPath(lang: Lang, slug: string): string {

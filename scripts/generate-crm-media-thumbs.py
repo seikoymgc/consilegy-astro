@@ -9,7 +9,7 @@
 見出しの文は scripts/data/crm-media-thumb-copy.json。写真が無い記事は作らない（一覧は今までどおり写真か文字の画像に落ちる）。
 写真の切り出し位置は、人や物が写っている所（背景を除いた所）の重心に合わせる。rembg が無ければ写真の中央。
 
-使い方: python3 scripts/generate-crm-media-thumbs.py [slug ...]
+使い方: python3 scripts/generate-crm-media-thumbs.py [--suffix -2026b] [slug ...]
 """
 import json, os, re, sys
 from PIL import Image, ImageDraw, ImageFont, ImageStat
@@ -17,7 +17,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageStat
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERO = os.path.join(ROOT, 'public/images/crm/media/hero2')
 OUT = os.path.join(ROOT, 'public/images/crm/media/thumb')
-SUFFIX = '-2026a'  # 見た目を変えたら上げる（Cloudflareが旧画像を返すため）。src/lib/crm-media.ts も同時に直す
+SUFFIX = '-2026a'  # 既定。作り直すときは --suffix -2026b のように1つ上げる（同名で上書きしない。Cloudflareが旧画像を返すため）。src/lib/crm-media.ts の THUMB_SUFFIXES にあるものだけ使える
 
 FONT_DIR = os.environ.get('CJK_FONT_DIR', '/usr/share/fonts/opentype/noto')
 F_BLACK = os.path.join(FONT_DIR, 'NotoSansCJK-Black.ttc')
@@ -190,7 +190,11 @@ def main():
     names = hero_filenames()
     logo_dir = os.path.join(ROOT, 'public/images/crm/logo')
     icons = {k: Image.open(os.path.join(logo_dir, v['icon'])).convert('RGBA').resize((LOGO_H, LOGO_H), Image.LANCZOS) for k, v in STYLE.items()}
-    only = set(sys.argv[1:])
+    global SUFFIX
+    args = sys.argv[1:]
+    if '--suffix' in args:
+        i = args.index('--suffix'); SUFFIX = args[i + 1]; del args[i:i + 2]
+    only = set(args)
     made, skipped = [], []
     for f in sorted(os.listdir(os.path.join(ROOT, 'src/content/crm-media/ja'))):
         slug = f[:-3]

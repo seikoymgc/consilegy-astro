@@ -29,7 +29,7 @@ Write dates year first, such as `2026-12-01 14:30`. Month-first or day-first dat
 
 Open **Tickets** in the sidebar and select **Import CSV**. If the menu is hidden, choose **All** under **View** at the top of the sidebar.
 
-![Support ticket CSV import and the accepted column names](/images/crm/media/screens/support-history-stays-in-a-separate-spreadsheet-1-en-2026-12.webp)
+![Support ticket CSV import and the accepted column names](/images/crm/media/screens/support-history-stays-in-a-separate-spreadsheet-1-en-2026-12b.webp)
 
 *Actual authenticated demo screen. We opened the import dialog without uploading a file or creating any records.*
 

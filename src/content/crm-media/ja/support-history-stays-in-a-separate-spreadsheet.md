@@ -31,7 +31,7 @@ author: "Revenue CRM CS担当"
 
 サイドバーの「チケット」を開き、「CSVインポート」を押してCSVを選びます。メニューが見えないときは、サイドバー上部の「業務」を「すべて」にして探します。
 
-![チケットのCSVインポート画面と対応する列名](/images/crm/media/screens/support-history-stays-in-a-separate-spreadsheet-1-ja-2026-12.webp)
+![チケットのCSVインポート画面と対応する列名](/images/crm/media/screens/support-history-stays-in-a-separate-spreadsheet-1-ja-2026-12b.webp)
 
 *認証済みデモの実画面。取り込みの入口を開いただけで、CSVのアップロードや登録は行っていません。*
 

@@ -1,5 +1,5 @@
 ---
-title: "Japan generates leads but no pipeline? Check the handoff to sales"
+title: "Generating Leads but No Sales Pipeline? Check Your Lead Handoff"
 description: "Leads go up, pipeline does not move. In the Japan teams we see, the cause is usually not the marketing automation tool or the team's effort. It is that the post-capture handoff between marketing, inside sales, and field sales is never defined. Here is the data and the fix."
 publishedAt: 2026-07-23
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Measuring whitepaper performance beyond the download count"
+title: "How to Measure Whitepaper Performance Beyond Downloads"
 description: "Evaluate Japan content by its purpose. Distinguish a download, a page view, an intended use, and a buyer-confirmed use without claiming causation."
 publishedAt: 2026-09-29
 updatedAt: 2026-11-18

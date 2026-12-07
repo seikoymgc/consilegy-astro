@@ -1,5 +1,5 @@
 ---
-title: "Why sales teams ignore KPIs and how to turn them into daily actions"
+title: "Why Sales Teams Ignore KPIs and How to Make Them Actionable"
 description: "For each KPI assigned to the field, name an action the team can take. Keep outcome reporting, but separate it from the measures people use to decide their next task."
 publishedAt: 2026-10-08
 updatedAt: 2026-10-17

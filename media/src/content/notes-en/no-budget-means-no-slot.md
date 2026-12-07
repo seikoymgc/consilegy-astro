@@ -1,5 +1,5 @@
 ---
-title: "When a Japanese buyer says \"no budget\", ask about amount and timing separately"
+title: "What to Do When a Japanese B2B Buyer Says They Have No Budget"
 description: "Clarify whether “no budget” refers to affordability, the current allocation or timing. Ask when the next budget is set, which allocation it uses and who submits the request."
 publishedAt: 2026-09-04
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Why dashboards go unused and the threshold to set before building one"
+title: "Why Business Dashboards Go Unused and How to Make Them Actionable"
 description: "HQ can see the Japan numbers and still cannot get a decision out of the Japan team. The gap is rarely visibility. It is that no one has written what each number has to reach before anyone acts. Here is how to fix that with one line per metric."
 publishedAt: 2026-08-01
 updatedAt: 2026-10-17

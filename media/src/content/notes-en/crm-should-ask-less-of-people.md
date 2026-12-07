@@ -1,5 +1,5 @@
 ---
-title: "Why CRM adoption stalls and how to reduce what the tool asks of people"
+title: "Why CRM Adoption Fails and How to Reduce Data Entry Friction"
 description: "List the entry, configuration and upkeep work the CRM requires. Remove work that serves no decision, then train people on the tasks that remain."
 publishedAt: 2026-09-29
 updatedAt: 2026-10-17

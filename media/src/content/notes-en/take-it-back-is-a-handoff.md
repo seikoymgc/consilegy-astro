@@ -1,5 +1,5 @@
 ---
-title: "What to do when a Japanese buyer says \"we'll take it back\""
+title: "What Japanese Buyers Mean When They Say \"We'll Take It Back\""
 description: "Your Japan rep closes the meeting with the buyer saying they will take it back and consider internally. HQ hears a soft yes, or a soft no, and the deal sits in the CRM as 'evaluating' for a quarter. It is neither. It is the moment the deal is handed to seven or more people your team will never meet, with no record of the handoff on either side. What to ask before leaving the room, where to put the follow-up date, and the two fields to add."
 publishedAt: 2026-09-24
 updatedAt: 2026-10-17

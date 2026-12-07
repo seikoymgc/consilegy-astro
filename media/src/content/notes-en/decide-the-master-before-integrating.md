@@ -1,5 +1,5 @@
 ---
-title: "CRM integration stuck? Agree the matching key before choosing the tool"
+title: "CRM Integration: How to Choose the Right Record Matching Key"
 description: "Your Japan subsidiary runs its customer master in kintone or a domestic package, and HQ mandates the global CRM. The integration stalls, and the vendor evaluation gets blamed. The real blocker is that nobody has decided which single field identifies the same customer, and which system is right for each field."
 publishedAt: 2026-08-20
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Sharing customer information across teams with four lines on the account record"
+title: "How to Improve Customer Data Sharing Across Teams"
 description: "In a Japan office, sales, support, the reseller and HQ marketing each hold part of an account's story, and the customer receives all of it. Before integrating systems, count what people ask each other before contacting a customer, show those answers as four lines on the company record built from existing records, and use them to decide who contacts the customer."
 publishedAt: 2026-10-27
 category: crm

@@ -1,5 +1,5 @@
 ---
-title: "Webinar KPIs beyond attendance: count who takes the next step"
+title: "Webinar KPIs: How to Measure Success Beyond Attendance"
 description: "Registrations for your localized Japan webinars hit target, and none of it turns into pipeline. The fix is not more webinars or a faster SDR cadence. It is changing what the Japan team is measured on, from attendance to the number of attendees who took a next step on their own. Here is the data and the change."
 publishedAt: 2026-08-04
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Why most lost deals get logged as \"price\" and how to fix the picklist"
+title: "Why Sales Teams Mark Lost Deals as Price and How to Fix It"
 description: "Give reps a way to record the buyer’s actual reason for stopping. Separate internal approval from price before using the loss report to set discount policy."
 publishedAt: 2026-08-05
 updatedAt: 2026-10-17

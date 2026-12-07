@@ -1,5 +1,5 @@
 ---
-title: "Why a free trial alone won't get approval in Japan"
+title: "Why Free Trials Fail to Convert Japanese Enterprise Buyers"
 description: "Use a trial to test the product and collect the evidence the buyer needs for approval. Agree the evaluation criteria, owner and intended decision before it starts."
 publishedAt: 2026-08-03
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Localising email templates for Japan: rewrite the first three lines"
+title: "Email Localization for Japan: Why the First Three Lines Matter"
 description: "When HQ localises its sequences and nurture emails for Japan, the body is usually translated well. What breaks is the first three lines: salutation, greeting and self-introduction, which in Japanese business email state the relationship. Split templates by relationship stage, check the name fields, and switch over without breaking live sequences."
 publishedAt: 2026-10-26
 category: japan-gtm

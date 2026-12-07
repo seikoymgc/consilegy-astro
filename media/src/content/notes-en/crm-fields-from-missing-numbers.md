@@ -1,5 +1,5 @@
 ---
-title: "How to design CRM fields from the numbers your last decision lacked"
+title: "How to Design CRM Fields That Support Better Business Decisions"
 description: "Japan CRM field requests should start from recent decisions, not from a wish list. Take the last few things the Japan team and HQ decided about Japan, write down the number each one was missing, and sort it into a missing report, a missing date or a missing record. Only the last one needs a new field."
 publishedAt: 2026-11-07
 category: crm

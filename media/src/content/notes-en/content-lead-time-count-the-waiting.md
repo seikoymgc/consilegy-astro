@@ -1,5 +1,5 @@
 ---
-title: "Why B2B content takes so long: measure waiting days, not writing days"
+title: "Why B2B Content Production Takes So Long and How to Find the Bottleneck"
 description: "Japan content lead time is often set by waiting, not writing. Split each piece's days from brief to publish into days worked and days waited, and record who it was waiting on. Starting with three pieces usually shows which handoff with HQ to fix first."
 publishedAt: 2026-10-18
 category: data

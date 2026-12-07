@@ -1,5 +1,5 @@
 ---
-title: "Before setting up a Japan entity, test how buyers approve purchases"
+title: "Japan Market Entry: What to Validate Before Setting Up a Local Entity"
 description: "Validate demand and the buyer’s approval process before incorporating. Record where live deals stop and which roles must approve them, then use that evidence to decide what the local entity needs to do."
 publishedAt: 2026-09-16
 updatedAt: 2026-10-17

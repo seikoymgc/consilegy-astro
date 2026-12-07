@@ -1,5 +1,5 @@
 ---
-title: "HubSpot lifecycle stage vs deal stage: what goes wrong when you merge them"
+title: "HubSpot Lifecycle Stage vs Deal Stage: What's the Difference?"
 description: "Global SaaS teams often tie lifecycle stage to deal stage into one funnel when they stand up HubSpot for Japan. Deals can move to closed lost; lifecycle stage does not move back on its own. Here is how that corrupts the counts HQ reads, and how to separate the two."
 publishedAt: 2026-07-25
 updatedAt: 2026-10-17

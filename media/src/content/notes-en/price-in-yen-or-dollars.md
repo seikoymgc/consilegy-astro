@@ -1,5 +1,5 @@
 ---
-title: "Quoting in yen or dollars: what a Japanese buyer needs for approval"
+title: "JPY vs USD Pricing: Which Currency Should You Use When Selling in Japan?"
 description: "Specify currency, tax, contract period and quote validity so the buyer can submit a stable amount for approval. Check who carries the exchange-rate risk."
 publishedAt: 2026-08-28
 updatedAt: 2026-10-17

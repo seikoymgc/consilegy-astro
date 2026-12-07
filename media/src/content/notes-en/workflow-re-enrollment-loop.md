@@ -1,5 +1,5 @@
 ---
-title: "Why a marketing automation workflow emails the same person three times"
+title: "Why Marketing Automation Sends Duplicate Emails and How to Fix It"
 description: "If an automation writes a property used in its own trigger, test re-enrolment and external write-backs. Separate the trigger where needed and verify that repeated updates do not repeat the action."
 publishedAt: 2026-09-11
 updatedAt: 2026-10-17

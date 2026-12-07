@@ -1,5 +1,5 @@
 ---
-title: "What to ask in a case study interview so buyers can judge fit"
+title: "B2B Case Study Interview Questions: What Potential Buyers Want to Know"
 description: "Ask about scale, alternatives, approval and operating responsibilities as well as satisfaction. Let the next buyer judge whether the case applies to their company."
 publishedAt: 2026-08-12
 updatedAt: 2026-10-17

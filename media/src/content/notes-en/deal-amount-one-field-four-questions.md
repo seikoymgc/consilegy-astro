@@ -1,5 +1,5 @@
 ---
-title: "Why CRM deal amounts won't reconcile: tax, term, setup fees and currency"
+title: "Why CRM Deal Amounts Don't Match: Tax, Fees, Currency and Contract Terms"
 description: "Label the currency, tax treatment, period and one-off charges separately. Agree what reps enter and calculate the amount used in the regional rollup."
 publishedAt: 2026-09-23
 updatedAt: 2026-10-17

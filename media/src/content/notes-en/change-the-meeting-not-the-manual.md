@@ -1,5 +1,5 @@
 ---
-title: "Fix CRM adoption by changing the weekly sales meeting, not the manual"
+title: "How to Improve CRM Adoption Through Weekly Sales Meetings"
 description: "When the Japan team stops updating the CRM, HQ ships a localised guide and another training session. Adoption does not move, because nothing in the local week depends on the record. Here is the change that does work: rebuild the agenda of the meetings that already exist so they can only be built from the CRM, down to which lists to open and how to handle exceptions."
 publishedAt: 2026-08-02
 updatedAt: 2026-10-17

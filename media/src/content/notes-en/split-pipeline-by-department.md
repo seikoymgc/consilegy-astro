@@ -1,5 +1,5 @@
 ---
-title: "Splitting the pipeline by team can break your company forecast"
+title: "Single vs Multiple Sales Pipelines: Which CRM Structure Is Better?"
 description: "Compare stage exit criteria before splitting a pipeline. Use fields and views for local approval details where the underlying sales process is shared."
 publishedAt: 2026-08-14
 updatedAt: 2026-10-17

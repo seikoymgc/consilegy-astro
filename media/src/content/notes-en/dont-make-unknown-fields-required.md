@@ -1,5 +1,5 @@
 ---
-title: "Which CRM fields should be required, and why more required fields cause errors"
+title: "Which CRM Fields Should Be Required? A Practical Guide"
 description: "HQ sees blank fields in the Japan pipeline and makes them required. Completion goes to 100% and the data gets worse, because in a Japanese deal the answer often does not exist yet at the moment the record is saved. Japanese survey data (n=101, n=1,034), why the economic buyer field fails specifically in Japan, and the two conditions a field must meet before you require it."
 publishedAt: 2026-09-05
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Writing CRM notes the next owner can read in three minutes"
+title: "How to Write CRM Notes That Make Account Handover Easier"
 description: "Keep the conversation summary, but add a fixed place for the next check, the approval owner and the last point of delay. Test whether the next rep can act from that record."
 publishedAt: 2026-10-13
 updatedAt: 2026-10-17

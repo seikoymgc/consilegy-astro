@@ -1,5 +1,5 @@
 ---
-title: "HubSpot or Salesforce? Three decisions to make before comparing"
+title: "HubSpot vs Salesforce: 3 Decisions to Make Before Choosing a CRM"
 description: "Before comparing CRM products, agree who enters the data, which system is authoritative and who owns local operations. Assess features and cost against those requirements."
 publishedAt: 2026-08-06
 updatedAt: 2026-10-17

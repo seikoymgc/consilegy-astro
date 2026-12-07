@@ -1,5 +1,5 @@
 ---
-title: "A better sales review: open one won deal and one lost deal"
+title: "How to Run a Sales Review Meeting Using Won and Lost Deals"
 description: "HQ asks the Japan team to review last month's pipeline, and the meeting ends with nothing changed. The cause is usually the format. Open one won deal and one lost deal instead of the whole table, name the reasons, and leave with one or two changes. Here is the 30-minute format we use ourselves, and the three things to change before you run it on sales deals."
 publishedAt: 2026-10-09
 updatedAt: 2026-10-17

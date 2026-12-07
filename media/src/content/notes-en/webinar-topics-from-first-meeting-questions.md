@@ -1,5 +1,5 @@
 ---
-title: "How to choose webinar topics from questions buyers ask in first meetings"
+title: "How to Choose B2B Webinar Topics From Buyers' First-Meeting Questions"
 description: "Pick Japan webinar topics from the questions Japanese buyers ask in first meetings, not from the global events calendar. Pull the questions out of the last ten first-meeting notes, count them, keep the ones your team can answer with numbers and steps, and judge each webinar by how that question changes in attendees' first meetings."
 publishedAt: 2026-11-09
 category: marketing

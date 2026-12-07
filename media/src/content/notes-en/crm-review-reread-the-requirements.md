@@ -1,5 +1,5 @@
 ---
-title: "Reviewing your CRM? Reread the original requirements before touching fields"
+title: "CRM Optimization: What to Review Before Changing Your CRM Fields"
 description: "A Japan CRM review should start with the assumptions in the original rollout brief, not a field audit. Write down who you sell to, how, who owns the record and which meeting uses the numbers, compare that with your last 10 Japan wins and recent meeting packs, and change one thing per assumption that moved."
 publishedAt: 2026-11-06
 category: adoption

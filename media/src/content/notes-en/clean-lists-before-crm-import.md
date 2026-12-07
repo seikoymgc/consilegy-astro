@@ -1,5 +1,5 @@
 ---
-title: "Three decisions to make before importing contact lists into your CRM"
+title: "CRM Data Import: 3 Decisions to Make Before Importing Contacts"
 description: "When a global SaaS company stands up a CRM for its Japan team, someone always says \"just import what we have.\" Japanese business-card and spreadsheet data breaks matching, overwrite and email-consent rules in ways HQ playbooks do not anticipate. Decide these three points before the import, not after."
 publishedAt: 2026-07-31
 updatedAt: 2026-10-17

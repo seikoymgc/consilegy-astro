@@ -1,5 +1,5 @@
 ---
-title: "How to present ROI to Japanese buyers with a model they can edit"
+title: "How to Present ROI to Japanese Enterprise Buyers"
 description: "In Japan, buyers struggle to estimate ROI before they ever talk to sales, and the content they find most useful is an ROI calculator. Here is why a model the buyer can edit beats a claim your rep makes in the room, and how to build one for the Japan team."
 publishedAt: 2026-10-10
 updatedAt: 2026-10-17

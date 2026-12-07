@@ -1,5 +1,5 @@
 ---
-title: "More sales meetings but flat bookings? Look at what deals are waiting for"
+title: "More Sales Meetings but No Revenue Growth? Here's What to Check"
 description: "Before increasing Japan's meeting target again, distinguish seller work from buyer decisions. The last logged activity does not establish who owes the next action or whether more sales capacity will help."
 publishedAt: 2026-09-18
 updatedAt: 2026-11-23

@@ -1,5 +1,5 @@
 ---
-title: "The sales-to-CS handoff often loses why the contract was approved"
+title: "Sales-to-Customer Success Handoff: What Most Teams Forget to Share"
 description: "Pass on why the customer approved the purchase, as well as the account facts. Record the result that renewal must justify and who will explain it internally."
 publishedAt: 2026-09-12
 updatedAt: 2026-10-17

@@ -11,7 +11,7 @@ feature: "Workspace menu settings by job function"
 screens: "Settings / Menu by role / Marketing / Deals / Save / Reset to default / View / All"
 sources: "src/app/(dashboard)/settings/persona-nav/page.tsx / src/app/(dashboard)/settings/persona-nav/persona-nav-view.tsx / src/app/api/org-settings/persona-nav/route.ts / src/lib/personas.ts / src/components/app-sidebar.tsx / src/components/mobile-nav.tsx / src/lib/editions/index.ts / supabase/migrations/274_org_persona_nav.sql / supabase/migrations/277_organizations_grant_persona_nav.sql"
 date: 2026-11-18
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 You ask a new marketing colleague to choose Marketing in the sidebar. The menu gets shorter, but it still includes screens that your company leaves entirely to sales.
 

@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/app-topbar.tsx / src/lib/i18n/context.tsx / src/lib/i18n/lang-cookie.ts / src/lib/i18n/tt.tsx / src/lib/i18n/translations.ts / src/lib/i18n/server.ts / src/lib/i18n/format-date.ts / src/hooks/use-lang.ts / src/app/layout.tsx / src/app/(auth)/login/login-client.tsx / src/lib/demo-lang-switch.ts / src/lib/demo.ts / src/app/demos/demos-client.tsx / src/lib/api-i18n.ts / src/lib/deals-i18n.ts / src/lib/notify.ts / src/lib/task-reminders.ts / src/lib/revops/util.ts / src/app/api/agent/chat/route.ts / src/app/api/contacts/[id]/draft-email/route.ts / src/app/api/calls/analyze/route.ts / src/lib/chat-parsers/ai-extract.ts / src/app/api/contacts/export/route.ts / src/app/api/orgs/route.ts / supabase/migrations/061_org_language.sql / src/components/activity-timeline.tsx / src/components/email-translate.tsx / src/components/localized-title.tsx / src/app/(dashboard)/settings/settings-index.tsx"
 date: 2026-10-20
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 営業チームに、日本語が読めないメンバーが1人入りました。顧客管理システムの画面は日本語で表示されています。新しい商談を入れようとして、項目の意味が分からずに手が止まります。隣の同僚に聞くか、翻訳アプリで画面を撮るか、結局は自分のノートに書いて終わります。商談はあるのに、システムには残りません。
 

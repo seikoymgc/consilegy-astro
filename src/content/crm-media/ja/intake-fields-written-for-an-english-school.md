@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/hearing-labels.ts / src/app/api/school-app/settings/hearing-labels/route.ts / src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/components/TrialForm.tsx / src/app/school/trial/page.tsx / src/app/api/school-app/hearing/extract/route.ts / src/school-app/lib/export.ts / src/school-app/lib/html-en.ts / src/school-app/lib/authz.ts / supabase/migrations/248_school_settings.sql"
 date: 2026-10-28
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 ピアノ教室の体験レッスンが終わったあと、先生が生徒のカルテを開きます。「初回ヒアリング」の欄に並んでいるのは「英語レベル」「テスト会話：よかった点」「テスト会話：課題」。
 

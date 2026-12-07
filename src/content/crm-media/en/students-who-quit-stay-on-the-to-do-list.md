@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/mock-body.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/authz.ts / src/school-app/lib/homework-reminder.ts / src/school-app/lib/monthly-fee.ts / src/school-app/lib/monthly-fee-rollover.ts / src/school-app/lib/dunning.ts / src/school-app/lib/line-booking.ts / src/school-app/lib/demo-seed.ts / src/app/api/school-app/student/status/route.ts / src/app/api/school-app/automation/run/route.ts / src/app/api/school-app/billing/fee/stop/route.ts / src/app/api/school-app/permissions/route.ts / src/school-app/lib/jst.ts / src/lib/school/provision.ts"
 date: 2026-10-20
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Sunday evening, a message lands in the school's LINE account. "Soccer practice is taking over, so this will be his last month." The teacher writes a kind reply and moves on. Monday morning, Home has a task telling her to nudge that same student to book his next lesson. A week before his next due date, his fee flips back to unpaid. The teacher mutters "he left" under her breath and scrolls past, and does the same thing the next day.
 

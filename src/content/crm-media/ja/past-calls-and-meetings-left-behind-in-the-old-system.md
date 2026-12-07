@@ -12,7 +12,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-10-31
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 乗り換えの初日。会社も、コンタクトも、進行中の商談も、新しい顧客管理システムにきれいに入りました。移行担当はほっとしています。
 

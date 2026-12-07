@@ -15,7 +15,7 @@ sources: "lib/revops/recommend.ts / lib/revops/catalog.ts / app/(dashboard)/auto
 date: 2026-09-28
 updated: 2026-11-20
 featured: 2
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 顧客管理システムの管理者になった人が、ワークフローの一覧を前に固まる。どれも便利そうに見えて、どれが自分の会社に要るのか分からない。避けたいのは、何もONにできないまま時間がたつことと、良さそうなものを全部ONにして、通知を確かめる負担を増やすことです。
 

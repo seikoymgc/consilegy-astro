@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/permissions/permissions-view.tsx / src/app/(dashboard)/settings/permissions/page.tsx / src/app/api/permissions/route.ts / src/app/(dashboard)/settings/members/members-view.tsx / src/app/(dashboard)/settings/members/page.tsx / src/app/api/members/[id]/route.ts / src/app/(dashboard)/settings/settings-index.tsx / supabase/migrations/097_record_scopes_teams_export.sql / supabase/migrations/227_quote_record_scope.sql / src/components/contacts-table.tsx / src/app/(dashboard)/deals/[id]/edit/page.tsx / src/app/(dashboard)/companies/companies-view.tsx / src/lib/crm/use-cases.ts / src/app/api/contacts/import/route.ts / src/app/api/export/[dataset]/route.ts / src/app/api/demo/seed/route.ts / src/lib/crm/csv-import.ts / src/components/csv-import-dialog.tsx"
 date: 2026-10-24
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 月曜の朝、中途で入った営業にアカウントを渡します。招待メールから入った画面には、会社の顧客も、ほかの営業が追っている商談の金額も、最初から全部並んでいます。誰かが「全部見せよう」と決めたわけではありません。「絞ろう」と決めた人がいなかった、それだけです。
 

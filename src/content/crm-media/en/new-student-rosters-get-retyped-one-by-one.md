@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts (students, csvImport) / src/school-app/components/MockShell.tsx (CSV file reader and onCiSubmit) / src/app/api/school-app/student/import/route.ts / src/school-app/lib/authz.ts (guardPerm) / src/lib/work-fuel.ts / src/school-app/lib/i18n-data.ts (crm main fc56b01) / src/school-app/components/MockShell.tsx"
 date: "2026-11-10"
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 This month’s new students are already listed in a spreadsheet. An administrator still opens the registration form and copies each name and plan individually. After an interruption, they must check how far they got.
 

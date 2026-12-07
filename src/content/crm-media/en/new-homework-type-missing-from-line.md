@@ -11,7 +11,7 @@ screens: "Lessons / Teachers by lesson type / + Add lesson type / Add teacher / 
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/lesson-types/route.ts / src/school-app/lib/homework.ts / src/app/api/school-app/line/webhook/route.ts / src/school-app/lib/line-push.ts / src/school-app/lib/authz.ts / supabase/migrations/135_beyonders_homework_types.sql / src/app/api/school-app/automation/run/route.ts / src/school-app/lib/homework-reminder.ts / src/school-app/lib/html-en.ts"
 date: 2026-11-16
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A language school adds a read-aloud assignment. Students open the school's LINE account to submit it, but the available choices still show only grammar correction and shadowing.
 

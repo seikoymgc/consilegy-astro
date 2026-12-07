@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/forms/[id]/form-detail.tsx / src/lib/forms/field-options.ts / src/app/api/forms/[id]/route.ts / src/app/f/[id]/page.tsx / src/lib/i18n/translations.ts / src/app/(dashboard)/forms/[id]/form-tabs.tsx / src/app/(dashboard)/forms/[id]/page.tsx / src/app/(dashboard)/forms/[id]/form-analytics.tsx"
 date: "2026-11-11"
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 問い合わせを開くと、「まず資料を見たい」「費用を教えてほしい」「今の契約について確認したい」が、全部同じ文章欄に入っています。営業が読み分け、別の表に「資料請求」「見積依頼」「契約中の相談」と書き足す。受付の段階で聞けることを、届いてから毎回判定しています。
 

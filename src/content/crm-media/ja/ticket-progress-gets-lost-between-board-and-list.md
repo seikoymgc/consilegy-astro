@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/tickets/page.tsx / src/app/(dashboard)/tickets/tickets-view.tsx / src/components/status-kanban.tsx / src/app/api/tickets/[id]/route.ts / src/lib/i18n/translations.ts / src/components/app-sidebar.tsx"
 date: "2026-11-24"
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 問い合わせがどこまで進んだかは分かるけれど、次に誰へ聞けばよいかが分からない。対応の会議で、状態を見てから担当者を探すために、何件も詳細画面を開いている。
 

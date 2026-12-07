@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/app-topbar.tsx / src/lib/i18n/context.tsx / src/lib/i18n/lang-cookie.ts / src/lib/i18n/tt.tsx / src/lib/i18n/translations.ts / src/lib/i18n/server.ts / src/lib/i18n/format-date.ts / src/hooks/use-lang.ts / src/app/layout.tsx / src/app/(auth)/login/login-client.tsx / src/lib/demo-lang-switch.ts / src/lib/demo.ts / src/app/demos/demos-client.tsx / src/lib/api-i18n.ts / src/lib/deals-i18n.ts / src/lib/notify.ts / src/lib/task-reminders.ts / src/lib/revops/util.ts / src/app/api/agent/chat/route.ts / src/app/api/contacts/[id]/draft-email/route.ts / src/app/api/calls/analyze/route.ts / src/lib/chat-parsers/ai-extract.ts / src/app/api/contacts/export/route.ts / src/app/api/orgs/route.ts / supabase/migrations/061_org_language.sql / src/components/activity-timeline.tsx / src/components/email-translate.tsx / src/components/localized-title.tsx / src/app/(dashboard)/settings/settings-index.tsx"
 date: 2026-10-20
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A new rep joins the sales team in Tokyo. She's sharp, she's closing, and she doesn't read Japanese. The CRM shows everything in Japanese. She tries to log a new deal and stalls on the first field she can't read. She can ask the person next to her, point a translation app at the screen, or write it in her own notebook. Most days it's the notebook. The deal is real, but it never makes it into the system.
 

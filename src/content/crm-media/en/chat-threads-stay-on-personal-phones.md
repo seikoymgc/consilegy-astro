@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/chat-import-dialog.tsx / src/lib/chat-parsers/ai-extract.ts / src/lib/chat-parsers/line.ts / src/app/api/chat-imports/route.ts / src/app/api/chat-imports/[id]/confirm/route.ts / src/app/(dashboard)/activities/page.tsx / src/components/activity-timeline.tsx / src/lib/i18n/translations.ts (chatImport) / consilegy-astro: src/data/crm-faq.ts (AI training) / src/app/(dashboard)/deals/[id]/page.tsx"
 date: 2026-10-03
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 The first exchange is by email. Somewhere around the second meeting the buyer says "just message me", or adds your rep to a shared Slack channel, or replies on LinkedIn because that is where they happened to be. From then on things move quickly. The request to revise the quote, "end of month works for delivery", "my director signed off": all of it arrives as chat.
 

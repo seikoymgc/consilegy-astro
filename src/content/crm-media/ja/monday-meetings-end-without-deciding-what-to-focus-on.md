@@ -11,7 +11,7 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard"]
 date: 2026-11-08
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 月曜の10時、営業会議。一人ずつ先週の受注と失注を読み上げて、マネージャーが「了解、引き続きよろしく」で締める。1時間たって、決まったことは何もありません。
 

@@ -10,7 +10,7 @@ sources: "src/school-app/lib/lang.ts / src/school-app/lib/render.ts / src/school
 segment: "b2c"
 edition: "school"
 date: 2026-11-04
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 英会話教室の夜9時。最後のレッスンを終えた先生が、事務の人の机に手書きのメモを置いて帰ります。"Thanks, see you tomorrow!" 教えるのは抜群にうまい先生です。ただ、管理画面は日本語なので開けません。
 

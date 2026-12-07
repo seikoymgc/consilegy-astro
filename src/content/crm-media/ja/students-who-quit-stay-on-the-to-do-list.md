@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/mock-body.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/authz.ts / src/school-app/lib/homework-reminder.ts / src/school-app/lib/monthly-fee.ts / src/school-app/lib/monthly-fee-rollover.ts / src/school-app/lib/dunning.ts / src/school-app/lib/line-booking.ts / src/school-app/lib/demo-seed.ts / src/app/api/school-app/student/status/route.ts / src/app/api/school-app/automation/run/route.ts / src/app/api/school-app/billing/fee/stop/route.ts / src/app/api/school-app/permissions/route.ts / src/school-app/lib/jst.ts / src/lib/school/provision.ts"
 date: 2026-10-20
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 日曜の夜、教室のLINEに保護者から1通届きます。「部活が忙しくなるので、今月で辞めさせてください」。先生は丁寧に返事をして、それで終わりにします。翌朝、ホームのタスクにはその生徒の「次回予約を促す」が出ています。次の支払い日が近づくと、月謝がまた「未入金」に戻ります。先生は「この子はもう辞めた」と心の中でつぶやき、毎回読み飛ばします。
 

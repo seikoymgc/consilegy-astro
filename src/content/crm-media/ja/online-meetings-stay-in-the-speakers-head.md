@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/meetings/page.tsx / src/app/(dashboard)/settings/meetings/meetings-view.tsx / src/app/(dashboard)/settings/integrations/page.tsx / src/lib/meetings/ingest.ts / src/lib/meetings/sync.ts / src/lib/meetings/zoom.ts / src/lib/meetings/gemini-notes.ts / src/components/chat-import-dialog.tsx / src/lib/followups/suggest.ts / src/app/(dashboard)/settings/notifications/notifications-view.tsx"
 date: 2026-10-01
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 午後4時、Zoomの商談が終わります。先方は3人、こちらは担当が1人。導入の時期、決裁の順番、「来週金曜までに概算を」という宿題まで出た、中身のある1時間でした。担当は次の会議に5分遅れで入り、そのまま一日が終わります。顧客管理システムの商談に入るのは「オンライン商談済み」の一行です。
 

@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/submission/review/route.ts / src/school-app/lib/supabase.ts / src/school-app/lib/authz.ts / src/school-app/lib/audit.ts / src/school-app/lib/html-en.ts"
 date: "2026-11-13"
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 While working through incoming homework, someone clicks **Mark as reviewed** on the wrong submission. Its card disappears. The work has not been checked, but another teacher now sees it as complete.
 

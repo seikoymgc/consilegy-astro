@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/submission/review/route.ts / src/school-app/lib/homework.ts / src/school-app/lib/homework-reminder.ts / src/school-app/lib/authz.ts"
 date: "2026-11-11"
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 “I sent the audio yesterday.” A student replies to a missing-homework reminder. The file is in LINE, and the teacher remembers listening to it. Yet the system still treats that assignment as missing.
 

@@ -10,7 +10,7 @@ sources: "src/school-app/lib/lang.ts / src/school-app/lib/render.ts / src/school
 segment: "b2c"
 edition: "school"
 date: 2026-11-04
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 It's 9 p.m. at a language school in Japan. After the last lesson, your English teacher leaves a handwritten note on the office desk and heads home. A great teacher. But the admin screens are in Japanese, so they never open them.
 

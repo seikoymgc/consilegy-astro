@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["contractor", "services"]
 sources: "src/app/(dashboard)/resources/page.tsx / src/app/(dashboard)/resources/resources-view.tsx / src/app/(dashboard)/resources/capacity-calendar.tsx / src/app/(dashboard)/resources/resource-dialogs.tsx / src/app/api/resources/allocations/route.ts / src/app/api/resources/allocations/[id]/route.ts / src/lib/delivery/capacity.ts / src/lib/editions/index.ts / src/app/demos/demos-client.tsx"
 date: 2026-12-03
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 新しい案件の開始日を決める前に、担当者の週ごとの割当を見ます。Revenue CRMの「空き枠カレンダー」なら、案件・担当者・期間・週あたりの人日を登録し、ほかの仕事と重なる週を確認できます。
 

@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/supabase.ts / src/school-app/lib/html-en.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/line/webhook/route.ts / src/app/demos/demos-client.tsx / src/app/api/school-app/student/status/route.ts / src/app/api/school-app/line/import-followers/route.ts / src/app/api/school-app/trial/route.ts"
 date: 2026-12-04
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 When reviewing people who arrived through LINE, use **Students → Unconfirmed** separately from **Upcoming trials**. Unconfirmed identifies records imported as unconfirmed LINE friends. It is not a message read receipt.
 

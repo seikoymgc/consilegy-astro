@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/mock-body.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/authz.ts / src/school-app/lib/supabase.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/invite-link.ts / src/school-app/lib/invite-email.ts / src/app/api/school-app/invite/route.ts / src/app/api/school-app/invite/link/route.ts / src/app/api/school-app/invite/resend/route.ts / src/app/api/school-app/invite/cancel/route.ts / src/app/api/school-app/users/coach/route.ts / src/app/school/invite/[token]/route.ts / src/app/school/invite/setup/InviteSetupClient.tsx / src/school-app/lib/demo-seed.ts / src/school-app/lib/html-en.ts / src/school-app/lib/school-terms.ts / src/app/school/page.tsx"
 date: 2026-10-10
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 First Monday of the new term. Two teachers are starting. The owner writes their own email and password on a sticky note and hands it over. "Just use this for now." From that day, three people work under one login.
 

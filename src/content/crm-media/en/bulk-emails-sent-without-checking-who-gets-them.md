@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/emails/[id]/email-detail.tsx / src/app/(dashboard)/emails/[id]/page.tsx / src/lib/campaign-send.ts / src/lib/campaign-recipients.test.ts / src/lib/consent.ts / src/app/api/emails/send/route.ts / src/app/(dashboard)/emails/new/page.tsx / src/components/app-sidebar.tsx / src/lib/i18n/translations.ts / src/lib/personas.ts / src/app/api/webhooks/resend/route.ts / src/app/api/demo/seed/route.ts / src/app/(dashboard)/settings/sending-domain/sending-domain-view.tsx / src/app/(dashboard)/settings/settings-index.tsx / src/lib/sending.ts / src/lib/revops/marketing-ops.ts / src/lib/revops/catalog.ts / src/lib/demo.ts"
 date: 2026-10-23
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 It's Thursday afternoon and marketing is sending the webinar invite. The list is everyone you collected at trade shows and through the website. Somewhere in it is a person who replied last month asking to be taken off, and a few dozen people whose cards you scanned but who never agreed to hear from you. Nobody knows exactly who will be skipped until the email has gone. On Friday morning a sales rep forwards a short, annoyed reply from one of their prospects.
 

@@ -11,7 +11,7 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-10-27
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 One visit in the morning, one after lunch, one late in the afternoon. The rep leaves the third meeting room at 5:30 and gets back to the office after 6. Only then do they open three deals and start typing.
 

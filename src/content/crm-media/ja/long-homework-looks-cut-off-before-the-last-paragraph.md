@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts (clipText, inboxCards, submissions) / src/school-app/components/MockShell.tsx (data-text-more) / src/school-app/lib/i18n-data.ts / src/school-app/lib/html-en.ts"
 date: "2026-11-24"
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 生徒の作文をカルテで読んでいると、途中で文章が終わっている。生徒が書き切らなかったのか、送信が途中になったのか。もう一度送ってもらう前に、表示が省略されていないかを確かめます。
 

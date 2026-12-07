@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts (auditLog, buildBody) / src/school-app/lib/supabase.ts (loadAppData, latest 40 audit rows) / src/school-app/lib/audit.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/app/api/school-app/student/status/route.ts / src/app/api/school-app/task/route.ts / src/app/api/school-app/holidays/route.ts (crm main b46d6a3, 2026-11-07)"
 date: "2026-11-09"
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 生徒のカルテを開くと、状態が「休止」になっている。対応してくれた人はいるはずなのに、誰かが分からない。代表はスタッフのグループに「この方の休止、どなたが対応しましたか」と送ります。
 

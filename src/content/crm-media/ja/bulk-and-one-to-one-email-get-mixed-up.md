@@ -13,7 +13,7 @@ video: "7"
 sources: "src/components/ai-email-panel.tsx / src/app/api/contacts/[id]/send-email/route.ts / src/app/api/contacts/[id]/draft-email/route.ts / src/lib/gmail.ts / src/lib/sending.ts / src/lib/consent.ts / src/app/(dashboard)/settings/google/google-view.tsx / src/app/(dashboard)/settings/page.tsx / src/app/(dashboard)/settings/integrations/page.tsx / src/app/(dashboard)/emails/new/page.tsx / src/app/(dashboard)/emails/[id]/email-detail.tsx / src/app/api/emails/send/route.ts / src/lib/campaign-send.ts / src/components/email-builder.tsx / src/app/(dashboard)/settings/sending-domain/sending-domain-view.tsx / src/app/api/settings/sending-domain/route.ts / src/app/(dashboard)/lists/new/page.tsx / src/components/list-criteria-editor.tsx / src/lib/revops/marketing-ops.ts / src/lib/revops/catalog.ts / src/app/(dashboard)/lists/[id]/list-detail.tsx / src/lib/delivery/hubspot-push.ts / src/app/(dashboard)/settings/crm-sync/crm-sync-view.tsx / src/app/(dashboard)/outbound-drafts/outbound-drafts-view.tsx / src/components/outbound-draft-editor.tsx / src/app/api/outbound-drafts/[id]/route.ts / src/lib/outbound/send.ts / src/app/api/forms/[id]/submit/route.ts / src/app/(dashboard)/contacts/[id]/page.tsx / src/app/(dashboard)/lists/[id]/page.tsx / src/lib/demo.ts / src/lib/i18n/translations.ts / src/lib/personas.ts / src/components/app-sidebar.tsx / src/lib/editions/index.ts"
 date: 2026-10-08
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 展示会の翌週です。営業の担当者は、名刺を交換した120人にお礼と資料を送りたいと考えています。顧客管理システムのどこから送ればいいのかが分からず、結局、いつものメールソフトでBCCに120件のアドレスを貼って送ります。
 

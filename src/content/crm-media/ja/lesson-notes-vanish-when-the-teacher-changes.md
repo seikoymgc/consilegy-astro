@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/lesson/route.ts / src/school-app/lib/lesson-type.ts / src/app/api/school-app/lesson-types/route.ts / src/app/api/school-app/student/detail/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/supabase.ts / src/school-app/lib/demo-seed.ts / supabase/migrations/194_school_beyonders_copy.sql / src/school-app/lib/jst.ts"
 date: 2026-10-08
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 3月、長く教えていた先生が教室を離れることになりました。担当していた生徒は14人。引き継ぎの日、その先生は自分のノートを開きながら、一人ずつ口頭で説明します。新しい先生は、14人ぶんを1時間では書ききれません。
 

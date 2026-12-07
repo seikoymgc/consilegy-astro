@@ -12,7 +12,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-04
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 火曜の午前、サイトから資料が1件ダウンロードされました。通知メールは営業の全員に届きます。全員が読んで、全員が「誰かかけるだろう」と思います。
 

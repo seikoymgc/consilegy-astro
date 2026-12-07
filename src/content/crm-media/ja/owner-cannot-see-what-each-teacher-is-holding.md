@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/supabase.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/demo-seed.ts / src/app/school/page.tsx / src/school-app/lib/authz.ts / src/school-app/lib/homework.ts / src/app/api/school-app/automation/run/route.ts / src/app/api/cron/workflows/route.ts / src/lib/demo.ts"
 date: 2026-10-22
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 先生が4人の教室。生徒ごとに担当を付けたので、先生のホームには自分が担当の生徒のタスクと課題だけが出るようになりました。一人ひとりは自分の分に集中できます。代表のホームに出るのも、自分が担当の生徒の分と、担当が1人も付いていない生徒の分だけです。ほかの先生の担当分がどれだけたまっているかは、代表の画面からは見えません。「今週、課題の確認が追いついていない先生はいるか」を知るには、LINEで一人ずつ聞くことになります。返ってくるのは「大丈夫です」です。
 

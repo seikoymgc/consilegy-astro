@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts (lessons) / src/school-app/components/MockShell.tsx (data-reschedule, data-cancel) / src/app/api/school-app/lesson/reschedule/route.ts / src/app/api/school-app/lesson/cancel/route.ts / src/school-app/lib/google-calendar.ts / src/app/api/school-app/gcal/sync/route.ts / src/school-app/lib/html-en.ts / src/school-app/lib/authz.ts"
 date: "2026-11-22"
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A learner missed last week’s lesson and a warning now appears under Unlogged lessons. The replacement date is still being discussed, but a staff member clicks Reschedule, expecting to choose a date next. That click starts a booking change rather than opening a date picker.
 

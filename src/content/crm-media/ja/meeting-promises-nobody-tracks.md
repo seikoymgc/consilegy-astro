@@ -11,7 +11,7 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-03
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 火曜の商談は、いい雰囲気で終わりました。営業は「見積は金曜までに送ります」と言い、先方の課長は「社内の要件は来週戻します」と言いました。
 

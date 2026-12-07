@@ -12,7 +12,7 @@ screens: "画面上端 EN・繁中／タスク／活動の件名／翻訳され�
 sources: "src/components/localized-title.tsx / src/lib/title-translate.ts / src/app/api/ai/translate-titles/route.ts / src/lib/record-translation.ts / src/app/(dashboard)/tasks/tasks-view.tsx / src/components/activity-timeline.tsx / src/lib/ai-quota.ts / src/lib/ai-fuel.ts / src/app/api/org-settings/auto-translate/route.ts / src/app/(dashboard)/settings/ai-features/ai-features-view.tsx / supabase/migrations/275_org_auto_translate_records.sql"
 date: 2026-11-17
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 *2026年11月18日更新：既定の手動翻訳と、会社単位の自動翻訳設定を反映しました。*
 

@@ -11,7 +11,7 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-10-27
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 午前に1件、昼過ぎに1件、夕方にもう1件。3件目の会議室を出たのは17時半で、会社に戻ると18時を過ぎています。営業はそこから商談を3つ開いて、記録を打ち始めます。
 

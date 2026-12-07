@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "integrations/chrome-extension/README.md / integrations/chrome-extension/content.js / integrations/chrome-extension/extract.js / integrations/chrome-extension/options.js / integrations/chrome-extension/background.js / src/app/api/v1/contacts/linkedin/route.ts / src/lib/linkedin/save.ts / src/lib/business-card/import.ts / src/lib/business-card/records.ts / src/app/demos/demos-client.tsx / integrations/chrome-extension/content.css / src/components/contact-form-fields.tsx"
 date: 2026-12-04
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Use the **Save to Revenue CRM** Chrome extension to put selected LinkedIn prospects into the team’s contact records. This guide assumes the extension is already installed and configured with the intended organization’s API key with write access. For an overview of the extension, see the [extension overview](/crm/chrome-extension/), currently in Japanese.
 

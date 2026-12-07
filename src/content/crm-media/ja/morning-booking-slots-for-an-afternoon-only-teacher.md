@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/coach-availability/route.ts / src/school-app/lib/booking-slots.ts / src/school-app/lib/booking-slots-core.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/app/demos/demos-client.tsx"
 date: 2026-12-05
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 午後から授業を担当する先生に午前のLINE予約候補が出るなら、「カレンダー」の「講師の受付時間」を確認します。Revenue CRMのスクール版では、設定のない講師は平日10時から20時の既定値で扱われます。
 

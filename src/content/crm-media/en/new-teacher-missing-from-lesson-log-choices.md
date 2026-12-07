@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/lesson-types/route.ts / src/school-app/lib/lesson-type.ts / src/app/api/school-app/lesson/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/school-app/lib/line-booking.ts / src/school-app/lib/booking-slots.ts / src/school-app/lib/supabase.ts / supabase/migrations/194_school_beyonders_copy.sql"
 date: 2026-12-07
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Creating a teacher’s account does not automatically add them to the **Teacher** choices on a lesson record. In Revenue CRM’s school edition, add the person to the relevant existing lesson type under **Teachers by lesson type**.
 

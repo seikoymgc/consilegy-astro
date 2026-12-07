@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts (auditLog, buildBody) / src/school-app/lib/supabase.ts (loadAppData, latest 40 audit rows) / src/school-app/lib/audit.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/app/api/school-app/student/status/route.ts / src/app/api/school-app/task/route.ts / src/app/api/school-app/holidays/route.ts (crm main b46d6a3, 2026-11-07)"
 date: "2026-11-09"
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 You open a student’s profile and find their status is now paused. Someone has handled it, but you do not know who. The next step becomes a message to the whole team asking who knows the background.
 

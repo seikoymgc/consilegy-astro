@@ -10,7 +10,7 @@ feature: "ダッシュボードの生徒ごとの提出・未確認表示"
 screens: "ダッシュボード／生徒ごとの進み具合／提出／最終提出／担当／生徒／課題の提出"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/supabase.ts / src/school-app/lib/authz.ts / src/app/school/page.tsx / src/school-app/lib/html-en.ts"
 date: 2026-11-18
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 教室の担当者が、課題の確認が残っていないか調べています。生徒のカルテを一人ずつ開き、「課題の提出」を見て、また名簿へ戻ります。
 

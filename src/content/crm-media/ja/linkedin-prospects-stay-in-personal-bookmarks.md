@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "integrations/chrome-extension/README.md / integrations/chrome-extension/content.js / integrations/chrome-extension/extract.js / integrations/chrome-extension/options.js / integrations/chrome-extension/background.js / src/app/api/v1/contacts/linkedin/route.ts / src/lib/linkedin/save.ts / src/lib/business-card/import.ts / src/lib/business-card/records.ts / src/app/demos/demos-client.tsx / integrations/chrome-extension/content.css / src/components/contact-form-fields.tsx"
 date: 2026-12-04
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 LinkedInで見つけた相手をチームの連絡先に残すなら、Chrome拡張「Revenue CRMに保存」で、必要な人を選んで保存します。この記事は、拡張が導入済みで、保存先の組織と書き込み用のAPIキーを設定した人向けです。未導入の場合は、先に[拡張機能の説明ページ](/crm/chrome-extension/)で、できることとデータの扱いを確認してください。
 

@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/quotes/[id]/page.tsx / src/app/(dashboard)/quotes/[id]/quote-detail.tsx / src/app/(print)/quotes/[id]/print/page.tsx / src/app/(print)/quotes/[id]/print/quote-print-view.tsx / src/lib/quotes/email.ts (crm main fc56b01; print workflow added in c5ddfc1, PR #422) / src/app/(dashboard)/settings/region/region-view.tsx / src/lib/demo.ts / src/app/demos/demos-client.tsx"
 date: "2026-11-10"
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 見積の品目と金額をシステムに入れた。相手へ送る段階になって、今度はスプレッドシートの見積書へ同じ内容を打ち直す。直前に回数や単価が変わると、両方を直したか確かめる仕事まで増えます。
 

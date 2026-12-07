@@ -12,7 +12,7 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-10-26
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 The deal looked healthy. Your contact, a team lead, liked the demo and asked for a quote. Then the replies stopped. In the pipeline meeting the sales manager asks, "Who signs off on this one?" The rep pauses. "Probably the department head. I haven't met them." In the CRM, the deal has exactly one person attached: the team lead.
 

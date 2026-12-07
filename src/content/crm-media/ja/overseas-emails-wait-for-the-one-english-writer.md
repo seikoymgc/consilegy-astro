@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/email-translate.tsx / src/lib/email-translate.ts / src/app/api/ai/translate/route.ts / src/app/(dashboard)/inbox/inbox-view.tsx / src/components/outbound-draft-editor.tsx / src/app/(dashboard)/outbound-drafts/outbound-drafts-view.tsx / src/components/ai-email-panel.tsx / src/app/(dashboard)/sequences/[id]/sequence-detail.tsx / src/lib/email-signature.ts / src/lib/ai-fuel.ts / src/lib/ai-quota.ts / src/components/app-sidebar.tsx / src/components/app-topbar.tsx / src/lib/demo.ts / src/app/(dashboard)/contacts/[id]/page.tsx / src/lib/record-translation.ts"
 date: 2026-10-22
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 海外の展示会から戻った週、台湾と米国の会社から問い合わせのメールが届きます。営業部で英語のメールを書けるのは1人だけです。届いたメールはその人に転送され、返事もその人が書きます。その人は自分の商談で外出が多く、返事は夕方か翌日になります。待ちきれない営業が翻訳サイトに日本語を貼り、出てきた直訳をそのまま送ることもあります。
 

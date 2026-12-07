@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts (zoomLinking, zoomRecord) / src/school-app/components/MockShell.tsx (zoomBind) / src/app/api/school-app/zoom/link/route.ts / src/school-app/lib/zoom-ingest.ts (linkZoomIdentity) / src/school-app/lib/zoom.ts (participantKey) / src/school-app/lib/supabase.ts (unlinkedZoomGuests) / src/school-app/lib/pg-query-builder.ts / src/school-app/lib/zoom-carte.ts / src/school-app/lib/authz.ts"
 date: "2026-11-15"
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 The lesson took place on Zoom and its records have been imported. Yet the session is missing from the student's profile. The participant list shows a nickname or device name rather than the name on the school roster.
 

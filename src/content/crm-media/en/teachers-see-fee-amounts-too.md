@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/authz.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/permissions/route.ts / src/app/api/school-app/copilot/route.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/demo-seed.ts / supabase/migrations/194_school_beyonders_copy.sql / src/school-app/lib/html-en.ts / src/app/school/page.tsx"
 date: 2026-10-07
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 In most small schools the roster is one spreadsheet. Name, contact details, teacher, course, and on the same row the monthly fee and whether it has been paid.
 

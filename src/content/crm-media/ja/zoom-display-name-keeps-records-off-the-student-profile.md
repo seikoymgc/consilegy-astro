@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts (zoomLinking, zoomRecord) / src/school-app/components/MockShell.tsx (zoomBind) / src/app/api/school-app/zoom/link/route.ts / src/school-app/lib/zoom-ingest.ts (linkZoomIdentity) / src/school-app/lib/zoom.ts (participantKey) / src/school-app/lib/supabase.ts (unlinkedZoomGuests) / src/school-app/lib/pg-query-builder.ts / src/school-app/lib/zoom-carte.ts / src/school-app/lib/authz.ts"
 date: "2026-11-15"
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 レッスンはZoomで行い、記録も取り込まれている。それなのに、生徒のカルテにはその回が出てこない。参加者名を見ると、生徒の名前ではなく、ニックネームや端末名になっていました。
 

@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/page.tsx / src/app/(dashboard)/settings/pipeline-stages/page.tsx / src/app/(dashboard)/settings/pipeline-stages/stages-view.tsx / src/app/(dashboard)/settings/pipeline-stages/create-pipeline.tsx / src/app/api/pipeline-stages/route.ts / src/lib/pipeline-stages.ts / src/lib/pipelines/provision.ts / src/lib/deals-i18n.ts / src/components/deal-kanban.tsx / src/components/deal-list.tsx / src/app/(dashboard)/deals/page.tsx / src/app/(dashboard)/deals/deals-view.tsx / src/app/(dashboard)/deals/new/page.tsx / src/app/(dashboard)/forecast/forecast-view.tsx / src/lib/forecast-snapshot.ts / src/app/api/deals/import/route.ts / src/components/app-sidebar.tsx / src/lib/i18n/translations.ts / supabase/migrations/001_initial_schema.sql / supabase/migrations/030_audit_triggers.sql / src/app/api/demo/seed/route.ts / src/lib/stage-labels.tsx"
 date: 2026-10-13
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 月曜の営業会議。「あの件、先方の稟議に入りました」と営業が言います。ところが、画面の商談ステージに「稟議」はありません。ある人は「提案」に置き、別の人は「交渉」に置きます。同じ状態の商談が、人によって違う列に並びます。
 

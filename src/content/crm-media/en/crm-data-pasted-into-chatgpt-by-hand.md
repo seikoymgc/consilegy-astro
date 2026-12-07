@@ -12,7 +12,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-06
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Friday, 5 p.m. A sales manager exports the open deals to CSV, pastes the file into ChatGPT, and types: "Summarize the biggest deals and flag anything that looks stuck."
 

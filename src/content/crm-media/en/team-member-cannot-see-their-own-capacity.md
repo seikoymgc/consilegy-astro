@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["contractor", "services"]
 sources: "src/app/(dashboard)/resources/page.tsx / src/app/(dashboard)/resources/resources-view.tsx / src/app/(dashboard)/resources/capacity-calendar.tsx / src/app/(dashboard)/resources/resource-dialogs.tsx / src/app/api/resources/members/[id]/route.ts / src/lib/resource-member-profile.ts / supabase/migrations/105_active_org_rls_hardening.sql / src/lib/editions/index.ts / src/components/app-sidebar.tsx / src/app/demos/demos-client.tsx"
 date: 2026-12-02
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Adding a name to the capacity calendar does not automatically connect that row to the person's login. If a manager can see the plan but the person sees an empty screen, check the existing row's **Login account**.
 

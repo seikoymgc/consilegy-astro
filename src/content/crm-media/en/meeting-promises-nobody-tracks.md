@@ -11,7 +11,7 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-03
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Tuesday's meeting went well. Your rep said the quote would go out by Friday. The customer's manager said they'd come back with requirements next week.
 

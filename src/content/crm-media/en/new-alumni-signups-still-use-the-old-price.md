@@ -11,7 +11,7 @@ screens: "Billing / Post-graduation plan price / Change amount / monthly-yen pro
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/grad-plan/route.ts / src/app/api/school-app/student/grad-plan/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/school-app/lib/supabase.ts / supabase/migrations/112_beyonders_billing_visibility.sql"
 date: 2026-11-17
 updated: 2026-11-18
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Your school revises the monthly price of an optional alumni programme. The course information is updated, but the next sign-up still appears with the previous amount.
 

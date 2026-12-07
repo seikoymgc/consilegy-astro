@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/contacts/[id]/page.tsx / src/app/(dashboard)/deals/new/page.tsx / src/app/(dashboard)/deals/[id]/edit/page.tsx / src/lib/deals/company-contacts.ts / src/lib/crm/use-cases.ts"
 date: "2026-11-13"
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 問い合わせの相手と話し、具体的な提案へ進むことになりました。いま見ているのは、その人のコンタクトです。ところが商談を作ろうとすると、一覧へ移り、会社を選び、さっきまで見ていた人の名前をまた探す。
 

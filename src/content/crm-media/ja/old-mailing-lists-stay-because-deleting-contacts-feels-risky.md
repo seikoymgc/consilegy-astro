@@ -11,7 +11,7 @@ feature: "リスト詳細からのリスト削除"
 screens: "リスト／このリストを削除／削除の確認／コンタクト"
 sources: "src/app/(dashboard)/lists/lists-view.tsx / src/app/(dashboard)/lists/[id]/page.tsx / src/app/(dashboard)/lists/[id]/list-detail.tsx / supabase/migrations/003_marketing_sales_cs.sql / supabase/migrations/006_organizations.sql"
 date: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 次の案内メールを準備するとき、昨年のセミナー、終了した相談会、試しに作ったリストが並んでいます。似た名前が続き、どれを選ぶか担当者に聞き直します。
 

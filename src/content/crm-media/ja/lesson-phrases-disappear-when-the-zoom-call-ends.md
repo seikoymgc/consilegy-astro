@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts (lessonChats, zoomRecord) / src/school-app/components/MockShell.tsx (bey-chatopen) / src/app/api/school-app/chat/route.ts / src/school-app/lib/supabase.ts (chatMeetings) / src/school-app/lib/zoom-chat.ts / src/school-app/lib/zoom-ingest.ts / src/school-app/lib/html-en.ts / src/school-app/lib/render.ts"
 date: "2026-11-14"
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 前回の先生がZoomのチャットに書いた英語表現を、次の先生も使いたい。レッスンのメモには「依頼の表現を練習」とあるけれど、実際にどの言い方を教えたのかは分からない。元の録画やチャットを、日付から探し直すことになります。
 

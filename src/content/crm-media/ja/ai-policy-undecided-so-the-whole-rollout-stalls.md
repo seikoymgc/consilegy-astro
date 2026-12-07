@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/ai-features/page.tsx / src/app/(dashboard)/settings/ai-features/ai-features-view.tsx / src/app/api/org-settings/ai-enabled/route.ts / src/lib/ai-enabled.ts / src/data/crm-updates.ts (consilegy-astro, 2026-10-28, PR #395)"
 date: "2026-11-08"
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 顧客情報を一つにまとめたい。担当が替わっても、商談の経緯をたどれるようにしたい。そこまでは合意できているのに、「AIにどこまで任せるか」の話で導入全体が止まる。こんなときは、顧客管理とAIの利用を別々に決めると、次に進めます。
 

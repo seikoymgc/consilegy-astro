@@ -28,7 +28,7 @@ const jsonLd = {
   inLanguage: lang,
   datePublished: a.data.date.toISOString(),
   dateModified: (a.data.updated ?? a.data.date).toISOString(),
-  author: { '@type': 'Person', '@id': 'https://consilegy.com/company/#founder', name: t.author },
+  author: { '@type': 'Organization', name: t.author, url: 'https://consilegy.com/crm/' },
   publisher: { '@id': 'https://consilegy.com/#organization' },
   mainEntityOfPage: new URL(articlePath(a), site).href,
   about: { '@type': 'SoftwareApplication', name: 'Revenue CRM', url: 'https://consilegy.com/crm/' },
@@ -62,7 +62,7 @@ const jsonLd = {
     </div>
     <CrmMediaB2BCategories a={a} />
     <h1>{a.data.title}</h1>
-    <div class="byline">{t.author}<span>Consilegy</span></div>
+    <div class="byline">{t.author}</div>
 
     <img class="eyecatch" src={eyecatchPath(lang, a.data.slug)} alt="" width="1200" height="630" loading="eager" aria-hidden="true" />
 
@@ -109,7 +109,6 @@ const jsonLd = {
   .article-category { font-weight:700; color:var(--color-navy); }
   h1 { margin:0 0 1.25rem; font-size:clamp(1.8rem,3.2vw,2.5rem); line-height:1.45; letter-spacing:-.035em; font-weight:800; color:var(--color-navy); text-wrap:balance; }
   .byline { display:flex; align-items:center; gap:.75rem; font-size:.875rem; font-weight:600; margin-bottom:2rem; color:var(--color-text); }
-  .byline span { padding-left:.75rem; border-left:1px solid var(--color-border-strong); color:var(--color-text-muted); font-weight:400; }
   .eyecatch { display:block; width:100%; height:auto; border-radius:6px; margin:0 0 2.5rem; }
   .body { max-width:none; }
   .body :global(h2) { margin:3rem 0 1.25rem; padding:0; border:0; font-size:clamp(1.5rem,2.4vw,1.75rem); line-height:1.5; font-weight:700; letter-spacing:-.02em; color:var(--color-navy); text-wrap:balance; }

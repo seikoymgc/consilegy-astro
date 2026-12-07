@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["contractor", "services"]
 sources: "src/app/(dashboard)/resources/page.tsx / src/app/(dashboard)/resources/resources-view.tsx / src/app/(dashboard)/resources/capacity-calendar.tsx / src/app/(dashboard)/resources/resource-dialogs.tsx / src/app/api/resources/members/[id]/route.ts / src/lib/resource-member-profile.ts / supabase/migrations/105_active_org_rls_hardening.sql / src/lib/editions/index.ts / src/components/app-sidebar.tsx / src/app/demos/demos-client.tsx"
 date: 2026-12-02
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 空き枠カレンダーに名前を登録しただけでは、その人のログインアカウントと結び付きません。管理者には見えるのに本人の画面が空なら、既存のメンバー行の「ログインアカウント」を確認します。
 

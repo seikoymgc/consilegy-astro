@@ -11,7 +11,7 @@ feature: "業務ごとのメニュー設定"
 screens: "設定／業務ごとのメニュー／マーケ／商談／保存する／既定に戻す／業務／すべて"
 sources: "src/app/(dashboard)/settings/persona-nav/page.tsx / src/app/(dashboard)/settings/persona-nav/persona-nav-view.tsx / src/app/api/org-settings/persona-nav/route.ts / src/lib/personas.ts / src/components/app-sidebar.tsx / src/components/mobile-nav.tsx / src/lib/editions/index.ts / supabase/migrations/274_org_persona_nav.sql / supabase/migrations/277_organizations_grant_persona_nav.sql"
 date: 2026-11-18
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 マーケティング担当に「業務でマーケを選んでください」と案内します。画面は絞れました。けれど、この会社では営業が担当する商談のメニューも残っています。
 

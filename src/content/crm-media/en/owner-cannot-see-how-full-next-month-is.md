@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/mock-body.ts / src/school-app/lib/supabase.ts / src/school-app/lib/authz.ts / src/school-app/lib/google-calendar.ts / src/school-app/lib/html-en.ts / src/school-app/lib/demo-seed.ts / src/app/api/school-app/booking/route.ts / src/app/api/school-app/lesson/reschedule/route.ts"
 date: 2026-10-25
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Tuesday lunchtime, a trial inquiry comes in: "Do you have any weekday evenings free next week?" The owner messages all three teachers to ask what's booked. The last reply arrives late in the afternoon, and the prospect gets their options the next morning.
 

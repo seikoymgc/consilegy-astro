@@ -11,7 +11,7 @@ screens: "生徒／＋ 新規生徒／新規生徒の登録／氏名／プラン
 sources: "src/lib/school/provision.ts / src/school-app/lib/demo-seed.ts / src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/student/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/supabase.ts / src/school-app/lib/html-en.ts / src/app/school/page.tsx"
 date: 2026-11-19
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 電話で入会が決まり、受付のノートに名前と開始日を書きます。担当の先生には口頭で伝えました。ところが、翌日別のスタッフが生徒一覧を開いても、その名前が見つかりません。
 

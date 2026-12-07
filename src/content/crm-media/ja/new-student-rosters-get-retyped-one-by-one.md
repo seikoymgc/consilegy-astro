@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts (students, csvImport) / src/school-app/components/MockShell.tsx (CSV file reader and onCiSubmit) / src/app/api/school-app/student/import/route.ts / src/school-app/lib/authz.ts (guardPerm) / src/lib/work-fuel.ts / src/school-app/lib/i18n-data.ts (crm main fc56b01) / src/school-app/components/MockShell.tsx"
 date: "2026-11-10"
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 今月の入会者は、すでにスプレッドシートにまとまっている。それなのに、生徒の登録画面を開いて、氏名とプランを一人ずつ写している。途中で電話が入ると、誰まで登録したかも確認し直しです。
 

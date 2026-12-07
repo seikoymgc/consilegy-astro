@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/export.ts / src/school-app/lib/export.test.ts / src/app/api/school-app/export/[dataset]/route.ts / src/school-app/lib/render.ts / src/school-app/lib/mock-body.ts / src/school-app/lib/html-en.ts / src/school-app/lib/authz.ts / src/school-app/lib/audit.ts / src/school-app/lib/supabase.ts / src/school-app/lib/pg-query-builder.ts / src/school-app/lib/demo-seed.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/student/import/route.ts / src/lib/csv.ts / src/lib/trials.ts / src/content/legal/terms-2026-09-29.md / supabase/migrations/194_school_beyonders_copy.sql / supabase/migrations/220_school_subscription_billing_kind.sql / src/lib/i18n/format-date.ts"
 date: 2026-10-16
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 First week of the month. The accountant asks who has paid last month's tuition and who has not, student by student. The management app has a billing screen, but a screen is all it has. The owner photographs it on her phone and retypes forty students' plans, amounts and statuses into Excel. Every month. Somewhere around row 30 a second thought arrives: if we ever wanted a different tool, is the whole roster going to be retyped the same way?
 

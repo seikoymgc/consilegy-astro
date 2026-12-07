@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/tickets/page.tsx / src/app/(dashboard)/tickets/tickets-view.tsx / src/components/status-kanban.tsx / src/app/api/tickets/[id]/route.ts / src/lib/i18n/translations.ts / src/components/app-sidebar.tsx"
 date: "2026-11-24"
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A support review establishes which requests still need attention, then stalls while someone checks who owns each one. Opening every record makes a simple handover harder to follow.
 

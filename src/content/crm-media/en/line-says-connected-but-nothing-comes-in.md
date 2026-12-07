@@ -11,7 +11,7 @@ segment: "b2c"
 edition: "school"
 date: 2026-11-08
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A school owner pastes the LINE Official Account's Channel ID and Channel secret into the admin screen and saves. Homework photos and new followers should start flowing in now. A week goes by.
 

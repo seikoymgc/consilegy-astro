@@ -11,7 +11,7 @@ edition: "school"
 sources: "school-app/lib/render.ts / school-app/components/MockShell.tsx / school-app/components/TrialForm.tsx / app/api/school-app/hearing/extract/route.ts / app/api/school-app/trial/route.ts / app/api/school-app/student/route.ts / school-app/lib/authz.ts / src/app/api/school-app/trial/route.ts / src/app/api/school-app/hearing/extract/route.ts"
 date: 2026-09-30
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 体験レッスンの最初の10分は、いちばん濃い会話です。「なぜ習おうと思ったんですか」「前にやっていたことは」「いつまでにどうなりたいですか」。生徒は初対面の先生に、けっこう正直に話します。
 

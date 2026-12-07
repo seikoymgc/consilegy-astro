@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/app-sidebar.tsx / src/lib/personas.ts / src/lib/persona-view.tsx / src/lib/editions/index.ts / src/app/onboarding/onboarding-flow.tsx / src/app/(dashboard)/settings/account/account-client.tsx / src/components/app-topbar.tsx / src/app/(dashboard)/agent/page.tsx / src/components/copilot/copilot-launcher.tsx / src/components/copilot/copilot-chat.tsx / src/components/command-palette.tsx / src/components/command-palette-dialog.tsx / src/lib/i18n/translations.ts / src/app/(dashboard)/settings/settings-index.tsx"
 date: 2026-10-07
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 導入説明会の翌週。営業の一人が、商談を1件入れようとして顧客管理システムを開きます。左のメニューには、リスト、フォーム、メール、ワークフロー、リードスコア、サーベイと、自分の仕事では使わない名前が並んでいます。「商談はどこでしたっけ」と隣の席に聞き、隣も分からず、管理者に聞きます。3回聞いたあたりで、スプレッドシートに戻ります。
 

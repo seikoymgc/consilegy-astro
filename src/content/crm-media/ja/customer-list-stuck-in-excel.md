@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/csv-import-dialog.tsx / src/app/api/contacts/import/route.ts / src/app/api/companies/import/route.ts / src/app/api/deals/import/route.ts / src/components/contacts-table.tsx / src/app/(dashboard)/companies/companies-view.tsx / src/app/(dashboard)/deals/page.tsx / src/app/(dashboard)/settings/crm-sync/page.tsx / src/app/(dashboard)/settings/integrations/page.tsx / src/app/(dashboard)/settings/page.tsx / src/app/(dashboard)/settings/crm-sync/crm-sync-view.tsx / src/lib/delivery/crm-sync.ts / src/app/(dashboard)/deals/deals-import-button.tsx / src/lib/work-fuel.ts / src/lib/demo.ts / src/lib/i18n/translations.ts / src/lib/crm/csv-import.ts / src/app/demos/demos-client.tsx"
 date: 2026-10-05
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 顧客管理システムを契約して1か月。営業事務の担当者のデスクトップには、今も「顧客リスト_最新.xlsx」があります。シートは年度ごとに5枚、列は「氏名」「取引先名」「TEL」「備考」。備考には、3年前の担当者が書いた経緯が残っています。
 

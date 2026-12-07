@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/line/send/route.ts / src/app/api/school-app/submission/review/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/audit.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts"
 date: 2026-12-01
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 課題を「確認済み」にする操作と、生徒へ感想を返す操作は別です。Revenue CRMのスクール版では、LINEに紐付け済みの生徒なら、カルテの「💬 LINEで送る」から自分で書いた感想を送れます。
 

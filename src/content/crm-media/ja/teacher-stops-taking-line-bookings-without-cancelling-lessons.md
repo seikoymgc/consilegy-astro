@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/coach-availability/route.ts / src/school-app/lib/booking-slots.ts / src/school-app/lib/booking-slots-core.ts / src/school-app/lib/html-en.ts / src/school-app/lib/authz.ts"
 date: "2026-11-23"
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 先生の都合で、しばらく新しい予約を受けられない。すでに約束したレッスンは行うけれど、新しい枠だけを閉じたい。先生を担当から外すのか、予定を消すのかで迷っていませんか。
 

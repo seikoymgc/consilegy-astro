@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/app/api/school-app/automation/run/route.ts / src/app/api/cron/workflows/route.ts / vercel.json / src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/line-templates.ts / src/app/api/school-app/line/send/route.ts / src/app/api/school-app/booking/route.ts / src/app/api/school-app/task/route.ts / src/school-app/lib/line-booking.ts / src/school-app/lib/lesson-type.ts / src/school-app/lib/supabase.ts / src/school-app/lib/google-calendar.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/html-en.ts / src/school-app/lib/demo-seed.ts / src/app/school/page.tsx / src/lib/demo.ts"
 date: 2026-10-23
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Tuesday, end of the afternoon class. A student packs up and says, "I'll let you know about next week." The teacher is already setting up for the next lesson. The front desk assumes the teacher booked something. Two weeks later the student is still "active" on the roster, with nothing in the diary. Someone finally notices when the monthly fees are checked.
 

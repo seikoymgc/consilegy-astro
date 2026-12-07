@@ -12,7 +12,7 @@ edition: "b2b"
 b2b_categories: ["standard"]
 date: 2026-11-08
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Monday, 10 a.m. Pipeline meeting. Each rep reads out last week's closed-won and closed-lost, the manager says "great, keep it up," and an hour later the team walks out having decided nothing.
 

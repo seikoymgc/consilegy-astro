@@ -11,7 +11,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/data/crm-features.ts (Handwriting & whiteboard capture) / src/data/crm-faq.ts (handwriting-and-voice, mobile) / src/components/notes-panel.tsx / src/components/handwriting-capture.tsx"
 date: 2026-09-30
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A meeting room at the customer's office. The rep opens a notebook and writes by hand: the customer's problem, a remark about budget, a promise to send a quote by next Tuesday. On the train back, they remember they photographed the whiteboard, but they do not open the photo. Back at the office another deal is on the phone, the notebook stays closed, and it is the following week.
 

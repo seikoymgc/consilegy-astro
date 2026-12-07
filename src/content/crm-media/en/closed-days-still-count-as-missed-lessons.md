@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/mock-body.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/authz.ts / src/school-app/lib/supabase.ts / src/school-app/lib/homework.ts / src/school-app/lib/homework-reminder.ts / src/school-app/lib/booking-slots.ts / src/school-app/lib/booking-slots-core.ts / src/school-app/lib/line-booking.ts / src/school-app/lib/demo-seed.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/holidays/route.ts / src/app/api/school-app/automation/run/route.ts / src/app/api/cron/workflows/route.ts / supabase/migrations/194_school_beyonders_copy.sql / vercel.json / src/lib/demo.ts"
 date: 2026-10-15
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 The Monday after the summer break, the teacher opens Lessons on her phone. Under ⚠️ Unlogged lessons there is a row for nearly every student, each tagged Missing log. The school was closed all last week, so of course there are no lesson logs. While she is opening each one to check, a student messages: "I tried to book on LINE and it offered me a Tuesday in the middle of the break, so I took it."
 

@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/contacts/[id]/page.tsx / src/app/(dashboard)/deals/new/page.tsx / src/app/(dashboard)/deals/[id]/edit/page.tsx / src/lib/deals/company-contacts.ts / src/lib/crm/use-cases.ts"
 date: "2026-11-13"
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 The conversation has moved from an inquiry to a concrete proposal. You already have the person’s contact record open. Starting a deal should not require going back to a separate list and finding that person all over again.
 

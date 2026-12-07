@@ -12,7 +12,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-10-28
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 金曜の夕方、取引先から電話が入ります。「先月いただいた見積、条件をもう一度確認したくて」。担当の営業は、今日から休暇です。
 

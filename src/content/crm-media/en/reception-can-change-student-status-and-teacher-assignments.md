@@ -10,7 +10,7 @@ feature: "Staff role's Students Create and Edit permissions"
 screens: "More / Permissions / Staff / Students / Create / Edit / Audit log"
 sources: "src/lib/school/provision.ts / src/school-app/lib/demo-seed.ts / src/app/api/school-app/student/status/route.ts / src/app/api/school-app/student/coaches/route.ts / src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/app/api/school-app/permissions/route.ts / src/app/api/school-app/student/route.ts / supabase/migrations/194_school_beyonders_copy.sql"
 date: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Reception needs to register a student who enrolled by phone. Deciding whether an existing student is paused, or changing their assigned teacher, may still belong to the school manager. Those are different responsibilities.
 

@@ -12,7 +12,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-10-28
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Friday afternoon, a customer calls. "About the quote you sent last month, can we go over the terms again?" The account owner started a week of leave this morning.
 

@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/pipeline-stages/page.tsx / src/app/(dashboard)/settings/pipeline-stages/stages-view.tsx / src/app/api/pipeline-stages/route.ts / src/lib/pipeline-stages.ts / src/lib/label-i18n.ts / src/lib/deals-i18n.ts"
 date: "2026-11-15"
 updated: 2026-11-18
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Your international colleagues have switched Revenue CRM to English. The menus make sense, but a custom deal stage still carries the Japanese name your team gave it. Every pipeline review starts with someone explaining what that column means.
 

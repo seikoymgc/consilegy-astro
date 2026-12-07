@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/contacts/[id]/page.tsx / src/components/contact-support-history.tsx / src/components/app-sidebar.tsx"
 date: 2026-12-06
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Before calling a customer about an additional service, open their contact record and check **Inquiries**. Revenue CRM brings linked support tickets and inbox conversations into that tab. If an issue is still open, establish what the customer is waiting for before starting the proposal.
 

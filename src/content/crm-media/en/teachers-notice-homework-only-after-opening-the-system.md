@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/users/line/route.ts / src/app/api/school-app/line/webhook/route.ts / src/school-app/lib/notify.ts / src/school-app/lib/line-push.ts / src/school-app/lib/homework.ts / src/school-app/lib/authz.ts"
 date: "2026-11-12"
 updated: 2026-11-18
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 
 This guide covers notification modes for teachers whose LINE accounts are already linked. Check whether a teacher should receive relevant submissions, school-wide arrivals, or a nightly summary. It does not cover creating a new link or adding the official account as a friend.

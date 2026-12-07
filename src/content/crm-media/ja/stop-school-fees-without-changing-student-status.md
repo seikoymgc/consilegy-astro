@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/billing/fee/stop/route.ts / src/app/api/school-app/billing/fee/route.ts / src/school-app/lib/monthly-fee.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/app/api/school-app/automation/run/route.ts / src/school-app/lib/monthly-fee-rollover.ts"
 date: 2026-12-02
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 スクール版では、教室で登録した月謝の行だけを「停止」にできます。生徒の在籍状態や、レッスンの予約を変える操作ではありません。現金・振込の月謝をこの画面で登録している教室向けの使い方です。
 

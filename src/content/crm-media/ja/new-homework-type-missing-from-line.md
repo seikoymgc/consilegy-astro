@@ -11,7 +11,7 @@ screens: "レッスン／種別ごとの担当／＋ 種別を追加／担当を
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/lesson-types/route.ts / src/school-app/lib/homework.ts / src/app/api/school-app/line/webhook/route.ts / src/school-app/lib/line-push.ts / src/school-app/lib/authz.ts / supabase/migrations/135_beyonders_homework_types.sql / src/app/api/school-app/automation/run/route.ts / src/school-app/lib/homework-reminder.ts"
 date: 2026-11-16
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 教室で、新しく「音読」の課題を始めます。ところが、生徒がLINEの「課題を出す」を押しても、選べるのは文法添削とシャドーイングだけです。
 

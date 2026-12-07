@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/mock-body.ts / src/school-app/lib/supabase.ts / src/school-app/lib/authz.ts / src/school-app/lib/google-calendar.ts / src/school-app/lib/html-en.ts / src/school-app/lib/demo-seed.ts / src/app/api/school-app/booking/route.ts / src/app/api/school-app/lesson/reschedule/route.ts"
 date: 2026-10-25
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 火曜の昼、体験レッスンの問い合わせが届きます。「来週の平日の夜で、空いている日はありますか」。代表は先生3人にLINEを送ります。「来週の夜、どこが埋まってる？」。全員の返事がそろうのは夕方で、問い合わせた人に候補を返せたのは翌朝でした。
 

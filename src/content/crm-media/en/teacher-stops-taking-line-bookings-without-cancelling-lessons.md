@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/coach-availability/route.ts / src/school-app/lib/booking-slots.ts / src/school-app/lib/booking-slots-core.ts / src/school-app/lib/html-en.ts / src/school-app/lib/authz.ts"
 date: "2026-11-23"
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A teacher cannot take new bookings for a while, but will still teach the lessons already agreed. Removing their assignments or deleting events would change more than intended.
 

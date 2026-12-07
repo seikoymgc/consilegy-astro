@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["reseller"]
 sources: "src/app/(dashboard)/products/products-view.tsx / src/app/(dashboard)/products/product-terms-panel.tsx / src/app/(dashboard)/products/page.tsx / src/app/api/products/[id]/margin/route.ts / src/lib/subscriptions/margin.ts / src/lib/subscriptions/terms.ts / src/app/(dashboard)/subscriptions/subscriptions-view.tsx / src/app/(dashboard)/subscriptions/page.tsx / src/lib/editions/index.ts / src/app/api/subscriptions/route.ts / supabase/migrations/058_subscriptions.sql / src/components/app-sidebar.tsx / src/app/(dashboard)/settings/members/members-view.tsx"
 date: 2026-12-01
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 In the reseller edition, Revenue CRM lets you store share terms against a product and use them for contracts that have no terms of their own. That gives the team a place to check the basis of a calculation without reopening a vendor spreadsheet for every customer.
 

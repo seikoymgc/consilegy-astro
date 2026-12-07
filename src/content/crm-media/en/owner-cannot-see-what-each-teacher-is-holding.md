@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/supabase.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/demo-seed.ts / src/app/school/page.tsx / src/school-app/lib/authz.ts / src/school-app/lib/homework.ts / src/app/api/school-app/automation/run/route.ts / src/app/api/cron/workflows/route.ts / src/lib/demo.ts"
 date: 2026-10-22
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A school with four teachers. Every student now has an assigned teacher, so each teacher's home screen shows only the tasks and homework for their own students. That's good for focus. The owner's home screen is filtered the same way: it shows only the owner's own students, plus students with no teacher assigned at all. How much is piling up for other teachers is not visible from there. To find out whether anyone is falling behind on homework reviews this week, she messages each teacher. Everyone replies "all good".
 

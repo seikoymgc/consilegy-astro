@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/settings-index.tsx / src/app/(dashboard)/settings/custom-fields/page.tsx / src/app/(dashboard)/settings/custom-fields/custom-fields-view.tsx / src/app/api/custom-fields/route.ts / src/components/custom-fields-input.tsx / src/components/custom-fields-display.tsx / src/components/contact-form-fields.tsx / src/app/(dashboard)/contacts/[id]/edit/page.tsx / src/app/(dashboard)/contacts/[id]/edit/contact-edit-form.tsx / src/lib/crm/record-form.ts"
 date: "2026-11-12"
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Before the call, you want to know which service the contact is considering. Their record contains the first phone conversation, notes from an event, and several internal comments. The answer may be there, but finding it means reading the history again.
 

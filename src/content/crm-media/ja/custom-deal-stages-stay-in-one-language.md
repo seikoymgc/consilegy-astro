@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/pipeline-stages/page.tsx / src/app/(dashboard)/settings/pipeline-stages/stages-view.tsx / src/app/api/pipeline-stages/route.ts / src/lib/pipeline-stages.ts / src/lib/label-i18n.ts / src/lib/deals-i18n.ts / src/lib/demo.ts / src/app/demos/demos-client.tsx"
 date: "2026-11-15"
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 英語で使うメンバーが増え、顧客管理システムの画面も英語に切り替えた。それでも、会社で独自に付けた「稟議待ち」のような商談ステージ名は日本語のまま。会議では、その列が何を表すのかを毎回説明しています。
 

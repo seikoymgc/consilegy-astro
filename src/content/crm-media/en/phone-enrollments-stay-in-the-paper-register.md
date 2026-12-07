@@ -11,7 +11,7 @@ screens: "Students / + New student / Register a new student / Name / Plan / Stat
 sources: "src/lib/school/provision.ts / src/school-app/lib/demo-seed.ts / src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/student/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/supabase.ts / src/school-app/lib/html-en.ts / src/app/school/page.tsx"
 date: 2026-11-19
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A student enrolls over the phone. Reception writes down the name and start date, then tells the teacher. The next morning, another staff member searches the shared roster and finds nothing.
 

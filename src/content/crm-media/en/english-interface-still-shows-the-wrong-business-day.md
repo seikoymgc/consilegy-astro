@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/settings-index.tsx / src/app/(dashboard)/settings/region/page.tsx / src/app/(dashboard)/settings/region/region-view.tsx / src/app/api/org-settings/region/route.ts / src/lib/region/index.ts / src/lib/region/context.tsx / src/lib/region/server.ts / src/lib/i18n/format-date.ts (crm main b46d6a3, 2026-11-07) / src/data/crm-updates.ts (consilegy-astro, 2026-10-25, PR #375)"
 date: "2026-11-09"
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Your overseas team switches the interface to English. Someone still asks whether a date means today locally or today in Japan. Making the words readable has not necessarily aligned the business calendar.
 

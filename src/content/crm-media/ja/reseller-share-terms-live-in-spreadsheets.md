@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["reseller"]
 sources: "src/app/(dashboard)/products/products-view.tsx / src/app/(dashboard)/products/product-terms-panel.tsx / src/app/(dashboard)/products/page.tsx / src/app/api/products/[id]/margin/route.ts / src/lib/subscriptions/margin.ts / src/lib/subscriptions/terms.ts / src/app/(dashboard)/subscriptions/subscriptions-view.tsx / src/app/(dashboard)/subscriptions/page.tsx / src/lib/editions/index.ts / src/app/api/subscriptions/route.ts / supabase/migrations/058_subscriptions.sql / src/components/app-sidebar.tsx / src/app/(dashboard)/settings/members/members-view.tsx"
 date: 2026-12-01
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 代理店版では、製品ごとに取り分の条件を置き、個別条件のない契約の計算に使えます。契約を見るたびに、仕入れ元との条件表を開き直す作業を減らせます。
 

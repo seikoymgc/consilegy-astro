@@ -11,7 +11,7 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-05
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Monday, 8:45. Your sales manager takes a screenshot of the CRM home page and drops it into a chat with the CEO. Then she copies this month's closed deals into a spreadsheet for finance.
 

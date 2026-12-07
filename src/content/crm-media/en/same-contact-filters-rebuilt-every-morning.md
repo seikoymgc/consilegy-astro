@@ -11,7 +11,7 @@ feature: "Saved views for contacts"
 screens: "Contacts / All stages / Save current view / View name / All"
 sources: "src/components/contacts-table.tsx / src/components/saved-views-bar.tsx / src/app/(dashboard)/contacts/page.tsx / src/app/api/saved-views/route.ts / src/app/api/saved-views/[id]/route.ts / supabase/migrations/105_active_org_rls_hardening.sql"
 date: 2026-11-16
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A sales rep starts the day in Contacts. Select SQL, group by owner, hide a few columns. The same setup as yesterday, assembled again before the first call.
 

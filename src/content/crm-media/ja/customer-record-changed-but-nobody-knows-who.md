@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/audit-log/page.tsx / src/app/(dashboard)/settings/audit-log/audit-log-view.tsx / src/app/(dashboard)/settings/settings-index.tsx / src/lib/audit/access-log.ts / supabase/migrations/030_audit_triggers.sql / supabase/migrations/081_audit_trigger_org_purge.sql / src/lib/demo.ts / src/app/demos/demos-client.tsx"
 date: "2026-11-14"
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 商談の前に顧客情報を開くと、昨日見た内容と違う。担当者が直したのか、別の人が更新したのか。理由を確かめるために、チームのチャットへ「この情報を変えた方はいますか」と投げるところから始まります。
 

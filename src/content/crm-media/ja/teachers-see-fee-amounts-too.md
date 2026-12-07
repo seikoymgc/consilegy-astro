@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/authz.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/permissions/route.ts / src/app/api/school-app/copilot/route.ts / src/school-app/lib/demo-seed.ts / supabase/migrations/194_school_beyonders_copy.sql / src/app/api/school-app/chat/route.ts / src/app/api/school-app/billing/fee/route.ts / src/app/api/school-app/student/route.ts"
 date: 2026-10-07
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 教室の名簿は、たいてい一つの表です。生徒の名前、連絡先、担当の先生、コース、そして月謝の金額と入金の有無が、同じ行に並んでいます。
 

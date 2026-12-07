@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/emails/[id]/email-detail.tsx / src/app/(dashboard)/emails/[id]/page.tsx / src/lib/campaign-send.ts / src/lib/campaign-recipients.test.ts / src/lib/consent.ts / src/app/api/emails/send/route.ts / src/app/(dashboard)/emails/new/page.tsx / src/components/app-sidebar.tsx / src/lib/i18n/translations.ts / src/lib/personas.ts / src/app/api/webhooks/resend/route.ts / src/app/api/demo/seed/route.ts / src/app/(dashboard)/settings/sending-domain/sending-domain-view.tsx / src/app/(dashboard)/settings/settings-index.tsx / src/lib/sending.ts / src/lib/revops/marketing-ops.ts / src/lib/revops/catalog.ts / src/lib/demo.ts"
 date: 2026-10-23
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 月末のセミナー案内を、マーケの担当が一斉メールで送ります。宛先は展示会と問い合わせで集めた名簿です。名簿には、先月「もう送らないでください」と返信してきた人も、名刺交換をしただけで案内の同意をもらっていない人も混ざっています。誰が外れるのかは送ってみるまで分からず、翌日、営業から「お客様から苦情が来た」と連絡が入ります。
 

@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts (users) / src/school-app/components/MockShell.tsx (bey-cancelinvite) / src/app/api/school-app/invite/cancel/route.ts / src/app/api/school-app/invite/route.ts / src/school-app/lib/invite-link.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts"
 date: "2026-11-25"
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 新しい先生を招待したあと、メールアドレスの文字を一つ間違えたと気づいた。正しいアドレスへ送り直すだけでは、最初に送った招待が残ります。まず止めるべきなのは、間違えた宛先の招待です。
 

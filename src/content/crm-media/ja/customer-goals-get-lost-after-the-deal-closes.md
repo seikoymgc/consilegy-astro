@@ -12,7 +12,7 @@ b2b_categories: ["standard", "services", "reseller"]
 sources: "src/components/success-plan-panel.tsx / src/app/(dashboard)/contacts/[id]/page.tsx / src/app/api/success-plans/route.ts / src/app/api/success-plans/[id]/route.ts / src/app/api/success-plans/[id]/metrics/route.ts / src/app/api/success-plan-metrics/[id]/route.ts / src/app/api/success-plans/bulk-create/route.ts / src/app/(dashboard)/customer-success/page.tsx / src/app/(dashboard)/customer-success/cockpit-view.tsx / src/components/cs-ai-panel.tsx / src/app/api/contacts/[id]/cs-ai/route.ts / src/components/app-sidebar.tsx / src/lib/personas.ts / src/lib/demo/extras.ts / src/lib/revops/deals.ts / src/lib/revops/catalog.ts / src/app/api/cron/workflows/route.ts / src/lib/editions/index.ts / supabase/migrations/052_revops_automations.sql / src/app/api/webhooks/stripe/[orgId]/route.ts"
 date: 2026-10-29
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 最終提案の席で、先方の部長がはっきり言いました。「半年後には、問い合わせの一次対応を今の半分の人数で回したいんです」。営業はうなずいて手帳に書き、翌週に受注。社内の引き継ぎ会では、契約金額と導入日と窓口の名前を伝えて終わりました。導入担当の最初の打ち合わせは、機能の一覧を上から説明する会になりました。
 

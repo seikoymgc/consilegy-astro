@@ -11,7 +11,7 @@ screens: "請求／サブスク・請求／卒業後プランの単価／金額�
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/grad-plan/route.ts / src/app/api/school-app/student/grad-plan/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/school-app/lib/supabase.ts / supabase/migrations/112_beyonders_billing_visibility.sql"
 date: 2026-11-17
 updated: 2026-11-18
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 卒業した生徒向けの継続プランで、月額を改定しました。案内文は直したのに、次の加入者を登録したら、以前の金額が出てきます。
 

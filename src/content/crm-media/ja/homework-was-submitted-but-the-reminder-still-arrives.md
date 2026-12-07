@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/submission/review/route.ts / src/school-app/lib/homework.ts / src/school-app/lib/homework-reminder.ts / src/school-app/lib/authz.ts"
 date: "2026-11-11"
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 「昨日、音声を送りました」。課題の催促に、生徒から返事が来ます。LINEを開くと、確かに音声が届いています。先生も聞いた覚えがある。それなのに、未提出として扱われている。
 

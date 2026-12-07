@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/mock-body.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/report.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/authz.ts / src/school-app/lib/demo-seed.ts / src/app/api/school-app/ai-report/route.ts / src/app/api/school-app/lesson/route.ts / src/app/api/school-app/line/send/route.ts / src/lib/ai-fuel.ts / src/app/api/school-app/lesson/reschedule/route.ts / src/app/api/school-app/lesson/cancel/route.ts / src/school-app/lib/zoom-carte.ts / src/lib/ai-quota.ts"
 date: 2026-10-19
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 月末の日曜、夜10時。先生が受け持ちの生徒15人分の進捗レポートを書いています。生徒ごとにひと月分のレッスン記録をさかのぼり、何をやったか、何ができるようになったかを思い出しながら、LINEに打ちます。12人目あたりで、文章が「今月もよく頑張りました」に寄っていきます。
 

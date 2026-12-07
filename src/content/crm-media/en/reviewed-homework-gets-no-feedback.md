@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/line/send/route.ts / src/app/api/school-app/submission/review/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/audit.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts"
 date: 2026-12-01
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Marking homework as reviewed and sending feedback are separate actions. In Revenue CRM's school edition, a student who is already linked to LINE can receive a message you write from **Send on LINE** on their profile.
 

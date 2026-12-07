@@ -15,7 +15,7 @@ sources: "lib/revops/recommend.ts / lib/revops/catalog.ts / app/(dashboard)/auto
 date: 2026-09-28
 updated: 2026-11-20
 featured: 2
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Someone becomes the CRM admin and freezes in front of the workflow list. Everything looks useful, and none of it obviously applies to their company. Two problems to avoid are leaving everything off and enabling so much that checking the notifications becomes another job.
 

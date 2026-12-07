@@ -11,7 +11,7 @@ segment: "b2c"
 edition: "school"
 date: 2026-11-08
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 教室の代表が、LINE公式アカウントの Channel ID と Channel secret を管理画面に入れて保存した。これで生徒の課題提出も、新しい友だちも入ってくる。そう思って1週間。
 

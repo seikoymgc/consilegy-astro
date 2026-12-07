@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/settings-index.tsx / src/app/(dashboard)/settings/region/page.tsx / src/app/(dashboard)/settings/region/region-view.tsx / src/app/api/org-settings/region/route.ts / src/lib/region/index.ts / src/lib/region/context.tsx / src/lib/region/server.ts / src/lib/i18n/format-date.ts (crm main b46d6a3, 2026-11-07) / src/data/crm-updates.ts (consilegy-astro, 2026-10-25, PR #375)"
 date: "2026-11-09"
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 海外の拠点で、メンバーは画面を英語にして使っている。それなのに、日付を見るたびに「これは日本時間の今日ですか」と聞かれる。画面の言葉を合わせても、仕事の日付の基準まで変わったとは限りません。
 

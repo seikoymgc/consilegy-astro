@@ -15,7 +15,7 @@ sources: "supabase/migrations/146_product_help_articles_seed.sql (waiting, pipel
 date: 2026-09-28
 updated: 2026-11-20
 featured: 3
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 月曜の営業会議。画面のパイプラインに、3か月前から同じステージにいる商談があります。「先方の社内調整中です」。担当者はそう言い、上司は頷き、会議は次の案件へ進みます。
 

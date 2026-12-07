@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/tickets/page.tsx / src/app/(dashboard)/tickets/tickets-import-button.tsx / src/components/csv-import-dialog.tsx / src/lib/csv-import.ts / src/lib/crm/csv-import.ts / src/lib/crm/csv-import-http.ts / src/app/api/tickets/import/route.ts / src/lib/editions/index.ts / src/lib/personas.ts"
 date: 2026-12-07
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 サポート記録がスプレッドシートに残っているなら、「チケット」の「CSVインポート」から取り込めます。Revenue CRMでは、問い合わせと対応内容をチケットに残し、お客さんの記録と紐付けられます。
 

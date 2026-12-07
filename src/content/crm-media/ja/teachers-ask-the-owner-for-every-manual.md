@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts (knowledge, kbArticle) / src/school-app/components/MockShell.tsx (beyKb) / src/school-app/lib/drive-knowledge.ts / src/school-app/lib/html-en.ts / src/app/api/school-app/drive/folder/route.ts / src/app/api/school-app/drive/sync/route.ts / src/school-app/lib/render.ts / src/app/api/school-app/automation/run/route.ts"
 date: "2026-11-08"
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 レッスン前に先生から「振替のルールはどこにありますか」と連絡が来る。代表はドライブを開き、前にも送った資料を探して、もう一度リンクを返す。別の先生からも似た質問が届きます。
 

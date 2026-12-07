@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/partner-referrals-panel.tsx / src/lib/partner-referrals.ts / src/app/api/partner-referrals/route.ts / src/app/api/partner-referrals/[id]/route.ts / src/app/(dashboard)/partner-referrals/page.tsx / src/app/(dashboard)/partner-referrals/partner-referrals-overview.tsx / src/app/(dashboard)/companies/[id]/page.tsx / src/app/(dashboard)/contacts/[id]/page.tsx / src/components/app-sidebar.tsx / src/lib/personas.ts / supabase/migrations/295_partner_referrals.sql / src/app/demos/demos-client.tsx / src/app/(dashboard)/deals/[id]/page.tsx"
 date: 2026-12-05
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 お客さんを紹介してもらったら、紹介してくれた相手の会社かコンタクトを開き、「紹介し合う」に記録します。Revenue CRMでは、誰から誰を紹介されたかと、その後の進み具合を同じ場所で確認できます。
 

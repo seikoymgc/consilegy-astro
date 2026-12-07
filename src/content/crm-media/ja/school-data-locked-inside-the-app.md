@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/export.ts / src/school-app/lib/export.test.ts / src/app/api/school-app/export/[dataset]/route.ts / src/school-app/lib/render.ts / src/school-app/lib/mock-body.ts / src/school-app/lib/html-en.ts / src/school-app/lib/authz.ts / src/school-app/lib/audit.ts / src/school-app/lib/supabase.ts / src/school-app/lib/pg-query-builder.ts / src/school-app/lib/demo-seed.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/student/import/route.ts / src/lib/csv.ts / src/lib/trials.ts / src/content/legal/terms-2026-09-29.md / supabase/migrations/194_school_beyonders_copy.sql / supabase/migrations/220_school_subscription_billing_kind.sql / src/lib/i18n/format-date.ts"
 date: 2026-10-16
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 月初、税理士から「先月の月謝、誰が入金済みで誰が未納か、一覧をください」と連絡が来ます。管理ツールには請求の画面はありますが、出てくるのは画面だけです。代表はスマホで画面を撮り、生徒40人分のプランと金額と状態をスプレッドシートに打ち直します。毎月のことです。打ち終わった夜に、ふと思います。別のツールに変えたくなっても、この名簿は同じように打ち直すしかないのではないか。
 

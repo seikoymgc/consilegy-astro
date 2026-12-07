@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/onboarding/onboarding-flow.tsx / src/app/onboarding/workspace-map-step.tsx / src/lib/workspace-map.ts / src/lib/editions/index.ts / src/lib/editions/provision.ts / src/lib/pipelines/provision.ts / src/app/api/orgs/route.ts / src/lib/revops/catalog.ts / src/lib/personas.ts / src/components/deal-list.tsx / src/components/app-sidebar.tsx / src/lib/i18n/translations.ts"
 date: 2026-10-02
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Monday, the week after the contract is signed. The person who runs sales ops on top of their real job opens the admin screen. No deal stages. Fields to define from scratch. Dozens of menu items. So they open Settings and book a meeting to agree on stage names. The first slot everyone can make is two weeks out.
 

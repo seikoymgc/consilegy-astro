@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/coach-availability/route.ts / src/school-app/lib/booking-slots.ts / src/school-app/lib/booking-slots-core.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/app/demos/demos-client.tsx"
 date: 2026-12-05
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 If an afternoon-only teacher is offering morning booking slots on LINE, check **Teachers’ booking hours** in **Calendar**. In Revenue CRM’s school edition, a teacher without a saved setting uses the default: weekdays from 10:00 to 20:00.
 

@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["contractor", "services"]
 sources: "src/app/(dashboard)/resources/page.tsx / src/app/(dashboard)/resources/resources-view.tsx / src/app/(dashboard)/resources/capacity-calendar.tsx / src/app/(dashboard)/resources/resource-dialogs.tsx / src/app/api/resources/allocations/route.ts / src/app/api/resources/allocations/[id]/route.ts / src/lib/delivery/capacity.ts / src/lib/editions/index.ts / src/app/demos/demos-client.tsx"
 date: 2026-12-03
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Before agreeing a project start date, check the delivery team’s weekly allocations. Revenue CRM’s **Capacity calendar** records the deal, member, date range and days per week, so you can see where work overlaps.
 

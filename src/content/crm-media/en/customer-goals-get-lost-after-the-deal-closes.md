@@ -12,7 +12,7 @@ b2b_categories: ["standard", "services", "reseller"]
 sources: "src/components/success-plan-panel.tsx / src/app/(dashboard)/contacts/[id]/page.tsx / src/app/api/success-plans/route.ts / src/app/api/success-plans/[id]/route.ts / src/app/api/success-plans/[id]/metrics/route.ts / src/app/api/success-plan-metrics/[id]/route.ts / src/app/api/success-plans/bulk-create/route.ts / src/app/(dashboard)/customer-success/page.tsx / src/app/(dashboard)/customer-success/cockpit-view.tsx / src/components/cs-ai-panel.tsx / src/app/api/contacts/[id]/cs-ai/route.ts / src/components/app-sidebar.tsx / src/lib/personas.ts / src/lib/demo/extras.ts / src/lib/revops/deals.ts / src/lib/revops/catalog.ts / src/lib/editions/index.ts"
 date: 2026-10-29
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 In the final pitch meeting, the customer's head of support said it plainly: "Six months from now, I want first-line support handled by half the people it takes today." The account executive nodded, wrote it down, and closed the deal the following week. The internal handoff covered contract value, go-live date and the main contact's name. The onboarding lead's first call with the customer turned into a walk through the feature list, top to bottom.
 

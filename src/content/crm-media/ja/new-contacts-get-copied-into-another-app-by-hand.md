@@ -12,7 +12,7 @@ screens: "設定／連携・チャネル／APIキー／読み取りのみ／発�
 sources: "integrations/zapier/authentication.js / integrations/zapier/triggers/contact.js / integrations/zapier/lib/http.js / src/app/(dashboard)/settings/api-keys/api-keys-view.tsx / src/app/api/v1/api-keys/route.ts / src/app/api/v1/contacts/route.ts / src/lib/crm/use-cases.ts / https://zapier.com/apps/revenue-crm/integrations / src/app/(dashboard)/settings/settings-index.tsx"
 date: 2026-11-19
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 営業が新しい顧客を登録します。そのあと、運用担当が別のアプリを開き、共有用の一覧へ名前とメールアドレスをコピーします。
 

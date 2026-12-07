@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/mock-body.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/authz.ts / src/school-app/lib/supabase.ts / src/school-app/lib/invite-link.ts / src/school-app/lib/invite-email.ts / src/app/api/school-app/invite/route.ts / src/app/api/school-app/invite/link/route.ts / src/app/api/school-app/invite/resend/route.ts / src/app/api/school-app/invite/cancel/route.ts / src/app/api/school-app/users/coach/route.ts / src/app/school/invite/[token]/route.ts / src/app/school/invite/setup/InviteSetupClient.tsx / src/school-app/lib/demo-seed.ts / src/school-app/lib/school-terms.ts / src/app/school/page.tsx"
 date: 2026-10-10
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 4月の最初の月曜。新しい先生が2人入ります。代表は朝、自分のメールアドレスとパスワードを付箋に書いて渡します。「とりあえず、これで入ってください」。その日から、3人が同じログインを使います。
 

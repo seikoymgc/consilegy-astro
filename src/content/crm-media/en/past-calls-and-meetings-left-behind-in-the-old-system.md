@@ -11,7 +11,7 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-10-31
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Migration day went well. Companies, contacts and open deals are all in the new system, and whoever ran the project is finally sleeping properly.
 

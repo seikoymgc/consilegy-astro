@@ -11,7 +11,7 @@ feature: "Delete this list on a list's detail page"
 screens: "Lists / Delete this list / deletion confirmation / Contacts"
 sources: "src/app/(dashboard)/lists/lists-view.tsx / src/app/(dashboard)/lists/[id]/page.tsx / src/app/(dashboard)/lists/[id]/list-detail.tsx / supabase/migrations/003_marketing_sales_cs.sql / supabase/migrations/006_organizations.sql"
 date: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 You are preparing the next campaign. The audience picker still contains last year's webinar, a retired promotion and several test lists. Similar names turn a simple choice into a question for whoever remembers the old campaign.
 

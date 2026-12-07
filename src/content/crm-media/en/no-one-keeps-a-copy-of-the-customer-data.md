@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/settings-index.tsx / src/app/(dashboard)/settings/export/page.tsx / src/app/(dashboard)/settings/export/export-view.tsx / src/lib/export/full-export.ts / src/lib/export/read-pages.ts / src/app/api/export/[dataset]/route.ts / src/lib/csv.ts / src/app/(dashboard)/settings/audit-log/audit-log-view.tsx / src/app/api/contacts/export/route.ts / src/components/csv-import-dialog.tsx / src/app/(dashboard)/layout.tsx / src/app/api/demo/seed/route.ts / src/app/api/activities/import/route.ts / src/app/(dashboard)/activities/activities-import-button.tsx / src/app/trial-expired/page.tsx / src/lib/region/server.ts / src/lib/outlook-sync.ts"
 date: 2026-10-21
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Two weeks before the year-end audit, finance asks the head of sales for "the full record of what we discussed with this client, and when." She goes to the contact list and downloads the CSV. What she gets is a table of names, companies and phone numbers. No call logs, no deal history, no copy of the quote the client sent as an attachment. The rest of her afternoon goes into opening records one by one and copying them out.
 

@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/homework.ts / src/school-app/lib/homework-reminder.ts / src/app/api/school-app/lesson-types/route.ts / src/app/api/school-app/automation/run/route.ts / src/app/api/school-app/line/webhook/route.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/app/demos/demos-client.tsx"
 date: 2026-12-03
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 If a lesson type has no assignments but still generates missing-homework follow-up, check its **Homework** flag under **Lessons → Teachers by lesson type**. Before switching off reminders for every student, check whether the lesson type itself has been marked as requiring homework.
 

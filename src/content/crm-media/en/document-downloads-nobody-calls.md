@@ -12,7 +12,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-04
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Tuesday morning, someone downloads your guide. The alert lands in every rep's inbox. Everyone reads it, and everyone assumes someone else will call.
 

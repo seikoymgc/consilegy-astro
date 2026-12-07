@@ -11,7 +11,7 @@ feature: "コンタクトの保存ビュー"
 screens: "コンタクト／すべてのステージ／現在のビューを保存／ビュー名／すべて"
 sources: "src/components/contacts-table.tsx / src/components/saved-views-bar.tsx / src/app/(dashboard)/contacts/page.tsx / src/app/api/saved-views/route.ts / src/app/api/saved-views/[id]/route.ts / supabase/migrations/105_active_org_rls_hardening.sql"
 date: 2026-11-16
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 朝、営業担当がコンタクトを開きます。ステージをSQLに絞り、担当者でまとめ、必要な列だけ残す。昨日も同じ順番で押しました。明日も、たぶん同じです。
 

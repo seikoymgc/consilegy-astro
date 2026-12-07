@@ -15,7 +15,7 @@ sources: "supabase/migrations/146_product_help_articles_seed.sql (waiting, pipel
 date: 2026-09-28
 updated: 2026-11-20
 featured: 3
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Monday sales meeting. On the pipeline there is a deal that has sat in the same stage for three months. "The customer is still aligning internally." The rep says it, the manager nods, and the meeting moves on to the next deal.
 

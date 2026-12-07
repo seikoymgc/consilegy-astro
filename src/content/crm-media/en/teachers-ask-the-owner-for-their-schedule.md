@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/coach-calendar.ts / src/school-app/lib/google-calendar.ts / src/school-app/lib/render.ts / src/school-app/lib/html-en.ts / src/app/api/school-app/auth/google/start/route.ts / src/app/api/school-app/gcal/sync/route.ts / src/app/api/school-app/calendar/share/route.ts / src/app/api/school-app/automation/run/route.ts / src/app/api/school-app/lesson/reschedule/route.ts / src/app/school/page.tsx / src/lib/demo.ts"
 date: 2026-10-21
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Sunday night. A teacher messages the owner: "What time am I teaching tomorrow?" The owner opens the booking list, answers, and copies the lesson into the teacher's calendar while they are at it. With four teachers, this happens every week. And about once a month, a lesson lands on top of a teacher's dentist appointment.
 

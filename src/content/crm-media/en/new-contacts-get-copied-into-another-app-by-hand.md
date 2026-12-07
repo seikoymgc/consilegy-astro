@@ -12,7 +12,7 @@ screens: "Settings / Integrations & channels / API keys / Read only / Issue / AP
 sources: "integrations/zapier/authentication.js / integrations/zapier/triggers/contact.js / integrations/zapier/lib/http.js / src/app/(dashboard)/settings/api-keys/api-keys-view.tsx / src/app/api/v1/api-keys/route.ts / src/app/api/v1/contacts/route.ts / src/lib/crm/use-cases.ts / https://zapier.com/apps/revenue-crm/integrations"
 date: 2026-11-19
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A sales rep adds a contact to Revenue CRM. Someone in operations then opens another app and pastes the same name and email into a shared list.
 

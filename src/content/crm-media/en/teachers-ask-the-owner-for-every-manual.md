@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts (knowledge, kbArticle) / src/school-app/components/MockShell.tsx (beyKb) / src/school-app/lib/drive-knowledge.ts / src/school-app/lib/html-en.ts / src/app/api/school-app/drive/folder/route.ts / src/app/api/school-app/drive/sync/route.ts / src/app/api/school-app/automation/run/route.ts"
 date: "2026-11-08"
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A teacher asks where to find the make-up lesson policy. The school owner searches Drive, finds a document they have shared before, and sends the link again. Another teacher asks the same question next week.
 

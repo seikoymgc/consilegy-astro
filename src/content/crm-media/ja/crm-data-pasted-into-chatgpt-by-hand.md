@@ -12,7 +12,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-06
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 金曜の夕方。営業マネージャーが、月曜の会議に向けて商談の一覧をCSVで書き出し、ChatGPT に貼り付けて「大きい案件と止まっていそうな案件をまとめて」と頼みます。
 

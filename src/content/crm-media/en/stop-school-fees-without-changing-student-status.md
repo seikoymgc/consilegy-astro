@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/billing/fee/stop/route.ts / src/app/api/school-app/billing/fee/route.ts / src/school-app/lib/monthly-fee.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/app/api/school-app/automation/run/route.ts / src/school-app/lib/monthly-fee-rollover.ts"
 date: 2026-12-02
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 The school edition can stop an individual monthly fee entered by the school without changing the student's enrolment status or lesson bookings. This workflow applies to fees registered in the system for collection by bank transfer or cash.
 

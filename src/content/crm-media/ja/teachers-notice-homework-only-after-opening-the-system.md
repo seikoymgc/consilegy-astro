@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/users/line/route.ts / src/app/api/school-app/line/webhook/route.ts / src/school-app/lib/notify.ts / src/school-app/lib/line-push.ts / src/school-app/lib/homework.ts / src/school-app/lib/authz.ts / src/lib/school/notify.ts"
 date: "2026-11-12"
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 LINE連携済みの先生が、提出の到着に気づくための通知範囲を確認します。担当の提出だけを受け取るのか、教室全体を受け取るのかで、通知の意味が違います。この記事は既存の連携設定を確認・変更する案内で、新規連携や友だち追加の手順は扱いません。
 

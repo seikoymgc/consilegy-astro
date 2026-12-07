@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/export.ts / src/app/api/school-app/export/[dataset]/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/lib/csv.ts / src/school-app/lib/pg-query-builder.ts"
 date: 2026-12-06
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 For a term-end review, export **Lessons** before copying notes from individual student profiles. Revenue CRM’s school edition can download saved lesson records as a CSV. Select the term you need in your spreadsheet after the download.
 

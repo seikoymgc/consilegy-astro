@@ -11,7 +11,7 @@ edition: "school"
 sources: "school-app/lib/render.ts / school-app/components/MockShell.tsx / school-app/components/TrialForm.tsx / app/api/school-app/hearing/extract/route.ts / app/api/school-app/trial/route.ts / app/api/school-app/student/route.ts / school-app/lib/authz.ts / src/app/api/school-app/trial/route.ts / src/app/api/school-app/hearing/extract/route.ts / src/school-app/lib/html-en.ts / src/school-app/components/MockShell.tsx"
 date: 2026-09-30
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 The first ten minutes of a trial lesson are the richest conversation you will have with a student. "Why did you decide to start?" "What have you done before?" "Where do you want to be, and by when?" People are surprisingly honest with a teacher they have just met.
 

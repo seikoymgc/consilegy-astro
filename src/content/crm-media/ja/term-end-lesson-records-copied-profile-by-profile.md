@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/export.ts / src/app/api/school-app/export/[dataset]/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/lib/csv.ts / src/school-app/lib/pg-query-builder.ts"
 date: 2026-12-06
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 期末に授業記録を表で確認したいなら、生徒のカルテを一人ずつ写す前に、「データの書き出し」を開きます。Revenue CRMのスクール版では、「レッスンの記録」をCSVでまとめて取り出せます。対象学期への絞り込みは、書き出した後の表で行います。
 

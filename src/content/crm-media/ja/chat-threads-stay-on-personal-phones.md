@@ -12,7 +12,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/chat-import-dialog.tsx / src/lib/chat-parsers/ai-extract.ts / src/lib/chat-parsers/line.ts / src/app/api/chat-imports/route.ts / src/app/api/chat-imports/[id]/confirm/route.ts / src/app/(dashboard)/activities/page.tsx / src/components/activity-timeline.tsx / src/lib/i18n/translations.ts (chatImport) / consilegy-astro: src/data/crm-faq.ts (AIの学習) / src/app/(dashboard)/deals/[id]/page.tsx"
 date: 2026-10-03
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 商談の初回はメールで始まります。二度目の訪問のあたりで、先方の担当者から「LINEでいいですか」と言われる。あるいは先方のChatworkのグループに招待される。見積の修正依頼も、「納期は月末で大丈夫です」も、「部長の承認が下りました」も、全部チャットで届きます。
 

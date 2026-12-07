@@ -12,7 +12,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-02
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 営業Aさんは、ある社長と製造会社の件で話を進めています。同じ社長は、別のサービス会社の代表も兼ねていて、そちらの名刺は展示会で営業Bさんが受け取りました。
 

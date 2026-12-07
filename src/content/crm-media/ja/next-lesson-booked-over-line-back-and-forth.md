@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/line-booking.ts / src/school-app/lib/booking-slots-core.ts / src/school-app/lib/booking-slots.ts / src/school-app/lib/line-richmenu.json / src/school-app/lib/line-richmenu.ts / src/school-app/lib/line-push.ts / src/school-app/lib/google-calendar.ts / src/school-app/lib/coach-calendar.ts / src/school-app/lib/supabase.ts / src/school-app/lib/render.ts / src/school-app/lib/mock-body.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/lesson-type.ts / src/school-app/lib/audit.ts / src/school-app/lib/demo-seed.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/coach-availability/route.ts / src/app/api/school-app/booking/route.ts / src/app/api/school-app/line/webhook/route.ts / src/app/api/school-app/line/richmenu/route.ts / src/app/api/school-app/gcal/sync/route.ts / src/app/api/school-app/calendar/route.ts / src/app/api/school-app/automation/run/route.ts / src/app/api/school-app/lesson/reschedule/route.ts / src/app/api/school-app/lesson/cancel/route.ts / supabase/migrations/218_school_beyonders_0916_sync.sql / vercel.json / src/school-app/lib/authz.ts"
 date: 2026-10-14
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 夜10時。先生のLINEに「来週、水曜か木曜の夕方は空いていますか」と届きます。手帳を開いて「水曜18時なら」と返し、「では水曜で」が来るのは翌朝。それをスマホのカレンダーに写します。生徒が20人いれば、毎週20回です。
 

@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts (users) / src/school-app/components/MockShell.tsx (bey-cancelinvite) / src/app/api/school-app/invite/cancel/route.ts / src/app/api/school-app/invite/route.ts / src/school-app/lib/invite-link.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts"
 date: "2026-11-25"
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 After inviting a new teacher, you notice a typo in the email address. Sending a second invitation to the correct person does not withdraw the first one.
 

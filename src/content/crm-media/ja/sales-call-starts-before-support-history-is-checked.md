@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/contacts/[id]/page.tsx / src/components/contact-support-history.tsx / src/components/app-sidebar.tsx"
 date: 2026-12-06
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 追加提案の前に、相手のコンタクトを開き、「問い合わせ」を確認します。Revenue CRMでは、その人に紐付くチケットとインボックスの会話を同じタブで見られます。対応が残っていれば、まず状況を担当者に確かめてから話を始めます。
 

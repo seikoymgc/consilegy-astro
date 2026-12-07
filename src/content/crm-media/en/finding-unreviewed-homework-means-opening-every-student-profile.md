@@ -11,7 +11,7 @@ screens: "Dashboard / How each student is doing / Submissions / last submission 
 sources: "src/school-app/lib/render.ts / src/school-app/lib/supabase.ts / src/school-app/lib/authz.ts / src/app/school/page.tsx / src/school-app/lib/html-en.ts / src/lib/demo.ts"
 date: 2026-11-18
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 A school coordinator wants to check for homework awaiting review. They open a student profile, inspect submissions, return to the roster, and repeat.
 

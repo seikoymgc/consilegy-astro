@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/submission/review/route.ts / src/school-app/lib/supabase.ts / src/school-app/lib/authz.ts / src/school-app/lib/audit.ts"
 date: "2026-11-13"
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 課題を順に確認しているとき、隣の提出の「確認済みにする」を押してしまった。カードは一覧から消えます。まだ中身を見ていないのに、次の先生には確認が終わったものとして見える。
 

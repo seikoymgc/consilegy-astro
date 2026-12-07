@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts (clipText, inboxCards, submissions) / src/school-app/components/MockShell.tsx (data-text-more) / src/school-app/lib/i18n-data.ts / src/school-app/lib/html-en.ts"
 date: "2026-11-24"
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 An essay in a learner’s profile seems to stop halfway through a thought. Before asking the learner to resend it, check whether you are reading a shortened preview.
 

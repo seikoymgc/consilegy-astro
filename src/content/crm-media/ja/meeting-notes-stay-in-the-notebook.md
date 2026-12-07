@@ -11,7 +11,7 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/data/crm-features.ts (手書き・ホワイトボードの読み取り) / src/data/crm-faq.ts (handwriting-and-voice, mobile) / src/components/notes-panel.tsx / src/components/handwriting-capture.tsx"
 date: 2026-09-30
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 訪問先の会議室。営業はノートを開いて、先方の課題、予算の話、「来週火曜までに見積を」という約束を手書きで取ります。帰りの電車で、ホワイトボードの写真をスマホで撮ったことを思い出しますが、開きません。会社に戻ると別の案件の電話が鳴り、ノートは閉じたまま、翌週になります。
 

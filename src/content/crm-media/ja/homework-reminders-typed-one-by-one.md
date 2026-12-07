@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/homework.ts / src/school-app/lib/homework-reminder.ts / src/school-app/lib/line-push.ts / src/school-app/lib/authz.ts / src/school-app/lib/supabase.ts / src/app/school/page.tsx / src/school-app/components/MockShell.tsx / src/app/api/school-app/student/reminder/route.ts / src/app/api/school-app/lesson-types/route.ts / src/app/api/school-app/automation/run/route.ts / src/app/api/school-app/line/webhook/route.ts / src/app/api/cron/workflows/route.ts / vercel.json / src/school-app/lib/demo-seed.ts / supabase/migrations/194_school_beyonders_copy.sql / src/app/api/school-app/submission/review/route.ts"
 date: 2026-10-09
 updated: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 木曜の夜10時。先生がスマホでLINEを開き、今週まだ課題を出していない生徒を思い出しながら、一人ずつ打ちます。「今週の課題、どうですか」。誰がもう出していたかは、頭の中の名簿が頼りです。
 

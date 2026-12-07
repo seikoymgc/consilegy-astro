@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "crm d6892f0: src/lib/school/provision.ts / src/school-app/lib/render.ts（lessonTypeCoaches・users・holidays・students） / src/app/api/school-app/lesson-types/route.ts / src/school-app/lib/homework.ts / src/app/api/school-app/automation/run/route.ts / src/school-app/lib/booking-slots.ts"
 date: 2026-10-22
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 draft: true
 ---
 日曜の夜、教室の代表が新しい管理ツールを開きます。最初に出てくるのは設定の画面。コースを登録し、コースごとの料金を入れ、年間の休校日を1年分打ち込み、先生を1人ずつ登録する。気づくと3時間たっていて、生徒はまだ1人も入っていません。月曜からは通常のレッスンが始まり、続きは「来週の日曜に」。その日曜は来ません。

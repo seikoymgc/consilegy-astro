@@ -10,7 +10,7 @@ feature: "権限管理の一般・生徒・作成と編集"
 screens: "もっと／権限管理／一般／生徒／作成／編集／監査ログ／権限変更"
 sources: "src/lib/school/provision.ts / src/school-app/lib/demo-seed.ts / src/app/api/school-app/student/status/route.ts / src/app/api/school-app/student/coaches/route.ts / src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/app/api/school-app/permissions/route.ts / src/app/api/school-app/student/route.ts / supabase/migrations/194_school_beyonders_copy.sql"
 date: 2026-11-20
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 受付には電話で受けた入会を登録してもらいたい。けれど、登録済みの生徒を休止にしたり、担当の先生を変えたりする判断は、管理者が持ちたい。新しく登録する仕事と、その後の変更を決める仕事は別です。
 

@@ -11,7 +11,7 @@ edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/mock-body.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/report.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/authz.ts / src/school-app/lib/demo-seed.ts / src/app/api/school-app/ai-report/route.ts / src/app/api/school-app/lesson/route.ts / src/app/api/school-app/line/send/route.ts / src/lib/ai-fuel.ts / src/app/api/school-app/lesson/reschedule/route.ts / src/app/api/school-app/lesson/cancel/route.ts / src/school-app/lib/zoom-carte.ts / src/lib/ai-quota.ts"
 date: 2026-10-19
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 Sunday night at the end of the month, ten o'clock. A teacher is writing progress reports for the fifteen students she looks after. For each one she scrolls back through a month of lesson notes, tries to remember what they covered and what they can now do, and types it out. Somewhere around student twelve, every report starts to read "Great effort again this month."
 

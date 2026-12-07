@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/lesson-types/route.ts / src/school-app/lib/lesson-type.ts / src/app/api/school-app/lesson/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/school-app/lib/line-booking.ts / src/school-app/lib/booking-slots.ts / src/school-app/lib/supabase.ts / supabase/migrations/194_school_beyonders_copy.sql"
 date: 2026-12-07
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 先生のアカウントを登録しても、レッスン記録の「担当」の候補には自動で入りません。Revenue CRMのスクール版では、「種別ごとの担当」に、その先生が受け持つレッスン種別との組み合わせを追加します。
 

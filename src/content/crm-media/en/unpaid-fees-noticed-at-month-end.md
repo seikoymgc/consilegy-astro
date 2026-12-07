@@ -11,7 +11,7 @@ edition: "school"
 sources: "school-app/lib/render.ts / school-app/lib/monthly-fee.ts / school-app/lib/monthly-fee-rollover.ts / school-app/lib/dunning.ts / app/api/school-app/billing/fee/route.ts / app/api/school-app/automation/run/route.ts / src/school-app/lib/html-en.ts / src/school-app/lib/render.ts"
 date: 2026-09-30
 updated: 2026-11-20
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 End of the month. The owner of a school sits down with the bank statement and the student list. Forty students, three payments missing. One forgot the transfer, one said "I'll bring cash to the next lesson" and never did, one was supposed to have left last month but is still on the list. Each of the three gets a message early next month, and it has to be "last month's and this month's together". Awkward for everyone.
 

@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts (lessons) / src/school-app/components/MockShell.tsx (data-reschedule, data-cancel) / src/app/api/school-app/lesson/reschedule/route.ts / src/app/api/school-app/lesson/cancel/route.ts / src/school-app/lib/google-calendar.ts / src/app/api/school-app/gcal/sync/route.ts / src/school-app/lib/html-en.ts / src/school-app/lib/authz.ts"
 date: "2026-11-22"
-author: "山口聖子"
+author: "Revenue CRM CS担当"
 ---
 先週休んだ生徒の分が「未記録レッスン」に出ている。振替先はまだ決まっていないけれど、先に「振替」を押して日付を選ぼうとする。その操作では、選択画面を開く前に予約が入ります。
 

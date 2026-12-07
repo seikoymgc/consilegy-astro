@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/copilot/copilot-launcher.tsx"
 date: "2026-11-23"
-author: "Seiko Yamaguchi"
+author: "Revenue CRM Customer Support"
 ---
 You reach for a control at the edge of a table, but a floating button is in the way. Scrolling around it interrupts an otherwise simple edit.
 

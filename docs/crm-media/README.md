@@ -4,6 +4,10 @@
 
 記事本体は `src/content/crm-media/{ja,en}/<slug>.md`。ページは `src/pages/crm/media/` と `src/pages/en/crm/media/`。共通定義は `src/lib/crm-media.ts`。
 
+## 現行ルール（2026-12-07）
+
+表紙はRecraftのみで作成する。以下に残るimagegen・文字SVGへの切替の記述は当時の実行記録であり、現在の手順ではない。有料アカウントはconsilegy@gmail.com。生成前に有料契約と商用利用権を確認する。無料アカウント側の比較用プロジェクト c6c3adeb-1255-4623-afcb-f66899cc73e7 の画像は商用公開しない。著者は日本語「Revenue CRM CS担当」、英語「Revenue CRM Customer Support」。末尾の2026-12-07訂正とdaily-run.mdを優先する。
+
 ## 決めたこと
 
 - URL は読者で分ける（2026-09-30）
@@ -50,7 +54,7 @@ help_slug:    製品内ヘルプの slug（product_help_articles）。無けれ�
 video:        操作動画の番号（台本の番号）。無ければ省略
 sources:      根拠にした crm リポジトリの実装ファイル
 date:         公開日
-author:       山口聖子（英語は Seiko Yamaguchi）
+author:       Revenue CRM CS担当（英語は Revenue CRM Customer Support）
 featured:     サイドバー「よく読まれている記事」の順位（1が上）。閲覧数の取り込みまでは手動。日次タスクは触らない
 ```
 
@@ -406,3 +410,12 @@ B2B記事は `b2b_categories` に対象を1つ以上指定する。`standard`＝
 - 再検証した不採用候補: カレンダー購読は現在デモで環境設定不足の表示がありURLを発行できなかった。設定変更はしない。月カレンダーの講師フィルターはowner-cannot-see-how-full-next-month-isに操作が詳しく載っているため、言い換えの新記事にはしない。この不足を、別機能の種別候補追加の保留理由にはしない。
 
 詳細は [runs/2026-12-07.md](./runs/2026-12-07.md)。
+
+
+## 2026-12-07 著者表記と表紙の訂正
+
+- 執筆はCodex、独立確認はClaude。山口聖子本人の執筆として扱わない。文体と判断基準の参照は、本人が書いたことを意味しない。
+- 著者は「Revenue CRM CS担当」、英語は「Revenue CRM Customer Support」。個人名の署名・代表者紹介・founderのPerson著者IDを使わず、著者メタデータも部門名のOrganizationで揃える。過去の記事のfrontmatterも同じ表記に訂正する。
+- 表紙生成はRecraft限定。他サービスや文字SVGで代替しない。下記の古い実行記録は当時の事実として残すが、過去のimagegen代替指示を今後の運用へ使わない。
+- 生成前に記事の場面を一文で決め、場所・人数・距離・撮影方向・動作・小道具を設計する。「日本人女性・木の机・ノートPC」の同じ場面を連続させない。暖かい自然光の色味と、毎回同じセットや顔・ポーズを使うことを混同しない。
+- 直近12本以上の表紙を一覧にして比較し、記事固有の場面と構図の違いを確認してから公開する。違いが説明できない写真は生成し直す。プロジェクトURL、生成元、プロンプト、比較結果を記録する。

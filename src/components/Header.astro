@@ -193,8 +193,9 @@ const isActive = (href: string | null) =>
 			</ul>
 		</nav>
 
-		<!-- PC: CTA button (単一) -->
+		<!-- PC: CTA buttons（資料ダウンロード＝副、お問い合わせ＝主） -->
 		<div class="sh-ctas">
+			<a href="/download/" class="site-header__cta site-header__cta--dl sh-cta-dl">資料ダウンロード</a>
 			<a href="/contact/" class="site-header__cta site-header__cta--filled">お問い合わせ</a>
 		</div>
 
@@ -628,6 +629,9 @@ a.site-header__lang-item:hover { color: var(--color-primary); background: rgba(2
 /* ═══════════════════════════════════════════════════════
    RESPONSIVE (≤ 900px)
    ═══════════════════════════════════════════════════════ */
+/* 幅が足りない画面では資料ボタンを隠し、メニュー内の資料ダウンロードで代わる */
+@media (max-width: 1040px) { .sh-cta-dl { display: none; } }
+
 @media (max-width: 900px) {
 	/* EN: show hamburger, hide nav */
 	.site-header--en .site-header__toggle { display: block; }

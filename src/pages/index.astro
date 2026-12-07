@@ -1,27 +1,16 @@
 ---
-import { insightPhoto } from '../lib/editorial-photos';
-import PhotoIntro from '../components/PhotoIntro.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { articles } from '../data/insights';
-
-// 最新コラムはコラム一覧の先頭5件。一覧に足せばトップも追従する。
-// PCは先頭が2列幅なので、5件で2行がちょうど埋まる（3件だと2行目に1枚だけ残る）。スマホは3件まで。
-const insightsPosts = articles.slice(0, 5);
-import NewsLatest from '../components/NewsLatest.astro';
-import { timeTables, timeSavedNote } from '../data/crm-time-saved';
-
-const CRM_SIGNUP_URL = 'https://crm.consilegy.com/signup';
 ---
 
 <BaseLayout
 	title="売上が伸びる。仕事が楽になる。「あの人しか知らない」が、なくなる。 | Consilegy"
-	description="「顧客情報がスプレッドシートとメールにしかない」「入れたはずのMA/SFAに入力されない」。原因は営業力ではなく、収益構造の設計にあります。Salesforce・HubSpot・kintone・MarketoとAIを組み合わせ、マーケ・営業・CSをつなぐ収益プロセスを設計し、現場で回るところまで伴走します。CRM / MA / SFAの導入支援実績40社以上。"
+	description="顧客管理と、マーケティング・営業の仕組みづくりの会社。マーケティング・営業から契約後の顧客対応まで、業務の流れと仕組みを貴社のやり方に合わせて整え、現場への定着まで伴走します。支援実績40社以上。"
 	lang="ja"
 >
 	<link
 		rel="preload"
 		as="image"
-		href="/images/common/hero-visual.webp"
+		href="/images/crm/screen-dashboard-2026-10c.webp"
 		type="image/webp"
 		fetchpriority="high"
 		slot="head"
@@ -38,1952 +27,232 @@ const CRM_SIGNUP_URL = 'https://crm.consilegy.com/signup';
 		}
 	</script>
 
-<!-- ===================== HERO ===================== -->
-<section class="hero">
-	<div class="hero-bg" aria-hidden="true">
-		<div class="hero-orb hero-orb--1"></div>
-		<div class="hero-orb hero-orb--2"></div>
-		<div class="hero-grid"></div>
-	</div>
-	<div class="container hero-inner">
-		<div class="hero-copy">
-			<h1 class="hero-h1--v2">
-				売上が伸びる。<br />
-				仕事が楽になる。<br />
-				<span class="hero-phrase hero-phrase--hang">「あの人しか知らない」が、</span><span class="hero-phrase">なくなる。</span>
-			</h1>
-			<p class="hero-lead hero-lead--short">
-				集客から受注、成約後のフォローまで。マーケティング・営業・顧客対応の進め方と、それを支える仕組み（業務フロー・システム・AI）を設計し、定着まで支援します。
-			</p>
-			<div class="hero-actions">
-				<a href="/contact/" class="btn btn--cta btn--lg">お問い合わせ</a>
-				<a href="/download/" class="btn btn--hero-outline btn--lg">資料ダウンロード</a>
-			</div>
-			<p class="hero-proof">顧客管理やマーケ・営業の仕組みづくり 代表の支援実績 <strong>40社以上</strong></p>
-		</div>
-
-	</div>
+<div class="tp">
+<section class="tp-hero">
+<div style="max-width: 1120px; margin: 0 auto; padding: 88px 24px 96px; display: flex; gap: 56px; align-items: center; flex-wrap: wrap">
+<div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #FFFFFF; letter-spacing: .02em">顧客管理と、マーケティング・営業の仕組みづくりの会社</p>
+<h1 class="tp-hero-h1" style="margin: 0; font-size: 40px; line-height: 1.35; font-weight: 600; color: #FFFFFF">売上が伸びる。<br>仕事が楽になる。<br>「あの人しか知らない」が、<br>なくなる。</h1>
+<p style="margin: 0; font-size: 17px; color: rgba(255,255,255,.9); max-width: 560px">マーケティング・営業から契約後の顧客対応まで。業務の流れと仕組みを、貴社のやり方に合わせて整えます。</p>
+<div style="display: flex; gap: 14px; flex-wrap: wrap; align-items: center">
+<a href="/contact/" class="tp-btn tp-btn--inv">無料で相談する<span aria-hidden="true" style="margin-left: 10px">→</span></a>
+<a href="/download/" class="tp-btn tp-btn--inv-outline">サービス資料をダウンロード<span aria-hidden="true" style="margin-left: 10px">↓</span></a>
+</div>
+<p style="margin: 0; font-size: 14px; color: rgba(255,255,255,.85)">支援実績 <span style="font-weight: 600; color: #FFFFFF">40社以上</span>　／　経済産業省 DX認定事業者</p>
+</div>
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 12px">
+<div style="background: #FFFFFF; border-radius: 6px; padding: 10px; box-shadow: 0 20px 48px rgba(15,23,42,.35)">
+<img fetchpriority="high" src="/images/crm/screen-dashboard-2026-10c.webp" width="1600" height="1000" alt="自社開発の顧客管理システム Revenue CRM の画面" style="width: 100%; height: auto; display: block; border-radius: 4px">
+</div>
+<p style="margin: 0; font-size: 14px; color: rgba(255,255,255,.85)">自社開発の顧客管理システム「Revenue CRM」の画面</p>
+</div>
+</div>
 </section>
 
-
-<!-- ===================== ENTRY（入口2つ：ファーストビューの直下） ===================== -->
-<section class="entry-band">
-	<div class="container">
-		<div class="hero-entries hero-entries--band" aria-label="あなたの会社はどちらですか">
-			<a href="/crm/" class="hero-entry">
-				<span class="hero-entry__tag">まだ仕組みがない</span>
-				<span class="hero-entry__for">従業員100名までの会社向け</span>
-				<span class="hero-entry__state">AIと仕組みが代わりに働く、入力がめんどくさくない顧客管理システム。</span>
-				<span class="hero-entry__cta">Revenue CRM →</span>
-			</a>
-			<a href="/services/" class="hero-entry hero-entry--consulting">
-				<span class="hero-entry__tag">仕組みを変えたい</span>
-				<span class="hero-entry__for">従業員20〜300名の会社向け</span>
-				<span class="hero-entry__state">今のツールで、マーケと営業の連携を直す。</span>
-				<span class="hero-entry__cta">支援サービス →</span>
-				<span class="hero-entry__tools" aria-label="対応ツールの一例">
-					<span>Salesforce</span><span>HubSpot</span><span>kintone</span><span>Marketo</span><span>ServiceNow</span><span>Zoho CRM</span><span>Tableau / Looker</span>
-				</span>
-			</a>
-		</div>
-	</div>
+<section style="background: #F1F5F9">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; gap: 48px; flex-wrap: wrap; align-items: center">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.14em; color: #475569">COMMON SCENES</p>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.4; font-weight: 500; color: #0F172A">こんな場面、<br>ありませんか。</h2>
+<p style="margin: 0; font-size: 16px; color: #475569">ご相談でよく伺うお悩みです。</p>
+</div>
+<img loading="lazy" decoding="async" src="/images/editorial/consultation-1200-2026-10d.webp" alt="日本人の担当者同士が課題を相談する打ち合わせのイメージ" style="flex: 1 1 400px; min-width: 0; width: 100%; max-width: 440px; height: 296px; object-fit: cover; border-radius: 12px; border: 1px solid #E2E8F0">
+</div>
+<div style="display: flex; gap: 20px; flex-wrap: wrap; align-items: stretch">
+<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 6px; box-shadow: 0 1px 3px rgba(15,23,42,0.06); padding: 28px 26px; display: flex; flex-direction: column; gap: 18px">
+<img loading="lazy" decoding="async" src="/images/editorial/analysis-1200-2026-10d.webp" srcset="/images/editorial/analysis-640-2026-10d.webp 640w, /images/editorial/analysis-1200-2026-10d.webp 1200w" sizes="(max-width: 767px) 100vw, 400px" alt="日本人の社員がグラフを見ながら数字を確かめている場面" width="1200" height="780" style="display: block; width: calc(100% + 52px); max-width: none; height: 200px; object-fit: cover; object-position: center 25%; margin: -28px -26px 0; border-radius: 6px 6px 0 0">
+<h3 style="margin: 0; font-size: 19px; font-weight: 500; color: #0F172A; padding-bottom: 14px; border-bottom: 1px solid #E2E8F0">売上の見込み</h3>
+<p style="margin: 0; font-size: 16px">月末の会議で「今月の着地は？」と聞かれても、誰もはっきり答えられない。</p>
+<div style="background: #F1F5F9; border-radius: 10px; padding: 14px 16px"><p style="margin: 0 0 4px; font-size: 14px; color: #475569">このままだと</p><p style="margin: 0; font-size: 16px; color: #475569">見込みが外れ続け、対応がいつも後手に回る。</p></div>
+<div style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12l5 5L20 7"></path></svg><p style="margin: 0; font-size: 16px; font-weight: 500; color: #1E293B">仕組みが整った会社では、月の半ばには着地の見通しが立ち、早めに手を打てています。</p></div>
+</div>
+<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 6px; box-shadow: 0 1px 3px rgba(15,23,42,0.06); padding: 28px 26px; display: flex; flex-direction: column; gap: 18px">
+<img loading="lazy" decoding="async" src="/images/editorial/scene-busy-admin-1200-2026-12a.webp" srcset="/images/editorial/scene-busy-admin-640-2026-12a.webp 640w, /images/editorial/scene-busy-admin-1200-2026-12a.webp 1200w" sizes="(max-width: 767px) 100vw, 400px" alt="日本人の女性社員が電話を受けながら、机に積まれた書類に追われている場面" width="1200" height="780" style="display: block; width: calc(100% + 52px); max-width: none; height: 200px; object-fit: cover; object-position: center 25%; margin: -28px -26px 0; border-radius: 6px 6px 0 0">
+<h3 style="margin: 0; font-size: 19px; font-weight: 500; color: #0F172A; padding-bottom: 14px; border-bottom: 1px solid #E2E8F0">人手と時間</h3>
+<p style="margin: 0; font-size: 16px">人を増やしても、毎日が問い合わせ対応と事務作業で終わってしまう。</p>
+<div style="background: #F1F5F9; border-radius: 10px; padding: 14px 16px"><p style="margin: 0 0 4px; font-size: 14px; color: #475569">このままだと</p><p style="margin: 0; font-size: 16px; color: #475569">人を増やすほど、利益が圧迫されていく。</p></div>
+<div style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12l5 5L20 7"></path></svg><p style="margin: 0; font-size: 16px; font-weight: 500; color: #1E293B">仕組みが整った会社では、人を増やさずに業務が回っています。</p></div>
+</div>
+<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 6px; box-shadow: 0 1px 3px rgba(15,23,42,0.06); padding: 28px 26px; display: flex; flex-direction: column; gap: 18px">
+<img loading="lazy" decoding="async" src="/images/editorial/scene-absent-colleague-1200-2026-12a.webp" srcset="/images/editorial/scene-absent-colleague-640-2026-12a.webp 640w, /images/editorial/scene-absent-colleague-1200-2026-12a.webp 1200w" sizes="(max-width: 767px) 100vw, 400px" alt="隣の担当者が不在の席で、日本人の男性社員が受話器を持ったまま資料を探している場面" width="1200" height="780" style="display: block; width: calc(100% + 52px); max-width: none; height: 200px; object-fit: cover; object-position: center 25%; margin: -28px -26px 0; border-radius: 6px 6px 0 0">
+<h3 style="margin: 0; font-size: 19px; font-weight: 500; color: #0F172A; padding-bottom: 14px; border-bottom: 1px solid #E2E8F0">お客様との関係</h3>
+<p style="margin: 0; font-size: 16px">担当者が不在の日にお客様から連絡があっても、誰も経緯がわからない。</p>
+<div style="background: #F1F5F9; border-radius: 10px; padding: 14px 16px"><p style="margin: 0 0 4px; font-size: 14px; color: #475569">このままだと</p><p style="margin: 0; font-size: 16px; color: #475569">担当者が辞めると、お客様との関係まで失われてしまう。</p></div>
+<div style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12l5 5L20 7"></path></svg><p style="margin: 0; font-size: 16px; font-weight: 500; color: #1E293B">仕組みが整った会社では、誰が電話に出ても、同じ情報をもとにお客様に対応できます。</p></div>
+</div>
+</div>
+</div>
 </section>
 
-
-<NewsLatest lang="ja" />
-
-<!-- ===================== PROBLEMS（こんなお悩みありませんか） ===================== -->
-<section class="why problems-section">
-	<div class="container">
-		<PhotoIntro subject="consultation" lang="ja" priority={false}>
-<header class="problems-overview">
-			<div class="why-head">
-				<p class="section-eyebrow">Common Problems</p>
-				<h2>こんなことで、<br /><span class="text-emph">困っていませんか。</span></h2>
-				<p class="section-lead">困りごとに合わせて、必要な支援をご案内します。</p>
-			</div>
-		</header>
-</PhotoIntro>
-		<div class="pain-groups">
-			{[
-				{ title: '売上が伸びない', items: ['施策を打っても、売上が伸びない', '何が効いているのか、分からない', '売上の見込みが、月末まで読めない'], link: { label: '売上が止まる原因を調べる', href: '/services/revenue-architecture-design/' } },
-				{ title: '仕事が回らない', items: ['人を増やしても、成果が増えない', '毎日忙しいのに、仕事が前に進まない', '目の前の対応に追われ、改善に手が回らない'], link: { label: '業務とシステムを作り直す', href: '/services/business-system-development/' } },
-				{ title: '「あの人しか知らない」', items: ['あの人が休むと、仕事が止まる', '担当が変わると、お客様との関係が切れる', 'できる人のやり方が、ほかの人に広がらない'], link: { label: 'Revenue CRMを見る', href: '/crm/' } },
-			].map((g) => (
-				<article class="pain-group">
-					<h3>{g.title}</h3>
-					<ul class="pain-list">{g.items.map((t) => <li>{t}</li>)}</ul>
-					<a class="pain-link" href={g.link.href}>{g.link.label} →</a>
-				</article>
-			))}
-		</div>
-		<div class="pain-cta">
-			<p>当てはまるものがあれば、ご相談ください。</p>
-			<div class="pain-cta__actions">
-				<a href="/contact/" class="btn btn--primary">相談する</a>
-			</div>
-		</div>
-	</div>
+<section>
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; gap: 56px; flex-wrap: wrap; align-items: center">
+<div style="flex: 3 1 480px; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.14em; color: #475569">WHY IT STOPS</p>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.4; font-weight: 500; color: #0F172A">ツールを入れても、<br>3か月で元に戻る。</h2>
+<p style="margin: 0; font-size: 17px">導入した直後は盛り上がっても、3か月後にはまたスプレッドシートに戻っている。顧客管理の仕組みづくりに8年以上関わるなかで、私はそんな現場を何度も見てきました。</p>
+<p style="margin: 0; font-size: 17px">止まる理由は、ツールの良し悪しではありません。人がツールに合わせる前提で作っているからです。だから私は、先に業務の流れを伺い、その会社のやり方に合う仕組みを作ります。</p>
+<a href="/revenue-architecture/" class="tp-more" style="align-self: flex-start">Consilegyの考え方「レベニューアーキテクチャ」を読む →</a>
+</div>
+<figure style="flex: 2 1 300px; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 16px; max-width: 380px">
+<img loading="lazy" decoding="async" src="/images/common/seiko-yamaguchi-2026b.jpg" alt="代表 山口聖子" style="width: 300px; height: 300px; max-width: 100%; object-fit: cover; object-position: center top; border-radius: 50%">
+<figcaption style="display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center"><span style="font-size: 17px; font-weight: 500; color: #1E293B">代表　山口 聖子</span><span style="font-size: 14px; color: #475569">BtoBマーケティング・PM歴12年／支援40社以上</span></figcaption>
+</figure>
+</div>
 </section>
 
-<!-- ===================== RESULTS（事例3つ：動き出すと、こう変わる） ===================== -->
-<section class="how how--after-only">
-	<div class="container">
-		<div class="how-after">
-			<header class="sub-head">
-				<p class="section-eyebrow">After</p>
-				<h2>動き出すと、こう変わります。</h2>
-			</header>
-			<div class="after-list after-list--three">
-				<article class="after-item after-item--metric">
-					<h3>売上が伸びる</h3>
-					<p class="result-metric"><strong><span>最大</span>20<span>%向上</span></strong><span class="result-metric__note">リードから商談への転換率</span></p>
-					<p>ITバックオフィスSaaS（約200名）。見込み客の取りこぼしを減らし、マーケが渡したリードが商談になる割合を改善。</p>
-				</article>
-				<article class="after-item after-item--metric">
-					<h3>時間が戻る</h3>
-					<p class="result-metric"><strong><span>約</span>65<span>%削減</span></strong><span class="result-metric__note">月約100時間を創出</span></p>
-					<p>「あの件、どうなった？」を聞かなくてよくなります。医療テック企業（約150名）のデータ管理・抽出業務を改善。</p>
-				</article>
-				<article class="after-item after-item--metric">
-					<h3>部門の摩擦が消える</h3>
-					<p class="result-metric"><strong>2<span>か月</span></strong><span class="result-metric__note">3名の兼務チームで仕組みを構築</span></p>
-					<p>全員が同じ顧客の情報を見るので、押し付け合いがなくなります。コンサル会社の新規AI部門で、3名のまま回る仕組みを構築。</p>
-				</article>
-			</div>
-			<p class="track-more"><a class="btn btn--secondary" href="/case-studies/">導入事例を見る</a></p>
-		</div>
-	</div>
+<section id="steps" style="background: #F1F5F9">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.14em; color: #475569">HOW WE WORK</p>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.4; font-weight: 500; color: #0F172A">支援の流れと料金</h2>
+</div>
+<div style="display: flex; gap: 20px; flex-wrap: wrap; align-items: stretch">
+<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 6px; box-shadow: 0 1px 3px rgba(15,23,42,0.06); padding: 32px 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid #0F172A; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 600; color: #0F172A">01</div>
+<h3 style="margin: 0; font-size: 20px; font-weight: 500; color: #0F172A">現状の課題を洗い出す</h3>
+<p style="margin: 0; font-size: 16px; color: #475569; flex-grow: 1">業務の流れを伺い、売上が伸びない原因や、時間がかかっている作業を一緒に整理します。</p>
+<div style="border-top: 1px solid #E2E8F0; padding-top: 14px; display: flex; justify-content: space-between; font-size: 16px"><span style="color: #475569">2〜6週間</span><span style="font-weight: 600; color: #1E293B">10万円〜</span></div>
+</div>
+<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 6px; box-shadow: 0 1px 3px rgba(15,23,42,0.06); padding: 32px 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid #0F172A; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 600; color: #0F172A">02</div>
+<h3 style="margin: 0; font-size: 20px; font-weight: 500; color: #0F172A">業務と仕組みを設計・構築する</h3>
+<p style="margin: 0; font-size: 16px; color: #475569; flex-grow: 1">業務フロー・システム・AIを、貴社のやり方に合わせて設計し、構築します。</p>
+<div style="border-top: 1px solid #E2E8F0; padding-top: 14px; display: flex; justify-content: space-between; font-size: 16px"><span style="color: #475569">3〜6か月</span><span style="font-weight: 600; color: #1E293B">300万円〜</span></div>
+</div>
+<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 6px; box-shadow: 0 1px 3px rgba(15,23,42,0.06); padding: 32px 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid #0F172A; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 600; color: #0F172A">03</div>
+<h3 style="margin: 0; font-size: 20px; font-weight: 500; color: #0F172A">現場への定着まで伴走する</h3>
+<p style="margin: 0; font-size: 16px; color: #475569; flex-grow: 1">ダッシュボードの見方や会議での使い方までお手伝いし、元のやり方に戻らないようにします。</p>
+<div style="border-top: 1px solid #E2E8F0; padding-top: 14px; display: flex; justify-content: space-between; font-size: 16px"><span style="color: #475569">3か月〜</span><span style="font-weight: 600; color: #1E293B">月額30万円〜</span></div>
+</div>
+</div>
+<div style="display: flex; gap: 20px; flex-wrap: wrap; align-items: center; justify-content: space-between"><p style="margin: 0; font-size: 14px; color: #475569">金額はすべて税抜です。どの段階から始めるかは、無料相談で一緒に決めます。</p><a href="/contact/" class="tp-btn tp-btn--primary">無料で相談する<span aria-hidden="true" style="margin-left: 10px">→</span></a></div>
+<div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 6px; box-shadow: 0 1px 3px rgba(15,23,42,0.06); padding: 36px; display: flex; gap: 40px; flex-wrap: wrap; align-items: center">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.14em; color: #475569">自社開発の顧客管理システム</p>
+<h3 style="margin: 0; font-size: 24px; font-weight: 500; color: #0F172A">AIが代わりに働く、Revenue CRM</h3>
+<p style="margin: 0; font-size: 16px; color: #475569">入力がめんどくさくない、新時代の顧客管理・営業支援システムです。1ユーザー月額3,000円から、初期費用はかかりません。</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="/crm/" class="tp-more">Revenue CRMの機能と料金を見る →</a>
+</div>
+</div>
+<div style="flex: 1 1 420px; position: relative; min-width: 0">
+<img loading="lazy" decoding="async" src="/images/crm/screen-dashboard-2026-10c.webp" alt="Revenue CRMのダッシュボード" style="width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid #E2E8F0">
+<img loading="lazy" decoding="async" src="/images/crm/screen-mobile-dashboard-2026-10c.webp" alt="スマートフォンで開いたRevenue CRMのダッシュボード" style="position: absolute; right: -8px; bottom: -20px; width: 22%; height: auto; border-radius: 14px; border: 3px solid #0F172A">
+</div>
+</div>
+</div>
 </section>
 
-<!-- ===================== REVENUE CRM（AI。表は /crm/ と共通の data/crm-time-saved.ts。試算の注記を必ず出す） ===================== -->
-<section class="home-crm" aria-labelledby="home-crm-title">
-	<div class="container">
-		<div class="home-crm__top">
-			<header class="home-crm__head">
-				<p class="section-eyebrow">Revenue CRM</p>
-				<h2 id="home-crm-title">AIが代わりに働く、<span class="home-crm__name">Revenue CRM</span></h2>
-				<p class="section-lead">入力がめんどくさくない、新時代の顧客管理・営業支援システムです。名刺は撮るだけ、商談のあとは話すだけ、議事録は貼るだけ。記録はAIが下書きし、人が確かめて保存します。従業員100名までの会社向けです。</p>
-				<div class="home-crm__actions">
-					<a href="/crm/" class="btn btn--cta">Revenue CRMを見る</a>
-					<a href={CRM_SIGNUP_URL} class="btn btn--outline-primary">30日間無料で試す</a>
-				</div>
-				<p class="home-crm__price">1人あたり月額3,000円から。初期費用はありません。</p>
-			</header>
-			<div class="home-crm__shots" aria-label="Revenue CRMの画面">
-				<figure class="home-crm__shot home-crm__shot--b2b">
-					<img src="/images/crm/screen-dashboard-2026-10c.webp" alt="Revenue CRMのダッシュボード。パイプライン総額・加重フォーキャスト・勝率・期限切れタスク・ステージ別パイプライン・注目の商談を一画面に表示。" width="1600" height="1000" loading="lazy" decoding="async" />
-				</figure>
-				<figure class="home-crm__shot home-crm__shot--school">
-					<img src="/images/crm/school/screen-students-v3.webp" alt="Revenue CRMスクール版の生徒管理。生徒ごとの課題の提出状況とLINEの返信状況を一覧で表示。" width="1200" height="750" loading="lazy" decoding="async" />
-				</figure>
-				<figure class="home-crm__shot home-crm__shot--mobile">
-					<img src="/images/crm/screen-mobile-dashboard-2026-10c.webp" alt="スマートフォンで開いたRevenue CRMのダッシュボード。" width="780" height="1688" loading="lazy" decoding="async" />
-				</figure>
-			</div>
-		</div>
-		<p class="home-crm__lead-figure">営業もマーケティングも、手作業が月に十数時間減る。</p>
-		<div class="time-summary">
-			{timeTables.map((t) => (
-				<div class="time-stat">
-					<p class="time-stat__role">{t.role}（1人・1か月）</p>
-					<p class="time-stat__total"><strong>{t.total}</strong>時間 減る</p>
-					<ul class="time-stat__top">
-						{[...t.rows].sort((x, y) => parseFloat(y.saved) - parseFloat(x.saved)).slice(0, 3).map((r) => <li><span>{r.task}</span><strong>{r.saved}</strong></li>)}
-					</ul>
-				</div>
-			))}
-		</div>
-		<p class="time-summary__more"><a href="/crm/#time-saved">作業ごとの内訳を見る →</a></p>
-		<p class="time-note">{timeSavedNote}</p>
-	</div>
+<section id="cases">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; gap: 48px; flex-wrap: wrap; align-items: center">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.14em; color: #475569">CASES</p>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.4; font-weight: 500; color: #0F172A">支援事例</h2>
+<p style="margin: 0; font-size: 16px; color: #475569">顧客管理やマーケティング・営業の仕組みづくりの支援実績は <span style="font-weight: 600; color: #1E293B">40社以上</span>。</p>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px"><span style="font-size: 14px; color: #1E293B; border: 1px solid #CBD5E1; border-radius: 6px; padding: 6px 12px">経済産業省 DX認定事業者</span><span style="font-size: 14px; color: #1E293B; border: 1px solid #CBD5E1; border-radius: 6px; padding: 6px 12px">SECURITY ACTION 二つ星</span><span style="font-size: 14px; color: #1E293B; border: 1px solid #CBD5E1; border-radius: 6px; padding: 6px 12px">CSA STAR Level 1（Revenue CRM）</span></div>
+</div>
+<img loading="lazy" decoding="async" src="/images/editorial/adoption-1200-2026-10-jp.webp" alt="日本人のチームがパソコンを囲んで業務を確認する場面のイメージ" style="flex: 1 1 400px; min-width: 0; width: 100%; max-width: 440px; height: 240px; object-fit: cover; border-radius: 12px">
+</div>
+<div style="display: flex; gap: 20px; flex-wrap: wrap; align-items: stretch">
+<div style="flex: 1 1 300px; border: 1px solid #E2E8F0; border-radius: 6px; box-shadow: 0 1px 3px rgba(15,23,42,0.06); padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><span style="font-size: 14px; color: #1E293B; background: #F1F5F9; border-radius: 999px; padding: 4px 12px">ITバックオフィスSaaS</span><span style="font-size: 14px; color: #1E293B; background: #F1F5F9; border-radius: 999px; padding: 4px 12px">約200名</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #475569">課題</p>
+<p style="margin: 0; font-size: 16px; color: #1E293B">見込み客は増えているのに、商談につながらない。「有望な見込み客」の基準が、マーケティングと営業で食い違っていた。</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #475569">支援内容</p>
+<p style="margin: 0; font-size: 16px; color: #1E293B">見込み客の評価基準と、マーケティングから営業への引き渡し方をそろえ、商談化までの流れをHubSpot上で標準化。</p>
+</div>
+<div style="border-top: 1px solid #E2E8F0; padding-top: 16px; display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #475569">成果</p>
+<p style="margin: 0; color: #0F172A"><span style="font-size: 14px">見込み客からの商談化率</span><span style="font-size: 36px; font-weight: 600; line-height: 1.2"> 20</span><span style="font-size: 14px">%向上</span></p>
+<p style="margin: 0; font-size: 16px; color: #475569">見込み客の数は変えずに商談化率が上がり、商談数も増加。</p>
+</div>
+</div>
+<div style="flex: 1 1 300px; border: 1px solid #E2E8F0; border-radius: 6px; box-shadow: 0 1px 3px rgba(15,23,42,0.06); padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><span style="font-size: 14px; color: #1E293B; background: #F1F5F9; border-radius: 999px; padding: 4px 12px">医療系IT企業</span><span style="font-size: 14px; color: #1E293B; background: #F1F5F9; border-radius: 999px; padding: 4px 12px">約150名</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #475569">課題</p>
+<p style="margin: 0; font-size: 16px; color: #1E293B">顧客データが10か所以上に分散し、数字を集計するたびに手作業が発生していた。</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #475569">支援内容</p>
+<p style="margin: 0; font-size: 16px; color: #1E293B">4種類のデータをHubSpotに統合。入力ルールの整備から、現場への定着までを支援。</p>
+</div>
+<div style="border-top: 1px solid #E2E8F0; padding-top: 16px; display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #475569">成果</p>
+<p style="margin: 0; color: #0F172A"><span style="font-size: 14px">データ管理・抽出の作業時間 約</span><span style="font-size: 36px; font-weight: 600; line-height: 1.2"> 65</span><span style="font-size: 14px">%削減</span></p>
+<p style="margin: 0; font-size: 16px; color: #475569">4名のマーケティングチーム全体で、月に約100時間を削減。</p>
+</div>
+</div>
+<div style="flex: 1 1 300px; border: 1px solid #E2E8F0; border-radius: 6px; box-shadow: 0 1px 3px rgba(15,23,42,0.06); padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><span style="font-size: 14px; color: #1E293B; background: #F1F5F9; border-radius: 999px; padding: 4px 12px">コンサルティング会社の新規AI事業部門</span><span style="font-size: 14px; color: #1E293B; background: #F1F5F9; border-radius: 999px; padding: 4px 12px">3名の兼務チーム</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #475569">課題</p>
+<p style="margin: 0; font-size: 16px; color: #1E293B">ターゲット顧客が定まっておらず、顧客管理の仕組みもない状態で、兼務の3名が新製品を立ち上げる必要があった。</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #475569">支援内容</p>
+<p style="margin: 0; font-size: 16px; color: #1E293B">販売方針を文書化し、顧客管理と製品をつなぐ自動化の仕組みを構築。</p>
+</div>
+<div style="border-top: 1px solid #E2E8F0; padding-top: 16px; display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #475569">成果</p>
+<p style="margin: 0; color: #0F172A"><span style="font-size: 36px; font-weight: 600; line-height: 1.2">2</span><span style="font-size: 14px">か月で販売方針を社内合意</span></p>
+<p style="margin: 0; font-size: 16px; color: #475569">3名体制のまま、売上をつくる仕組みが回り始めた。</p>
+</div>
+</div>
+</div>
+<p style="margin: 0; font-size: 16px; color: #475569">お客様との約束により、社名は出さず業種と規模でご紹介しています。公開していない事例は、ご相談の際に個別にお見せします。</p>
+<a href="/case-studies/" class="tp-more" style="align-self: flex-start">9件の事例をすべて見る →</a>
+</div>
 </section>
 
-<!-- ===================== FLAG（考え方：レベニューアーキテクチャ） ===================== -->
-<section class="why why--flag-only">
-	<div class="container">
-		<div class="why-flag">
-			<div>
-				<p class="section-eyebrow">Our Approach</p>
-				<h2>この設計を、<br /><span class="text-emph">レベニューアーキテクチャ</span>と呼んでいます。</h2>
-			</div>
-			<div class="flag-body">
-				<p>
-見込み客の獲得から受注・継続までを、部門の境目を越えて、一つの流れとして設計する考え方です。海外のB2B SaaSで生まれたこの方法を、日本の稟議・合意形成に合わせて作り直し、日本の会社向けに体系化したのがConsilegyです。
-					日本の稟議は、待ち時間の塊。だから転換率だけでなく<strong>「待ち時間」も指標に入れ</strong>ます。
-				</p>
-				<a href="/revenue-architecture/" class="btn btn--outline-primary">レベニューアーキテクチャとは →</a>
-			</div>
-		</div>
-
-		<figure class="revenue-map" aria-labelledby="revenue-map-caption">
-			<p class="revenue-map__label">売上は、部門をまたいで一周する。どこで止まっているかを見る</p>
-			<div class="revenue-cycle-wrap"><svg class="revenue-cycle" viewBox="40 50 880 580" role="img" aria-label="マーケティング、営業、カスタマーサクセスが一周する循環図。中心に全部門で共有する顧客データと運用がある。">
-<defs>
-<filter id="rc-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.14"/></filter>
-</defs>
-<path d="M 548.4 212.1 A 200 200 0 0 1 679.5 414.0" fill="none" stroke="#3B82F6" stroke-width="40" stroke-linecap="butt"/>
-<path d="M 707.4 415.9 L 674.9 445.0 L 651.6 412.0 Z" fill="#3B82F6"/>
-<g transform="translate(653.2 300.0)"><rect x="-73.5" y="-17" width="147" height="34" rx="17" fill="#fff" stroke="#0F172A" stroke-width="1.5"/><text y="6" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">見込み客を渡す</text></g>
-<path d="M 608.6 553.2 A 200 200 0 0 1 368.2 565.8" fill="none" stroke="#3B82F6" stroke-width="40" stroke-linecap="butt"/>
-<path d="M 352.5 589.0 L 343.6 546.3 L 383.8 542.6 Z" fill="#3B82F6"/>
-<g transform="translate(480.0 600.0)"><rect x="-73.5" y="-17" width="147" height="34" rx="17" fill="#fff" stroke="#0F172A" stroke-width="1.5"/><text y="6" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">受注を引き継ぐ</text></g>
-<path d="M 283.0 434.7 A 200 200 0 0 1 392.3 220.2" fill="none" stroke="#3B82F6" stroke-width="40" stroke-linecap="butt"/>
-<path d="M 380.1 195.1 L 421.5 208.7 L 404.6 245.4 Z" fill="#3B82F6"/>
-<g transform="translate(306.8 300.0)"><rect x="-56.5" y="-17" width="113" height="34" rx="17" fill="#fff" stroke="#0F172A" stroke-width="1.5"/><text y="6" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">結果を返す</text></g>
-<circle cx="480" cy="400" r="118" fill="#0F172A" filter="url(#rc-shadow)"/>
-<text x="480" y="396" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">全部門で共有する</text>
-<text x="480" y="426" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">顧客データと運用</text>
-<circle cx="480.0" cy="200.0" r="40" fill="#fff" stroke="#0F172A" stroke-width="2" filter="url(#rc-shadow)"/>
-<text x="480.0" y="208.0" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">01</text>
-<text x="480.0" y="76.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">マーケティング</text>
-<text x="480.0" y="102.0" text-anchor="middle" font-size="21" fill="#0F172A">見込み客を、営業へ。</text>
-<circle cx="653.2" cy="500.0" r="40" fill="#fff" stroke="#0F172A" stroke-width="2" filter="url(#rc-shadow)"/>
-<text x="653.2" y="508.0" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">02</text>
-<text x="711.2" y="480.0" text-anchor="start" font-size="16" font-weight="700" fill="#0F172A">営業</text>
-<text x="711.2" y="508.0" text-anchor="start" font-size="21" fill="#0F172A">商談を、受注へ。</text>
-<rect x="711.2" y="528.0" width="106" height="28" rx="14" fill="#fff" stroke="#CBD5E1"/><text x="764.2" y="547.0" text-anchor="middle" font-size="14" fill="#0F172A">営業の属人化</text>
-<rect x="711.2" y="564.0" width="148" height="28" rx="14" fill="#fff" stroke="#CBD5E1"/><text x="785.2" y="583.0" text-anchor="middle" font-size="14" fill="#0F172A">商談ステージのズレ</text>
-<circle cx="306.8" cy="500.0" r="40" fill="#fff" stroke="#0F172A" stroke-width="2" filter="url(#rc-shadow)"/>
-<text x="306.8" y="508.0" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">03</text>
-<text x="248.8" y="480.0" text-anchor="end" font-size="16" font-weight="700" fill="#0F172A">カスタマーサクセス</text>
-<text x="248.8" y="508.0" text-anchor="end" font-size="21" fill="#0F172A">受注を、次の取引へ。</text>
-<rect x="100.8" y="528.0" width="148" height="28" rx="14" fill="#fff" stroke="#CBD5E1"/><text x="174.8" y="547.0" text-anchor="middle" font-size="14" fill="#0F172A">受注後の継続・拡大</text>
-<rect x="392.0" y="116.0" width="176" height="28" rx="14" fill="#fff" stroke="#CBD5E1"/><text x="480.0" y="135.0" text-anchor="middle" font-size="14" fill="#0F172A">マーケ→営業の受け渡し</text>
-</svg></div>
-<div class="revenue-cycle-wrap revenue-cycle-wrap--sp">
-				<svg class="revenue-cycle revenue-cycle--sp" viewBox="0 0 360 628" role="img" aria-label="マーケティング、営業、カスタマーサクセスが順につながり、結果がマーケティングへ戻る循環図。土台に全部門で共有する顧客データと運用がある。">
-<defs><filter id="rcs-shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.12"/></filter></defs>
-<rect x="62" y="20" width="288" height="104" rx="8" fill="#fff" stroke="#E2E8F0" filter="url(#rcs-shadow)"/>
-<circle cx="94" cy="54" r="20" fill="#fff" stroke="#0F172A" stroke-width="2"/><text x="94" y="60" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">01</text>
-<text x="124" y="50" font-size="14" font-weight="700" fill="#0F172A">マーケティング</text>
-<text x="124" y="74" font-size="17" fill="#0F172A">見込み客を、営業へ。</text>
-<rect x="78" y="88" width="161" height="26" rx="13" fill="#fff" stroke="#CBD5E1"/><text x="158.5" y="106" text-anchor="middle" font-size="13" fill="#0F172A">マーケ→営業の受け渡し</text>
-<rect x="62" y="194" width="288" height="104" rx="8" fill="#fff" stroke="#E2E8F0" filter="url(#rcs-shadow)"/>
-<circle cx="94" cy="228" r="20" fill="#fff" stroke="#0F172A" stroke-width="2"/><text x="94" y="234" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">02</text>
-<text x="124" y="224" font-size="14" font-weight="700" fill="#0F172A">営業</text>
-<text x="124" y="248" font-size="17" fill="#0F172A">商談を、受注へ。</text>
-<rect x="78" y="262" width="96" height="26" rx="13" fill="#fff" stroke="#CBD5E1"/><text x="126.0" y="280" text-anchor="middle" font-size="13" fill="#0F172A">営業の属人化</text>
-<rect x="182" y="262" width="135" height="26" rx="13" fill="#fff" stroke="#CBD5E1"/><text x="249.5" y="280" text-anchor="middle" font-size="13" fill="#0F172A">商談ステージのズレ</text>
-<rect x="62" y="368" width="288" height="104" rx="8" fill="#fff" stroke="#E2E8F0" filter="url(#rcs-shadow)"/>
-<circle cx="94" cy="402" r="20" fill="#fff" stroke="#0F172A" stroke-width="2"/><text x="94" y="408" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">03</text>
-<text x="124" y="398" font-size="14" font-weight="700" fill="#0F172A">カスタマーサクセス</text>
-<text x="124" y="422" font-size="17" fill="#0F172A">受注を、次の取引へ。</text>
-<rect x="78" y="436" width="135" height="26" rx="13" fill="#fff" stroke="#CBD5E1"/><text x="145.5" y="454" text-anchor="middle" font-size="13" fill="#0F172A">受注後の継続・拡大</text>
-<path d="M 196 128 L 196 180" stroke="#3B82F6" stroke-width="10"/>
-<path d="M 182 178 L 210 178 L 196 192 Z" fill="#3B82F6"/>
-<rect x="131.5" y="144.0" width="129" height="30" rx="15" fill="#fff" stroke="#0F172A" stroke-width="1.5"/><text x="196" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">見込み客を渡す</text>
-<path d="M 196 302 L 196 354" stroke="#3B82F6" stroke-width="10"/>
-<path d="M 182 352 L 210 352 L 196 366 Z" fill="#3B82F6"/>
-<rect x="131.5" y="318.0" width="129" height="30" rx="15" fill="#fff" stroke="#0F172A" stroke-width="1.5"/><text x="196" y="338.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">受注を引き継ぐ</text>
-<path d="M 60 420.0 C 14 420.0 14 72.0 46 72.0" fill="none" stroke="#3B82F6" stroke-width="10"/>
-<path d="M 42 58.0 L 62 72.0 L 42 86.0 Z" fill="#3B82F6"/>
-<g transform="translate(25 246.0) rotate(-90)"><rect x="-52" y="-14" width="104" height="28" rx="14" fill="#fff" stroke="#0F172A" stroke-width="1.5"/><text y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">結果を返す</text></g>
-<rect x="10" y="522" width="340" height="96" rx="12" fill="#0F172A"/>
-<text x="180" y="564" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">全部門で共有する</text>
-<text x="180" y="590" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">顧客データと運用</text>
-</svg>
-			</div>
-						<ol class="revenue-flow revenue-flow--cards">
-				<li>
-					<p class="revenue-flow__department">マーケティング</p>
-					<h3>見込み客を、営業へ。</h3>
-					<ul class="revenue-flow__issues"><li>マーケ→営業の受け渡し</li></ul>
-				</li>
-				<li>
-					<p class="revenue-flow__department">営業</p>
-					<h3>商談を、受注へ。</h3>
-					<ul class="revenue-flow__issues"><li>営業の属人化</li><li>商談ステージのズレ</li></ul>
-				</li>
-				<li>
-					<p class="revenue-flow__department">カスタマーサクセス</p>
-					<h3>受注を、次の取引へ。</h3>
-					<ul class="revenue-flow__issues"><li>受注後の継続・拡大</li></ul>
-				</li>
-			</ol>
-			<div class="revenue-map__foundation">
-				<p>全部門で共有する顧客データと運用</p>
-				<ul class="revenue-flow__issues"><li>データの分断</li><li>システムの非定着</li></ul>
-			</div>
-			<p class="revenue-map__feedback">↶ 営業・顧客対応の結果を、マーケティングへ返す</p>
-			<p class="revenue-cycle__issues revenue-cycle__issues--sp"><span>止まりやすいところ</span><span class="chip">マーケ→営業の受け渡し</span><span class="chip">営業の属人化</span><span class="chip">商談ステージのズレ</span><span class="chip">受注後の継続・拡大</span><span class="chip">データの分断</span><span class="chip">システムの非定着</span></p>
-			<figcaption id="revenue-map-caption">部門ごとに直すのではなく、マーケティング・営業・カスタマーサクセスを一つの循環として見直します。<span class="revenue-cycle__legend">枠だけのタグは、止まりやすいところです。</span></figcaption>
-		</figure>
-	</div>
+<section id="contact" style="background: #F1F5F9">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; gap: 48px; flex-wrap: wrap; align-items: center">
+<img loading="lazy" decoding="async" src="/images/editorial/training-1200-2026-10d.webp" alt="チームでパソコンを開いて打ち合わせをする場面のイメージ" style="flex: 1 1 400px; min-width: 0; width: 100%; max-width: 500px; height: 320px; object-fit: cover; border-radius: 12px">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.14em; color: #475569">CONTACT</p>
+<h2 style="margin: 0; font-size: 32px; line-height: 1.45; font-weight: 500; color: #0F172A">まずは、どこで止まっているかを一緒に確かめませんか。</h2>
+<p style="margin: 0; font-size: 16px; color: #475569">30分のオンライン面談で業務の流れを伺い、止まっている箇所を一緒に整理します。</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="/contact/" class="tp-btn tp-btn--primary">無料で相談する<span aria-hidden="true" style="margin-left: 10px">→</span></a>
+<a href="/download/" class="tp-btn tp-btn--secondary">サービス資料をダウンロード<span aria-hidden="true" style="margin-left: 10px">↓</span></a>
+</div>
+</div>
+</div>
 </section>
-
-<!-- ===================== ASSURANCE（一文：使われるまでが、仕事です） ===================== -->
-<section class="founder founder--slim">
-	<div class="container">
-		<PhotoIntro subject="adoption" lang="ja" priority={false}>
-<div class="founder-assurance founder-assurance--solo">
-			<header class="sub-head">
-				<p class="section-eyebrow">Why It Works</p>
-				<h2 class="assurance-ja assurance-ja--main">導入して終わりにしない。<br />使われるまでが、仕事です。</h2>
-			</header>
-			<p class="assurance-body">
-戦略レポートも設計図も、それ自体は1円も生みません。現場が使い始め、使い続けて、初めて数字が動きます。
-ダッシュボードの読み方、営業会議での使い方、1on1での問いの立て方まで一緒に設計し、「これがないと仕事が回らない」と現場が言う状態まで並走します。
-			</p>
-		</div>
-</PhotoIntro>
-			<figure class="assurance-figure sflow" aria-labelledby="assurance-figure-caption">
-				<div class="sflow__grid" role="img" aria-label="設計、導入、定着の3段階。多くの支援は導入で終わるが、Consilegyは定着までを支援の範囲にする">
-					<p class="sflow__scope sflow__scope--others"><span>多くの支援はここまで</span></p>
-					<p class="sflow__scope sflow__scope--ours"><span>Consilegy はここまでが、仕事です</span></p>
-					<div class="sflow__step sflow__step--1"><p class="sflow__en">Design</p><p class="sflow__name">設計</p><p class="sflow__desc">流れとデータを決める</p></div>
-					<div class="sflow__step sflow__step--2"><p class="sflow__en">Implement</p><p class="sflow__name">導入</p><p class="sflow__desc">設定して、現場に渡す</p></div>
-					<div class="sflow__step sflow__step--3 sflow__step--dark"><p class="sflow__en">Adoption</p><p class="sflow__name">定着</p><p class="sflow__desc">使われるまで並走する</p></div>
-				</div>
-				<p class="sflow__note">数字が動くのは、導入の先。使われて初めて、売上が動きます。</p>
-				<figcaption id="assurance-figure-caption">設計図を渡して終わりではなく、導入から定着までを支援の範囲にしています。</figcaption>
-			</figure>
-	</div>
-</section>
-
-
-<!-- ===================== PRICING（費用の目安：Revenue CRM と支援サービス） ===================== -->
-<section class="pricing-band" aria-labelledby="pricing-title">
-	<div class="container">
-		<div class="price-guide">
-			<header class="price-guide__head">
-				<p class="section-eyebrow">Pricing</p>
-				<h2 id="pricing-title">費用の目安</h2>
-			</header>
-			<div class="price-cards">
-				<article class="price-card">
-				<h3 class="price-card__name">Revenue CRM</h3>
-				<p class="price-card__what">入力がめんどくさくない、<br />顧客管理・営業支援システム</p>
-				<p class="price-card__price"><span class="price-card__unit">1人あたり月額</span><strong>3,000円〜</strong></p>
-				<ul class="price-card__facts">
-					<li>30日間無料</li>
-					<li>初期費用なし</li>
-					<li>従業員100名まで</li>
-				</ul>
-				<a class="btn btn--primary price-card__btn" href="/crm/">Revenue CRMを見る</a>
-				</article>
-				<article class="price-card">
-				<h3 class="price-card__name">支援サービス</h3>
-				<p class="price-card__what">業務とシステムを調べて、作り直し、<br />使われるまで定着させる</p>
-				<dl class="price-card__rows">
-					<div><dt>現状分析<span>2〜6週間</span></dt><dd>10万円〜</dd></div>
-					<div><dt>再設計<span>3〜6か月</span></dt><dd>300万円〜</dd></div>
-					<div><dt>伴走<span>3か月〜</span></dt><dd>月額30万円〜</dd></div>
-				</dl>
-				<a class="btn btn--secondary price-card__btn" href="/services/">支援サービスを見る</a>
-				</article>
-			</div>
-			<p class="price-guide__note">価格はすべて税抜です。システム開発は個別にお見積もりします。最初のご相談は無料です。</p>
-		</div>
-	</div>
-</section>
-
-<!-- ===================== MISSION（志。会社概要の「Our Mission」と同じ言葉を使う） ===================== -->
-<section class="mission-strip mission-strip--photo" aria-labelledby="mission-strip-title">
-	<div class="mission-photo" aria-hidden="true"></div>
-	<div class="container mission-strip__inner">
-		<div class="mission-strip__body">
-			<p class="section-eyebrow">Our Mission</p>
-			<h2 id="mission-strip-title">選択肢を、<span class="mission-strip__phrase">社会に実装する。</span></h2>
-			<p>時間に余白ができると、いろいろなことを試せます。試せると、自分は選べるのだと分かる。自分の未来を選べたとき、人は未来にワクワクできます。</p>
-			<p>だからConsilegyは、売上と仕事の仕組みを整えて、会社とそこで働く人に余白をつくります。</p>
-			<a href="/company/" class="mission-strip__link">会社とミッションについて →</a>
-		</div>
-	</div>
-	<img class="mission-photo--sp" src="/images/common/mission-choices-2026-11c-800.webp" alt="空に浮かぶたくさんのガラスの箱を、広場の人々が見上げるイメージ（生成画像）" width="800" height="520" loading="lazy" decoding="async" />
-</section>
-
-<!-- ===================== TRACK RECORD（実績＋代表） ===================== -->
-<section class="track">
-	<div class="container">
-		<header class="section-head track-head">
-			<p class="section-eyebrow">Track Record</p>
-			<h2>支援実績40社以上。</h2>
-			<p class="section-lead">
-代表・山口聖子が、個人事業時代から現在までに手がけた、顧客管理システム（CRM）・営業支援システム（SFA）・マーケティング自動化ツール（MA）の導入支援の累計です。SaaS・EC / D2C・メーカーなど業種は問いません。
-			</p>
-		</header>
-
-		<ul class="track-list track-list--tags">
-			<li class="track-item"><span class="track-who">医療テック企業<span class="track-size">約150名</span></span></li>
-			<li class="track-item"><span class="track-who">ITバックオフィスSaaS<span class="track-size">約200名</span></span></li>
-			<li class="track-item"><span class="track-who">グローバルDTCブランド<span class="track-size">約20,000名</span></span></li>
-			<li class="track-item"><span class="track-who">大手食品メーカー<span class="track-size">HubSpot導入</span></span></li>
-			<li class="track-item"><span class="track-who">コンサル新規AIプロダクト部門<span class="track-size">3名の兼務チーム</span></span></li>
-		</ul>
-
-		<div class="track-founder track-founder--portrait"><img src="/images/common/seiko-yamaguchi-2026b.jpg" alt="Consilegy代表 山口聖子" width="720" height="864" loading="lazy" decoding="async" />
-			<p>
-設計するのは、代表の山口聖子です。B2Bマーケティング歴12年。Moloco・Kaizen Platform・アリババなどでマーケ・営業・CRMの設計と実装を担当してきました。Googleアナリティクスの設計と分析は約12年。入れた仕組みの数字を読み、次の一手まで決めます。
-				<a href="/company/">会社概要 →</a>
-			</p>
-		</div>
-		<p class="supported-tools"><span>対応ツール（一部）</span>Salesforce・HubSpot・kintone・Marketo・ServiceNow・Zoho CRM・Tableau / Looker<br />今お使いのツールを前提に設計します。</p>
-	</div>
-</section>
-
-<!-- ===================== BLOG ===================== -->
-<section class="blog-section">
-	<div class="container">
-		<header class="section-head">
-			<p class="section-eyebrow">Insights</p>
-			<h2>最新コラム</h2>
-			<p class="section-lead">マーケと営業の連携、CRMの運用について書いています。</p>
-		</header>
-		<div class="blog-grid">
-			{insightsPosts.map((post) => (
-				<article class="blog-card">
-					<a href={`/insights/${post.slug}/`} class="blog-card__link">
-						<div class="blog-img">
-							<img
-								src={insightPhoto(post.slug, post.cat)}
-								alt=""
-								loading="lazy"
-								width="1200"
-								height="630"
-								class="blog-img__asset"
-							/>
-							<span class="blog-new">新着</span>
-						</div>
-						<div class="blog-body">
-							<span class="blog-cat">{post.cat}</span>
-							<h3 class="blog-title">{post.title}</h3>
-							<p class="blog-desc">{post.desc}</p>
-							<div class="blog-foot">
-								<span class="blog-arrow" aria-hidden="true">→</span>
-							</div>
-						</div>
-					</a>
-				</article>
-			))}
-		</div>
-		<p style="margin-top: var(--space-lg); text-align: center;">
-			<a class="btn btn--secondary" href="/insights/">コラム一覧へ</a>
-		</p>
-
-	</div>
-</section>
-
-<!-- ===================== FINAL CTA ===================== -->
-<section class="final-cta">
-	<div class="container cta-inner cta-inner--single">
-		<div class="cta-copy">
-			<p class="cta-eyebrow">Get Started</p>
-			<h2>売上のことも、仕事のやり方も、<br />まずはご相談ください。</h2>
-			<p class="cta-lead">
-				「売上が伸び悩んでいる」「手作業に追われている」「あの人がいないと回らない」。
-				困っている場面を、問い合わせフォームからお聞かせください。
-				課題や依頼内容が決まっていなくても大丈夫です。
-			</p>
-			<p class="cta-lead cta-lead--close">
-				<strong>内容を確認し、通常2〜3営業日以内にご返信します。</strong>
-			</p>
-			<div class="cta-actions">
-				<a href="/contact/" class="btn btn--cta-primary btn--lg">
-					お問い合わせ
-				</a>
-				<a href="/free-consultation/" class="btn btn--cta-outline btn--lg">
-					30分無料相談を予約する
-				</a>
-			</div>
-		</div>
-	</div>
-</section>
-
+<div class="tp-sp-cta"><a href="/contact/" class="tp-btn tp-btn--primary">無料で相談する<span aria-hidden="true" style="margin-left: 10px">→</span></a></div>
+</div>
 </BaseLayout>
 
 <style>
-/* ── Shared ──────────────────────────────────────────── */
-.container { max-width: 1160px; margin-inline: auto; padding-inline: 2rem; }
-section { padding-block: var(--space-2xl); }
-.section-head { max-width: 640px; margin-bottom: var(--space-xl); }
-.section-eyebrow {
-	display: block; font-size: 0.625rem; font-weight: 500; color: var(--color-text-muted);
-	letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 1.25rem;
-	padding-top: 0.875rem; border-top: 1.5px solid var(--color-border);
-}
-/* Editorial: section headings at display scale */
-.section-head h2 {
-	font-size: clamp(2rem, 3.5vw, 3.25rem); font-weight: 500;
-	line-height: 1.1; letter-spacing: -0.02em; color: var(--color-text);
-	margin: 0 0 1.25rem;
-}
-.section-lead { font-size: 0.9375rem; color: var(--color-text-muted); line-height: 1.8; margin: 0; }
-.text-emph { color: var(--color-text); }
-.btn--lg { padding: 0.875rem 1.75rem; font-size: 0.9375rem; }
-
-/* ── Hero ──────────────────────────────────────────── */
-.hero {
-	position: relative; overflow: hidden;
-	background-image: url('/images/common/hero-visual-720.webp');
-	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
-	border-bottom: 1px solid var(--color-border);
-	padding-block: 0;
-}
-@media (min-width: 769px) {
-	.hero { background-image: url('/images/common/hero-visual.webp'); }
-}
-/* Glass: gradient orbs floating over the hero visual */
-.hero-bg { position: absolute; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
-.hero-orb { position: absolute; border-radius: 50%; filter: blur(90px); }
-.hero-orb--1 {
-	width: 560px; height: 560px; top: -180px; right: -120px;
-	background: radial-gradient(circle, rgba(96,165,250,0.4) 0%, transparent 70%);
-}
-.hero-orb--2 {
-	width: 440px; height: 440px; bottom: -140px; left: -100px;
-	background: radial-gradient(circle, rgba(167,139,250,0.32) 0%, transparent 70%);
-}
-.hero-grid { display: none; }
-
-.hero-inner {
-	position: relative; z-index: 1;
-	padding-block: 6rem 4rem;
-}
-.hero-copy { max-width: 660px; }
-
-.hero-eyebrow {
-	display: inline-flex; align-items: center; gap: 0.5rem;
-	font-size: 0.625rem; font-weight: 500; color: #fff;
-	background: rgba(255,255,255,0.12); padding: 0.375rem 0.875rem;
-	letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1.5rem;
-}
-.eyebrow-dot { width: 4px; height: 4px; background: #fff; display: inline-block; }
-
-.hero-copy h1 {
-	font-size: clamp(2rem, 4.5vw, 4rem); font-weight: 500;
-	line-height: 1.1; letter-spacing: -0.03em; color: #fff;
-	margin: 0 0 1.75rem;
-}
-.hero-accent { color: #fff; display: block; }
-
-.hero-sub {
-	font-size: 1.0625rem; font-weight: 400; line-height: 1.7; color: rgba(255,255,255,0.92);
-	margin: 0 0 0.875rem;
-}
-
-/* Symptoms = はしごの段。訪問者はこの3行のどれかで自分を見つける */
-.hero-symptoms {
-	list-style: none; padding: 0; margin: 0 0 1.75rem;
-	display: flex; flex-direction: column; gap: 0.5rem;
-}
-.hero-symptoms li {
-	font-size: 1.0625rem; font-weight: 400; line-height: 1.6;
-	color: rgba(255,255,255,0.92);
-	padding-left: 1rem; border-left: 2px solid rgba(255,255,255,0.35);
-}
-
-.hero-lead {
-	font-size: 1.0625rem; line-height: 1.85; color: rgba(255,255,255,0.92);
-	max-width: 600px; margin: 0 0 2rem;
-}
-
-.hero-inline-link {
-	color: rgba(255,255,255,0.92); text-decoration: underline; text-underline-offset: 3px;
-	text-decoration-color: rgba(255,255,255,0.35);
-}
-.hero-inline-link:hover { color: #fff; text-decoration-color: #fff; }
-
-.hero-tagline {
-	font-size: 1.125rem; font-weight: 500; letter-spacing: 0.02em;
-	color: #fff; margin: 1.5rem 0 2rem;
-}
-
-.hero-proof {
-	display: flex; flex-wrap: wrap; gap: 0.6rem;
-	margin: 1.25rem 0 0; font-size: 0.75rem; letter-spacing: 0.08em;
-	color: rgba(255,255,255,0.92);
-}
-.hero-proof__sep { color: rgba(255,255,255,0.45); }
-
-.hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-
-.btn--hero-primary {
-	display: inline-flex; align-items: center;
-	background: #fff; color: #1C1917;
-	padding: 0.875rem 1.5rem;
-	font-weight: 500; font-size: 0.9375rem; text-decoration: none; border: none;
-	transition: background 0.15s ease; white-space: nowrap;
-}
-.btn--hero-primary:hover { background: #F5F5F4; color: #1C1917; }
-
-.btn--hero-outline {
-	display: inline-flex; align-items: center;
-	background: transparent; color: #fff;
-	padding: 0.875rem 1.5rem;
-	font-weight: 400; font-size: 0.9375rem; text-decoration: none;
-	border: 1px solid rgba(255,255,255,0.5);
-	transition: all 0.15s ease; white-space: nowrap;
-}
-.btn--hero-outline:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.92); }
-
-/* Stats */
-.hero-stats { display: flex; flex-direction: column; gap: 1rem; }
-.stat-card {
-	background: var(--color-bg); border: 1px solid var(--color-border);
-	padding: 1.5rem 1.75rem;
-}
-.stat-card--accent { border-color: var(--color-navy); }
-.stat-num {
-	font-size: 2rem; font-weight: 500; color: var(--color-navy);
-	letter-spacing: -0.03em; line-height: 1; margin-bottom: 0.5rem;
-}
-.stat-unit { font-size: 1rem; font-weight: 400; margin-left: 0.25rem; }
-.stat-label { font-size: 0.8125rem; color: var(--color-text-muted); line-height: 1.5; }
-
-/* Tools ribbon */
-.hero-tools {
-	position: relative; z-index: 1;
-	border-top: 1px solid rgba(255,255,255,0.18);
-	padding: 1rem 0; background: rgba(28,25,23,0.3);
-	backdrop-filter: blur(14px) saturate(1.3);
-	-webkit-backdrop-filter: blur(14px) saturate(1.3);
-}
-.tools-label {
-	font-size: 0.625rem; font-weight: 500; color: rgba(255,255,255,0.92);
-	text-transform: uppercase; letter-spacing: 0.1em; margin: 0 0 0.5rem;
-}
-.tools-row {
-	display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.625rem;
-	font-size: 0.75rem; color: rgba(255,255,255,0.92); font-weight: 400;
-}
-.tools-sep { color: rgba(255,255,255,0.4); }
-
-/* ── Fork（はしご：訪問者を2つの入口に振り分ける） ──── */
-.fork {
-	background:
-		radial-gradient(800px 420px at 50% 0%, rgba(59,130,246,0.07), transparent 60%),
-		var(--color-bg);
-	border-bottom: 1px solid var(--color-border);
-}
-.fork-head { margin-bottom: var(--space-xl); }
-.fork-head h2 {
-	font-size: clamp(1.75rem, 3vw, 2.75rem); font-weight: 500;
-	line-height: 1.15; letter-spacing: -0.02em; color: var(--color-text); margin: 0;
-}
-.fork-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-.fork-card {
-	display: flex; flex-direction: column;
-	background: var(--glass-bg);
-	backdrop-filter: var(--glass-blur);
-	-webkit-backdrop-filter: var(--glass-blur);
-	border: 1px solid var(--glass-border);
-	
-	border-radius: var(--radius-card);
-	box-shadow: var(--glass-shadow);
-	padding: 2.25rem;
-}
-.fork-card--consulting { border-top-color: var(--color-border-strong); }
-.fork-tag {
-	display: block; font-size: 0.6875rem; font-weight: 600;
-	color: var(--color-text); letter-spacing: 0.08em;
-	margin-bottom: 1rem;
-}
-.fork-state {
-	margin: 0 0 1.25rem; font-size: 1rem; font-weight: 500;
-	color: var(--color-text); line-height: 1.7;
-}
-.fork-body { margin: 0 0 0.875rem; font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.85; }
-.fork-body strong { color: var(--color-text); font-weight: 500; }
-.fork-card .fork-body:last-of-type { margin-bottom: 1.5rem; flex: 1; }
-.fork-answer {
-	display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 0.75rem;
-	margin: 0.25rem 0 0.9rem; font-size: 0.9375rem; font-weight: 600; color: var(--color-text);
-}
-.fork-answer span {
-	font-size: 0.625rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
-	color: var(--color-navy);
-}
-.fork-shot {
-	display: block; position: relative; overflow: hidden; margin: 0 0 1rem;
-	height: 220px; border: 1px solid var(--color-border); border-radius: 8px; background: #fff;
-	box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
-}
-.fork-shot__bar {
-	display: flex; gap: 5px; align-items: center; height: 24px; padding: 0 10px;
-	background: #f3f4f6; border-bottom: 1px solid var(--color-border);
-}
-.fork-shot__bar i { width: 7px; height: 7px; border-radius: 50%; background: #d6d9de; }
-.fork-shot img { display: block; width: 100%; height: auto; }
-.fork-tools {
-	display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; margin: 0 0 1rem; padding: 0;
-}
-.fork-tools li {
-	font-size: 0.75rem; font-weight: 500; color: var(--color-text);
-	padding: 0.3rem 0.65rem; border: 1px solid var(--color-border); border-radius: 999px; background: #fff;
-}
-.fork-steps {
-	list-style: none; margin: 0 0 1rem; padding: 0;
-	display: grid; gap: 0.55rem;
-}
-.fork-steps li {
-	display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0.75rem; align-items: baseline;
-	padding: 0.65rem 0; border-top: 1px solid var(--color-border);
-	font-size: 0.875rem; line-height: 1.7;
-}
-.fork-steps li:last-child { border-bottom: 1px solid var(--color-border); }
-.fork-steps strong { color: var(--color-text); font-weight: 600; }
-.fork-steps span { color: var(--color-text-muted); }
-.fork-links { display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start; }
-.fork-link {
-	align-self: flex-start; font-size: 0.9375rem; font-weight: 500;
-	color: var(--color-primary); text-decoration: none;
-	border-bottom: 1px solid currentColor; padding-bottom: 2px;
-}
-.fork-link:hover { color: var(--color-primary-dark); }
-.fork-media { margin: 1rem 0 0; font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.75; }
-.fork-media a, .journal-link a { color: var(--color-primary); }
-.journal-link { margin: var(--space-sm) 0 0; text-align: center; font-size: 0.875rem; color: var(--color-text-muted); }
-
-.fork-third {
-	margin-top: 1.5rem; padding: 1.5rem 2rem;
-	background: rgba(15, 23, 42, 0.04); border: 1px solid var(--color-border);
-	border-radius: var(--radius-card);
-	display: flex; align-items: center; justify-content: space-between;
-	gap: 1.5rem; flex-wrap: wrap;
-}
-.fork-third p { margin: 0; font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.75; }
-.fork-third__btn {
-	flex-shrink: 0; display: inline-flex; align-items: center;
-	background: var(--color-primary); color: #fff;
-	padding: 0.75rem 1.5rem; font-weight: 500; font-size: 0.875rem;
-	text-decoration: none; border: none; transition: background 0.15s;
-}
-.fork-third__btn:hover { background: var(--color-primary-dark); }
-
-/* ── Why ──────────────────────────────────────────── */
-.why {
-	background:
-		radial-gradient(900px 480px at 88% 0%, rgba(124,92,191,0.08), transparent 60%),
-		radial-gradient(720px 420px at 0% 100%, rgba(59,130,246,0.09), transparent 60%),
-		linear-gradient(180deg, #F7F8FC 0%, #EFF2F9 100%);
-	border-top: 1px solid var(--color-border);
-	border-bottom: 1px solid var(--color-border);
-}
-.why-grid {
-	display: grid; grid-template-columns: 1fr 1.1fr; gap: 5rem; align-items: start;
-}
-.why-head h2 {
-	font-size: clamp(1.625rem, 2.4vw, 2.125rem); font-weight: 500;
-	line-height: 1.2; letter-spacing: -0.02em; color: var(--color-text);
-	margin: 0 0 1.75rem;
-}
-
-.why-claim {
-	margin: 0 0 1.5rem; font-size: 1.125rem; font-weight: 500;
-	line-height: 1.75; color: var(--color-text); letter-spacing: -0.01em;
-}
-.why-anecdote {
-	margin: 0 0 1.75rem; padding: 1.25rem 1.5rem;
-	background: rgba(15, 23, 42, 0.05); border-left: 3px solid var(--color-border-strong);
-}
-.why-anecdote p { margin: 0; font-size: 0.9375rem; line-height: 1.8; color: var(--color-text); }
-.why-anecdote strong { font-weight: 600; color: var(--color-text); }
-.why-stat {
-	margin: 1.25rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--color-border);
-	font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.8;
-}
-.why-stat strong { font-weight: 600; color: var(--color-text); font-size: 1rem; }
-.why-stat__src { display: block; margin-top: 0.375rem; font-size: 0.75rem; color: var(--color-text-muted); }
-
-.why-problems { display: flex; flex-direction: column; gap: 0.875rem; }
-.why-problems__label {
-	margin: 0 0 0.25rem; font-size: 0.8125rem; font-weight: 500;
-	color: var(--color-text-muted); letter-spacing: 0.02em;
-}
-.why-close {
-	margin: 0.75rem 0 0; font-size: 0.9375rem; color: var(--color-text-muted); line-height: 1.85;
-}
-.why-close strong { color: var(--color-text); font-weight: 500; }
-.layer-desc { margin: 0; font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.75; }
-
-/* Symptom layers */
-.layer-card {
-	background: var(--glass-bg);
-	backdrop-filter: var(--glass-blur);
-	-webkit-backdrop-filter: var(--glass-blur);
-	border: 1px solid var(--glass-border);
-	border-radius: var(--radius-card);
-	box-shadow: var(--glass-shadow);
-	padding: 1.5rem 1.75rem;
-	transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-}
-.layer-card:hover {
-	transform: translateY(-2px);
-	background: var(--glass-bg-strong);
-	box-shadow: var(--glass-shadow-hover);
-}
-.layer-tag {
-	display: block; font-size: 0.5625rem; font-weight: 500;
-	color: var(--color-text-muted); letter-spacing: 0.14em; text-transform: uppercase;
-	border-top: 1.5px solid var(--color-border); padding-top: 0.75rem; margin-bottom: 0.75rem;
-}
-.layer-title {
-	margin: 0 0 0.875rem; font-size: 1.125rem; font-weight: 500;
-	letter-spacing: -0.01em; color: var(--color-text);
-}
-.layer-items { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-direction: column; gap: 0.375rem; }
-.layer-items li {
-	font-size: 0.8125rem; color: var(--color-text-muted); line-height: 1.65;
-	padding-left: 1.125rem; position: relative;
-}
-.layer-items li::before {
-	content: ""; position: absolute; left: 0; top: 0.6em;
-	width: 5px; height: 5px; background: var(--color-navy); opacity: 0.4;
-}
-.layer-cause {
-	margin: 0; padding-top: 0.75rem; border-top: 1px solid var(--color-border);
-	font-size: 0.8125rem; color: var(--color-text); line-height: 1.65;
-}
-.layer-cause span {
-	display: inline-block; margin-right: 0.625rem;
-	font-size: 0.625rem; font-weight: 500; letter-spacing: 0.08em;
-	color: var(--color-navy); background: rgba(15, 23, 42, 0.08);
-	padding: 0.15rem 0.5rem; vertical-align: 0.1em;
-}
-
-/* ── How ──────────────────────────────────────────── */
-.how {
-	background: var(--color-bg);
-	border-top: 1px solid var(--color-border);
-}
-.how-grid {
-	display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center;
-}
-.how-copy h2 {
-	font-size: clamp(1.75rem, 2.6vw, 2.5rem); font-weight: 500;
-	line-height: 1.2; letter-spacing: -0.02em; color: var(--color-text);
-	margin: 0 0 1.75rem;
-}
-
-/* Flow diagram */
-.flow-diagram {
-	background: var(--glass-bg);
-	backdrop-filter: var(--glass-blur);
-	-webkit-backdrop-filter: var(--glass-blur);
-	border: 1px solid var(--glass-border);
-	border-radius: var(--radius-card);
-	box-shadow: var(--glass-shadow);
-	padding: 2rem;
-	display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
-}
-.flow-step {
-	width: 100%;
-	background: rgba(255,255,255,0.5); border: 1px solid rgba(255,255,255,0.7);
-	border-radius: var(--radius);
-	padding: 0.875rem 1.25rem;
-	display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem;
-}
-.flow-step--top { background: rgba(59,130,246,0.09); border-color: rgba(96,165,250,0.3); }
-.flow-step--mid { background: rgba(59,130,246,0.06); border-color: rgba(96,165,250,0.22); }
-.flow-step--bot { background: rgba(124,92,191,0.07); border-color: rgba(167,139,250,0.25); }
-.flow-label { font-size: 0.625rem; font-weight: 500; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.08em; }
-.flow-tools { font-size: 0.8125rem; font-weight: 500; color: var(--color-text); }
-.flow-arrow { font-size: 1rem; color: var(--color-primary); opacity: 0.35; line-height: 1; }
-.flow-center {
-	width: 100%;
-	background: linear-gradient(135deg, rgba(112,66,172,0.92), rgba(29,78,216,0.88));
-	backdrop-filter: blur(8px);
-	-webkit-backdrop-filter: blur(8px);
-	border-radius: var(--radius);
-	box-shadow: 0 8px 24px rgba(112,66,172,0.25);
-	padding: 1rem 1.25rem; text-align: center;
-	display: flex; flex-direction: column; gap: 0.25rem;
-}
-.flow-center-label { font-size: 0.8125rem; font-weight: 500; color: #fff; }
-.flow-center-sub { font-size: 0.6875rem; color: rgba(255,255,255,0.92); }
-.flow-kpi {
-	margin-top: 0.25rem; width: 100%;
-	display: flex; align-items: center; gap: 0.5rem;
-	font-size: 0.6875rem; color: var(--color-text-muted);
-	background: rgba(255,255,255,0.45); padding: 0.625rem 1rem;
-	border: 1px solid rgba(255,255,255,0.65);
-	border-radius: var(--radius);
-}
-.flow-kpi-arrow { color: var(--color-primary); font-weight: 500; }
-
-.how-points { list-style: none; padding: 0; margin: 1.75rem 0 2rem; display: flex; flex-direction: column; gap: 2rem; }
-.how-points li { display: flex; gap: 1.5rem; align-items: flex-start; }
-/* Editorial: ghosted large number as visual anchor */
-.how-num {
-	flex-shrink: 0; min-width: 3rem;
-	color: var(--color-navy); opacity: 0.18;
-	display: inline-flex; align-items: flex-start; justify-content: flex-end;
-	font-size: 3rem; font-weight: 500; letter-spacing: -0.05em;
-	line-height: 0.85; margin-top: 0.125rem; border: none;
-}
-.how-points strong { display: block; font-size: 0.9375rem; font-weight: 500; color: var(--color-text); margin-bottom: 0.25rem; }
-.how-points p { margin: 0; font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.75; }
-.how-points .how-terms { margin-top: 0.5rem; font-size: 0.8125rem; color: var(--color-text-muted); letter-spacing: 0.01em; }
-
-.btn--outline-primary {
-	display: inline-flex; align-items: center;
-	background: transparent; color: var(--color-primary);
-	padding: 0.75rem 1.25rem;
-	font-weight: 500; font-size: 0.875rem; text-decoration: none;
-	border: 1px solid var(--color-primary);
-	transition: all 0.15s ease;
-}
-.btn--outline-primary:hover { background: rgba(15, 23, 42, 0.05); }
-
-/* ── After（動き出したあと） ─────────────────────────── */
-.after {
-	background: var(--color-bg);
-	border-top: 1px solid var(--color-border);
-}
-.after-head { max-width: 640px; }
-.after-list {
-	display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem;
-}
-.after-item {
-	background: var(--glass-bg);
-	backdrop-filter: var(--glass-blur);
-	-webkit-backdrop-filter: var(--glass-blur);
-	border: 1px solid var(--glass-border);
-	border-radius: var(--radius-card);
-	box-shadow: var(--glass-shadow);
-	padding: 1.875rem;
-}
-/* 最初の2つは全員に共通する日常なので、幅を取って先に読ませる */
-.after-item:first-child { grid-column: span 2; }
-.after-item h3 {
-	margin: 0 0 0.75rem; font-size: 1.0625rem; font-weight: 500;
-	line-height: 1.5; letter-spacing: -0.01em; color: var(--color-text);
-}
-.after-item p { margin: 0; font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.85; }
-.after-item strong { font-weight: 600; color: var(--color-text); }
-.after-item--metric { border-top: 2px solid rgba(112,66,172,0.25); }
-
-.after-close {
-	margin: var(--space-xl) 0 0; text-align: center;
-	font-size: clamp(1.25rem, 2.2vw, 1.75rem); font-weight: 500;
-	line-height: 1.5; letter-spacing: -0.02em; color: var(--color-text);
-}
-.after-close span { color: var(--color-text-muted); font-size: 0.9375rem; font-weight: 400; letter-spacing: 0; }
-
-/* ── Assurance（担保） ─────────────────────────────── */
-.assurance {
-	background:
-		radial-gradient(820px 460px at 100% 0%, rgba(59,130,246,0.07), transparent 60%),
-		linear-gradient(180deg, #F4F6FB 0%, var(--color-bg) 100%);
-	border-top: 1px solid var(--color-border);
-}
-.assurance-head { max-width: 760px; }
-.assurance-tagline {
-	font-size: clamp(1.75rem, 3.2vw, 3rem) !important;
-	font-weight: 500; line-height: 1.15; letter-spacing: -0.02em;
-	color: var(--color-navy); margin: 0 0 0.75rem !important;
-}
-.assurance-ja {
-	margin: 0 0 1.5rem; font-size: 1rem; font-weight: 500;
-	color: var(--color-text); letter-spacing: -0.01em;
-}
-.assurance-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: var(--space-xl); }
-.as-card {
-	background: var(--glass-bg);
-	backdrop-filter: var(--glass-blur);
-	-webkit-backdrop-filter: var(--glass-blur);
-	border: 1px solid var(--glass-border);
-	border-radius: var(--radius-card);
-	box-shadow: var(--glass-shadow);
-	padding: 2rem;
-	transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-}
-.as-card:hover {
-	transform: translateY(-3px);
-	background: var(--glass-bg-strong);
-	box-shadow: var(--glass-shadow-hover);
-}
-.as-num {
-	display: block; font-size: 2.5rem; font-weight: 500;
-	color: var(--color-navy); opacity: 0.18;
-	letter-spacing: -0.05em; line-height: 0.9; margin-bottom: 0.875rem;
-}
-.as-card h3 {
-	margin: 0 0 0.75rem; font-size: 1.0625rem; font-weight: 500;
-	line-height: 1.45; letter-spacing: -0.01em; color: var(--color-text);
-}
-.as-card p { margin: 0; font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.8; }
-
-/* ── Track record（実績） ──────────────────────────── */
-.track {
-	background: var(--color-bg);
-	border-top: 1px solid var(--color-border);
-}
-.track-head { max-width: 680px; }
-.track-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--color-border); }
-.track-item {
-	display: grid; grid-template-columns: 320px 1fr; gap: 2rem; align-items: baseline;
-	padding: 1.5rem 0; border-bottom: 1px solid var(--color-border);
-}
-.track-who {
-	display: flex; flex-direction: column; gap: 0.25rem;
-	font-size: 0.9375rem; font-weight: 500; color: var(--color-text);
-}
-.track-size { font-size: 0.75rem; font-weight: 400; color: var(--color-text-muted); letter-spacing: 0.04em; }
-.track-result { margin: 0; font-size: 0.9375rem; color: var(--color-text-muted); line-height: 1.75; }
-.track-result strong { font-weight: 600; color: var(--color-text); }
-.track-foot { margin: 1.5rem 0 0; font-size: 0.875rem; color: var(--color-text-muted); }
-.track-more { margin: var(--space-lg) 0 0; }
-
-/* ── Founder（誰がやるか） ─────────────────────────── */
-.founder {
-	background:
-		radial-gradient(700px 400px at 0% 0%, rgba(124,92,191,0.07), transparent 60%),
-		linear-gradient(180deg, #F3F5FB 0%, #EEF2F9 100%);
-	border-top: 1px solid var(--color-border);
-}
-.founder-inner { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 4rem; align-items: center; }
-.founder-photo {
-	border-radius: var(--radius-card); overflow: hidden;
-	box-shadow: var(--glass-shadow); background: var(--color-bg-subtle);
-}
-.founder-photo img { width: 100%; height: auto; display: block; aspect-ratio: 4/5; object-fit: cover; }
-.founder-copy h2 {
-	font-size: clamp(1.75rem, 3vw, 2.75rem); font-weight: 500;
-	line-height: 1.2; letter-spacing: -0.02em; color: var(--color-text); margin: 0 0 1.5rem;
-}
-.founder-bio { margin: 0 0 1rem; font-size: 0.9375rem; color: var(--color-text-muted); line-height: 1.9; }
-.founder-quote {
-	margin: 1.75rem 0; padding: 1.25rem 1.5rem;
-	background: rgba(255,255,255,0.55); border-left: 3px solid var(--color-border-strong);
-	font-size: 1rem; font-weight: 500; color: var(--color-text); line-height: 1.75;
-}
-
-/* ── Pricing（料金） ───────────────────────────────── */
-.pricing {
-	background: var(--color-bg);
-	border-top: 1px solid var(--color-border);
-}
-.pricing-head { max-width: 640px; margin-bottom: var(--space-lg); }
-.pricing-block {
-	background: var(--glass-bg);
-	backdrop-filter: var(--glass-blur);
-	-webkit-backdrop-filter: var(--glass-blur);
-	border: 1px solid var(--glass-border);
-	border-radius: var(--radius-card);
-	box-shadow: var(--glass-shadow);
-	padding: 2rem 2.25rem; margin-bottom: 1.25rem;
-}
-.pricing-for {
-	margin: 0 0 1.25rem; padding-bottom: 0.875rem;
-	border-bottom: 1px solid var(--color-border);
-	font-size: 1rem; font-weight: 500; color: var(--color-text);
-	display: flex; align-items: baseline; gap: 0.875rem; flex-wrap: wrap;
-}
-.pricing-for__note { font-size: 0.75rem; font-weight: 400; color: var(--color-text-muted); }
-.price-rows { display: flex; flex-direction: column; }
-.price-row {
-	display: grid; grid-template-columns: 5rem 1fr auto; gap: 1rem;
-	align-items: baseline; padding: 0.75rem 0;
-}
-.price-row + .price-row { border-top: 1px solid var(--color-border); }
-.price-row--single { grid-template-columns: 1fr auto; padding-top: 0; }
-.price-step {
-	font-size: 0.625rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
-	color: var(--color-navy);
-}
-.price-name { font-size: 0.9375rem; color: var(--color-text); }
-.price-amount { font-size: 1rem; font-weight: 500; color: var(--color-text); white-space: nowrap; }
-.pricing-note { margin: 0.5rem 0 0; font-size: 0.8125rem; color: var(--color-text-muted); }
-
-.pricing-guide { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--color-border); }
-.pricing-guide__label { margin: 0 0 0.75rem; font-size: 0.8125rem; font-weight: 500; color: var(--color-text-muted); }
-.pricing-guide ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.5rem; }
-.pricing-guide li {
-	display: flex; align-items: baseline; gap: 0.875rem; flex-wrap: wrap;
-	font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.6;
-}
-.pricing-guide li::before { content: "→"; color: var(--color-navy); opacity: 0.5; }
-.pricing-guide em {
-	font-style: normal; font-size: 0.75rem; font-weight: 500; color: var(--color-navy);
-	background: rgba(15, 23, 42, 0.08); padding: 0.15rem 0.5rem;
-}
-.pricing-diag {
-	margin: 1.25rem 0 0; padding: 0.875rem 1.125rem;
-	background: rgba(15, 23, 42, 0.05); border-left: 3px solid var(--color-border-strong);
-	font-size: 0.8125rem; color: var(--color-text-muted); line-height: 1.75;
-}
-.pricing-diag strong { color: var(--color-text); font-weight: 500; }
-.pricing-link {
-	display: inline-block; margin-top: 1.25rem;
-	font-size: 0.9375rem; font-weight: 500; color: var(--color-primary);
-	text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px;
-}
-.pricing-link:hover { color: var(--color-primary-dark); }
-
-/* ── Industries（業界） ────────────────────────────── */
-.industries {
-	background: linear-gradient(180deg, #F2F5FB 0%, #EDF1F9 100%);
-	border-top: 1px solid var(--color-border);
-}
-.industries-head { max-width: 640px; }
-.ind-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
-.ind-card {
-	background: var(--glass-bg);
-	backdrop-filter: var(--glass-blur);
-	-webkit-backdrop-filter: var(--glass-blur);
-	border: 1px solid var(--glass-border);
-	border-radius: var(--radius-card);
-	box-shadow: var(--glass-shadow);
-	padding: 2rem;
-}
-.ind-card h3 {
-	margin: 0 0 1rem; font-size: 1.0625rem; font-weight: 500;
-	color: var(--color-text); letter-spacing: -0.01em;
-}
-.ind-card p { margin: 0 0 0.875rem; font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.85; }
-.ind-card p:last-child { margin-bottom: 0; }
-
-.fork-src, .ind-src {
-	display: block; margin-top: 0.5rem;
-	font-size: 0.75rem; color: var(--color-text-muted); line-height: 1.7;
-}
-.fork-body strong, .ind-stat strong { color: var(--color-text); font-weight: 600; }
-.ind-stat {
-	margin: 0 0 0.875rem; padding: 0.875rem 1rem;
-	background: rgba(15, 23, 42, 0.05); border-left: 3px solid var(--color-border-strong);
-	font-size: 0.875rem !important; color: var(--color-text) !important; line-height: 1.75;
-}
-
-/* ── Flag（旗） ────────────────────────────────────── */
-.flag {
-	background: var(--color-bg);
-	border-top: 1px solid var(--color-border);
-}
-.flag-inner { display: grid; grid-template-columns: 1fr 1.1fr; gap: 4rem; align-items: start; }
-.flag-inner h2 {
-	font-size: clamp(1.625rem, 2.8vw, 2.5rem); font-weight: 500;
-	line-height: 1.2; letter-spacing: -0.02em; color: var(--color-text); margin: 0;
-}
-.flag-body p { margin: 0 0 1rem; font-size: 0.9375rem; color: var(--color-text-muted); line-height: 1.9; }
-.flag-body strong { color: var(--color-text); font-weight: 600; }
-.flag-claim {
-	font-size: 1.125rem !important; font-weight: 500; color: var(--color-text) !important;
-	letter-spacing: -0.01em; margin: 1.5rem 0 !important;
-	padding-left: 1rem; border-left: 3px solid var(--color-border-strong);
-}
-.flag-body .btn--outline-primary { margin-top: 0.75rem; }
-
-/* ── Blog ──────────────────────────────────────────── */
-.blog-section {
-	background:
-		radial-gradient(820px 480px at 5% 100%, rgba(124,92,191,0.07), transparent 60%),
-		radial-gradient(700px 400px at 100% 0%, rgba(59,130,246,0.07), transparent 55%),
-		linear-gradient(180deg, #F3F5FB 0%, #EEF2F9 100%);
-	border-top: 1px solid var(--color-border);
-	border-bottom: 1px solid var(--color-border);
-}
-.blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-/* Editorial: first card is a featured wide card */
-@media (min-width: 769px) {
-	.blog-card:first-child { grid-column: span 2; }
-	.blog-card:first-child .blog-card__link { flex-direction: row; }
-	/* アイキャッチはタイトル文字を含むので、切ると読めなくなる。比率を維持する */
-	.blog-card:first-child .blog-card__link { align-items: stretch; }
-	.blog-card:first-child .blog-img { flex: 0 0 54%; aspect-ratio: 1200 / 630; align-self: center; }
-	.blog-card:first-child .blog-body { padding: 2rem; justify-content: center; }
-	.blog-card:first-child .blog-title { font-size: 1.25rem; line-height: 1.4; }
-	.blog-card:first-child .blog-desc { -webkit-line-clamp: 3; }
-}
-.blog-card {
-	background: var(--glass-bg);
-	backdrop-filter: var(--glass-blur);
-	-webkit-backdrop-filter: var(--glass-blur);
-	border: 1px solid var(--glass-border);
-	border-radius: var(--radius-card);
-	box-shadow: var(--glass-shadow);
-	overflow: hidden;
-	display: flex; flex-direction: column;
-	transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-}
-.blog-card:hover {
-	transform: translateY(-3px);
-	background: var(--glass-bg-strong);
-	box-shadow: var(--glass-shadow-hover);
-}
-.blog-card__link {
-	display: flex; flex-direction: column;
-	height: 100%; text-decoration: none; color: inherit;
-}
-.blog-img {
-	position: relative;
-	aspect-ratio: 1200 / 630;
-	overflow: hidden;
-	background: #1C1917;
-	flex-shrink: 0;
-}
-.blog-img__asset {
-	width: 100%; height: 100%;
-	object-fit: cover; display: block;
-	transition: transform .3s ease;
-}
-.blog-card:hover .blog-img__asset { transform: scale(1.02); }
-.blog-new {
-	position: absolute; top: 10px; right: 10px;
-	font-size: .5625rem; font-weight: 500; letter-spacing: .08em;
-	background: var(--color-navy); color: #fff; padding: 3px 8px;
-}
-.blog-cat {
-	display: inline-block; align-self: flex-start;
-	margin-bottom: 0.5rem;
-	font-size: .625rem; font-weight: 500; letter-spacing: .1em;
-	color: var(--color-navy); background: rgba(15, 23, 42, 0.08);
-	padding: 0.2rem 0.6rem;
-}
-.blog-body {
-	display: flex; flex-direction: column; gap: 0;
-	padding: 1.25rem 1.5rem; flex-grow: 1;
-}
-.blog-title {
-	margin: 0 0 0.5rem; font-size: .9375rem; font-weight: 400;
-	line-height: 1.55; color: var(--color-text); flex-grow: 1;
-}
-.blog-card:hover .blog-title { color: var(--color-primary); }
-.blog-desc {
-	margin: 0 0 0.875rem; font-size: .8125rem; color: var(--color-text-muted); line-height: 1.75;
-	display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
-	overflow: hidden;
-}
-.blog-foot {
-	display: flex; align-items: center; gap: 10px;
-	padding-top: 0.75rem; border-top: 1px solid var(--color-border);
-	margin-top: auto;
-}
-.blog-arrow {
-	margin-left: auto; font-size: .8125rem; color: var(--color-primary);
-	transition: transform .18s ease;
-}
-.blog-card:hover .blog-arrow { transform: translateX(4px); }
-
-/* ── Newsletter CTA strip ──────────────────────────── */
-.nl-cta-strip {
-	background:
-		radial-gradient(600px 300px at 80% 50%, rgba(96,165,250,0.12), transparent 65%),
-		linear-gradient(135deg, #F5F7FD 0%, #EDF2FB 100%);
-	
-	border-bottom: 1px solid var(--color-border);
-	padding-block: 3rem;
-}
-.nl-cta-strip__inner {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 2rem;
-	flex-wrap: wrap;
-}
-.nl-cta-strip__eyebrow {
-	display: block; font-size: 0.5625rem; font-weight: 500; letter-spacing: 0.14em;
-	text-transform: uppercase; color: var(--color-text-muted);
-	margin: 0 0 0.875rem;
-	border-top: 1.5px solid var(--color-border); padding-top: 0.75rem;
-}
-.nl-cta-strip__copy h2 {
-	font-size: clamp(1.5rem, 2.5vw, 2.5rem); font-weight: 500;
-	color: var(--color-text); margin: 0 0 0.5rem; line-height: 1.2; letter-spacing: -0.02em;
-}
-.nl-cta-strip__copy p {
-	font-size: 0.875rem; color: var(--color-text-muted);
-	margin: 0; line-height: 1.7;
-}
-.nl-cta-strip__btn {
-	display: inline-flex; align-items: center; white-space: nowrap; flex-shrink: 0;
-	background: var(--color-primary); color: #fff;
-	padding: 0.75rem 1.5rem;
-	font-weight: 500; font-size: 0.875rem; text-decoration: none;
-	border: none; transition: background 0.15s;
-}
-.nl-cta-strip__btn:hover { background: var(--color-primary-dark); }
-@media (max-width: 640px) {
-	.nl-cta-strip__inner { flex-direction: column; align-items: flex-start; }
-}
-
-/* ── Final CTA ─────────────────────────────────────── */
-.final-cta {
-	background:
-		radial-gradient(800px 400px at 85% -5%, rgba(167,139,250,0.35), transparent 60%),
-		radial-gradient(600px 360px at 0% 100%, rgba(96,165,250,0.25), transparent 55%),
-		linear-gradient(135deg, #1e40af 0%, #1d4ed8 100%);
-	color: #fff;
-}
-.cta-inner {
-	display: grid; grid-template-columns: 1.2fr 1fr;
-	gap: 4rem; align-items: center;
-}
-.cta-eyebrow {
-	display: block; font-size: 0.625rem; font-weight: 500; color: rgba(255,255,255,0.92);
-	letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 1.25rem;
-	border-top: 1px solid rgba(255,255,255,0.15); padding-top: 0.875rem;
-}
-.cta-copy h2 {
-	color: #fff; font-size: clamp(2.5rem, 4.5vw, 5rem);
-	line-height: 1.05; font-weight: 500; margin: 0 0 1.75rem; letter-spacing: -0.03em;
-}
-.cta-lead { color: rgba(255,255,255,0.92); font-size: 1rem; line-height: 1.8; margin: 0 0 1rem; }
-.cta-lead--close { margin-bottom: 2rem; }
-.cta-lead--close strong { color: #fff; font-weight: 500; }
-.cta-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-
-.btn--cta-primary {
-	display: inline-flex; align-items: center; justify-content: center;
-	padding: 0.875rem 1.75rem;
-	font-weight: 500; font-size: 0.9375rem; text-decoration: none;
-	background: #fff; color: var(--color-primary); border: none;
-	transition: background 0.15s ease; white-space: nowrap;
-}
-.btn--cta-primary:hover { background: #F5F5F4; color: var(--color-primary); }
-
-.btn--cta-outline {
-	display: inline-flex; align-items: center; justify-content: center;
-	padding: 0.875rem 1.75rem;
-	font-weight: 400; font-size: 0.9375rem; text-decoration: none;
-	background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.38);
-	transition: all 0.15s ease; white-space: nowrap;
-}
-.btn--cta-outline:hover { border-color: #fff; background: rgba(255,255,255,0.07); }
-
-.cta-checklist {
-	background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22);
-	border-radius: var(--radius-card);
-	backdrop-filter: blur(16px) saturate(1.3);
-	-webkit-backdrop-filter: blur(16px) saturate(1.3);
-	box-shadow: 0 8px 32px rgba(0,0,0,0.12);
-	padding: 2rem;
-}
-.cta-checklist h4 {
-	margin: 0 0 1rem; font-size: 0.5625rem; color: rgba(255,255,255,0.78);
-	letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500;
-}
-.cta-checklist ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0; }
-.cta-checklist li {
-	display: flex; align-items: flex-start; gap: 0.75rem;
-	padding: 0.5625rem 0; font-size: 0.875rem; color: rgba(255,255,255,0.92);
-	border-bottom: 1px solid rgba(255,255,255,0.07); line-height: 1.55;
-}
-.cta-checklist li:last-child { border-bottom: none; }
-.cta-checklist li::before {
-	content: ""; flex-shrink: 0; margin-top: 9px;
-	width: 4px; height: 4px; background: rgba(255,255,255,0.35);
-}
-
-/* ── Responsive ─────────────────────────────────────── */
-
-/* ── 構成統合（2026-08-20）：サブ見出し・統合ブロック ── */
-.proof { display: grid; gap: 0.75rem; }
-.proof__row .tools-label { margin-bottom: 0.35rem; }
-.tools-note { font-size: 0.6875rem; color: rgba(255,255,255,0.78); margin-left: 0.25rem; }
-.sub-head { margin-bottom: var(--space-lg); }
-.sub-head .section-eyebrow, .why-flag .section-eyebrow { border-top: 0; padding-top: 0; margin-bottom: 0.75rem; }
-.sub-head h3 {
-	font-size: clamp(1.375rem, 2.2vw, 1.875rem); font-weight: 500;
-	line-height: 1.25; letter-spacing: -0.02em; color: var(--color-text); margin: 0;
-}
-.why-flag {
-	display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 2rem 4rem; align-items: start;
-	margin-top: var(--space-xl); padding-top: var(--space-xl); border-top: 1px solid var(--color-border);
-}
-.why-flag h3 {
-	font-size: clamp(1.25rem, 1.8vw, 1.5rem); font-weight: 500;
-	line-height: 1.25; letter-spacing: -0.02em; color: var(--color-text); margin: 0;
-}
-.how-after { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: 1px solid var(--color-border); }
-.after-list--three { grid-template-columns: repeat(3, 1fr); }
-.after-list--three .after-item:first-child { grid-column: auto; }
-.track-industries { margin-top: var(--space-xl); }
-.track-more { margin-top: var(--space-xl); }
-.founder-assurance { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: 1px solid var(--color-border); }
-.founder-assurance .assurance-grid { margin-top: var(--space-lg); }
-.nl-cta-strip--inline { margin-top: var(--space-2xl); padding: 2rem 2rem; border-radius: var(--radius-card); }
-.nl-cta-strip--inline h3 {
-	font-size: clamp(1.25rem, 2vw, 1.75rem); font-weight: 500;
-	color: var(--color-text); margin: 0 0 0.5rem; line-height: 1.2; letter-spacing: -0.02em;
-}
-
-/* ── Design tuning: FV画像は残しつつ、過剰な光・ガラス表現を抑える ── */
-.hero::before {
-	content: "";
-	position: absolute;
-	inset: 0;
-	z-index: 0;
-	background: rgba(12, 17, 28, 0.62);
-}
-.hero-bg { display: none; }
-.hero-inner { padding-block: 5.25rem 4.25rem; }
-.hero-copy { max-width: 620px; }
-.hero-copy h1 {
-	font-size: clamp(2.25rem, 4.25vw, 4.125rem);
-	line-height: 1.12;
-	letter-spacing: 0;
-	margin-bottom: 1.5rem;
-}
-.hero-symptoms {
-	gap: 0;
-	margin-bottom: 1.5rem;
-	border-top: 1px solid rgba(255,255,255,0.18);
-	border-bottom: 1px solid rgba(255,255,255,0.18);
-}
-.hero-symptoms li {
-	padding: 0.58rem 0;
-	border-left: 0;
-	border-bottom: 1px solid rgba(255,255,255,0.14);
-	color: rgba(255,255,255,0.92);
-	font-size: 1rem;
-}
-.hero-symptoms li:last-child { border-bottom: 0; }
-.hero-lead {
-	max-width: 560px;
-	margin-bottom: 1.55rem;
-	color: rgba(255,255,255,0.92);
-	font-size: 1rem;
-	line-height: 1.78;
-}
-.hero-proof {
-	margin-top: 1rem;
-	color: rgba(255,255,255,0.78);
-	letter-spacing: 0.06em;
-}
-.hero-inline-link {
-	color: rgba(255,255,255,0.92);
-	text-decoration-color: rgba(255,255,255,0.78);
-}
-.btn--hero-primary,
-.btn--hero-outline,
-.btn--cta,
-.btn--outline-primary,
-.btn--cta-primary,
-.btn--cta-outline,
-.fork-third__btn,
-.nl-cta-strip__btn {
-	border-radius: 4px;
-}
-.btn--hero-primary { color: #111827; }
-.btn--hero-outline {
-	border-color: rgba(255,255,255,0.78);
-	color: rgba(255,255,255,0.92);
-}
-.hero-tools {
-	background: rgba(18, 24, 36, 0.92);
-	backdrop-filter: none;
-	-webkit-backdrop-filter: none;
-	border-top-color: rgba(255,255,255,0.14);
-}
-.tools-label { color: rgba(255,255,255,0.78); }
-.tools-row { color: rgba(255,255,255,0.92); }
-.tools-sep { color: rgba(255,255,255,0.4); }
-
-.fork,
-.why,
-.how,
-.after,
-.assurance,
-.track,
-.pricing,
-.industries,
-.blog-section {
-	background: var(--color-bg);
-	border-top: 1px solid var(--color-border);
-	border-bottom: 0;
-}
-.why,
-.assurance,
-.industries,
-.nl-cta-strip {
-	background: var(--color-bg-subtle);
-}
-.fork-card,
-.layer-card,
-.flow-diagram,
-.after-item,
-.as-card,
-.pricing-block,
-.ind-card,
-.blog-card {
-	background: #fff;
-	backdrop-filter: none;
-	-webkit-backdrop-filter: none;
-	border: 1px solid var(--color-border);
-	border-radius: 6px;
-	box-shadow: none;
-}
-.fork-card { border-top: 2px solid var(--color-border); }
-.fork-card--consulting { border-top-color: var(--color-border-strong); }
-.layer-card:hover,
-.as-card:hover,
-.blog-card:hover {
-	transform: none;
-	box-shadow: none;
-	background: #fff;
-}
-.flow-center {
-	background: var(--color-navy);
-	backdrop-filter: none;
-	-webkit-backdrop-filter: none;
-	box-shadow: none;
-}
-.nl-cta-strip {
-	border-top: 1px solid var(--color-border);
-	background: var(--color-bg-subtle);
-}
-.final-cta {
-	background: #0F172A;
-}
-.cta-copy h2 { letter-spacing: 0; }
-.cta-checklist {
-	background: rgba(255,255,255,0.08);
-	backdrop-filter: none;
-	-webkit-backdrop-filter: none;
-	box-shadow: none;
-	border-radius: 6px;
-}
-
-@media (max-width: 1024px) {
-	.why-flag { grid-template-columns: 1fr; gap: 1.25rem; }
-	.after-list--three { grid-template-columns: 1fr; }
-}
-
-@media (max-width: 1024px) {
-	.why-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-	.how-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-	.fork-grid { grid-template-columns: 1fr; }
-	.after-list { grid-template-columns: 1fr; }
-	.after-item:first-child { grid-column: auto; }
-	.founder-inner { grid-template-columns: 1fr; gap: 2.5rem; }
-	.founder-photo { max-width: 320px; }
-	.flag-inner { grid-template-columns: 1fr; gap: 2rem; }
-}
-@media (max-width: 768px) {
-	.blog-grid { grid-template-columns: 1fr; }
-	.blog-card:nth-child(n+4) { display: none; }
-	.cta-inner { grid-template-columns: 1fr; gap: 2rem; }
-	.tools-row { gap: 0.25rem 0.5rem; font-size: 0.75rem; }
-	.assurance-grid { grid-template-columns: 1fr; }
-	.ind-grid { grid-template-columns: 1fr; }
-	.track-item { grid-template-columns: 1fr; gap: 0.5rem; }
-	.price-row { grid-template-columns: 1fr auto; }
-	.price-step { grid-column: 1 / -1; }
-	.pricing-block { padding: 1.5rem 1.375rem; }
-}
-@media (max-width: 560px) {
-	.hero-inner { padding-block: 4.5rem 3.25rem; }
-	.hero-copy h1 { font-size: 2.25rem; line-height: 1.14; }
-	.hero-lead { font-size: 0.9375rem; }
-	.hero-actions, .cta-actions { flex-direction: column; }
-	.btn--hero-primary, .btn--hero-outline,
-	.btn--cta-primary, .btn--cta-outline { width: 100%; justify-content: center; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-	.layer-card, .as-card, .blog-card,
-	.blog-img__asset, .blog-arrow { transition: none; }
-	.layer-card:hover, .as-card:hover, .blog-card:hover { transform: none; }
-}
-
-/* ===== v2 追加（2026-10-18） ===== */
-.hero-symptoms {
-	list-style: none;
-	padding: 0;
-	margin: var(--space-md) 0 var(--space-sm);
-	display: grid;
-	gap: 0.35rem;
-	font-size: 1.05rem;
-	color: var(--color-text-muted, #475569);
-}
-.fork-price {
-	margin: var(--space-sm) 0 var(--space-md);
-	font-weight: 600;
-	font-size: 0.95rem;
-}
-.fork-card { display: flex; flex-direction: column; }
-.fork-price { margin-top: auto; padding-top: var(--space-md); }
-.fork-btn { align-self: flex-start; }
-.hero-lead--short { margin: 1.25rem 0 1.5rem; font-size: 1.1rem; }
-/* 見出しの3行目が「る。」だけで折り返さないよう、句のまとまりで改行する。 */
-.hero-phrase { display: inline-block; }
-/* 行頭の「の空きを左に出し、ほかの行と文字の左端をそろえる。 */
-.hero-phrase--hang { margin-left: -0.5em; }
-/* スマホでは3行目の「が、」が行頭に来ないよう、見出しを少しだけ小さくする。 */
-@media (max-width: 420px) { .hero-copy h1.hero-h1--v2 { font-size: 1.5rem !important; } }
-.hero-actions .btn--cta { padding: 0.95rem 1.6rem; font-size: 1rem; }
-.founder--slim { padding-block: var(--space-xl); }
-.founder-assurance--solo { max-width: 52rem; margin: 0 auto; padding-top: 0; border-top: 0; text-align: left; }
-.assurance-ja--main { font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 800; line-height: 1.4; margin-top: var(--space-xs); }
-.assurance-body { margin-top: var(--space-md); line-height: 1.9; }
-.after-item .result-metric { display: flex; flex-direction: column; gap: 0.4rem; margin: 1.25rem 0; }
-.result-metric strong { font-size: clamp(2.25rem, 3vw, 2.75rem); font-weight: 500; line-height: 1.2; letter-spacing: -0.035em; font-variant-numeric: tabular-nums; color: var(--color-text); }
-.result-metric strong span { font-size: 0.875rem; font-weight: 400; letter-spacing: 0; margin-inline: 0.2rem; }
-.result-metric__note { font-size: 0.8125rem; font-weight: 500; color: var(--color-text-muted); }
-.layer-fix { margin-top: 0.5rem; font-size: 0.95rem; font-weight: 600; color: var(--color-navy); }
-.track-list--tags { display: flex; flex-wrap: wrap; gap: 0.6rem; border: 0; }
-.track-list--tags .track-item { display: block; border-bottom: 1px solid var(--color-border, #e2e8f0); border: 1px solid var(--color-border, #e2e8f0); border-radius: 999px; padding: 0.5rem 1rem; background: #fff; }
-.track-list--tags .track-who { display: inline-flex; align-items: baseline; gap: 0.5rem; font-size: 0.95rem; }
-.track-list--tags .track-size { font-size: 0.8rem; }
-.track-founder { margin-top: var(--space-lg); max-width: 52rem; line-height: 1.9; }
-.track-founder a { font-weight: 600; }
-.why--flag-only .why-flag { margin-top: 0; padding-top: 0; border-top: 0; }
-.cta-inner--single { grid-template-columns: 1fr; max-width: 56rem; }
-.cta-inner--single .cta-copy h2 { font-size: clamp(2rem, 3.6vw, 3.6rem); line-height: 1.2; }
-.hero-copy h1.hero-h1--v2 { font-size: clamp(1.75rem, 3vw, 2.65rem); line-height: 1.3; }
-.how--after-only { padding-top: var(--space-xl); }
-.how--after-only .how-after { margin-top: 0; padding-top: 0; border-top: 0; }
-
-/* ===== v2c: ファーストビューを左右に（左＝見出し、右＝入口2つ） ===== */
-.hero-inner { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 3rem; align-items: center; }
-.hero-copy { max-width: none; }
-.hero-entries { display: grid; gap: 1rem; max-width: 28rem; width: 100%; justify-self: end; }
-.hero-entries__label { margin: 0 0 0.1rem; font-size: 0.8rem; letter-spacing: 0.08em; color: rgba(255,255,255,0.72); }
-.hero-entry {
-	display: grid; gap: 0.65rem; padding: 1.35rem 1.5rem; border-radius: 6px;
-	background: #fff; color: var(--color-text); text-decoration: none;
-	border: 1px solid #e5e7eb; transition: background 0.15s, border-color 0.15s;
-}
-.hero-entry:hover { background: #faf8fd; border-color: #c7b2e3; color: var(--color-text); }
-.hero-entry:focus-visible { outline: 2px solid #d8c3ff; outline-offset: 4px; }
-.hero-entry__tag { font-size: 1rem; font-weight: 600; line-height: 1.5; color: var(--color-text); }
-.hero-entry__state { font-size: 1rem; line-height: 1.6; color: var(--color-text-muted, #475569); }
-.hero-entry__answer { font-size: 1rem; font-weight: 600; line-height: 1.5; }
-.hero-entry__answer small { display: block; font-size: 0.75rem; font-weight: 400; line-height: 1.7; color: #606573; margin-top: 0.4rem; }
-.hero-entry__cta {
-	justify-self: start; display: inline-flex; align-items: center; gap: 0.4rem;
-	padding: 0.7rem 1.25rem; border-radius: 4px; background: var(--color-secondary); color: #fff;
-	font-size: 1rem; font-weight: 700; line-height: 1.2; transition: background 0.15s;
-}
-.hero-entry:hover .hero-entry__cta { background: var(--color-primary-dark); }
-.hero-entry__tools { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.35rem; padding-top: 0.85rem; border-top: 1px solid #ececf0; }
-.hero-entry__tools > span { padding: 0.2rem 0.55rem; border-radius: 999px; background: #f3f3f6; color: #555b66; font-size: 0.6875rem; line-height: 1.5; }
-.hero-proof strong { font-size: 0.9375rem; font-weight: 600; color: #fff; letter-spacing: 0; }
-@media (max-width: 960px) { .hero-inner { grid-template-columns: 1fr; gap: 2rem; } .hero-entries { max-width: none; } }
-/* 入口2つはファーストビューの外に出し、背景の階段を隠さない。 */
-.entry-band { position: relative; z-index: 2; margin-top: -4.5rem; padding-block: 0 2.5rem; background: linear-gradient(to bottom, transparent 4.5rem, var(--color-bg-subtle, #F1F5F9) 4.5rem); border-bottom: 1px solid var(--color-border); }
-/* カードを冒頭の下端に少し重ね、ファーストビューから入口が見えるようにする。 */
-.hero-entries--band { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; justify-self: stretch; align-items: stretch; }
-.hero-entries--band .hero-entry { box-shadow: 0 12px 32px rgb(15 23 42 / .18); align-content: start; padding: 1.75rem 2rem; }
-.hero-entries--band .hero-entry__tag { font-size: 1.25rem; font-weight: 700; color: var(--color-navy); }
-.hero:has(+ .entry-band) .hero-inner { padding-block: 3.5rem 6.5rem; }
-@media (max-width: 768px) { .hero-entries--band { grid-template-columns: 1fr; } }
-
-.hero-subject { display: inline-block; }
-.price-guide { margin-top: 4rem; }
-.price-guide__head { text-align: center; margin-bottom: 1.75rem; }
-.price-guide__head h3 { font-size: clamp(1.375rem, 2.4vw, 1.75rem); font-weight: 700; color: var(--color-navy); margin: 0.25rem 0 0; }
-.price-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 960px; margin-inline: auto; }
-.price-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--color-border); border-radius: 6px; box-shadow: 0 1px 3px rgba(15,23,42,0.06); padding: 2rem; }
-.price-card__name { font-size: 1.25rem; font-weight: 700; color: var(--color-navy); margin: 0; }
-.price-card__what { font-size: 1rem; color: var(--color-text-muted); margin: 0.375rem 0 1.5rem; line-height: 1.7; }
-.price-card__price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--color-border); }
-.price-card__price strong { font-size: 2.25rem; font-weight: 700; color: var(--color-navy); letter-spacing: -0.01em; line-height: 1.2; }
-.price-card__unit { font-size: 1rem; color: var(--color-text-muted); }
-.price-card__facts { list-style: none; margin: 0 0 1.75rem; padding: 0; display: grid; gap: 0.5rem; }
-.price-card__facts li { position: relative; padding-left: 1.5rem; font-size: 1rem; color: var(--color-text); }
-.price-card__facts li::before { content: ""; position: absolute; left: 0.25rem; top: 0.45em; width: 0.45rem; height: 0.75rem; border: solid var(--color-navy); border-width: 0 2px 2px 0; transform: rotate(45deg); }
-.price-card__rows { margin: 0 0 1.75rem; }
-.price-card__rows > div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.875rem 0; border-bottom: 1px solid var(--color-border); }
-.price-card__rows > div:first-child { padding-top: 0; }
-.price-card__rows dt { font-size: 1rem; font-weight: 700; color: var(--color-text); margin: 0; }
-.price-card__rows dt span { display: block; font-size: 0.875rem; font-weight: 400; color: var(--color-text-muted); margin-top: 0.125rem; }
-.price-card__rows dd { font-size: 1.375rem; font-weight: 700; color: var(--color-navy); margin: 0; white-space: nowrap; }
-.price-card__btn { margin-top: auto; align-self: stretch; text-align: center; border-radius: 4px; }
-.price-guide__note { text-align: center; font-size: 0.875rem; color: var(--color-text-muted); margin: 1.25rem 0 0; }
-@media (max-width: 760px) { .price-cards { grid-template-columns: 1fr; } .price-card { padding: 1.5rem; } .price-card__price strong { font-size: 2rem; } }
-
-/* ===== v2b: CTA色（ロゴの紫）とボタンの強弱、6つの境目の図 ===== */
-.btn--cta {
-	display: inline-flex; align-items: center;
-	background: #8758C9; color: #fff; border: 1px solid #8758C9;
-	padding: 0.85rem 1.5rem; font-weight: 600; font-size: 0.95rem; text-decoration: none;
-	transition: background 0.15s, border-color 0.15s;
-}
-.btn--cta:hover { background: #6f45ad; border-color: #6f45ad; color: #fff; }
-.fork-third__btn { background: transparent; color: var(--color-primary); border: 1px solid var(--color-primary); }
-.fork-third__btn:hover { background: rgba(15, 23, 42, 0.05); }
-.nl-cta-strip__btn { background: transparent; color: var(--color-primary); border: 1px solid var(--color-primary); }
-.nl-cta-strip__btn:hover { background: rgba(15, 23, 42, 0.05); }
-/* 課題は左右に対応させ、段落を追わず比較できる行にする。 */
-.problems-overview { margin-bottom: 2.5rem; }
-.problems-overview .section-eyebrow { border: 0; padding-top: 0; }
-.problems-overview .section-lead { margin: 0; }
-.problem-example { margin: 0; padding: 0; }
-.problem-example p { margin: 0; color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.9; }
-.problem-example strong { color: var(--color-text); font-weight: 600; }
-.problem-rows { display: grid; gap: 1rem; margin-top: 2.5rem; }
-/* 困りごとは白カードに載せ、左に悩み・右に整えることと支援を置く。 */
-.problem-row {
-	display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;
-	padding: 1.75rem 2rem; background: #fff;
-	border: 1px solid var(--color-border); border-radius: 6px;
-	box-shadow: 0 1px 3px rgb(15 23 42 / .06);
-}
-.problem-num { margin: 0 0 0.35rem; font-size: 0.875rem; font-weight: 700; letter-spacing: 0.08em; color: var(--color-navy); }
-.problem-topic { margin: 0 0 0.6rem; font-size: 0.75rem; color: var(--color-text-muted); }
-.problem-row h3 { margin: 0; font-size: clamp(1.125rem, 1.7vw, 1.35rem); line-height: 1.6; font-weight: 600; color: var(--color-navy); }
-.problem-response { padding-left: 0; }
-.problem-response > .problem-text { margin: 0; max-width: 31rem; font-size: 1rem; line-height: 1.9; color: var(--color-text); }
-.problem-services { list-style: none; padding: 0; margin: 0.75rem 0 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
-.problem-services a { color: var(--color-primary); font-weight: 600; font-size: 1rem; text-decoration: none; }
-.problem-services a:hover { text-decoration: underline; }
-.problems-more { margin: 2rem 0 0; }
-
-/* 課題名を工程に直接置き、図と凡例の往復をなくす。 */
-.revenue-map { margin: 3rem 0 0; }
-.revenue-map__label { margin: 0 0 1.5rem; font-size: 0.875rem; color: var(--color-text-muted); }
-.revenue-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; list-style: none; padding: 0; margin: 0; }
-.revenue-flow > li { position: relative; padding: 0; }
-.revenue-flow > li:not(:last-child)::after { content: "→"; position: absolute; left: calc(100% + 0.7rem); top: 2rem; color: #8b8198; font-size: 1.25rem; }
-.revenue-flow__department { margin: 0 0 0.6rem; font-size: 0.75rem; color: var(--color-text-muted); }
-.revenue-flow h3 { margin: 0 0 1.5rem; font-size: clamp(1rem, 1.5vw, 1.25rem); font-weight: 500; line-height: 1.5; }
-.revenue-flow__issues { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; list-style: none; padding: 0; margin: 0; }
-.revenue-flow__issues li { font-size: 0.8125rem; line-height: 1.7; color: var(--color-text-muted); }
-.revenue-map__foundation { margin-top: 2.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 2rem; }
-.revenue-map__foundation > p { margin: 0; font-size: 0.875rem; font-weight: 500; }
-.revenue-map__feedback { margin: 1.25rem 0 0; font-size: 0.875rem; color: #655276; }
-.revenue-map figcaption { margin-top: 1rem; font-size: 0.8125rem; line-height: 1.8; color: var(--color-text-muted); }
-@media (max-width: 760px) {
- .problems-overview { grid-template-columns: 1fr; gap: 1.5rem; }
- .problem-example { padding-block: 0.5rem; }
- .problem-row { grid-template-columns: 1fr; gap: 1rem; padding: 1.5rem 1.25rem; }
- .problem-response { padding-left: 0; }
- .revenue-flow { grid-template-columns: 1fr; gap: 3rem; }
- .revenue-flow > li:not(:last-child)::after { content: "↓"; left: 0; top: calc(100% + 0.6rem); }
- .revenue-flow h3 { margin-bottom: 1rem; }
-}
-
-.assurance-figure { margin: var(--space-lg) 0 0; }
-.assurance-figure svg { display: block; width: 100%; height: auto; }
-.assurance-figure figcaption { margin-top: 0.75rem; font-size: 0.875rem; color: var(--color-text-muted); }
-/* 設計→導入→定着の図（HTMLで組む。PCは横3列、スマホは縦1列で左に範囲の線） */
-.sflow__grid {
-	display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 40px; row-gap: 10px;
-	grid-template-areas: "s1 s2 s3" "others others ." "ours ours ours";
-}
-/* 範囲はカードの下に横棒で示す。棒の長さ＝支援の範囲。 */
-.sflow__scope { margin: 0; font-size: 1rem; text-align: center; padding-top: 0.6rem; border: 0 solid; border-top-width: 1.5px; border-radius: 0; height: auto; }
-.sflow__scope span { position: relative; }
-/* 棒の両端に上向きの短い縦線を付け、範囲の始まりと終わりを示す。 */
-.sflow__scope { position: relative; }
-.sflow__scope::before, .sflow__scope::after { content: ""; position: absolute; top: -9.5px; width: 1.5px; height: 9.5px; }
-.sflow__scope::before { left: 0; }
-.sflow__scope::after { right: 0; }
-.sflow__scope--others::before, .sflow__scope--others::after { background: var(--color-navy); }
-.sflow__scope--ours::before, .sflow__scope--ours::after { background: var(--color-navy); }
-.sflow__scope--others { grid-area: others; border-color: var(--color-navy); color: var(--color-navy); margin-top: 1.25rem; }
-.sflow__scope--ours { grid-area: ours; border-color: var(--color-navy); color: var(--color-navy); font-weight: 700; margin-top: 1.25rem; }
-.sflow__step { position: relative; background: #fff; border: 1px solid #E2E8F0; border-radius: 6px; padding: 1rem 1.25rem; }
-.sflow__step--1 { grid-area: s1; } .sflow__step--2 { grid-area: s2; } .sflow__step--3 { grid-area: s3; }
-/* 図の中は紺1色にそろえる。定着のカードは塗らず、紺の太枠で示す。 */
-.sflow__step--dark { background: #fff; border: 2px solid var(--color-navy); }
-.sflow__step:not(.sflow__step--3)::after {
-	content: ""; position: absolute; right: -32px; top: 50%; width: 24px; height: 2px; background: #0F172A;
-}
-.sflow__step:not(.sflow__step--3)::before {
-	content: ""; position: absolute; right: -34px; top: calc(50% - 5px); border: 6px solid transparent; border-left: 8px solid #0F172A; border-right: 0;
-}
-.sflow__en { margin: 0; font-size: 0.875rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-navy); }
-.sflow__name { margin: 0.25rem 0 0; font-size: 1.25rem; font-weight: 600; color: #0F172A; }
-.sflow__desc { margin: 0.125rem 0 0; font-size: 1rem; color: var(--color-navy); }
-.sflow__note { margin: 1rem 0 0; font-size: 1rem; color: var(--color-navy); }
-.sflow figcaption { color: var(--color-navy); }
-@media (max-width: 767px) {
-	.sflow__grid {
-		grid-template-columns: 1fr; row-gap: 24px; border-left: 1.5px solid var(--color-navy); padding-left: 16px;
-		grid-template-areas: "ours" "s1" "s2" "others" "s3";
+	.tp { font-family: 'IBM Plex Sans', 'Noto Sans JP', 'Hiragino Sans', system-ui, sans-serif; color: #1E293B; line-height: 1.7; }
+	.tp a { color: #1E40AF; text-decoration: underline; text-underline-offset: 3px; }
+	.tp a:hover { color: #1E3A8A; }
+	.tp h1, .tp h2, .tp h3 { letter-spacing: normal; }
+	.tp-hero { background-color: #1E40AF; }
+	.tp .tp-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; box-sizing: border-box; border-radius: 4px; font-weight: 600; font-size: 16px; text-decoration: none; padding: 14px 28px; transition: background-color .15s; }
+	.tp .tp-btn:focus-visible { outline: 3px solid #1E40AF; outline-offset: 3px; }
+	.tp .tp-btn--primary { background: #8758C9; color: #FFFFFF; }
+	.tp .tp-btn--primary:hover { background: #7042AC; color: #FFFFFF; }
+	.tp .tp-btn--secondary { background: #FFFFFF; color: #1E40AF; border: 1.5px solid #1E40AF; }
+	.tp .tp-btn--secondary:hover { background: #EFF6FF; color: #1E40AF; }
+	.tp .tp-btn--inv { background: #FFFFFF; color: #1E40AF; }
+	.tp .tp-btn--inv:hover { background: #EFF6FF; color: #1E40AF; }
+	.tp .tp-btn--inv-outline { background: transparent; color: #FFFFFF; border: 1.5px solid #FFFFFF; }
+	.tp .tp-btn--inv-outline:hover { background: rgba(255,255,255,.12); color: #FFFFFF; }
+	.tp .tp-more { font-weight: 600; color: #1E40AF; }
+	.tp-sp-cta { display: none; }
+	@media (max-width: 767px) {
+		.tp { padding-bottom: 72px; }
+		.tp-sp-cta { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: #FFFFFF; border-top: 1px solid #E2E8F0; box-shadow: 0 -2px 8px rgba(15,23,42,.08); }
+		.tp-sp-cta .tp-btn { width: 100%; }
+		.tp-hero-h1 { font-size: 32px !important; }
+		.tp h2 { font-size: 26px !important; }
+		.tp h3 { font-size: 19px !important; }
 	}
-	.sflow__scope { border: 0; padding: 0; text-align: left; font-size: 1rem; }
-	.sflow__scope::before, .sflow__scope::after { display: none; }
-	.sflow__scope--ours { margin: 0; }
-	.sflow__scope--others { border-top: 1.5px dashed var(--color-navy); padding-top: 8px; margin-top: -8px; font-size: 0.875rem; }
-	.sflow__scope--others span::before { content: "↑ "; }
-	.sflow__scope span { top: 0; }
-	.sflow__step:not(.sflow__step--3)::after { right: auto; left: 50%; top: auto; bottom: -18px; width: 2px; height: 10px; }
-	.sflow__step:not(.sflow__step--3)::before { right: auto; left: calc(50% - 6px); top: auto; bottom: -22px; border: 6px solid transparent; border-top: 8px solid #0F172A; border-bottom: 0; }
-	.sflow__step--2::after, .sflow__step--2::before { display: none; }
-}
-
-/* 入口カードの対象（規模） */
-.hero-entries--band .hero-entry__for { font-size: 0.875rem; font-weight: 600; color: var(--color-navy); letter-spacing: 0.02em; }
-/* 志（ミッション）の帯 */
-/* 紺の帯に、ロゴの青と紫をにじませる（冒頭と同じ光の表現） */
-.mission-strip {
-	position: relative; overflow: hidden; padding-block: 4.5rem;
-	background:
-		radial-gradient(700px 480px at 0% 0%, rgba(59,130,246,0.75), transparent 60%),
-		radial-gradient(640px 520px at 100% 100%, rgba(135,88,201,0.8), transparent 60%),
-		radial-gradient(520px 360px at 70% 20%, rgba(96,165,250,0.35), transparent 70%),
-		#0F172A;
-}
-.mission-strip__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; }
-.mission-strip .section-eyebrow { border: 0; padding-top: 0; margin: 0 0 0.75rem; color: rgba(255,255,255,0.72); }
-.mission-strip h2 { margin: 0 0 1.25rem; font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 600; line-height: 1.35; color: #fff; }
-.mission-strip__body p { margin: 0 0 0.75rem; font-size: 1rem; line-height: 1.9; color: rgba(255,255,255,0.9); }
-.mission-strip__phrase { display: inline-block; }
-.mission-strip__link { display: inline-block; margin-top: 0.5rem; font-weight: 600; color: #fff; text-decoration: underline; text-underline-offset: 4px; }
-
-/* 未来に向かう光：枝の上を光が流れる。動きを減らす設定の人には止める */
-.mission-strip::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.35;
-	background-image: linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px);
-	background-size: 48px 48px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 60%); mask-image: linear-gradient(90deg, transparent, #000 60%); }
-.mission-strip__inner { position: relative; }
-.mission-stars { opacity: 0.35; }
-.mission-pulse { stroke-dasharray: 6 94; stroke-dashoffset: 100; opacity: 0.9; animation: mission-pulse 3.6s linear infinite; }
-.mission-pulse--1 { animation-delay: 0.7s; } .mission-pulse--2 { animation-delay: 1.4s; } .mission-pulse--3 { animation-delay: 2.1s; } .mission-pulse--4 { animation-delay: 2.8s; }
-@keyframes mission-pulse { to { stroke-dashoffset: 0; } }
-@media (prefers-reduced-motion: reduce) { .mission-pulse { animation: none; opacity: 0; } }
-@media (max-width: 860px) { .mission-strip__inner { grid-template-columns: 1fr; gap: 2rem; } .mission-strip { padding-block: 3rem; } }
-/* Revenue CRM の段（表は /crm/ と同じ見た目） */
-.home-crm { padding-block: var(--space-2xl); border-top: 1px solid var(--color-border);
-	background:
-		radial-gradient(640px 460px at 78% 220px, rgba(59,130,246,0.22), transparent 70%),
-		radial-gradient(560px 460px at 100% 480px, rgba(135,88,201,0.1), transparent 70%),
-		radial-gradient(520px 420px at 0% 260px, rgba(96,165,250,0.15), transparent 70%),
-		radial-gradient(700px 500px at 50% 100%, rgba(96,165,250,0.08), transparent 70%),
-		linear-gradient(180deg, #F8FAFF 0%, #F1F5F9 100%); }
-.home-crm .section-eyebrow { border: 0; padding-top: 0; margin: 0 0 0.75rem; }
-.home-crm__top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 3rem; align-items: center; margin-bottom: 3rem; }
-.home-crm__head h2 { margin: 0 0 0.75rem; color: var(--color-navy); }
-.home-crm__name { white-space: nowrap; }
-.home-crm__shots { position: relative; padding-bottom: 18%; }
-.home-crm__shot { margin: 0; }
-.home-crm__shot img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; box-shadow: 0 16px 40px rgba(15,23,42,0.14); }
-.home-crm__shot--b2b { width: 88%; margin-left: auto; }
-.home-crm__shot--school { position: absolute; left: 0; bottom: 0; width: 56%; }
-.home-crm__shot--mobile { position: absolute; right: 2%; bottom: -4%; width: 20%; }
-.home-crm__shot--mobile img { border-radius: 18px; border: 4px solid #1E293B; }
-@media (max-width: 960px) { .home-crm__top { grid-template-columns: 1fr; gap: 2rem; } .home-crm__shots { padding-bottom: 24%; } }
-.home-crm__lead-figure { margin: 0 0 1.25rem; font-size: 1.25rem; font-weight: 700; color: var(--color-navy); }
-.home-crm__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
-.home-crm__actions .btn { font-size: 1rem; font-weight: 700; padding: 0.875rem 1.5rem; }
-.home-crm__price { margin: 0.75rem 0 0; font-size: 0.875rem; color: var(--color-text-muted); }
-.time-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
-.time-card { background: #fff; border: 1px solid var(--color-border); border-radius: 6px; padding: 1.5rem; box-shadow: 0 1px 3px rgba(15,23,42,0.06); }
-.time-card__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 1rem; margin: 0 0 1rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--color-border-strong); }
-.time-card__head span { font-size: 1.125rem; font-weight: 700; color: var(--color-navy); }
-.time-card__head strong { white-space: nowrap; font-size: 2.5rem; font-weight: 600; line-height: 1; letter-spacing: -0.03em; color: var(--color-navy); font-variant-numeric: tabular-nums; }
-.time-card__head small { margin-left: 0.2rem; font-size: 1rem; font-weight: 500; color: var(--color-text); }
-.time-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
-.time-table th { padding: 0 0.5rem 0.5rem 0; font-size: 0.875rem; font-weight: 600; color: var(--color-text-muted); text-align: left; white-space: nowrap; }
-.time-table td { padding: 0.7rem 0.5rem 0.7rem 0; border-top: 1px solid var(--color-border); vertical-align: top; color: var(--color-text); line-height: 1.6; }
-.time-table td:not(:first-child), .time-table th:not(:first-child) { text-align: right; white-space: nowrap; }
-.time-table td strong { color: var(--color-navy); }
-.time-feature { display: block; font-size: 0.875rem; color: var(--color-text-muted); }
-.time-note { margin: 1.25rem 0 0; font-size: 0.875rem; line-height: 1.8; color: var(--color-text-muted); }
-@media (max-width: 1080px) { .time-grid { grid-template-columns: 1fr; } }
-@media (max-width: 760px) { .time-per { display: none; } .time-card { padding: 1.25rem 1rem; } }
-
-/* 考え方の図：3部門を白カードに、課題はタグ、土台は紺の枠のカード */
-.revenue-flow--cards { gap: 2.5rem; }
-.revenue-flow--cards > li { background: #fff; border: 1px solid var(--color-border); border-radius: 6px; box-shadow: 0 1px 3px rgb(15 23 42 / .06); padding: 1.5rem; }
-.revenue-flow--cards > li:not(:last-child)::after { content: "→"; left: calc(100% + 0.65rem); top: 50%; transform: translateY(-50%); color: var(--color-blue); font-size: 1.5rem; font-weight: 700; }
-.revenue-flow--cards .revenue-flow__department { font-size: 0.875rem; font-weight: 700; letter-spacing: 0.04em; color: var(--color-navy); }
-.revenue-flow--cards h3 { color: var(--color-navy); font-weight: 600; margin-bottom: 1rem; }
-.why--flag-only .revenue-flow__issues li { padding: 0.25rem 0.7rem; border-radius: 999px; background: #F1F5F9; border: 1px solid var(--color-border); font-size: 0.875rem; color: var(--color-navy); }
-.why--flag-only .revenue-map__foundation { margin-top: 1.25rem; padding: 1.25rem 1.5rem; background: #fff; border: 2px solid var(--color-navy); border-radius: 6px; }
-.why--flag-only .revenue-map__foundation > p { margin: 0; font-weight: 700; color: var(--color-navy); }
-.why--flag-only .revenue-map__feedback { margin-top: 1rem; color: #2563EB; font-weight: 600; }
-.why--flag-only .revenue-map__label { font-weight: 600; color: var(--color-navy); }
-@media (max-width: 860px) { .revenue-flow--cards { grid-template-columns: 1fr; gap: 1.75rem; } .revenue-flow--cards > li:not(:last-child)::after { content: "↓"; left: 50%; top: auto; bottom: -1.65rem; transform: translateX(-50%); } }
-
-/* 考え方の図：パソコンは循環図、スマホは縦のカード */
-.revenue-cycle { display: block; width: 100%; max-width: 960px; height: auto; margin: 0 auto; }
-.revenue-cycle__issues--sp { display: none !important; }
-.revenue-cycle__legend { margin-left: 0.5em; }
-
-.revenue-cycle__issues { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 1.5rem 0 0; font-size: 0.875rem; color: var(--color-navy); }
-.revenue-cycle__issues > span:first-child { font-weight: 700; margin-right: 0.25rem; }
-.revenue-cycle__issues .chip { padding: 0.25rem 0.7rem; border-radius: 999px; background: #fff; border: 1px solid var(--color-border); }
-.why--flag-only .revenue-flow--cards, .why--flag-only .revenue-map__foundation, .why--flag-only .revenue-map__feedback { display: none; }
-.revenue-cycle-wrap--sp { display: none; }
-@media (max-width: 760px) {
-	.revenue-cycle-wrap { display: none; }
-	.revenue-cycle-wrap--sp { display: block; }
-	.revenue-cycle--sp { max-width: 420px; }
-}
-
-
-/* 志：右に緑の未来の街（生成した写真）。左から紺でなじませる */
-.mission-strip--photo { padding-block: 5.5rem; background: #0F172A; }
-.mission-strip--photo::before { display: none; }
-.mission-photo { position: absolute; inset: 0 0 0 46%; background: url('/images/common/mission-choices-2026-11c-1280.webp') 60% 100% / cover no-repeat; }
-.mission-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #0F172A 0%, rgba(15,23,42,0.6) 18%, rgba(15,23,42,0) 45%); }
-.mission-strip--photo .mission-strip__inner { grid-template-columns: minmax(0, 1fr); }
-.mission-strip--photo .mission-strip__body { max-width: 540px; }
-.mission-photo--sp { display: none; }
-@media (max-width: 860px) {
-	.mission-strip--photo { padding-block: 3rem 0; }
-	.mission-photo { display: none; }
-	.mission-photo--sp { display: block; width: 100%; height: auto; margin-top: 2rem; }
-}
-
-</style>
-
-<style>.track-founder--portrait { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 2rem; align-items: center; } .track-founder--portrait img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--color-border); } @media(max-width:600px) { .track-founder--portrait { grid-template-columns:100px minmax(0,1fr); gap:1rem; } } .problems-section .problem-rows { margin-top:2rem; }
-/* ふわふわの光の玉（ロゴの青と紫）。文字の後ろには置かない */
-.home-crm, .hero--unified { position: relative; overflow: hidden; isolation: isolate; }
-.home-crm::before, .home-crm::after, .hero--unified::before, .hero--unified::after { content: ""; position: absolute; border-radius: 50%; filter: blur(60px); pointer-events: none; z-index: -1; }
-.home-crm::before, .hero--unified::before { width: 520px; height: 520px; right: 4%; top: 40px; background: radial-gradient(circle, rgba(59,130,246,0.28), rgba(59,130,246,0) 70%); }
-.home-crm::after, .hero--unified::after { width: 460px; height: 460px; right: -80px; top: 320px; background: radial-gradient(circle, rgba(135,88,201,0.25), rgba(135,88,201,0) 70%); }
-@media (max-width: 960px) { .home-crm::before, .hero--unified::before { width: 360px; height: 360px; right: -60px; } .home-crm::after, .hero--unified::after { width: 320px; height: 320px; top: auto; bottom: 10%; } }
-
-.pricing-band { padding-block: var(--space-2xl); background: #fff; }
-.pricing-band .price-guide { margin-top: 0; }
-.pricing-band .price-guide__head h2 { font-size: clamp(1.5rem, 2.8vw, 2rem); font-weight: 700; color: var(--color-navy); margin: 0.25rem 0 0; }
-.time-toggle { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
-.time-more { display: none; }
-@media (max-width: 760px) {
-	.time-card { position: relative; }
-	.time-toggle:not(:checked) ~ .time-table .time-row--more { display: none; }
-	.time-more { display: block; margin-top: 0.75rem; padding: 0.75rem; text-align: center; border: 1px solid var(--color-border-strong); border-radius: 4px; font-size: 1rem; font-weight: 600; color: var(--color-primary); cursor: pointer; background: #fff; }
-	.time-toggle:focus-visible + * , .time-toggle:focus-visible ~ .time-more { outline: 2px solid var(--color-primary); outline-offset: 2px; }
-	.time-more__close { display: none; }
-	.time-toggle:checked ~ .time-more .time-more__open { display: none; }
-	.time-toggle:checked ~ .time-more .time-more__close { display: inline; }
-}
-
-/* 困りごと：ファーストビューの3つの約束（売上・仕事・属人化）に合わせて束ね、当てはまるかを確かめるチェックリストにする */
-.pain-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
-.pain-group { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--color-border); border-radius: 6px; box-shadow: 0 1px 3px rgb(15 23 42 / .06); padding: 1.5rem; }
-.pain-group h3 { margin: 0 0 1rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--color-border); font-size: 1.25rem; font-weight: 700; color: var(--color-navy); }
-.pain-list { list-style: none; margin: 0 0 1.25rem; padding: 0; display: grid; gap: 0.625rem; }
-.pain-list li { word-break: auto-phrase; position: relative; padding-left: 1.75rem; font-size: 1rem; line-height: 1.7; color: var(--color-text); }
-.pain-list li::before { content: ""; position: absolute; left: 0; top: 0.3em; width: 1.05rem; height: 1.05rem; border: 1.5px solid var(--color-border-strong); border-radius: 3px; background: #fff; }
-.pain-list li::after { content: ""; position: absolute; left: 0.36rem; top: 0.42em; width: 0.32rem; height: 0.6rem; border: solid var(--color-navy); border-width: 0 2px 2px 0; transform: rotate(45deg); }
-.pain-link { margin-top: auto; color: var(--color-primary); font-weight: 600; text-decoration: none; }
-.pain-link:hover { text-decoration: underline; }
-.pain-cta { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 1.5rem; margin-top: 1.5rem; padding: 1.25rem 1.5rem; background: #fff; border: 1px solid var(--color-border); border-radius: 6px; }
-.pain-cta p { word-break: auto-phrase; margin: 0; font-weight: 600; color: var(--color-navy); }
-.pain-cta__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-.pain-cta__actions .btn { border-radius: 4px; }
-@media (max-width: 860px) { .pain-groups { grid-template-columns: 1fr; } }
-@media (max-width: 600px) { .pain-cta { flex-direction: column; align-items: stretch; text-align: center; } .pain-cta__actions { flex-direction: column; } .pain-cta__actions .btn { text-align: center; } }
-
-/* ── 2026-11-02 代表指定：トップを詰め、紫を減らす ── */
-/* Revenue CRM：表は /crm/ に任せ、トップは合計と上位3つだけ */
-.time-summary { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-.time-stat { background: #fff; border: 1px solid var(--color-border); border-radius: 6px; box-shadow: 0 1px 3px rgb(15 23 42 / .06); padding: 1.25rem 1.5rem; }
-.time-stat__role { margin: 0; font-weight: 600; color: var(--color-text); }
-.time-stat__total { margin: 0.25rem 0 0.75rem; color: var(--color-text-muted); }
-.time-stat__total strong { font-size: 2.25rem; font-weight: 700; color: var(--color-navy); margin-right: 0.15rem; }
-.time-stat__top { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--color-border); }
-.time-stat__top li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid var(--color-border); font-size: 1rem; }
-.time-stat__top li:last-child { border-bottom: 0; padding-bottom: 0; }
-.time-stat__top strong { color: var(--color-navy); white-space: nowrap; }
-.time-summary__more { margin: 1rem 0 0; }
-.time-summary__more a { color: var(--color-primary); font-weight: 600; text-decoration: none; }
-.time-summary__more a:hover { text-decoration: underline; }
-@media (max-width: 760px) { .time-summary { grid-template-columns: 1fr; } }
-/* レベニューアーキテクチャ：説明と循環図を横に並べ、図を小さくする */
-@media (min-width: 961px) {
-	.why--flag-only > .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 3rem; align-items: center; }
-	.why--flag-only .why-flag { display: block; }
-	.why--flag-only .why-flag h2 { margin-bottom: 1.25rem; }
-	.why--flag-only .flag-body .btn { margin-top: 1.25rem; }
-	.why--flag-only .revenue-map { margin: 0; }
-	.why--flag-only .revenue-map__label { display: none; }
-	.why--flag-only .revenue-cycle { max-width: 560px; }
-	.why--flag-only figcaption { font-size: 0.875rem; }
-}
-/* 紫は「押すもの」の中でも、相談と Revenue CRM の主ボタンと文中リンクだけ。副ボタンは紺の枠線 */
-.btn--secondary, .btn--outline-primary { background: #fff; color: var(--color-navy); border: 1.5px solid var(--color-navy); }
-.btn--secondary:hover, .btn--outline-primary:hover { background: #F1F5F9; color: var(--color-navy); }
-
-.home-crm::after { background: radial-gradient(circle, rgba(135,88,201,0.12), rgba(135,88,201,0) 70%); }
 </style>

@@ -209,9 +209,21 @@ export function fmtDate(d: Date, lang: Lang): string {
  * 無い記事は scripts/generate-eyecatches.mjs が出す文字の SVG に落ちる（写真ができたら差し替える）。
  */
 const HERO_FILENAMES: Record<string, string> = {
-  'new-project-promised-before-checking-team-capacity': 'new-project-promised-before-checking-team-capacity-20261203',
-  'homework-reminders-for-lessons-with-no-homework': 'homework-reminders-for-lessons-with-no-homework-20261203',
+  'homework-reminders-for-lessons-with-no-homework': 'homework-reminders-for-lessons-with-no-homework-recraft-api-20261207',
+  'linkedin-prospects-stay-in-personal-bookmarks': 'linkedin-prospects-stay-in-personal-bookmarks-recraft-api-20261207',
+  'morning-booking-slots-for-an-afternoon-only-teacher': 'morning-booking-slots-for-an-afternoon-only-teacher-recraft-api-20261207',
+  'new-project-promised-before-checking-team-capacity': 'new-project-promised-before-checking-team-capacity-recraft-api-20261207',
+  'new-teacher-missing-from-lesson-log-choices': 'new-teacher-missing-from-lesson-log-choices-recraft-api-20261207',
+  'partner-referrals-lost-after-the-introduction': 'partner-referrals-lost-after-the-introduction-recraft-api-20261207',
+  'reseller-share-terms-live-in-spreadsheets': 'reseller-share-terms-live-in-spreadsheets-recraft-api-20261207',
+  'reviewed-homework-gets-no-feedback': 'reviewed-homework-gets-no-feedback-recraft-api-20261207',
+  'sales-call-starts-before-support-history-is-checked': 'sales-call-starts-before-support-history-is-checked-recraft-api-20261207',
   'starting-a-deal-means-finding-the-same-contact-again': 'starting-a-deal-means-finding-the-same-contact-again-woman-20261113',
+  'stop-school-fees-without-changing-student-status': 'stop-school-fees-without-changing-student-status-recraft-api-20261207',
+  'support-history-stays-in-a-separate-spreadsheet': 'support-history-stays-in-a-separate-spreadsheet-recraft-api-20261207',
+  'team-member-cannot-see-their-own-capacity': 'team-member-cannot-see-their-own-capacity-recraft-api-20261207',
+  'term-end-lesson-records-copied-profile-by-profile': 'term-end-lesson-records-copied-profile-by-profile-recraft-api-20261207',
+  'unconfirmed-line-friends-mixed-with-trial-bookings': 'unconfirmed-line-friends-mixed-with-trial-bookings-recraft-api-20261207',
 };
 
 export function eyecatchPath(lang: Lang, slug: string): string {

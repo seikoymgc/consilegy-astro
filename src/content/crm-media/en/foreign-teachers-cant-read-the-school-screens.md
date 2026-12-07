@@ -6,10 +6,11 @@ category: "setup"
 pain: "Teachers who don't read the language of the admin screens hand over lesson notes on paper or in chat, and someone in the office retypes them. Records arrive late and thin, and the teacher can't open their own students' profiles"
 feature: "The JA / EN switch at the top right of the screen (it changes the menus, buttons and profile labels in that person's browser only)"
 screens: "JA / EN at the top right. On the student profile: + Log lesson, 📅 Book next lesson, 💬 Send on LINE, 📄 Progress report. Homework inbox: Mark as reviewed. More: Calendar, Profile field names"
-sources: "src/school-app/lib/lang.ts / src/school-app/lib/render.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/mock-body.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/invite-email.ts / src/school-app/lib/line-templates.ts / src/app/school/page.tsx / src/app/api/school-app/student/detail/route.ts / src/app/api/school-app/ai-report/route.ts (crm 8076168; English display from bd9b8d3)"
+sources: "src/school-app/lib/lang.ts / src/school-app/lib/render.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/mock-body.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/invite-email.ts / src/school-app/lib/line-templates.ts / src/app/school/page.tsx / src/app/api/school-app/student/detail/route.ts / src/app/api/school-app/ai-report/route.ts (crm 8076168; English display from bd9b8d3) / src/app/api/school-app/invite/route.ts / src/school-app/lib/invite-email.ts（招待メールの言語はcrm 72f1832で確認）"
 segment: "b2c"
 edition: "school"
 date: 2026-11-04
+updated: 2026-12-08
 author: "Revenue CRM Customer Support"
 ---
 It's 9 p.m. at a language school in Japan. After the last lesson, your English teacher leaves a handwritten note on the office desk and heads home. A great teacher. But the admin screens are in Japanese, so they never open them.
@@ -48,7 +49,7 @@ A few more things to know:
 - The 💬 Send on LINE templates are Japanese and reach students in Japanese, and the confirmation box before sending is Japanese too. Don't leave the final check to someone who can't read it
 - Nearly all confirmation and error pop-ups stay in Japanese, and so does the hint on the submit button when a field is missing
 - To log lessons, a teacher needs an account and a place under 🎓 Teachers by lesson type. Lesson type and teacher are required, and a name not listed for that type is rejected
-- Invitation emails are Japanese only. The account setup page has its own switch, but that choice doesn't carry over after login, and the screen stays in the school's language until EN is pressed. Have a Japanese-reading colleague sit with the teacher for the first login
+- Invitation emails can be sent in Japanese or English. See [choosing the email language and resending invitations](/en/crm/media/b2c/school-invitation-arrives-in-the-wrong-language/). The email language and the interface language are separate; use JA or EN at the top right for the interface.
 - Names your school created aren't translated. Field names changed under Profile field names appear as you wrote them, and so do custom lesson types
 - Translation works from a fixed dictionary, so some Japanese will remain
 - There are two languages only: JA and EN

@@ -6,10 +6,11 @@ category: "setup"
 pain: "外国人の先生が日本語の管理画面を読めず、レッスンの記録を紙やチャットで渡し、事務の人があとから打ち直している。記録は遅れ、薄くなり、先生は生徒のカルテを自分で見られない"
 feature: "画面の言語の切り替え（画面右上の「JA」「EN」。その人のブラウザだけ、メニュー・ボタン・カルテの言葉が英語になる）"
 screens: "画面右上の「JA」「EN」；生徒のカルテ「＋ レッスン記録」「📅 次回予約を登録」「💬 LINEで送る」「📄 進捗レポート」；「📩 届いた課題」の「確認済みにする」；「もっと」→「📅 カレンダー」；「もっと」→「📝 カルテの項目名」"
-sources: "src/school-app/lib/lang.ts / src/school-app/lib/render.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/mock-body.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/invite-email.ts / src/school-app/lib/line-templates.ts / src/app/school/page.tsx / src/app/api/school-app/student/detail/route.ts / src/app/api/school-app/ai-report/route.ts（crm 8076168 時点。英語表示は bd9b8d3）"
+sources: "src/school-app/lib/lang.ts / src/school-app/lib/render.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/mock-body.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/invite-email.ts / src/school-app/lib/line-templates.ts / src/app/school/page.tsx / src/app/api/school-app/student/detail/route.ts / src/app/api/school-app/ai-report/route.ts（crm 8076168 時点。英語表示は bd9b8d3） / src/app/api/school-app/invite/route.ts / src/school-app/lib/invite-email.ts（招待メールの言語はcrm 72f1832で確認）"
 segment: "b2c"
 edition: "school"
 date: 2026-11-04
+updated: 2026-12-08
 author: "Revenue CRM CS担当"
 ---
 英会話教室の夜9時。最後のレッスンを終えた先生が、事務の人の机に手書きのメモを置いて帰ります。"Thanks, see you tomorrow!" 教えるのは抜群にうまい先生です。ただ、管理画面は日本語なので開けません。
@@ -48,7 +49,7 @@ author: "Revenue CRM CS担当"
 - 「💬 LINEで送る」の定型文は日本語で、生徒にも日本語で届きます。送信前の確認の小窓も日本語です。文面の確認は、先生に任せきりにしないほうが安全です
 - 確認やエラーの小窓は、ほぼすべて日本語のままです。入力が足りないときに送信ボタンに出る案内も日本語です
 - 記録を書くには、先生のアカウントと、「🎓 種別ごとの担当」への登録が要ります。レッスン種別と講師を選ぶ欄が必須で、その種別の担当にいない名前では記録できません
-- 招待メールは日本語だけです。招待後の設定画面にも切り替えがありますが、そこで選んだ言語はログイン後に引き継がれません。押すまでは教室の言語で出るので、最初の1回は日本語の読める人が横について「EN」を押してもらいます
+- 招待メールは、発行前に日本語か英語を選べます。[メールの言語選択と再送の手順](/crm/media/b2c/school-invitation-arrives-in-the-wrong-language/)を確認してください。メールの言語と、ログイン後の画面の言語は別です。画面は右上の「JA」「EN」で切り替えます。
 - 教室で付けた名前は訳されません。「📝 カルテの項目名」で変えた項目名は、付けた言葉のまま出ます。独自のレッスン種別も同じです
 - 訳は決まった言葉の辞書によるもので、日本語が残る箇所があります
 - 言語は「JA」「EN」の2つだけです

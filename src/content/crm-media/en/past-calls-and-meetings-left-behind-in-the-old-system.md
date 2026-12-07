@@ -6,11 +6,12 @@ category: "input"
 pain: "Companies, contacts and open deals made it into the new CRM, but years of call, meeting and visit history stayed in the old system or in a spreadsheet export. When a new owner opens a contact, the history starts on the day you switched"
 feature: "Activity history CSV import (Import CSV on the Activities page. Reads date, type, subject, body, outcome, contact email, company, deal name and owner, and places each activity on the contact, company and deal Activity tabs at its original date)"
 screens: "Sidebar Activities → Import CSV (top right) → Download the CSV template → choose a file → Import preview (Recognized columns, Unrecognized:) → Import (count) → Import complete (skipped as duplicates, notes to check, errors; lists: Errors (not imported), Skipped (already exists), Check these (imported)); Activity tab on contact, company and deal pages"
-sources: "src/app/(dashboard)/activities/page.tsx / src/app/(dashboard)/activities/activities-import-button.tsx / src/components/csv-import-dialog.tsx / src/app/api/activities/import/route.ts / src/lib/crm/csv-import-http.ts / src/lib/crm/csv-import.ts / src/lib/csv-import.ts / src/lib/crm/activities.ts / src/components/activity-timeline.tsx / src/app/(dashboard)/contacts/[id]/page.tsx / src/app/(dashboard)/companies/[id]/page.tsx / src/app/(dashboard)/deals/[id]/page.tsx / docs/product/CSVインポート/項目定義.md (crm #397, #398, #399)"
+sources: "src/app/(dashboard)/activities/page.tsx / src/app/(dashboard)/activities/activities-import-button.tsx / src/components/csv-import-dialog.tsx / src/app/api/activities/import/route.ts / src/lib/crm/csv-import-http.ts / src/lib/crm/csv-import.ts / src/lib/csv-import.ts / src/lib/crm/activities.ts / src/components/activity-timeline.tsx / src/app/(dashboard)/contacts/[id]/page.tsx / src/app/(dashboard)/companies/[id]/page.tsx / src/app/(dashboard)/deals/[id]/page.tsx / docs/product/CSVインポート/項目定義.md (crm #397, #398, #399) / src/app/api/activities/import/[batchId]/route.ts / src/app/(dashboard)/activities/activities-table.tsx (activity deletion and contact creation checked at crm 72f1832)"
 segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-10-31
+updated: 2026-12-08
 author: "Revenue CRM Customer Support"
 ---
 Migration day went well. Companies, contacts and open deals are all in the new system, and whoever ran the project is finally sleeping properly.
@@ -39,8 +40,8 @@ Check Recognized columns and Unrecognized: in the preview, click Import, and the
 
 Five things to know before you load five years of history:
 
-- Imported activities can't be edited or deleted from the screen. Start with about five rows you wouldn't mind keeping, look at how they appear on the timeline, then load the rest
-- Activities only link to records that already exist. Import companies, then contacts, then deals, then activities. Contacts are matched by email, so old entries for people without an email address won't attach to a contact, though they can still attach to the company
+- Imported activities can be deleted as one import from its results screen, or selected and deleted from the Activities list. Deletion requires permission and cannot be undone. Contacts created by the import are kept. See [undoing a mistaken activity import](/en/crm/media/b2b/activity-import-added-the-wrong-records/), and check a small sample for content and links before loading the rest
+- Create companies and deals first. Contacts are matched by email, or by the Customer name (or Contact name) column plus company when the email is blank. Creating new contacts is enabled by default, so check the results and links for unintended additions
 - If a deal name matches more than one deal at the same company, or none, the activity is saved without the deal and flagged under Check these
 - An activity linked only to a company appears on the company page, not on any contact page
 - Rows dated in the future come in as scheduled activities rather than completed ones. Make sure your export doesn't include upcoming meetings by accident
@@ -55,4 +56,4 @@ This week, pick your single longest-running customer and export just that accoun
 
 Once one account looks right, deciding whether to move the rest takes about a minute.
 
-Try the demo with just an email address. Choose **Startups & SMBs (standard)**, and Import CSV is on the Activities page. The demo is shared and imported activities can't be removed, so download the template and look at the flow without loading real records. [Try the demo](https://crm.consilegy.com/demos?edition=demo&lang=en)
+Try the demo with just an email address. Choose **Startups & SMBs (standard)**, and Import CSV is on the Activities page. The demo is shared. Do not upload files or delete records; view the template and the import entry point only. [Try the demo](https://crm.consilegy.com/demos?edition=demo&lang=en)

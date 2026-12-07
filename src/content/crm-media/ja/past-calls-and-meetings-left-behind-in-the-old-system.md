@@ -6,12 +6,12 @@ category: "input"
 pain: "顧客と会社と商談は新しいCRMに移したが、何年分もの電話・打ち合わせ・訪問の記録は古いシステムやスプレッドシートに残ったまま。新しい担当がコンタクトを開いても、履歴は乗り換えた日から始まっている"
 feature: "活動履歴のCSVインポート（アクティビティ一覧の「CSVインポート」。日時・種類・件名・内容・結果・コンタクトメール・会社名・商談名・営業担当を読み、その日時でコンタクト・会社・商談の「アクティビティ」に並ぶ）"
 screens: "サイドバー「アクティビティ」→ 右上「CSVインポート」→「テンプレート（CSV）をダウンロード」→ ファイルを選ぶ →「インポートのプレビュー」（「認識されたカラム」「未認識:」）→「（件数）件をインポート」→「インポート完了」（件数の下に「エラー（登録されていません）」「スキップ（既にあるデータ）」「確認が必要な点（登録はされています）」）；コンタクト・会社・商談の詳細の「アクティビティ」タブ"
-sources: "src/app/(dashboard)/activities/page.tsx / src/app/(dashboard)/activities/activities-import-button.tsx / src/components/csv-import-dialog.tsx / src/app/api/activities/import/route.ts / src/lib/crm/csv-import-http.ts / src/lib/crm/csv-import.ts / src/lib/csv-import.ts / src/lib/crm/activities.ts / src/components/activity-timeline.tsx / src/app/(dashboard)/contacts/[id]/page.tsx / src/app/(dashboard)/companies/[id]/page.tsx / src/app/(dashboard)/deals/[id]/page.tsx / docs/product/CSVインポート/項目定義.md（crm #397・#398・#399）"
+sources: "src/app/(dashboard)/activities/page.tsx / src/app/(dashboard)/activities/activities-import-button.tsx / src/components/csv-import-dialog.tsx / src/app/api/activities/import/route.ts / src/lib/crm/csv-import-http.ts / src/lib/crm/csv-import.ts / src/lib/csv-import.ts / src/lib/crm/activities.ts / src/components/activity-timeline.tsx / src/app/(dashboard)/contacts/[id]/page.tsx / src/app/(dashboard)/companies/[id]/page.tsx / src/app/(dashboard)/deals/[id]/page.tsx / docs/product/CSVインポート/項目定義.md（crm #397・#398・#399） / src/app/api/activities/import/[batchId]/route.ts / src/app/(dashboard)/activities/activities-table.tsx (activity deletion and contact creation checked at crm 72f1832)"
 segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-10-31
-updated: 2026-11-20
+updated: 2026-12-08
 author: "Revenue CRM CS担当"
 ---
 乗り換えの初日。会社も、コンタクトも、進行中の商談も、新しい顧客管理システムにきれいに入りました。移行担当はほっとしています。
@@ -38,8 +38,8 @@ author: "Revenue CRM CS担当"
 
 注意が5つあります。
 
-- 取り込んだ活動は、画面から直すことも消すこともできません。いきなり全件ではなく、まず残っても困らない5行ほどで試し、タイムラインの見え方を確かめてから残りを入れてください
-- つながる先は、すでに登録済みの記録だけです。会社 → コンタクト → 商談 → 活動の順に入れてください。コンタクトはメールアドレスで探すので、古い記録にメールアドレスが無い人には紐づきません（会社名だけでもつながります）
+- 取り込んだ活動は、取り込み結果から1回分を削除したり、一覧で選んで削除したりできます。ただし削除には権限が必要で、元に戻せません。取り込みで新しく作られたコンタクトは残ります。[誤った取り込みを取り消す手順](/crm/media/b2b/activity-import-added-the-wrong-records/)を確認し、まず少数の行で内容と紐付きを確かめてから残りを入れてください
+- 会社と商談は先に登録します。コンタクトはメールアドレスで照合し、メールが空なら「お客様名」（または「氏名」）の列の名前と会社で探します。初期設定では新しいコンタクトの作成がオンになっているため、意図せず追加されていないか、結果と紐付きを確認してください
 - 商談名が同じ会社の中で重なっていたり見つからなかったりすると、商談には紐づかずに入り、「確認が必要な点」に出ます
 - 会社だけに紐づいた活動は、会社の画面にだけ並びます。コンタクトの画面には出ません
 - 未来の日時の行は、終わった活動ではなく予定として入ります。書き出したファイルに先の予定が混じっていないか見てください
@@ -54,4 +54,4 @@ author: "Revenue CRM CS担当"
 
 1社で見え方が分かれば、残りを流すかどうかは、その場で決められます。
 
-メールアドレスだけで試せるデモで「スタートアップ・中小企業（標準版）」を選ぶと、「アクティビティ」に「CSVインポート」があります。デモは共有で、入れた活動は消せません。実際の記録は入れず、テンプレートを取って画面の流れを見るところまでにしてください。[デモを試す](https://crm.consilegy.com/demos?edition=demo&lang=ja)
+メールアドレスだけで試せるデモで「スタートアップ・中小企業（標準版）」を選ぶと、「アクティビティ」に「CSVインポート」があります。デモは共有です。ファイルのアップロードや削除は行わず、テンプレートと取り込みの入口を見るところまでにしてください。[デモを試す](https://crm.consilegy.com/demos?edition=demo&lang=ja)

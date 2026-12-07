@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/mock-body.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/authz.ts / src/school-app/lib/supabase.ts / src/school-app/lib/invite-link.ts / src/school-app/lib/invite-email.ts / src/app/api/school-app/invite/route.ts / src/app/api/school-app/invite/link/route.ts / src/app/api/school-app/invite/resend/route.ts / src/app/api/school-app/invite/cancel/route.ts / src/app/api/school-app/users/coach/route.ts / src/app/school/invite/[token]/route.ts / src/app/school/invite/setup/InviteSetupClient.tsx / src/school-app/lib/demo-seed.ts / src/school-app/lib/school-terms.ts / src/app/school/page.tsx"
 date: 2026-10-10
-updated: 2026-11-20
+updated: 2026-12-08
 author: "Revenue CRM CS担当"
 ---
 4月の最初の月曜。新しい先生が2人入ります。代表は朝、自分のメールアドレスとパスワードを付箋に書いて渡します。「とりあえず、これで入ってください」。その日から、3人が同じログインを使います。
@@ -39,7 +39,7 @@ author: "Revenue CRM CS担当"
 2. 「＋ 招待リンクを発行」を押し、相手のメールアドレスを入れます
 3. 招待メールが送られ、同じ招待のURLが画面にも出ます。メールが届かない相手には、そのURLを直接渡せます
 
-招待メールには、入り方が2つ書かれています（同じメールアドレスのアカウントをすでに持っている人には仮パスワードは載らず、リンクだけです）。1つはリンクで、発行から3日間、1回きり有効です。もう1つは仮パスワードで、こちらに期限はありませんが、本人がパスワードを決めた時点で使えなくなります。どちらで入っても、最初に「お名前」と「パスワード」（8文字以上）と「確認用パスワード」を入れ、「設定して開始」を押します。
+招待メールには、入り方が2つ書かれています（同じメールアドレスのアカウントをすでに持っている人には仮パスワードは載らず、リンクと普段のパスワードで入る案内が届きます）。1つはリンクで、発行から3日間、1回きり有効です。もう1つは仮パスワードで、こちらに期限はありませんが、本人がパスワードを決めた時点で使えなくなります。どちらで入っても、最初に「お名前」と「パスワード」（8文字以上）と「確認用パスワード」を入れ、「設定して開始」を押します。
 
 役割の決まりです。
 

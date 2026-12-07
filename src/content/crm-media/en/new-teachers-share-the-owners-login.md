@@ -10,7 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/mock-body.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/authz.ts / src/school-app/lib/supabase.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/invite-link.ts / src/school-app/lib/invite-email.ts / src/app/api/school-app/invite/route.ts / src/app/api/school-app/invite/link/route.ts / src/app/api/school-app/invite/resend/route.ts / src/app/api/school-app/invite/cancel/route.ts / src/app/api/school-app/users/coach/route.ts / src/app/school/invite/[token]/route.ts / src/app/school/invite/setup/InviteSetupClient.tsx / src/school-app/lib/demo-seed.ts / src/school-app/lib/html-en.ts / src/school-app/lib/school-terms.ts / src/app/school/page.tsx"
 date: 2026-10-10
-updated: 2026-11-20
+updated: 2026-12-08
 author: "Revenue CRM Customer Support"
 ---
 First Monday of the new term. Two teachers are starting. The owner writes their own email and password on a sticky note and hands it over. "Just use this for now." From that day, three people work under one login.
@@ -39,7 +39,7 @@ Three steps.
 2. Press "+ Issue invite link" and type the person's email address
 3. An invitation email goes out, and the same invite URL is shown on your screen. If the email does not arrive, hand the URL over yourself
 
-The invitation email, which is written in Japanese, offers two ways in (if the address already has an account, it carries only the link, not a temporary password). One is a link that works once and expires three days after it is issued. The other is a temporary password with no expiry, which stops working once the person has set their own. Either way, the first screen opens in Japanese. Tap EN at the top right and it asks for "Name", "Password" (eight characters or more) and "Confirm password", and then "Start".
+Before issuing the invitation, select Japanese or English for the email. The message offers two ways in (if the address already has an account, it includes the link and instructions to use the usual password, not a temporary password). One is a link that works once and expires three days after it is issued. The other is a temporary password with no expiry, which stops working once the person has set their own. Either way, the first screen opens in Japanese. Tap EN at the top right and it asks for "Name", "Password" (eight characters or more) and "Confirm password", and then "Start".
 
 How the roles work.
 

@@ -32,7 +32,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <div style="max-width: 1120px; margin: 0 auto; padding: 88px 24px 96px; display: flex; gap: 56px; align-items: center; flex-wrap: wrap">
 <div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 24px">
 <p style="margin: 0; font-size: 15px; font-weight: 600; color: #FFFFFF; letter-spacing: .02em">顧客管理と、マーケティング・営業の仕組みづくりの会社</p>
-<h1 class="tp-hero-h1" style="margin: 0; font-size: 40px; line-height: 1.35; font-weight: 600; color: #FFFFFF">売上が伸びる。<br>仕事が楽になる。<br>「あの人しか知らない」が、<br>なくなる。</h1>
+<h1 class="tp-hero-h1" style="margin: 0; font-size: 40px; line-height: 1.35; font-weight: 600; color: #FFFFFF">売上が伸びる。<br>仕事が楽になる。<br><span class="tp-h1-line"><span class="tp-nb">「あの人しか知らない」</span>が、</span><span class="tp-h1-line">なくなる。</span></h1>
 <p style="margin: 0; font-size: 17px; color: rgba(255,255,255,.9); max-width: 560px">マーケティング・営業から契約後の顧客対応まで。業務の流れと仕組みを、貴社のやり方に合わせて整えます。</p>
 <div style="display: flex; gap: 14px; flex-wrap: wrap; align-items: center">
 <a href="/contact/" class="tp-btn tp-btn--inv">無料で相談する<span aria-hidden="true" style="margin-left: 10px">→</span></a>
@@ -251,8 +251,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 		.tp { padding-bottom: 72px; }
 		.tp-sp-cta { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: #FFFFFF; border-top: 1px solid #E2E8F0; box-shadow: 0 -2px 8px rgba(15,23,42,.08); }
 		.tp-sp-cta .tp-btn { width: 100%; }
-		.tp-hero-h1 { font-size: 32px !important; }
+		.tp-hero-h1 { font-size: min(30px, calc((100vw - 48px) / 10.8)) !important; }
 		.tp h2 { font-size: 26px !important; }
 		.tp h3 { font-size: 19px !important; }
 	}
+	.tp-h1-line { display: inline-block; }
+	.tp-nb { display: inline-block; white-space: nowrap; }
+	@media (max-width: 767px) { .tp-h1-line { display: inline; } }
 </style>

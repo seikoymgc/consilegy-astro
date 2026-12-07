@@ -1,5 +1,5 @@
 ---
-title: "A paused Japan programme needs a review date and a restart condition"
+title: "Paused until the data is ready? Set a review date and an owner"
 description: "A pause needs a review date, the evidence required to restart and a person responsible for deciding. State what happens if the evidence is still missing on that date."
 publishedAt: 2026-09-07
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Does your Japan customer success playbook have a customer-side owner?"
+title: "Why an imported customer success playbook turns renewals into status updates"
 description: "Check who on the customer side will explain the results internally. If that role is unassigned, include the supporting materials and ownership in the account plan."
 publishedAt: 2026-08-18
 updatedAt: 2026-10-17

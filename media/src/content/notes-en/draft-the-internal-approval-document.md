@@ -1,5 +1,5 @@
 ---
-title: "Help the Japan buyer prepare a draft business case"
+title: "How sales can help a Japanese buyer draft the internal business case"
 description: "Headquarters tells the Japan team to have the champion build the internal business case. In Japan that document is a ringi, it circulates to people your reps will never meet, and your champion has never written one for a product like yours. Here is what to hand over instead, and which CRM fields to add."
 publishedAt: 2026-08-13
 updatedAt: 2026-10-17

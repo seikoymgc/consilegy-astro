@@ -1,5 +1,5 @@
 ---
-title: "Japan CRM adoption rises when the tool asks less of people"
+title: "Why CRM adoption stalls and how to reduce what the tool asks of people"
 description: "List the entry, configuration and upkeep work the CRM requires. Remove work that serves no decision, then train people on the tasks that remain."
 publishedAt: 2026-09-29
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "How to Define a Lead Count in Japan So HQ and Japan Agree"
+title: "What counts as a lead? Defining lead count so Japan and HQ agree"
 description: "A lead count is the number of prospects that meet a counting rule your company has chosen. Three lines decide it: unit, entry point, and exclusions. A guide for HQ and Japan teams, with three Japanese surveys."
 publishedAt: 2026-10-06
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Why Your Japan Team Ignores KPIs: Translate Them to Actions"
+title: "Why sales teams ignore KPIs and how to turn them into daily actions"
 description: "For each KPI assigned to the field, name an action the team can take. Keep outcome reporting, but separate it from the measures people use to decide their next task."
 publishedAt: 2026-10-08
 updatedAt: 2026-10-17

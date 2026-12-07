@@ -1,5 +1,5 @@
 ---
-title: "Japan attribution: agree the decision before debating the weights"
+title: "Marketing attribution: decide which budget call it informs first"
 description: "Decide which budget choice the attribution report must support. Keep a traceable link between campaigns and opportunities and state what the records cannot establish."
 publishedAt: 2026-08-31
 updatedAt: 2026-10-17

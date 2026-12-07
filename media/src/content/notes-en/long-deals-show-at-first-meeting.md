@@ -1,5 +1,5 @@
 ---
-title: "Japan deal cycle length can be estimated at the first meeting"
+title: "How to spot a long Japanese sales cycle at the first meeting"
 description: "HQ benchmarks a Japan deal against the global average cycle and asks why it is slow. Much of the cycle was likely shaped before your rep walked in. In Japanese large-ticket purchases, the buyer is about 40% of the way through the process by the time they engage a vendor. Record three things at the first meeting, estimate the cycle from them, and check the estimate against your own data three months later."
 publishedAt: 2026-10-01
 updatedAt: 2026-10-17

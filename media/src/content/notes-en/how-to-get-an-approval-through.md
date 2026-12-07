@@ -1,5 +1,5 @@
 ---
-title: "Three materials to support a Japanese ringi approval"
+title: "Three materials that help a Japanese ringi approval pass"
 description: "Prepare a comparison, a quote with its conditions, and a draft business case. Make the assumptions visible so the buyer can adapt the materials for internal approval."
 publishedAt: 2026-10-07
 updatedAt: 2026-10-17

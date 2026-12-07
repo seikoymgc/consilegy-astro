@@ -1,5 +1,5 @@
 ---
-title: "Explain Japan deal timing through the approval process"
+title: "Why Japanese B2B deals take longer and how to explain it to HQ"
 description: "Show HQ the approval steps, the current point of delay and the next condition for progress. Test the explanation against your own deal history rather than attributing it to culture."
 publishedAt: 2026-07-24
 updatedAt: 2026-10-17

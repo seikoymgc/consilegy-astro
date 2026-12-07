@@ -1,5 +1,5 @@
 ---
-title: "In Japan, legal review is a deal stage, not post-signature paperwork"
+title: "Legal review in Japan starts before the contract arrives"
 description: "Price agreed, product agreed, then you send the contract and the deal goes quiet. What stalls it is rarely a clause. It is that nobody owns the answer or the date. Japanese survey data (n=330) on when legal joins the evaluation, the five places Japanese counsel always marks up, and the one page to send ahead of the contract."
 publishedAt: 2026-09-03
 updatedAt: 2026-11-08

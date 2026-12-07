@@ -1,5 +1,5 @@
 ---
-title: "Japan metrics you drop still need an owner and a cadence"
+title: "Cutting KPIs from the exec meeting? Give the dropped ones an owner"
 description: "Give every metric removed from the regional review an owner, a review date and a decision it supports. Shortening the meeting should not leave a business risk unmonitored."
 publishedAt: 2026-09-19
 updatedAt: 2026-10-17

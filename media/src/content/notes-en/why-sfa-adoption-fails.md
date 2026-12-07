@@ -1,5 +1,5 @@
 ---
-title: "Japan CRM adoption: examine the work, the records and their use"
+title: "Why sales teams don't use the CRM: look at how records are used"
 description: "Reduce unnecessary data entry and make the remaining records useful in deal preparation and the weekly review. Verify both effort and use before declaring adoption fixed."
 publishedAt: 2026-10-05
 updatedAt: 2026-10-17

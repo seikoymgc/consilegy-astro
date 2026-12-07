@@ -1,5 +1,5 @@
 ---
-title: "Open rates from your Japan list are not evidence of intent"
+title: "Why email open rates should not drive your marketing decisions"
 description: "Your Japan open rate comes back at or above the EMEA number, HQ reads that as engagement, and two quarters later the pipeline still has not moved. The number cannot carry that weight: a recorded open may be a proxy fetching an image on delivery. Here is what Apple and Google actually document, and what to instrument instead."
 publishedAt: 2026-09-15
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Add a restart condition to lost deals in Japan"
+title: "Closing a lost deal with a condition for reopening it"
 description: "Record the reason for loss, the change that would justify another conversation and a check date while the rep still has the context."
 publishedAt: 2026-10-12
 updatedAt: 2026-10-17

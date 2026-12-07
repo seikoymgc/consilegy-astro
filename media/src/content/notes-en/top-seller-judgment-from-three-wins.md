@@ -1,5 +1,5 @@
 ---
-title: "Before your best Japan rep leaves, open three of their wins"
+title: "Reducing dependence on your top rep: review three of their wins"
 description: "Asking your best Japan rep to write up their playbook rarely captures their judgment. Open three of their won deals with them, ask what they saw on the day each stage moved, and file the answers as stage exit criteria, triggers and walk-away rules. Then test them on the rest of the team's deals before they become the Japan standard."
 publishedAt: 2026-10-31
 category: sales

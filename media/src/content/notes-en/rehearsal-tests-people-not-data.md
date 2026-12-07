@@ -1,5 +1,5 @@
 ---
-title: "Global CRM rollouts: what Japan’s go-live sign-off covers"
+title: "What a CRM go-live rehearsal should test beyond data migration"
 description: "Apply general acceptance principles to the Japan team’s part of a global CRM rollout. Check what local handover evidence the go-live sign-off covers, and use existing test results where they are sufficient."
 publishedAt: 2026-09-27
 updatedAt: 2026-12-01

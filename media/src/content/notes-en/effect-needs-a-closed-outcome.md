@@ -1,5 +1,5 @@
 ---
-title: "When Japan reports a campaign is working, ask what has closed since"
+title: "Reporting campaign results: why lead numbers alone are not proof"
 description: "Separate response metrics from evidence about revenue. Label open deals as interim results; for closed deals, examine the connection to the campaign before claiming an effect."
 publishedAt: 2026-09-13
 updatedAt: 2026-10-17

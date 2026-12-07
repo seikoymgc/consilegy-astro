@@ -1,5 +1,5 @@
 ---
-title: "Distributor or direct: choosing your Japan entry model"
+title: "Partner or direct sales for Japan market entry: what to compare"
 description: "Compare speed to revenue with the evidence each route will leave in your own records. Agree what a partner will share about decisions, delays and losses before launch."
 publishedAt: 2026-08-10
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Japan's NRR looks healthy on your dashboard. Ask for the logo churn."
+title: "Logo churn vs revenue churn: what a healthy NRR can hide in Japan"
 description: "Read logo churn, gross revenue churn and NRR together. State the denominator for each and check customer concentration before drawing a conclusion about the region."
 publishedAt: 2026-08-15
 updatedAt: 2026-10-17

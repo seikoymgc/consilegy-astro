@@ -1,5 +1,5 @@
 ---
-title: "Japanese enterprise sales: references matter alongside features"
+title: "Why customer references weigh as much as features in Japanese enterprise sales"
 description: "Check both technical requirements and the buyer’s need for comparable references. Include support for the internal approval in the account plan."
 publishedAt: 2026-07-23
 updatedAt: 2026-10-17

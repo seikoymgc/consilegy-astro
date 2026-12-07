@@ -1,5 +1,5 @@
 ---
-title: "When to Upgrade a Free CRM Plan: Count Manual Work First"
+title: "When to upgrade from a free CRM plan: count the manual work"
 description: "Your Japan team is on a free CRM tier and HQ asks when it should move to a paid plan. The feature comparison table cannot answer that. What can is one sentence naming the manual task someone repeats every week and the decision that waits on it, and in Japan that sentence is also what gets a recurring cost approved internally."
 publishedAt: 2026-10-02
 updatedAt: 2026-10-17

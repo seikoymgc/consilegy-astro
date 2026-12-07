@@ -1,5 +1,5 @@
 ---
-title: "Measure your Japan system rollout before go-live, not after"
+title: "Measuring the impact of a system rollout starts before go-live"
 description: "When HQ rolls out a new CRM or sales system to Japan, the next quarterly review asks what changed. Without the same number measured before go-live there is nothing to compare against, because the new system holds no history. Pick one Japan workflow, define what counts as a case, make sure its start and end timestamps survive the rollout, measure before migration work begins, and agree the review date and threshold in the approval."
 publishedAt: 2026-10-24
 category: data

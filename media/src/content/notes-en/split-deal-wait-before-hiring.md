@@ -1,5 +1,5 @@
 ---
-title: "Japan sales hiring: separate cycle time from capacity"
+title: "Should you hire more sales reps in Japan? Separate cycle time from capacity"
 description: "A long Japan sales cycle does not settle a headcount request. Decide whether hiring should shorten a deal or increase the work the team can handle."
 publishedAt: 2026-11-11
 updatedAt: 2026-11-18

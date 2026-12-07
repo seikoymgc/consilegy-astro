@@ -1,5 +1,5 @@
 ---
-title: "Japan win rate up, revenue down: read all three numbers"
+title: "Win rate up but revenue down? Check these three numbers"
 description: "Compare deal count, win rate and average deal size on the same period and cohort. A higher win rate alone does not establish revenue growth."
 publishedAt: 2026-08-07
 updatedAt: 2026-10-17

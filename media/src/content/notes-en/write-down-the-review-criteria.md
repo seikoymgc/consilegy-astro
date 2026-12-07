@@ -1,5 +1,5 @@
 ---
-title: "Japan content review stalls when the bar lives in one head"
+title: "How to stop content reviews depending on one person"
 description: "When HQ can't read Japanese, every piece waits for one bilingual reviewer. Write their repeated comments down as yes-or-no questions, hand the first pass to a check, and keep people on the calls that carry real risk."
 publishedAt: 2026-10-25
 category: adoption

@@ -1,5 +1,5 @@
 ---
-title: "Japan sales meetings are up, bookings are flat: check what is waiting"
+title: "More sales meetings but flat bookings? Look at what deals are waiting for"
 description: "Before increasing Japan's meeting target again, distinguish seller work from buyer decisions. The last logged activity does not establish who owes the next action or whether more sales capacity will help."
 publishedAt: 2026-09-18
 updatedAt: 2026-11-23

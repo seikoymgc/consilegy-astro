@@ -1,5 +1,5 @@
 ---
-title: "Split Japan loss reasons by lead source to see what to fix"
+title: "Using loss analysis in marketing: break it down by lead source"
 description: "HQ marketing usually sees Japan's closed-lost reasons as one regional pie, which tells nobody which programme to fix. Lay the reasons out by the deal's original lead source instead. Where one Japan channel skews to one reason, that reason points to the one thing to change there: who the channel attracts, what it hands over, or when it hands over."
 publishedAt: 2026-11-01
 category: marketing

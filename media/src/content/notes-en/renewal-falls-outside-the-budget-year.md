@@ -1,5 +1,5 @@
 ---
-title: "Japan renewal dates that miss the customer's budget year"
+title: "Renewal dates that miss the customer's fiscal year in Japan"
 description: "Compare when the renewal conversation starts with when the customer's next budget is locked. If the conversation comes later, get next year's fee into the first purchase approval as a planned amount, and end the first term at the customer's fiscal year end."
 publishedAt: 2026-09-26
 updatedAt: 2026-10-17

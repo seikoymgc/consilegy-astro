@@ -1,5 +1,5 @@
 ---
-title: "Localising the product pages first is why your Japan launch produced no inbound"
+title: "Localising for Japan: start with case studies, not product pages"
 description: "The Japan localisation budget goes to the site, the product pages, the datasheets and the UI, in that order. Six months later the Japanese pages exist and inbound is flat. The problem is the order, not the volume. Here is how to sequence what gets localised, using what Japanese buyers say they cannot work out on their own."
 publishedAt: 2026-09-10
 updatedAt: 2026-10-17

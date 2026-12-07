@@ -1,5 +1,5 @@
 ---
-title: "Your Japan team came back from the show with 900 business cards"
+title: "Turning 900 trade show business cards into pipeline in Japan"
 description: "Record the conversation, its purpose and the agreed next step alongside each contact. Report partner discussions separately from prospective customer leads."
 publishedAt: 2026-08-17
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Why your 30-day quote expires inside Japan's approval cycle"
+title: "When to send a formal quote in Japan so it survives the approval cycle"
 description: "Distinguish an indicative price from a formal quote. Confirm configuration and the approval path before issuing the formal version, with validity that fits the buyer’s calendar."
 publishedAt: 2026-09-06
 updatedAt: 2026-10-17

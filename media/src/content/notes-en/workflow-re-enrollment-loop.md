@@ -1,5 +1,5 @@
 ---
-title: "Why your Japan workflow fired three times and nobody reported it"
+title: "Why a marketing automation workflow emails the same person three times"
 description: "If an automation writes a property used in its own trigger, test re-enrolment and external write-backs. Separate the trigger where needed and verify that repeated updates do not repeat the action."
 publishedAt: 2026-09-11
 updatedAt: 2026-10-17

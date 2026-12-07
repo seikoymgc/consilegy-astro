@@ -1,5 +1,5 @@
 ---
-title: "The first Japan sales call: check what the buyer has already decided"
+title: "What to ask in a first sales meeting with a Japanese buyer"
 description: "Check what the buyer has already evaluated before restarting discovery. Ask about competing options, budget and the next approval step, and investigate the gaps that remain."
 publishedAt: 2026-08-19
 updatedAt: 2026-10-17

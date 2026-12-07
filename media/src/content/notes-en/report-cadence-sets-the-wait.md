@@ -1,5 +1,5 @@
 ---
-title: "Your review cadence sets how long Japan waits for answers"
+title: "How reporting cadence decides how long your Japan team waits for answers"
 description: "Set review frequency around decisions the local team cannot make alone. Give urgent exceptions an escalation route so they do not wait for the next scheduled review."
 publishedAt: 2026-09-20
 updatedAt: 2026-10-17

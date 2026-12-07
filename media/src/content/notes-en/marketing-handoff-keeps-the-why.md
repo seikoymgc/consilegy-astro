@@ -1,5 +1,5 @@
 ---
-title: "When your Japan marketer leaves, keep 3 lines per programme"
+title: "When a marketer leaves, keep three lines on each programme"
 description: "When the one marketer in a Japan office moves on, HQ usually inherits a list of programmes and numbers with no reasons attached. Keep three lines per programme, written as it closes: why it started, who responded to what, and what happened after the handoff to sales."
 publishedAt: 2026-10-17
 category: marketing

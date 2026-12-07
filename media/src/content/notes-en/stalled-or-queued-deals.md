@@ -1,5 +1,5 @@
 ---
-title: "Stalled deals in Japan: is the deal dead or just queued?"
+title: "How to Tell If a Stalled Sales Deal in Japan Is Still Active"
 description: "A Japan deal 95 days in Negotiation with a next touch in April may be dead or simply waiting for the buyer's budget year. Ask who decides next, on what date and whether the deal is on the agenda. Keep the answer in its own date field, send material before that date, and treat any passed date as stalled until confirmed."
 publishedAt: 2026-11-03
 category: sales

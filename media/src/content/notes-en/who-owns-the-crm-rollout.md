@@ -1,5 +1,5 @@
 ---
-title: "Who should own your Japan CRM rollout (not the power user)"
+title: "Who Should Own CRM Implementation? Roles and Responsibilities"
 description: "Give the local CRM owner clear authority over the review agenda and operating rules. Separate those responsibilities from administration, and agree how global field changes are approved."
 publishedAt: 2026-08-16
 updatedAt: 2026-10-17

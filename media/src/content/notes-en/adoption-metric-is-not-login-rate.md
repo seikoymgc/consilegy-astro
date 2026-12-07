@@ -1,5 +1,5 @@
 ---
-title: "Japan CRM adoption: check record use as well as logins"
+title: "How to Measure CRM Adoption Beyond Login Rates"
 description: "HQ sees Japan at 90%+ weekly active users and calls the rollout a success, while the regional forecast still has to be collected verbally. Login and active-user metrics count the screen being opened, not what was decided from it. Here is what to measure instead in a Japan entity."
 publishedAt: 2026-08-09
 updatedAt: 2026-10-17

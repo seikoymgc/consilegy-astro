@@ -1,5 +1,5 @@
 ---
-title: "CRM access between Japan and headquarters: set the boundary"
+title: "CRM Access Control: Managing Permissions Between Japan and Global HQ"
 description: "Separate requests to hide records from requests to protect specific fields. Check the legal, contractual and operational reasons for each restriction before applying it."
 publishedAt: 2026-08-30
 updatedAt: 2026-11-21

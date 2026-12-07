@@ -1,5 +1,5 @@
 ---
-title: "Global CRM in Japan: decide what a local field is for"
+title: "Global CRM Implementation: When to Add Local Custom Fields"
 description: "Assess Japan field requests by their business use, shared meaning, and record requirements. A classification is not a tested migration procedure."
 publishedAt: 2026-10-19
 updatedAt: 2026-11-18

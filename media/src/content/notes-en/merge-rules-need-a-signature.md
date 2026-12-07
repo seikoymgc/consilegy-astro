@@ -1,5 +1,5 @@
 ---
-title: "Merging Duplicate CRM Records: Name the Approver First"
+title: "CRM Data Deduplication: What to Decide Before Merging Records"
 description: "Check recovery options and downstream effects before merging. Separate automatic merges, human review and records that must stay apart, and name the approver for exceptions."
 publishedAt: 2026-10-03
 updatedAt: 2026-10-17

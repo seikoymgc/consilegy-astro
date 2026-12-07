@@ -1,5 +1,5 @@
 ---
-title: "Your Japan team's conversion rates don't match HQ's? Start with the denominator"
+title: "Why Conversion Rates Differ Across Teams and How to Fix Them"
 description: "Before comparing conversion rates, align both the numerator and denominator, the unit of count and the cut-off date. Document any differences that remain."
 publishedAt: 2026-07-26
 updatedAt: 2026-10-17

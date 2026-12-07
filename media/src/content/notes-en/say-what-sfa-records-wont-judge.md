@@ -1,5 +1,5 @@
 ---
-title: "Japan CRM adoption: explain how records affect reviews"
+title: "CRM Adoption: Should CRM Data Be Used in Employee Performance Reviews?"
 description: "For a Japan rollout, distinguish deal support from individual evaluation. Late updates alone do not explain why a rep withheld information."
 publishedAt: 2026-10-20
 updatedAt: 2026-11-18

@@ -1,5 +1,5 @@
 ---
-title: "When Japan’s lost deals are all recorded as “price”"
+title: "Why Sales Teams Mark Lost Deals as Price and How to Fix It"
 description: "Give reps a way to record the buyer’s actual reason for stopping. Separate internal approval from price before using the loss report to set discount policy."
 publishedAt: 2026-08-05
 updatedAt: 2026-10-17

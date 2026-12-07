@@ -1,5 +1,5 @@
 ---
-title: "Japan SaaS churn benchmarks: why the mean is not a target"
+title: "SaaS Churn Benchmarks: Why Industry Averages Can Be Misleading"
 description: "A reported mean monthly churn of 3.01% is not automatically a suitable target for your Japan operation. Check the survey distribution, customer mix and calculation before reporting performance to headquarters."
 publishedAt: 2026-07-24
 updatedAt: 2026-11-25

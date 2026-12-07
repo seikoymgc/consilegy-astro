@@ -1,5 +1,5 @@
 ---
-title: "CRM migration in Japan: when they ask to move every field"
+title: "CRM Migration: How to Decide Which Fields to Keep"
 description: "Your Japan team asks to migrate every field from the legacy system and says the unused ones can be deleted later. They will not be. HubSpot's own documentation shows why: a property in use cannot be archived, and an archived property is permanently deleted after 90 days. Reframe the choice from keep-or-discard to CRM-property-or-readable-archive, and the negotiation ends."
 publishedAt: 2026-09-17
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Japan attribution: agree the decision before debating the weights"
+title: "Marketing Attribution: What to Decide Before Choosing an Attribution Model"
 description: "Decide which budget choice the attribution report must support. Keep a traceable link between campaigns and opportunities and state what the records cannot establish."
 publishedAt: 2026-08-31
 updatedAt: 2026-10-17

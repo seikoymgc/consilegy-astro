@@ -1,5 +1,5 @@
 ---
-title: "Japan lead SLA: decide where overdue leads go, not the hours"
+title: "Lead Response SLA: How to Handle Overdue Leads"
 description: "A global lead response SLA usually reaches the Japan team as a timer and a red number on the HQ dashboard. It holds only when something happens at the deadline. Measure the current time to first contact in Japan, then decide what stops the clock, where an overdue lead goes when the team is two people, and when to stop trying."
 publishedAt: 2026-10-29
 category: marketing

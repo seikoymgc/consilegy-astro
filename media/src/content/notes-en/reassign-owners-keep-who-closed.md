@@ -1,5 +1,5 @@
 ---
-title: "Before you reassign Japan accounts, freeze who closed them"
+title: "How to Reassign CRM Account Owners Without Losing Sales History"
 description: "When HQ bulk-reassigns Japan accounts after a rotation or departure, closed deals move to the new owner, rep rankings rewrite themselves, and owner-based automation fires. Copy the owner at close into its own field first, and transfer only open work."
 publishedAt: 2026-10-21
 category: crm

@@ -1,5 +1,5 @@
 ---
-title: "Log why a Japan deal was forecast, or misses go unexplained"
+title: "How to Improve Sales Forecast Accuracy With Better Deal Records"
 description: "At each forecast meeting, save the approval progress, budget timing and next owner of every counted deal as they stood that day. For a miss, compare those values with today's to separate a buyer-side change from a wrong first read."
 publishedAt: 2026-10-16
 updatedAt: 2026-10-17

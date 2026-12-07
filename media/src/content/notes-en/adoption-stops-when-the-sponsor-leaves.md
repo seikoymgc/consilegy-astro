@@ -1,5 +1,5 @@
 ---
-title: "Keeping a Japan CRM rollout running after its sponsor leaves"
+title: "CRM Implementation: What to Do Before Your Project Sponsor Leaves"
 description: "HQ mandates a CRM for a new Japan entity, and the sponsor who pushed it through checks the pipeline call every week. Entry holds up while they do. It does not fade gradually after that. It stops in the weeks after that sponsor moves to a different region, and the reason is not the mandate weakening. Here are the three things to hand over the week a transfer is announced."
 publishedAt: 2026-09-28
 updatedAt: 2026-10-17

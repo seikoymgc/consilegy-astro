@@ -1,5 +1,5 @@
 ---
-title: "Japan security check sheets: what to write in the No rows"
+title: "How to Answer the \"No\" Items on a Japanese Security Check Sheet"
 description: "Japan security check sheets are worth fixing from the No rows first. A Japanese IT team reads each No as work it will inherit after go-live. Japanese survey data (n=780 and n=330) on deadlines and who is involved, the three things to write next to every No, and who should write and approve them."
 publishedAt: 2026-11-08
 category: japan-gtm

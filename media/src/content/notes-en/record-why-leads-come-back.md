@@ -1,5 +1,5 @@
 ---
-title: "Four reasons to record when Japan sales returns a lead"
+title: "Why Sales Rejects Marketing Leads: 4 Reasons to Track"
 description: "Your Japan sales team does not follow up on the leads marketing passes over, and nobody records why. 'Low quality' does not say what to fix. Have sales pick one of four reasons when they decline a lead, and HQ can see whether the problem is targeting, timing, interest or the handoff itself."
 publishedAt: 2026-10-14
 updatedAt: 2026-10-17

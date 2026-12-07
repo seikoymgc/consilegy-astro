@@ -1,5 +1,5 @@
 ---
-title: "AI time saved by your Japan sales team needs a destination"
+title: "How to Turn Sales AI Time Savings Into More Customer Engagement"
 description: "AI tools save sellers time, but in a small Japan team that time can easily be absorbed by internal work, much of it reporting to HQ, before it reaches a customer. Give the saved time a destination (a list of stalled Japan deals), decide which internal outputs not to expand, and track the share of listed deals that got a next customer meeting rather than hours saved."
 publishedAt: 2026-10-23
 category: sales

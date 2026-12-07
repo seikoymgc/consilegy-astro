@@ -1,5 +1,5 @@
 ---
-title: "Adapt the Japan campaign, keep the global pipeline wiring"
+title: "How to Localize Global Marketing Campaigns for Japan"
 description: "Agree which content and scheduling choices the local team owns, and which metric definitions remain shared. Record the mapping so regional results remain comparable."
 publishedAt: 2026-09-23
 updatedAt: 2026-10-17

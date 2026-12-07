@@ -1,5 +1,5 @@
 ---
-title: "Japan lead handoffs: record the buyer action behind the score"
+title: "MQL Handoff: Why Buyer Behavior Matters More Than Lead Scores"
 description: "Your Japan team hits its MQL target, but pipeline does not move and local sales says the leads do not land. Handing off on behavior is not a new idea. What matters in Japan is which behaviors you can actually capture in large multi-stakeholder deals, how to migrate from the score-based MQL rule without breaking your numbers, and how often to change the definition."
 publishedAt: 2026-07-29
 updatedAt: 2026-10-17

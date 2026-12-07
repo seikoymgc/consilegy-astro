@@ -1,5 +1,5 @@
 ---
-title: "The Japan playbook that worked once is quietly decaying"
+title: "How Outdated Competitor Battlecards Can Hurt Your Sales Win Rate"
 description: "The comparison chart and approval script your Japan team wrote at market entry is still handed to new reps unrevised, while the competitors in it have changed. Why a Japan playbook needs a recheck date, a CRM field that records which deals used it, and a competitor trigger, not just an author."
 publishedAt: 2026-09-26
 updatedAt: 2026-10-17

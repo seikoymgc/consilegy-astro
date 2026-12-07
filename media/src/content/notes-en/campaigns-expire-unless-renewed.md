@@ -1,5 +1,5 @@
 ---
-title: "Give Japan programmes a renewal date and a decision rule"
+title: "When to Stop an Underperforming Marketing Program"
 description: "Give each programme a review date and a renewal criterion before it starts. Require evidence for continuing it rather than waiting for someone to propose a cancellation."
 publishedAt: 2026-09-21
 updatedAt: 2026-10-17

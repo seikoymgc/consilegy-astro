@@ -1,5 +1,5 @@
 ---
-title: "Japan's conversion rate changed after you reported it to HQ"
+title: "Why Historical Conversion Rates Change After Reporting"
 description: "Reports built from current records can change past-period results after an update. Define the cut-off, owner and saved snapshot for figures that must remain final."
 publishedAt: 2026-08-25
 updatedAt: 2026-10-17

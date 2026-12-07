@@ -1,5 +1,5 @@
 ---
-title: "Japan CRM deal amounts: why the pipeline won't reconcile"
+title: "Why CRM Deal Amounts Don't Match: Tax, Fees, Currency and Contract Terms"
 description: "Label the currency, tax treatment, period and one-off charges separately. Agree what reps enter and calculate the amount used in the regional rollup."
 publishedAt: 2026-09-23
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Why shortening your Japan contact form does not add pipeline"
+title: "Why Shorter Lead Generation Forms Don't Always Increase Pipeline"
 description: "Localise the global form, cut the fields, and Japanese submissions tend to go up while pipeline stays flat. In Japan the person who fills the form is one of many people in the decision, and a short form leaves your rep nothing to sort them by. Which fields to cut, what to check before cutting, and the one question to keep."
 publishedAt: 2026-09-02
 updatedAt: 2026-10-17

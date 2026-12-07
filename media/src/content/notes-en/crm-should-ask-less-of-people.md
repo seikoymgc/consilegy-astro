@@ -1,5 +1,5 @@
 ---
-title: "Japan CRM adoption rises when the tool asks less of people"
+title: "Why CRM Adoption Fails and How to Reduce Data Entry Friction"
 description: "List the entry, configuration and upkeep work the CRM requires. Remove work that serves no decision, then train people on the tasks that remain."
 publishedAt: 2026-09-29
 updatedAt: 2026-10-17

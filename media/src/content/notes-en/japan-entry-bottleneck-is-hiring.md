@@ -1,5 +1,5 @@
 ---
-title: "Don't leave hiring until after translation and pricing in Japan"
+title: "Japan Market Entry: When Should You Start Hiring Local Talent?"
 description: "Foreign SaaS launches in Japan usually start with the language and pricing debates. The people who will operate them, local sales and marketing talent, are the role foreign-affiliated companies in Japan struggle most to secure, according to JETRO's government survey. How to move hiring to the front of the plan, what to have ready before the first hire, and how to cover the gap."
 publishedAt: 2026-07-28
 updatedAt: 2026-10-17

@@ -1,5 +1,5 @@
 ---
-title: "Bring your Japan team in while one decision is still open"
+title: "How to Manage Employee Resistance During System Implementation"
 description: "Ask for input while a meaningful decision is still open. State what the local team can change and who will decide before inviting people to the review."
 publishedAt: 2026-09-08
 updatedAt: 2026-10-17

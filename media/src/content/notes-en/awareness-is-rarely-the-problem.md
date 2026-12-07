@@ -1,5 +1,5 @@
 ---
-title: "Brand awareness is rarely why your Japan pipeline is flat"
+title: "Is Brand Awareness Really Why Your Japan Sales Pipeline Is Stalling?"
 description: "Flat Japan pipeline gets read as low brand awareness, and the budget follows. But two different losses hide inside that one word, and in Japan the second one never reaches your local reps or your CRM. Here is how to tell them apart before you fund the wrong one."
 publishedAt: 2026-08-27
 updatedAt: 2026-10-17

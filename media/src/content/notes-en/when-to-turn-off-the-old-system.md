@@ -1,5 +1,5 @@
 ---
-title: "Japan's parallel run has an end date but no end condition"
+title: "System Migration: When to End Parallel Running"
 description: "Give a parallel run both a deadline and exit criteria. Confirm that the required work can run in the new system, then stop legacy writes before removing read access."
 publishedAt: 2026-09-01
 updatedAt: 2026-10-17

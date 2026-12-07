@@ -1,5 +1,5 @@
 ---
-title: "Japan’s spreadsheet requests can reveal a CRM design gap"
+title: "Why Sales Teams Go Back to Excel After CRM Implementation"
 description: "When Japan users return to spreadsheets, compare the work before banning the file or granting a local exception. Japanese practitioner accounts show why familiar editing and a shared data source should be separate decisions."
 publishedAt: 2026-09-14
 updatedAt: 2026-11-15

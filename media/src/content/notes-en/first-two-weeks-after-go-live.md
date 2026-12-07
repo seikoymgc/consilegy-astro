@@ -1,5 +1,5 @@
 ---
-title: "Silence after your Japan go-live is not adoption. It is the first warning"
+title: "CRM Go-Live Checklist: What to Monitor in the First Two Weeks"
 description: "Keep ownership of adoption after go-live. Review field-level records during the first two weeks, contact users about missing or inconsistent entries, and verify that fixes reach them."
 publishedAt: 2026-08-26
 updatedAt: 2026-10-17

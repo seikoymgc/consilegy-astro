@@ -1,5 +1,5 @@
 ---
-title: "Japan marketing KPIs fall behind when the main number moves"
+title: "How to Choose Marketing KPIs When Customer Retention Drives Revenue"
 description: "When Japan's main number moves from new logos to renewals and expansion, sales and customer success line up behind it and Japan marketing is left on an MQL target. Before treating the friction as a people problem, connect acquisition source to retention in the CRM and decide what marketing is measured on."
 publishedAt: 2026-10-22
 category: marketing

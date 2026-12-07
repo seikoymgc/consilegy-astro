@@ -1,5 +1,5 @@
 ---
-title: "Forecast your Japan pipeline on approval progress, not rep confidence"
+title: "Japan Sales Forecasting: Approval Progress Matters More Than Rep Confidence"
 description: "Record the buyer’s approval progress separately from the rep’s assessment. Agree which missing approvals exclude a deal from the committed forecast."
 publishedAt: 2026-07-30
 updatedAt: 2026-10-17

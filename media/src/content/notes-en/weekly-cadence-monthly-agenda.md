@@ -1,5 +1,5 @@
 ---
-title: "A weekly Japan review needs decisions, not another monthly report"
+title: "How to Run an Effective Weekly Sales and Marketing Meeting"
 description: "Headquarters tightens the marketing and sales cadence for Japan, and the numbers stay flat. The problem is not frequency. A rollup of MQLs and SQLs has no field for the thing that actually decides Japanese deals, which is the weeks when nothing visible happens."
 publishedAt: 2026-09-09
 updatedAt: 2026-10-17

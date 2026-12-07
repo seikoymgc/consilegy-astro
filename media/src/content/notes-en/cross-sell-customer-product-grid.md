@@ -1,5 +1,5 @@
 ---
-title: "Japan cross-sell: choose accounts by need, not usage score"
+title: "How to Identify Cross-Sell Opportunities Using a Customer-Product Matrix"
 description: "When HQ ranks Japan accounts for cross-sell by product usage, the second product's specialist often arrives asking what the customer already told the first team. Add an account-by-product grid that records whether the process exists, who owns it and what would trigger a need, and pitch once the customer confirms the trigger. Run it beside the usage list for a quarter and compare."
 publishedAt: 2026-11-02
 category: data

@@ -1,5 +1,5 @@
 ---
-title: "A comparison sheet for Japan must explain fit and implementation conditions"
+title: "How to Create a Competitive Comparison Sheet for Japanese Buyers"
 description: "Build the comparison around the buyer’s criteria, including requirements you cannot meet. Give the champion evidence they can use to explain the choice internally."
 publishedAt: 2026-08-29
 updatedAt: 2026-11-21

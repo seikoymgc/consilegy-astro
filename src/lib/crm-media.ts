@@ -232,8 +232,24 @@ export function eyecatchPath(lang: Lang, slug: string): string {
   return lang === 'ja' ? `/images/crm/media/${slug}-2026b.svg` : `/images/crm/media/en/${slug}-2026b.svg`;
 }
 
-/** OG 画像。写真があれば記事の写真、無ければ製品の OG。 */
+/**
+ * 一覧のカードとOGに使うサムネイル（見出し入り）。scripts/generate-crm-media-thumbs.py が作る。
+ * 無い記事（場面の写真がまだ無い記事）は eyecatchPath に落ちる。見た目を変えたら接尾辞を上げる。
+ */
+const THUMB_SUFFIX = '-2026a';
+function thumbFile(lang: Lang, slug: string): string | null {
+  const thumb = `/images/crm/media/thumb/${lang}/${slug}${THUMB_SUFFIX}.webp`;
+  return existsSync(join(process.cwd(), 'public', thumb)) ? thumb : null;
+}
+
+export function thumbPath(lang: Lang, slug: string): string {
+  return thumbFile(lang, slug) ?? eyecatchPath(lang, slug);
+}
+
+/** OG 画像。見出し入りのサムネイル、無ければ記事の写真、どちらも無ければ製品の OG。 */
 export function ogImagePath(lang: Lang, slug: string): string {
+  const thumb = thumbFile(lang, slug);
+  if (thumb) return thumb;
   const hero = `/images/crm/media/hero2/${HERO_FILENAMES[slug] ?? slug}.webp`;
   if (existsSync(join(process.cwd(), 'public', hero))) return hero;
   return lang === 'ja' ? '/images/og/crm-ja-2026f.png' : '/images/og/crm-en-2026c.png';

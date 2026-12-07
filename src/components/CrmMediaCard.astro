@@ -1,12 +1,12 @@
 ---
 import CrmMediaB2BCategories from './CrmMediaB2BCategories.astro';
-import { CATEGORIES, fmtDate, articlePath, eyecatchPath, type Article } from '../lib/crm-media';
+import { CATEGORIES, fmtDate, articlePath, thumbPath, type Article } from '../lib/crm-media';
 interface Props { a: Article }
 const { a } = Astro.props;
 const lang = a.data.lang;
 ---
 <a class="card" href={articlePath(a)}>
-  <img class="thumb" src={eyecatchPath(lang, a.data.slug)} alt="" width="1200" height="630" loading="lazy" />
+  <img class="thumb" src={thumbPath(lang, a.data.slug)} alt="" width="1200" height="630" loading="lazy" />
   <div class="card-copy">
     <div class="card-meta"><span>{CATEGORIES[a.data.category][lang]}</span><time datetime={a.data.date.toISOString()}>{fmtDate(a.data.date, lang)}</time></div>
     <CrmMediaB2BCategories a={a} />

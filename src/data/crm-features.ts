@@ -166,10 +166,10 @@ export const CRM_FEATURES: FeatureGroup[] = [
         },
       },
       {
-        name: { ja: '会話の取り込み', en: 'Chat import' },
+        name: { ja: '会話の自動取り込み', en: 'Chat sync' },
         desc: {
-          ja: 'LINE / Slack / Chatworkのやりとりを貼ると、要約と次のアクションを付けて履歴に残す。',
-          en: 'Paste a LINE / Slack / Chatwork thread. It lands in the history with a summary and next steps.',
+          ja: 'Chatwork・Slackの会話を自動で取り込み、要約と次のアクションを付けて履歴に残す（有料オプション）。',
+          en: 'Chatwork and Slack conversations come in automatically, with a summary and next steps (paid option).',
         },
       },
       {

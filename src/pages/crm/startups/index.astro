@@ -13,7 +13,7 @@ const SIGNUP_URL = 'https://crm.consilegy.com/signup';
 // CRM for Startups（2026-11-22 代表と決定）。中身は標準版（法人B2B版）と同じで、入口と訴求だけ分ける。
 // 主役は「会った人（名刺）・つながった人（LinkedIn）を、そのまま商談に」。自動化はフォローを止めない役。
 // LinkedIn は製品のコードで確かめたことだけ書く（2026-11-22 代表確認）：
-//   書いてよい … メンバーごとの接続／本人・会社ページとしての投稿／メッセージを貼り付けて記録に取り込む／
+//   書いてよい … メンバーごとの接続／本人・会社ページとしての投稿／Chrome拡張でプロフィールを連絡先に保存／
 //               AIの次の一手で LinkedIn の連絡を提案／連絡先に LinkedIn の URL
 //   書かない   … つながり・連絡先の自動取り込み（LinkedIn がAPIで出していない）、
 //               広告へのリスト送信（Marketing API が未承認）
@@ -21,7 +21,7 @@ const SIGNUP_URL = 'https://crm.consilegy.com/signup';
 
 const problems = [
 	{ title: '交流会でもらった名刺が、翌週には誰だか分からない。', text: 'イベントや交流会が続くほど、入力は後回しになります。お礼を送るころには、相手の熱も冷めています。' },
-	{ title: 'LinkedInでつながった人との話が、どこにも残っていない。', text: 'メッセージでのやり取りは個人のアカウントの中だけ。誰と何を話したか、チームからは見えません。' },
+	{ title: 'LinkedInでつながった人が、顧客リストに入っていない。', text: 'つながりは個人のアカウントの中だけ。誰とつながっていて、次に誰に連絡するのか、チームからは見えません。' },
 	{ title: '営業以外の作業に、創業者の時間が取られる。', text: '記録、フォローの連絡、止まった商談の確認。売る時間より、その周りの作業の時間が長くなっていきます。' },
 	{ title: '仕組みを作る人も、高いシステムを入れる余裕もない。', text: '自動化を組むには専任の担当がいる。でも、まだその人を雇う段階ではない。' },
 ];
@@ -32,8 +32,8 @@ const values = [
 		text: '10枚まで並べて撮れば、まとめて読み取って連絡先を作ります。どこで会ったかも残せます。新しい相手には1通目のメールを下書きし、承認するまで送りません。Sansan・Eightからの取り込みにも対応しています。',
 	},
 	{
-		title: 'LinkedInでのやり取りも、同じ顧客の記録に',
-		text: 'LinkedInのメッセージを貼り付けると、顧客ごとの記録にまとまります。AIが次の一手を出すときは、メール・電話と並んでLinkedInでの連絡も候補にします。接続は自分のアカウントで、メンバーごとに行います。',
+		title: 'LinkedInでつながった人も、同じ顧客リストに',
+		text: 'LinkedInのプロフィールやSales Navigatorの画面で「Revenue CRMに保存」を押すと、名前・会社・役職が連絡先に入ります（Chrome拡張）。AIが次の一手を出すときは、メール・電話と並んでLinkedInでの連絡も候補にします。接続は自分のアカウントで、メンバーごとに行います。',
 	},
 	{
 		title: 'フォローは、豊富な自動化オプションに任せる',
@@ -47,7 +47,7 @@ const values = [
 
 // LinkedIn でできること（コードで確認済みの範囲だけ）
 const linkedin = [
-	{ label: '取り込む', text: 'メッセージのやり取りを貼り付けて、顧客の記録に残す' },
+	{ label: '保存する', text: 'プロフィールやSales Navigatorの画面から、ボタン1つで連絡先に保存する' },
 	{ label: '提案する', text: 'AIが次の一手として、LinkedInでの連絡を候補に出す' },
 	{ label: '発信する', text: '本人として、または管理している会社ページとして投稿する' },
 	{ label: 'ひもづける', text: '連絡先ごとに、LinkedInのプロフィールURLを持てる' },
@@ -93,7 +93,7 @@ const screens = [
 
 <BaseLayout
 	title="Revenue CRM for Startups | 会った人も、つながった人も、そのまま商談に。"
-	description="営業に集中したいスタートアップのための顧客管理システム。交流会の名刺は撮るだけでAIが連絡先と1通目のメールを下書き。LinkedInでのやり取りも同じ顧客の記録に残せます。フォローは175本の自動化から選んでONにするだけ。1人あたり月額3,000円から、30日間無料。"
+	description="営業に集中したいスタートアップのための顧客管理システム。交流会の名刺は撮るだけでAIが連絡先と1通目のメールを下書き。LinkedInでつながった人も、ボタン1つで同じ顧客リストに入ります。フォローは175本の自動化から選んでONにするだけ。1人あたり月額3,000円から、30日間無料。"
 	lang="ja"
 	alternateUrl="/en/crm/startups/"
 >
@@ -116,7 +116,7 @@ const screens = [
 			<p class="eyebrow">Revenue CRM · CRM for Startups</p>
 			<h1><span class="nw">会った人も、</span><span class="nw">つながった人も、</span><br /><span class="nw">そのまま商談に。</span></h1>
 			<p class="hero-lead">
-				交流会でもらった名刺は撮るだけ。LinkedInでのやり取りも、同じ顧客の記録に残ります。フォローは豊富な自動化オプションに任せて、営業に集中したいスタートアップのための顧客管理システムです。
+				交流会でもらった名刺は撮るだけ。LinkedInでつながった人も、同じ顧客リストに入ります。フォローは豊富な自動化オプションに任せて、営業に集中したいスタートアップのための顧客管理システムです。
 			</p>
 			<div class="hero-actions">
 				<a href={SIGNUP_URL} class="btn btn--primary" target="_blank" rel="noopener noreferrer">無料で始める</a>
@@ -208,10 +208,10 @@ const screens = [
 	<div class="container">
 		<div class="section-head">
 			<p class="section-eyebrow">LinkedIn</p>
-			<h2 class="prob-title">LinkedInでつながった人とのやり取りも、チームの記録に。</h2>
+			<h2 class="prob-title">LinkedInでつながった人も、チームの顧客リストに。</h2>
 		</div>
 		<p class="intl-lead">
-			メンバーそれぞれが自分のLinkedInアカウントを接続して使います。メッセージのやり取りを取り込めば、名刺で登録した相手と同じように、誰と何を話したかをチームで確かめられます。
+			メンバーそれぞれが自分のLinkedInアカウントを接続して使います。プロフィールやSales Navigatorから「Revenue CRMに保存」を押せば、名刺で登録した相手と同じリストに入り、誰とつながっているかをチームで確かめられます。
 		</p>
 	</div>
 	<div class="container">

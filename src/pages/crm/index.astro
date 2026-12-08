@@ -25,7 +25,7 @@ const mobilePoints = [
 
 // 課題は左右で対応させる。左＝よくある戻り方、右＝Revenue CRMではどうなるか。
 const problems = [
-	{ topic: '入力', problem: '商談のあとに、記録を書く時間がない', answer: 'AIが記録を下書きします。電話のあとは話すだけ、名刺は撮るだけ、議事録は貼るだけで、連絡先とタスクができます。担当者は内容を確かめて保存します。' },
+	{ topic: '入力', problem: '商談のあとに、記録を書く時間がない', answer: 'AIが記録を下書きします。電話のあとは話すだけ、名刺は撮るだけ。メールや予定、会議の議事録は、つなげば自動で入ります。AIの下書きは、担当者が確かめてから保存します。' },
 	{ topic: '立ち上げ', problem: '操作を覚えるまでに時間がかかる', answer: '画面の言葉が、最初から自社の業務に合っています。エディションを選ぶと、案件・稼働・契約・在籍など扱うものの名前で画面が始まるので、読み替えずに使えます。操作動画とヘルプ記事は、どのプランでも無料です。' },
 	{ topic: '属人化', problem: '設定を知っている担当者が辞めると、誰も直せない', answer: '設定は画面に残るので、引き継いだ担当者も同じ内容を確かめられます。自動化は一から組まず、175本の一覧からONにするだけなので、作った人がいなくてもON・OFFを切り替えられます。' },
 ];
@@ -97,7 +97,7 @@ const readings = [
 
 <BaseLayout
 	title="AIが代わりに働く、Revenue CRM。入力がめんどくさくない顧客管理システム（CRM・SFA）"
-	description="AIが代わりに働く、Revenue CRM。入力がめんどくさくない、新時代の顧客管理・営業支援システムです。名刺は撮るだけ、商談メモは貼るだけ、議事録は自動で入る。AIが記録の下書きを作ります。マーケティング・営業・顧客管理を一つの顧客データでつなぐ中小企業向けのCRM/SFA（顧客管理・営業支援システム）。スタートアップ、中小企業（標準版）、システム開発・Web制作、コンサル・マーケティング支援、SaaS販売代理店、オンラインスクールの6エディション。1アカウント月額3,000円（税抜）、30日間無料。"
+	description="AIが代わりに働く、Revenue CRM。入力がめんどくさくない、新時代の顧客管理・営業支援システムです。名刺は撮るだけ。メールや予定、会議の議事録は、つなげば自動で入る。AIが記録の下書きを作ります。マーケティング・営業・顧客管理を一つの顧客データでつなぐ中小企業向けのCRM/SFA（顧客管理・営業支援システム）。スタートアップ、中小企業（標準版）、システム開発・Web制作、コンサル・マーケティング支援、SaaS販売代理店、オンラインスクールの6エディション。1アカウント月額3,000円（税抜）、30日間無料。"
 	ogImage="/images/og/crm-ja-2026f.png"
 	lang="ja"
 	alternateUrl="/en/crm/"
@@ -126,7 +126,7 @@ const readings = [
 		"datePublished": "2026-09-28",
 		"publisher": { "@type": "Organization", "name": "PR TIMES" }
 	},
-	"description": "入力がめんどくさくない顧客管理システム「Revenue CRM」。名刺は撮るだけ、商談メモは貼るだけ、議事録は自動で入る。AIが記録の下書きを作る。マーケティング（MA）・営業（SFA）・顧客管理（CRM）を一つの顧客データでつなぐ中小企業向けのCRM/SFA（顧客管理・営業支援システム）。スタートアップ、中小企業（標準版）、システム開発・Web制作、コンサル・マーケティング支援、SaaS販売代理店、オンラインスクールの6エディション。175本の自動化付き。2026年9月28日正式提供開始。",
+	"description": "入力がめんどくさくない顧客管理システム「Revenue CRM」。名刺は撮るだけ。メールや予定、会議の議事録は、つなげば自動で入る。AIが記録の下書きを作る。マーケティング（MA）・営業（SFA）・顧客管理（CRM）を一つの顧客データでつなぐ中小企業向けのCRM/SFA（顧客管理・営業支援システム）。スタートアップ、中小企業（標準版）、システム開発・Web制作、コンサル・マーケティング支援、SaaS販売代理店、オンラインスクールの6エディション。175本の自動化付き。2026年9月28日正式提供開始。",
 	"inLanguage": ["ja", "en", "zh-Hant"],
 	"offers": {
 		"@type": "Offer",
@@ -241,11 +241,11 @@ const readings = [
 <section class="why" id="problems">
 	<div class="container">
 		<figure class="input-figure" aria-labelledby="input-figure-caption">
-			<svg class="fig-pc" viewBox="0 0 1120 300" role="img" aria-label="記録の流れ：撮る・話す・貼る、AIが下書き、人が確認、次の行動を提案">
+			<svg class="fig-pc" viewBox="0 0 1120 300" role="img" aria-label="記録の流れ：撮る・話す・つなぐ、AIが下書き、人が確認、次の行動を提案">
 				<defs><marker id="in-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0F172A"/></marker></defs>
 				<g font-family="inherit">
-				<rect x="40" y="60" width="236" height="96" rx="6" fill="#fff" stroke="#E2E8F0"/><text x="58" y="94" font-size="14" fill="#64748b" letter-spacing="1">Input</text><text x="58" y="124" font-size="18" font-weight="600" fill="#0F172A">撮る・話す・貼る</text>
-<text x="58" y="184" font-size="16" fill="#475569">名刺・声・議事録</text>
+				<rect x="40" y="60" width="236" height="96" rx="6" fill="#fff" stroke="#E2E8F0"/><text x="58" y="94" font-size="14" fill="#64748b" letter-spacing="1">Input</text><text x="58" y="124" font-size="18" font-weight="600" fill="#0F172A">撮る・話す・つなぐ</text>
+<text x="58" y="184" font-size="16" fill="#475569">名刺・声・メール・議事録</text>
 <line x1="276" y1="108" x2="308" y2="108" stroke="#0F172A" stroke-width="2" marker-end="url(#in-arr)"/>
 <rect x="312" y="60" width="236" height="96" rx="6" fill="#fff" stroke="#E2E8F0"/><text x="330" y="94" font-size="14" fill="#64748b" letter-spacing="1">AI</text><text x="330" y="124" font-size="18" font-weight="600" fill="#0F172A">AIが記録の下書きを作る</text>
 <text x="330" y="184" font-size="16" fill="#475569">連絡先・商談・タスク</text>
@@ -259,13 +259,13 @@ const readings = [
 				<text x="566" y="257" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">記録はAIが下書きし、担当者は確認と判断をする</text>
 				</g>
 			</svg>
-			<svg class="fig-sp" viewBox="0 0 360 612" role="img" aria-label="記録の流れ：撮る・話す・貼る、AIが下書き、人が確認、次の行動を提案">
+			<svg class="fig-sp" viewBox="0 0 360 612" role="img" aria-label="記録の流れ：撮る・話す・つなぐ、AIが下書き、人が確認、次の行動を提案">
 				<defs><marker id="in-sp-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0F172A"/></marker></defs>
 				<g font-family="inherit">
 				<rect x="16" y="16" width="328" height="100" rx="6" fill="#fff" stroke="#E2E8F0"/>
 				<text x="32" y="44" font-size="14" letter-spacing="1.5" fill="#64748b">Input</text>
-				<text x="32" y="72" font-size="18" font-weight="600" fill="#0F172A">撮る・話す・貼る</text>
-				<text x="32" y="100" font-size="16" fill="#475569">名刺・声・議事録</text>
+				<text x="32" y="72" font-size="18" font-weight="600" fill="#0F172A">撮る・話す・つなぐ</text>
+				<text x="32" y="100" font-size="16" fill="#475569">名刺・声・メール・議事録</text>
 				<line x1="180" y1="118" x2="180" y2="140" stroke="#0F172A" stroke-width="2" marker-end="url(#in-sp-arr)"/>
 				<rect x="16" y="144" width="328" height="100" rx="6" fill="#fff" stroke="#E2E8F0"/>
 				<text x="32" y="172" font-size="14" letter-spacing="1.5" fill="#64748b">AI</text>

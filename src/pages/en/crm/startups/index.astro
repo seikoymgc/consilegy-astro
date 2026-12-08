@@ -7,12 +7,12 @@ const DEMO_URL = 'https://crm.consilegy.com/demos?edition=demo&lang=en';
 const SIGNUP_URL = 'https://crm.consilegy.com/signup';
 
 // CRM for Startups (EN). Same product as the standard B2B edition; only the entry point and message differ.
-// LinkedIn: write only what the product code supports (confirmed 2026-11-22). No connection/contact sync,
+// LinkedIn: write only what the product code supports (confirmed 2026-11-22). No automatic connection/contact sync (saving is one click per person via the Chrome extension),
 // no ad audience push (Marketing API not approved). Features must exist in src/data/crm-features.ts.
 
 const problems = [
 	{ title: 'The cards from last week’s meetup are already a blur.', text: 'The more events you go to, the further the data entry slips. By the time the thank-you goes out, the conversation has gone cold.' },
-	{ title: 'Your LinkedIn conversations live in one person’s inbox.', text: 'Who said what to whom stays inside individual accounts. The rest of the team can’t see it.' },
+	{ title: 'Your LinkedIn connections never make it into the customer list.', text: 'Connections stay inside individual accounts. The rest of the team can’t see who is connected to whom, or who to contact next.' },
 	{ title: 'Founders lose selling time to everything around selling.', text: 'Logging, follow-ups, checking which deals have stalled. The work around the sale starts to outgrow the sale itself.' },
 	{ title: 'No one to build the system, and no budget for an expensive one.', text: 'Automation usually needs a dedicated admin. You are not at the stage of hiring one yet.' },
 ];
@@ -23,8 +23,8 @@ const values = [
 		text: 'Lay out up to 10 cards in one photo and AI reads them all into contacts, with where you met. New contacts get a first email drafted for you; nothing is sent until you approve it.',
 	},
 	{
-		title: 'LinkedIn conversations land on the same record',
-		text: 'Paste a LinkedIn message thread and it is filed on the customer’s record. When AI suggests the next step, LinkedIn sits alongside email and phone as an option. Each member connects their own account.',
+		title: 'LinkedIn connections join the same customer list',
+		text: 'Press “Save to Revenue CRM” on a LinkedIn profile or in Sales Navigator, and the name, company, and title go into your contacts (Chrome extension). When AI suggests the next step, LinkedIn sits alongside email and phone as an option. Each member connects their own account.',
 	},
 	{
 		title: 'Hand follow-up to a deep library of automations',
@@ -44,7 +44,7 @@ const cardflow = [
 ];
 
 const linkedin = [
-	{ label: 'Capture', text: 'Paste message threads onto the customer record' },
+	{ label: 'Save', text: 'Save people from their profile or Sales Navigator in one click' },
 	{ label: 'Suggest', text: 'AI proposes LinkedIn outreach as a next step' },
 	{ label: 'Publish', text: 'Post as yourself or as a company page you manage' },
 	{ label: 'Link', text: 'Keep each contact’s LinkedIn profile URL' },
@@ -89,7 +89,7 @@ const screens = [
 
 <BaseLayout
 	title="CRM for Startups | Turn the people you meet and connect with into deals | Revenue CRM"
-	description="A CRM for startups that want to focus on selling. Snap business cards and AI creates the contacts and drafts the first email. LinkedIn conversations land on the same customer record. Follow-up runs on 175 pre-built automations you simply switch on. From ¥3,000 per user per month, free for 30 days. Made in Japan."
+	description="A CRM for startups that want to focus on selling. Snap business cards and AI creates the contacts and drafts the first email. People you meet on LinkedIn join the same customer list in one click. Follow-up runs on 175 pre-built automations you simply switch on. From ¥3,000 per user per month, free for 30 days. Made in Japan."
 	lang="en"
 	alternateUrl="/crm/startups/"
 >
@@ -111,7 +111,7 @@ const screens = [
 			<p class="eyebrow">Revenue CRM · CRM for Startups</p>
 			<h1>Everyone you meet. Everyone you connect with. Straight into deals.</h1>
 			<p class="hero-lead">
-				Snap the business cards from tonight’s event. Keep your LinkedIn conversations on the same customer record. Let a deep library of automations handle follow-up, so your team can focus on selling.
+				Snap the business cards from tonight’s event. Save people from LinkedIn to the same customer list. Let a deep library of automations handle follow-up, so your team can focus on selling.
 			</p>
 			<div class="hero-actions">
 				<a href={SIGNUP_URL} class="btn btn--primary" target="_blank" rel="noopener noreferrer">Start free</a>

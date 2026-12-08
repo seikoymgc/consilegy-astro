@@ -41,7 +41,7 @@ export const products: Product[] = [
 	{
 		slug: 'revenue-crm',
 		name: 'Revenue CRM',
-		summary: '入力がめんどくさくない、中小企業向けのCRMです。名刺は撮るだけ、商談メモは貼るだけで、記録の下書きはAIが作ります。',
+		summary: '入力がめんどくさくない、中小企業向けのCRMです。名刺は撮るだけ、メールや議事録はつなげば自動で入り、記録の下書きはAIが作ります。',
 		facts: ['ブラウザとスマートフォンで使えます', '全プラン30日間無料', '業種に合わせた5つの版があります'],
 		links: [
 			{ label: '製品ページ', href: '/crm/', primary: true },

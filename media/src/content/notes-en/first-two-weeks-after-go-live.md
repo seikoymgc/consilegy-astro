@@ -68,4 +68,7 @@ At the go-live decision meeting, the project sponsor approves moving the project
 
 ## Related reading
 
+- [Why Sales Teams Don't Use CRM and How to Fix It](/en/articles/why-sfa-adoption-fails/)
+- [Why CRM Adoption Fails and How to Reduce Data Entry Friction](/en/articles/crm-should-ask-less-of-people/)
+
 Who should hold this two-week watch is its own decision, and the obvious candidate is usually wrong, which is covered in [who should own your Japan CRM rollout](/en/articles/who-owns-the-crm-rollout/). Other notes on the same problem are collected under [Change management](/en/category/adoption/).

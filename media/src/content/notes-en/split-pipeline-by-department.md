@@ -71,4 +71,7 @@ Write the exit condition of each stage as a single sentence, for the global pipe
 
 The same question comes up when headquarters decides how to enter Japan at all. [distributor or direct: choosing your Japan entry model](/en/articles/partner-or-direct-first-in-japan/) covers what stops reaching headquarters when a partner owns the account.
 
+- [How to Predict a Long B2B Sales Cycle in Japan](/en/articles/long-deals-show-at-first-meeting/)
+- [More Sales Meetings but No Revenue Growth? Here's What to Check](/en/articles/more-meetings-same-waiting-room/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

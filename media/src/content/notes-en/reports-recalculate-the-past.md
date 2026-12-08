@@ -72,4 +72,7 @@ Where the Japan number moves more, look first at delayed entry and recent migrat
 
 If the numbers disagree even before the close, the problem is one step earlier, in what each side is counting. That case is covered in "[Your Japan team's conversion rates don't match HQ's? Start with the denominator](/en/articles/define-the-denominator-first/)".
 
+- [Logo Churn vs Revenue Churn: What a Healthy NRR Can Hide](/en/articles/churn-rate-logo-or-revenue/)
+- [What Counts as a Lead? How to Standardize Lead Definitions](/en/articles/what-is-a-lead-count/)
+
 Other notes on the same problem are collected under [Revenue data](/en/category/data/).

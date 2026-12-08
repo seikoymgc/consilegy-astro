@@ -70,4 +70,7 @@ Designing the local operating model, rather than shipping the global one and app
 
 Once the right person owns it, the first thing to change is the meeting rather than the documentation, which is where agenda ownership pays off. That is covered in [your Japan team will not read the guide, change the weekly meeting](/en/articles/change-the-meeting-not-the-manual/).
 
+- [CRM Go-Live Checklist: What to Monitor in the First Two Weeks](/en/articles/first-two-weeks-after-go-live/)
+- [CRM Adoption: Should CRM Data Be Used in Employee Performance Reviews?](/en/articles/say-what-sfa-records-wont-judge/)
+
 Other notes on the same problem are collected under [Change management](/en/category/adoption/).

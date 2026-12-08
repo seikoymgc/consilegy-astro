@@ -105,4 +105,6 @@ HubSpotならプロパティの詳細に出る使用状況、Salesforceなら項
 
 仕分けたあとに営業へ渡す基準をどこに引くかは、[営業に渡すリードは、点数ではなく「行動」で決める](/handoff-on-behavior-not-score/)に書きました。フォームで拾った1問は、そのまま引き渡しの根拠に使えます。
 
+- [資料請求とデモ依頼の違いとは？BtoBサイトで入口を分ける理由](/download-and-demo-make-different-promises/)
+
 同じカテゴリの記事は「[マーケティング](/category/marketing/)」にまとめています。

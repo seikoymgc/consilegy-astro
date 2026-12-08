@@ -70,4 +70,7 @@ EbstaとPavilionの共同調査（2024年、n=420万商談。海外の調査で�
 
 決裁の進捗を前に進めるために何を渡すかは、[日本の商談は、機能で外され、前例で残る](/japanese-deals-win-on-precedent/)に書いています。
 
+- [売上予測が外れた原因を検証するには？予測した日に残しておく記録](/forecast-miss-needs-the-day-of-basis/)
+- [日本企業の商談期間はなぜ長い？海外本社への説明で押さえるポイント](/japan-decision-speed-explained-to-hq/)
+
 同じカテゴリの記事は「[営業・商談管理](/category/sales/)」にまとめています。

@@ -113,4 +113,7 @@ It is unglamorous work. It is also the part of the content operation that decide
 
 Once Japanese material can ship quickly, the next question is which material to ship first. [Localising the product pages first is why your Japan launch produced no inbound](/en/articles/translate-evidence-before-product/) covers how to order a Japan localization budget around what buyers need to decide.
 
+- [How to Build a Content Approval Process That Doesn't Depend on One Person](/en/articles/write-down-the-review-criteria/)
+- [B2B Case Study Interview Questions: What Potential Buyers Want to Know](/en/articles/what-to-ask-for-a-case-study/)
+
 Other notes on the same problem are collected under [Data & KPIs](/en/category/data/).

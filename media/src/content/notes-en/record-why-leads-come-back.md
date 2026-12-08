@@ -137,4 +137,7 @@ How the boundary between departments fits into the revenue system is in [What Is
 
 Defining the handoff on buyer behavior rather than score is covered in [Japan lead handoffs: record the buyer action behind the score](/en/articles/handoff-on-behavior-not-score/). If your returned leads cluster in group 3, start there.
 
+- [Lead Response SLA: How to Handle Overdue Leads](/en/articles/lead-sla-what-happens-when-overdue/)
+- [Why Shorter Lead Generation Forms Don't Always Increase Pipeline](/en/articles/fewer-form-fields-same-pipeline/)
+
 Other notes on the same problem are collected under [Demand generation](/en/category/marketing/).

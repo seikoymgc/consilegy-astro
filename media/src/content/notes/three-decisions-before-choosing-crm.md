@@ -100,4 +100,7 @@ HubSpot Japanの調査（2026年2月27日公表、マクロミル委託の自社
 
 ツールを決めた後、項目をどこまで持つかで迷ったときは、[CRMの項目を半分に削るとき、消す前に確かめること](/crm-custom-properties-cut-in-half/)が続きの論点になります。
 
+- [kintoneが向いている会社・向いていない会社の違い](/choose-kintone-to-build-your-own-app/)
+- [ライフサイクルステージと取引ステージの違いと、混同するリスク](/lifecycle-stage-vs-deal-stage/)
+
 同じカテゴリの記事は「[CRM・SFA](/category/crm/)」にまとめています。

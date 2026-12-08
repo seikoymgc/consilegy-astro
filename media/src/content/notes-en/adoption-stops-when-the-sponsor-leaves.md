@@ -62,4 +62,6 @@ For whoever approves the transfer, there is one lever: make item 1 a condition o
 
 Choosing who should carry that reason day to day, rather than whoever is most comfortable with the system, is covered in [Who should own your Japan CRM rollout (not the power user)](/en/articles/who-owns-the-crm-rollout/).
 
+- [How to Measure CRM Adoption Beyond Login Rates](/en/articles/adoption-metric-is-not-login-rate/)
+
 Other notes on the same problem are collected under [Change management](/en/category/adoption/).

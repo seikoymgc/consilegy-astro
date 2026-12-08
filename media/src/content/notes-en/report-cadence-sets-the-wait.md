@@ -119,4 +119,7 @@ The first turns the review into a place where things get decided. The second sen
 
 Setting the cadence handles the decisions that flow up. Changing what the Japan team's own weekly meeting runs on is the other half, and is covered in [Japan CRM adoption: put the records to work in the weekly meeting](/en/articles/change-the-meeting-not-the-manual/).
 
+- [How to Measure CRM Adoption Beyond Login Rates](/en/articles/adoption-metric-is-not-login-rate/)
+- [How to Manage Employee Resistance During System Implementation](/en/articles/bring-objectors-in-while-it-can-change/)
+
 Other notes on the same problem are collected under [Change management](/en/category/adoption/).

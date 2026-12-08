@@ -80,4 +80,6 @@ Opportunityのままなので、ライフサイクルがMQLやSQLに変わった
 
 ステージを分けた次に効いてくるのが、集計の母数です。[商談化率が部署ごとに違うのは、母数の定義がずれているから](/define-the-denominator-first/)で、定義を揃える手順を扱っています。
 
+- [HubSpotとSalesforce、どちらを選ぶべきか？判断するための3つの前提](/three-decisions-before-choosing-crm/)
+
 同じカテゴリの記事は「[CRM・SFA](/category/crm/)」にまとめています。

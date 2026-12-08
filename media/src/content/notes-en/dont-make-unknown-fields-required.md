@@ -106,4 +106,7 @@ The wider view of designing revenue around the buyer's internal process sits in 
 
 The field that breaks first is usually loss reason, and requiring it before rebuilding the options is what fills your Japan reporting with "price" every quarter. That rebuild is covered in [why every lost deal in Japan shows up as "price" in your CRM](/en/articles/loss-reason-defaults-to-price/).
 
+- [CRM Optimization: What to Review Before Changing Your CRM Fields](/en/articles/crm-review-reread-the-requirements/)
+- [Why CRM Deal Amounts Don't Match: Tax, Fees, Currency and Contract Terms](/en/articles/deal-amount-one-field-four-questions/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

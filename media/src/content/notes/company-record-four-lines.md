@@ -117,4 +117,6 @@ McKinseyが2026年7月に公表した記事「The future of B2B sales: How growt
 
 商談の単位で、引き継ぎのときに何を残すかは「[「前の担当者に聞いたほうが速い」と言われるCRMの直し方](/record-readable-in-three-minutes/)」に書きました。あちらは1つの商談を後任が読む話で、この記事は1つの会社を他の部署が読む話です。
 
+- [増えすぎたCRMの項目を削減する前に確認すべきこと](/crm-custom-properties-cut-in-half/)
+
 同じ領域の記事は「[CRM・SFA](/category/crm/)」にまとめています。

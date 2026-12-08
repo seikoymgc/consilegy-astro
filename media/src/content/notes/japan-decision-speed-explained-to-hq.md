@@ -90,4 +90,7 @@ IDEATECHと北川裕康氏の共同調査（2026年4月公表、n=307。年間�
 
 承認の段ごとの重みの置き方と、コミットから外す基準の書き方は[確度90%でも、決裁が止まっている商談はコミットに入れない](/forecast-by-approval-not-confidence/)にあります。
 
+- [日本法人を設立する前に検証すべき市場需要と顧客の意思決定プロセス](/approval-test-before-japan-entity/)
+- [初回商談のヒアリングで「課題は何ですか」の次に聞く4つのこと](/first-meeting-five-questions/)
+
 同じカテゴリの記事は「[日本市場・GTM](/category/japan-gtm/)」にまとめています。

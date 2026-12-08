@@ -56,4 +56,8 @@ draft: false
 
 獲得から受注、継続までを部門横断で設計する土台は、[レベニューアーキテクチャとは](https://consilegy.com/revenue-architecture/)で説明しています。本稿は、その考え方をマーケティングKPIの見直しに当てはめた編集部の提案です。
 
+- [BtoBマーケティングで認知不足を疑う前に確認すべき失注件数](/awareness-is-rarely-the-problem/)
+- [データ不足でマーケティング施策が止まるときの再開条件の決め方](/waiting-for-data-needs-a-restart-date/)
+- [効果の出ないマーケティング施策をやめるには？開始前に決める撤退基準](/campaigns-expire-unless-renewed/)
+
 同じ領域の記事は「[マーケティング](/category/marketing/)」にまとめています。

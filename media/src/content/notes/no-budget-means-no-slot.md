@@ -126,4 +126,7 @@ Salesforceなら売上予測分類を「売上予測から除外」（Omitted）
 
 渡し方は[稟議のたたき台は、相手が数字を差し替えられる形で営業が渡す](/draft-the-internal-approval-document/)に書きました。
 
+- [海外SaaSの契約書が日本企業の法務審査で止まる理由](/legal-review-is-a-deal-stage/)
+- [BtoB営業のROIの示し方：顧客が自社の数字で試算できる提案を作る](/let-buyers-calculate-the-roi/)
+
 同じカテゴリの記事は「[営業・商談管理](/category/sales/)」にまとめています。

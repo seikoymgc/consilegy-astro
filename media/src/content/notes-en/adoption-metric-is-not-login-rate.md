@@ -112,4 +112,6 @@ How to build the Japan weekly agenda from the record in the first place, down to
 
 Once you are counting decisions rather than sessions, the next question is what each number has to reach before anyone acts. That is covered in [before you add another Japan dashboard, write the threshold](/en/articles/threshold-before-dashboard/).
 
+- [CRM Implementation: What to Do Before Your Project Sponsor Leaves](/en/articles/adoption-stops-when-the-sponsor-leaves/)
+
 Other notes on the same problem are collected under [Change management](/en/category/adoption/).

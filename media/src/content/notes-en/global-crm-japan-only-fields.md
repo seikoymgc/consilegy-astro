@@ -45,3 +45,7 @@ Reducing the count of Japan-only fields is not sufficient evidence of improvemen
 For the next unresolved request, identify who uses the information, what they decide, and whether a current value or an issued historical record is required. Only then decide whether to translate, share, retain locally, or handle it in the document process.
 
 For the wider context, see [Japan market GTM and messaging](https://consilegy.com/en/services/japan-market-gtm-messaging/). Related articles cover [buyer-editable approval documents](/en/articles/draft-the-internal-approval-document/) and [separating interface familiarity from the data location](/en/articles/asked-to-go-back-to-the-old-way/).
+
+## Related reading
+
+- [CRM Access Control: Managing Permissions Between Japan and Global HQ](/en/articles/crm-permissions-too-fine/)

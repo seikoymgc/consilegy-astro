@@ -86,4 +86,7 @@ HubSpot Japanの調査（2024年2月19日公表、n=1,545、マクロミルに�
 
 [リード数の定義が部署ごとに合わないときの揃え方](/lead-count-meant-different-things/)に、同じ言葉が違う数字を指していたときの直し方を書いています。
 
+- [商談数を増やしても受注が伸びない原因と、確認すべきポイント](/more-meetings-same-waiting-room/)
+- [商談が「検討中」のまま進まない？商談ステージの見直し方](/sales-stage-definition-rewrite/)
+
 同じカテゴリの記事は「[CRM・SFA](/category/crm/)」にまとめています。

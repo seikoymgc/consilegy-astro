@@ -96,4 +96,6 @@ Pull the list of Japan initiatives currently on hold and check how many carry a 
 
 When the stated reason for holding is that the numbers cannot yet be allocated precisely, more precision will not change the call: [Japan attribution: agree the decision before debating the weights](/en/articles/stop-debating-attribution-weights/).
 
+- [When to Stop an Underperforming Marketing Program](/en/articles/campaigns-expire-unless-renewed/)
+
 Other notes on the same problem are collected under [Revenue data](/en/category/data/).

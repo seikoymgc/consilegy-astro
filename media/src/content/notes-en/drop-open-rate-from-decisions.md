@@ -95,4 +95,7 @@ When you drop the metric, list every workflow, list and score that uses opens as
 
 Counting people who took a named step is only useful if sales agrees that the step is a reason to act. Drawing that line is covered in [Japan lead handoffs: record the buyer action behind the score](/en/articles/handoff-on-behavior-not-score/).
 
+- [How to Measure Marketing Campaign Success Beyond Lead Volume](/en/articles/effect-needs-a-closed-outcome/)
+- [How to Localize Global Marketing Campaigns for Japan](/en/articles/split-campaigns-not-the-numbers/)
+
 Other notes on the same problem are collected under [Demand generation](/en/category/marketing/).

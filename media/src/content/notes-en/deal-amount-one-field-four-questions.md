@@ -121,4 +121,7 @@ If the ratios read 1.0, 1.1 and 12, the problem is not your Japan team. It is on
 
 The amount problem starts earlier than the CRM. Whether Japan is quoted in yen or dollars decides whether the buyer can put one fixed number into the ringi, and that number is the one your rep later copies into the deal: [Quoting in yen or dollars: what the Japan buyer needs for approval](/en/articles/price-in-yen-or-dollars/).
 
+- [Which CRM Fields Should Be Required? A Practical Guide](/en/articles/dont-make-unknown-fields-required/)
+- [Global CRM Implementation: When to Add Local Custom Fields](/en/articles/global-crm-japan-only-fields/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

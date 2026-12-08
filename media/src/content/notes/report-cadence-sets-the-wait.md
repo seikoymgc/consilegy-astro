@@ -136,4 +136,7 @@ draft: false
 
 マニュアルを増やさずに既存の会議の議題を組み替える方法は、[マニュアルを作るより、週次会議の議題を変えるほうが効いた](/change-the-meeting-not-the-manual/)に書いています。
 
+- [CRMの定着率はどう測る？ログイン率より重視すべきデータの質](/adoption-metric-is-not-login-rate/)
+- [システム導入に反対する社員はいつ巻き込むべきか？](/bring-objectors-in-while-it-can-change/)
+
 同じカテゴリの記事は「[組織・運用定着](/category/adoption/)」にまとめています。

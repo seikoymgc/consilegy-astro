@@ -143,4 +143,7 @@ MQLの数に加えて、営業が追う対象として受け取ったリード�
 
 戻された理由が③に偏っていたときは、そちらが次の読みものです。
 
+- [リード対応のSLAが守られない原因と、期限超過時の対応ルール](/lead-sla-what-happens-when-overdue/)
+- [資料請求とデモ依頼の違いとは？BtoBサイトで入口を分ける理由](/download-and-demo-make-different-promises/)
+
 同じカテゴリの記事は「[マーケティング](/category/marketing/)」にまとめています。

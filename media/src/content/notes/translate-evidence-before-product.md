@@ -84,4 +84,7 @@ IDEATECHと北川裕康氏の共同調査（2026年4月16日公表、調査期�
 
 先に日本語にすべき「似た規模の事例」を、どう作るかは別の問題です。[事例記事で聞くのは感想ではなく「自社と似ているか」の材料](/what-to-ask-for-a-case-study/)に、取材で何を聞くかを書きました。
 
+- [英語の営業メールを日本語化する方法：相手との関係で変える冒頭3行](/email-opening-follows-the-relationship/)
+- [日本市場への参入はパートナー経由か直販か？選ぶ前に比べること](/partner-or-direct-first-in-japan/)
+
 同じカテゴリの記事は「[日本市場・GTM](/category/japan-gtm/)」にまとめています。

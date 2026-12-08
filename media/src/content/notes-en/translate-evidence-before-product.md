@@ -93,4 +93,7 @@ Reordering usually reduces total translation spend, because the assumption that 
 
 The similar-size references at the top of that queue have to be built, not just translated, and the questions you ask your customers change. That is covered in [in Japan, buyers drop you when no company like theirs is in your case studies](/en/articles/what-to-ask-for-a-case-study/).
 
+- [Email Localization for Japan: Why the First Three Lines Matter](/en/articles/email-opening-follows-the-relationship/)
+- [Japan Market Entry Strategy: Partner vs Direct Sales](/en/articles/partner-or-direct-first-in-japan/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

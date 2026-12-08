@@ -64,4 +64,7 @@ HubSpot Japanの調査（2024年2月19日公表、調査実施2023年11月24〜2
 
 閾値を決めるときに平均値をそのまま使うと、外れ値に引っ張られます。[解約率を平均で出して疑われたら、中央値の前に「何の平均か」を確かめる](/use-median-not-average/)が実例です。
 
+- [営業担当者がKPIを見ない理由と、日々の行動につなげる方法](/translate-kpi-into-tomorrows-action/)
+- [経営会議のKPIを減らす方法と、削除する指標に決めておくべきこと](/assign-owners-to-the-metrics-you-drop/)
+
 同じカテゴリの記事は「[データ・KPI](/category/data/)」にまとめています。

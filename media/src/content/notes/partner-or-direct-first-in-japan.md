@@ -129,4 +129,6 @@ SaaSに限った調査ではなく、製造業・卸売業・商社を含む外�
 
 その直し方は[失注理由が毎月「価格」で埋まるのは、選択肢の設計の問題です](/loss-reason-defaults-to-price/)で扱っています。
 
+- [海外SaaSの日本語化は、製品ページより導入事例を優先すべき理由](/translate-evidence-before-product/)
+
 同じカテゴリの記事は「[日本市場・GTM](/category/japan-gtm/)」にまとめています。

@@ -49,3 +49,5 @@ draft: false
 ## 関連する記事
 
 用途が伝わらない問題は、[営業情報を何に使うかという定着の論点](/why-sfa-adoption-fails/)で扱っています。入力操作への負担は、[「前のやり方に戻したい」と言われたときの操作の比較](/asked-to-go-back-to-the-old-way/)と合わせて確認してください。
+
+- [システム導入に反対する社員はいつ巻き込むべきか？](/bring-objectors-in-while-it-can-change/)

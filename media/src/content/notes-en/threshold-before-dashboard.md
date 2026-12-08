@@ -68,4 +68,7 @@ Numbers are held to decide with, not to display. The wider frame is in [Japan Ma
 
 Be careful which statistic the threshold is built on. [Why Japan's "3% SaaS churn" benchmark misleads your HQ](/en/articles/japan-saas-churn-benchmark-median/) shows what happens when an average carries an outlier.
 
+- [Why Sales Teams Ignore KPIs and How to Make Them Actionable](/en/articles/translate-kpi-into-tomorrows-action/)
+- [How to Reduce Executive KPIs Without Losing Visibility](/en/articles/assign-owners-to-the-metrics-you-drop/)
+
 Other notes on the same problem are collected under [Revenue data](/en/category/data/).

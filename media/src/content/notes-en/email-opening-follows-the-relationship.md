@@ -96,4 +96,7 @@ If you have a Japanese sequence live today, ask your Japan lead to read only the
 
 What to localise first is covered in [Localising the product pages first is why your Japan launch produced no inbound](/en/articles/translate-evidence-before-product/). That note is about the order of localisation; this one is about what breaks inside the translated emails.
 
+- [How to Localize Global Marketing Campaigns for Japan](/en/articles/split-campaigns-not-the-numbers/)
+- [Japan Market Entry Strategy: Partner vs Direct Sales](/en/articles/partner-or-direct-first-in-japan/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

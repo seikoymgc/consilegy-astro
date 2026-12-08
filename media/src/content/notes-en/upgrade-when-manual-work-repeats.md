@@ -88,4 +88,6 @@ Upgrading to fix low usage. Low usage in the free tier is a sign the routine is 
 
 Before the upgrade, settle which system owns which record. That decision is covered in [Before connecting Japan’s CRM, agree the matching key](/en/articles/decide-the-master-before-integrating/) A paid plan with two sources of truth just automates the disagreement.
 
+- [HubSpot Lifecycle Stage vs Deal Stage: What's the Difference?](/en/articles/lifecycle-stage-vs-deal-stage/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

@@ -69,4 +69,7 @@ MAツールなら、ウェビナー参加とその後のページ閲覧を組み
 
 数え直した行動を、営業に渡す基準としてどう書くかは[営業に渡すリードは、点数ではなく「行動」で決める](/handoff-on-behavior-not-score/)にまとめています。
 
+- [ウェビナーのテーマが決まらない？初回商談の質問を活用する方法](/webinar-topics-from-first-meeting-questions/)
+- [マーケティングの成果を問い合わせ数だけで評価してはいけない理由](/effect-needs-a-closed-outcome/)
+
 同じカテゴリの記事は「[マーケティング](/category/marketing/)」にまとめています。

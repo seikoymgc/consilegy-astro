@@ -43,4 +43,7 @@ Consilegy代表の山口聖子は、[日本市場向けのサイト設計を論�
 
 入口の約束を揃えたうえで、入力欄をどこまで減らすかは別の判断です。[問い合わせフォームの項目を減らしても、商談が増えないのはなぜか](/fewer-form-fields-same-pipeline/)では、送信後の振り分けに必要な情報を扱っています。こうした接点から受注までをつなぐ考え方は[レベニューアーキテクチャとは](https://consilegy.com/revenue-architecture/)にまとめています。
 
+- [MQLの基準はどう決める？スコアより顧客の行動を重視する方法](/handoff-on-behavior-not-score/)
+- [営業がマーケティングのリードを差し戻す理由と、記録の設計方法](/record-why-leads-come-back/)
+
 同じ領域の記事は「[マーケティング](/category/marketing/)」にまとめています。

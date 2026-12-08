@@ -54,4 +54,7 @@ draft: false
 
 部門ごとに情報を分ける場合の論点は、[パイプラインの分割と全社集計の関係](/split-pipeline-by-department/)でも扱っています。
 
+- [グローバルCRMに日本独自の管理項目を追加するときの判断基準](/global-crm-japan-only-fields/)
+- [増えすぎたCRMの項目を削減する前に確認すべきこと](/crm-custom-properties-cut-in-half/)
+
 同じカテゴリの記事は「[CRM・SFA](/category/crm/)」にまとめています。

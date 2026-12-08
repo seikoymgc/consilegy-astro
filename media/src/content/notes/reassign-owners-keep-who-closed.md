@@ -76,4 +76,6 @@ CRMの担当者（HubSpotでは取引やコンタクトの「担当者」、Sale
 
 付け替えた後、後任がその記録を読んで動けるかは、別の問題です。前任に聞かなくて済む記録の書き方は、[「前の担当者に聞いたほうが速い」と言われるCRMの直し方](/record-readable-in-three-minutes/)に書きました。
 
+- [前任者が作ったCRMの自動化が怖くて触れないとき、何から確認する？](/inherited-automation-needs-a-business-owner/)
+
 同じ領域の記事は「[CRM・SFA](/category/crm/)」にまとめています。

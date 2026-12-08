@@ -84,4 +84,6 @@ If at least two deals meeting the rule above build up every week, go weekly. If 
 
 If the deals you open turn out never to have been ready for handover, the line itself is the problem. Where to redraw it is covered in [hand leads to sales on behavior, not on score](/en/articles/handoff-on-behavior-not-score/).
 
+- [Why Shorter Lead Generation Forms Don't Always Increase Pipeline](/en/articles/fewer-form-fields-same-pipeline/)
+
 Other notes on the same problem are collected under [Demand generation](/en/category/marketing/).

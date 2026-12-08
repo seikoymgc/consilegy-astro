@@ -76,4 +76,6 @@ Take the last metric you removed from a Japan review and name the person who loo
 
 If the metrics you kept change value between one Japan review and the next, that is a separate problem and it has to be fixed before any of this holds: [your Japan conversion rate changes every time you open the report](/en/articles/reports-recalculate-the-past/).
 
+- [Why Conversion Rates Differ Across Teams and How to Fix Them](/en/articles/define-the-denominator-first/)
+
 Other notes on the same problem are collected under [Revenue data](/en/category/data/).

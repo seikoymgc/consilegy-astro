@@ -74,4 +74,7 @@ Two practical notes:
 
 Explaining the length is one thing; forecasting through it is another. [Forecast on approval progress, not rep confidence](/en/articles/forecast-by-approval-not-confidence/) covers the mechanics.
 
+- [Japan Market Entry: What to Validate Before Setting Up a Local Entity](/en/articles/approval-test-before-japan-entity/)
+- [What to Ask in Your First B2B Sales Meeting in Japan](/en/articles/first-meeting-five-questions/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

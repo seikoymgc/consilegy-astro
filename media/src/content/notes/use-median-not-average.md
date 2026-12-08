@@ -78,4 +78,6 @@ canonLabel: レベニューアーキテクチャとは
 
 中央値で見たあと、その数字をどう判断につなげるかは[ダッシュボードを増やす前に、判断基準を1行決める](/threshold-before-dashboard/)で扱っています。
 
+- [過去の商談化率が変わるのはなぜ？CRMレポートの再計算の仕組み](/reports-recalculate-the-past/)
+
 同じカテゴリの記事は「[データ・KPI](/category/data/)」にまとめています。

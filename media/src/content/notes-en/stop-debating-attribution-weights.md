@@ -86,4 +86,7 @@ With those three in place, Japan can tell you "three closed-won from the March s
 
 Once the join exists, the next question from HQ is whether the number is good, which is a different gap: [before you add another Japan dashboard, write the threshold](/en/articles/threshold-before-dashboard/).
 
+- [When to Stop an Underperforming Marketing Program](/en/articles/campaigns-expire-unless-renewed/)
+- [How to Measure Whitepaper Performance Beyond Downloads](/en/articles/download-count-is-not-internal-use/)
+
 Other notes on the same problem are collected under [Revenue data](/en/category/data/).

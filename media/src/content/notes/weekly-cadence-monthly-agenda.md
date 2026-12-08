@@ -72,4 +72,7 @@ draft: false
 
 開いた1件が「そもそも渡す状態になかった」場合は、引き渡しの線の問題です。[営業に渡すリードは、点数ではなく「行動」で決める](/handoff-on-behavior-not-score/)に、どこに線を引き直したかを書きました。
 
+- [問い合わせフォームの項目を減らしても商談が増えないのはなぜか](/fewer-form-fields-same-pipeline/)
+- [MAでリードが増えても商談が増えない原因と、営業への引き渡しの改善方法](/why-ma-leads-dont-become-deals/)
+
 同じカテゴリの記事は「[マーケティング](/category/marketing/)」にまとめています。

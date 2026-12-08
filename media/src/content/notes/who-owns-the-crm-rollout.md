@@ -72,4 +72,7 @@ CRMを売る事業者の自社調査ですが、設計と母数は開示され�
 
 手順は[マニュアルを作るより、週次会議の議題を変えるほうが効いた](/change-the-meeting-not-the-manual/)で扱っています。
 
+- [システム導入直後の2週間にやるべきこと：入力データを毎日確認する理由](/first-two-weeks-after-go-live/)
+- [SFAの入力データを人事評価に使うべきか？導入時に決める運用方針](/say-what-sfa-records-wont-judge/)
+
 同じカテゴリの記事は「[組織・運用定着](/category/adoption/)」にまとめています。

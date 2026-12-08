@@ -89,4 +89,6 @@ That makes it doubly important to align your own definitions and cutoff dates fi
 
 After the denominator is aligned, the numbers still need a rule attached. [Write the threshold before adding another dashboard](/en/articles/threshold-before-dashboard/) covers that step.
 
+- [How to Reduce Executive KPIs Without Losing Visibility](/en/articles/assign-owners-to-the-metrics-you-drop/)
+
 Other notes on the same problem are collected under [Revenue data](/en/category/data/).

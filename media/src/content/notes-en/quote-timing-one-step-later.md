@@ -114,4 +114,6 @@ The wider view of designing revenue around the buyer's internal process sits in 
 
 The validity date is only as good as your read on the buyer's budget calendar, which is a separate question from the approval calendar and is covered in [“No budget” in Japan: check the amount and the timing](/en/articles/no-budget-means-no-slot/).
 
+- [How to Help Japanese B2B Buyers Build an Internal Business Case](/en/articles/draft-the-internal-approval-document/)
+
 Other notes on the same problem are collected under [Sales process](/en/category/sales/).

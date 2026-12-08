@@ -61,4 +61,7 @@ draft: false
 
 要件を聞く際の論点は、[初回商談で顧客の状況を確かめる問い](/first-meeting-five-questions/)も参照してください。
 
+- [日本の大型商談で、製品機能と同じくらい導入事例が問われる理由](/japanese-deals-win-on-precedent/)
+- [セキュリティチェックシートで要件を満たせない項目の回答方法](/security-sheet-unsupported-rows/)
+
 同じカテゴリの記事は「[営業・商談管理](/category/sales/)」にまとめています。

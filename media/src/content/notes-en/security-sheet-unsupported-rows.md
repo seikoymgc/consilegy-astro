@@ -99,4 +99,7 @@ Open the last security check sheet your team sent to a Japanese prospect and rea
 
 Tracking reviews like this as a dated deal stage, so "waiting on IT" becomes an owner and a date rather than a feeling, is covered in [In Japan, legal review is a deal stage, not post-signature paperwork](/en/articles/legal-review-is-a-deal-stage/). This note fixes the content; that one makes the waiting visible.
 
+- [How to Create a Competitive Comparison Sheet for Japanese Buyers](/en/articles/comparison-chart-defends-the-choice/)
+- [Why Customer References Matter in Japanese Enterprise Sales](/en/articles/japanese-deals-win-on-precedent/)
+
 Other notes on the same problem are collected under [Japan market & GTM](/en/category/japan-gtm/).

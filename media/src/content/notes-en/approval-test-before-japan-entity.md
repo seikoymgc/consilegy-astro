@@ -103,4 +103,7 @@ The selection criterion is not who will buy. It is who you can name in the next 
 
 Once you know where deals stop, the entry-route question changes shape, because a distributor sits between you and exactly that record. [Distributor or direct: choosing your Japan entry model](/en/articles/partner-or-direct-first-in-japan/) covers what has to be true for the reason a deal stalled to reach your own CRM.
 
+- [Japan Market Entry: When Should You Start Hiring Local Talent?](/en/articles/japan-entry-bottleneck-is-hiring/)
+- [Why Japanese B2B Sales Cycles Are Longer and How to Explain Them to HQ](/en/articles/why-japan-deals-take-longer/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

@@ -102,4 +102,7 @@ HubSpotなら取引ステージごとの必須項目、Salesforceなら入力規
 
 その直し方は[失注理由が毎月「価格」で埋まるのは、選択肢の設計の問題です](/loss-reason-defaults-to-price/)に書きました。
 
+- [CRMを見直すとき、項目の整理より先に確認すべき導入時の要件定義](/crm-review-reread-the-requirements/)
+- [CRMの取引金額が担当者ごとに違う原因：税・期間・初期費用・通貨](/deal-amount-one-field-four-questions/)
+
 同じカテゴリの記事は「[CRM・SFA](/category/crm/)」にまとめています。

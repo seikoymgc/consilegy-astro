@@ -80,4 +80,7 @@ KPIは、増やすより減らすほうが難しい。落とした指標の行�
 
 指標を絞ったあとに、落とした指標の行き先で詰まる場合は[経営会議の指標を3つに絞る前に、外す7つの持ち主を決める](/assign-owners-to-the-metrics-you-drop/)が実例です。
 
+- [ダッシュボードが使われない原因と、設計前に決めるべき判断基準](/threshold-before-dashboard/)
+- [部署ごとに商談化率が合わない原因と、母数のそろえ方](/define-the-denominator-first/)
+
 同じカテゴリの記事は「[組織・運用定着](/category/adoption/)」にまとめています。

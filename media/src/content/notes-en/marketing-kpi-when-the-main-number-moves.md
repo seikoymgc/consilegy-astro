@@ -69,4 +69,7 @@ At the next Japan business review, write the main number for Japan in one senten
 
 Before comparing renewals by source, separate logo churn from revenue churn. Why a healthy NRR can hide customers leaving is covered in [Japan's NRR looks healthy on your dashboard. Ask for the logo churn.](/en/articles/churn-rate-logo-or-revenue/)
 
+- [Is Brand Awareness Really Why Your Japan Sales Pipeline Is Stalling?](/en/articles/awareness-is-rarely-the-problem/)
+- [When to Restart a Paused Marketing Program](/en/articles/waiting-for-data-needs-a-restart-date/)
+
 Other notes on the same problem are collected under [Marketing](/en/category/marketing/).

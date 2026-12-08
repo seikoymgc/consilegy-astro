@@ -109,4 +109,6 @@ Salesforceならキャンペーンとキャンペーンメンバー、HubSpotな
 
 ウェビナー側の直し方は[ウェビナーの目標を、参加者数から「次の一歩を踏んだ人数」に変えた](/webinar-next-step-not-attendance/)で扱っています。
 
+- [展示会に出展すべきか？費用対効果を判断するための撤退基準](/exit-rule-before-the-trade-show/)
+
 同じカテゴリの記事は「[マーケティング](/category/marketing/)」にまとめています。

@@ -84,4 +84,6 @@ canonLabel: レベニューアーキテクチャとは
 
 ## 関連する記事
 
+- [部署間で顧客情報を共有するには？CRMの会社（取引先）画面に置く4項目](/company-record-four-lines/)
+
 同じカテゴリの記事は「[CRM・SFA](/category/crm/)」にまとめています。

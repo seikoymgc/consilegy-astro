@@ -59,3 +59,6 @@ kintoneを候補に残す理由を「自由に作れるから」で終わらせ�
 製品比較の前に、入力者や情報の管理先を整理したい場合は、「[HubSpotとSalesforceのどちらを勧めるかは、3つの前提で決まります](/three-decisions-before-choosing-crm/)」が関連します。
 
 顧客管理システムの選定・改善についてのご相談は、[顧客管理システムの導入・改善](https://consilegy.com/services/crm-revops-redesign/)をご覧ください。
+
+- [SaaSの有料プランに切り替えるタイミングは？手作業の量から判断する方法](/upgrade-when-manual-work-repeats/)
+

@@ -84,4 +84,7 @@ Two correct pipelines beat one tidy one, especially when HQ is reading the resul
 
 Once stages are separated, the next thing that stops reconciling is the denominator. [Start with the denominator](/en/articles/define-the-denominator-first/) covers how to align it with HQ.
 
+- [HubSpot vs Salesforce: 3 Decisions to Make Before Choosing a CRM](/en/articles/three-decisions-before-choosing-crm/)
+- [Free vs Paid CRM: When Is It Time to Upgrade?](/en/articles/upgrade-when-manual-work-repeats/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

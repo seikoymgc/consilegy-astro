@@ -43,4 +43,7 @@ Consilegy代表の山口聖子は、[自社の投稿確認を仕組みにした�
 
 起動をつないでも、何をもって良しとするかが曖昧なら確認は戻ってきます。本人の同じ事例から、判断基準を手渡す側を掘り下げたのが[レビューの属人化は、毎回の指摘を問いにして手放す](/write-down-the-review-criteria/)です。仕事全体のつなぎ方は[レベニューアーキテクチャとは](https://consilegy.com/revenue-architecture/)にまとめています。
 
+- [営業AIで削減した時間をどう活かす？顧客対応を増やす計画の立て方](/ai-time-saved-needs-a-destination/)
+- [前任者が作ったCRMの自動化が怖くて触れないとき、何から確認する？](/inherited-automation-needs-a-business-owner/)
+
 同じ領域の記事は「[組織・運用定着](/category/adoption/)」にまとめています。

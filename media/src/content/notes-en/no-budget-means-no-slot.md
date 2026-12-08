@@ -114,4 +114,7 @@ The wider view of designing revenue around the buyer's internal process sits in 
 
 The third question, who drafts the request, does not end when your champion says they will. In Japan the material that has to go in the request is usually not in their hands, which is covered in [in Japan, your champion cannot write the business case](/en/articles/draft-the-internal-approval-document/).
 
+- [Japanese B2B Sales: When Legal Review Really Begins](/en/articles/legal-review-is-a-deal-stage/)
+- [How to Present ROI to Japanese Enterprise Buyers](/en/articles/let-buyers-calculate-the-roi/)
+
 Other notes on the same problem are collected under [Sales process](/en/category/sales/).

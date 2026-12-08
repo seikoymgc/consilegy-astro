@@ -66,4 +66,7 @@ IDEATECHと北川裕康氏の共同調査（2026年4月16日公表、n=307。直
 
 稟議で実際に効く材料が何かは、[日本の商談は、機能で外され、前例で残る](/japanese-deals-win-on-precedent/)で調査データとともに扱っています。
 
+- [BtoB営業のROIの示し方：顧客が自社の数字で試算できる提案を作る](/let-buyers-calculate-the-roi/)
+- [ドル建ての価格表が日本企業の稟議に通りにくい理由](/price-in-yen-or-dollars/)
+
 同じカテゴリの記事は「[日本市場・GTM](/category/japan-gtm/)」にまとめています。

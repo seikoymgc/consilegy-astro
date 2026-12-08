@@ -51,3 +51,5 @@ draft: false
 ## 関連する記事
 
 資料を渡した後の約束は、[資料請求とデモ依頼を分けて考える記事](/download-and-demo-make-different-promises/)で扱っています。社内説明の具体的な材料は、[買い手が数字を差し替えられる費用対効果の資料](/let-buyers-calculate-the-roi/)を参照してください。
+
+- [マーケティングの成果を問い合わせ数だけで評価してはいけない理由](/effect-needs-a-closed-outcome/)

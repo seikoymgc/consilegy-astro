@@ -96,4 +96,6 @@ BIツールの導入支援を提供する事業者の自社調査です。
 - [SFAが定着しない理由は、入力の手間ではなく使い道](/why-sfa-adoption-fails/)：入力した情報を商談準備と会議で使うための運用。
 - [レベニューアーキテクチャとは](https://consilegy.com/revenue-architecture/)：営業から顧客支援までの役割と、収益プロセスを設計する際の考え方。
 
+- [部署間で顧客情報を共有するには？CRMの会社（取引先）画面に置く4項目](/company-record-four-lines/)
+
 同じカテゴリの記事は[CRM・SFA](/category/crm/)にまとめています。

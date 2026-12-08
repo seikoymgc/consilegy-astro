@@ -108,4 +108,6 @@ IDEATECHと北川裕康氏の共同調査（2026年4月公表、n=307。年間�
 
 決裁の進捗を予測にどう組み込むかは、[確度90%でも、決裁が止まっている商談はコミットに入れない](/forecast-by-approval-not-confidence/)に書いています。
 
+- [失注分析をマーケティングに活かす方法：流入経路別に分析する](/loss-reasons-by-source-for-marketing/)
+
 同じカテゴリの記事は「[営業・商談管理](/category/sales/)」にまとめています。

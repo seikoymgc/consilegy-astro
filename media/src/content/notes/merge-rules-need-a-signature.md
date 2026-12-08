@@ -106,4 +106,6 @@ MAとの同期、HubSpotとSalesforceの連携、基幹システムの外部ID�
 
 統合したあとで数字が動くことがあります。過去の集計が組み替わる理由は、[先月報告した商談化率が、今月見たら変わっていた](/reports-recalculate-the-past/)に書きました。
 
+- [CRMのデータ連携がうまくいかない？最初に確認すべき照合キー](/decide-the-master-before-integrating/)
+
 同じカテゴリの記事は「[CRM・SFA](/category/crm/)」にまとめています。

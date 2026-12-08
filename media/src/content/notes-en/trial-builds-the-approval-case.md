@@ -78,4 +78,7 @@ Treating the Japanese market as one continuous [revenue architecture](https://co
 
 What actually carries an approval document internally is precedent, not features. [Japanese enterprise sales: references matter alongside features](/en/articles/japanese-deals-win-on-precedent/) has the data.
 
+- [How to Present ROI to Japanese Enterprise Buyers](/en/articles/let-buyers-calculate-the-roi/)
+- [JPY vs USD Pricing: Which Currency Should You Use When Selling in Japan?](/en/articles/price-in-yen-or-dollars/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

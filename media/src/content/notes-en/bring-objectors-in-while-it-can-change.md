@@ -116,4 +116,6 @@ Handle only the objections that fall inside the decisions you handed over. State
 
 Even after the exposure question is settled, a Japan team keeps entering data only if something comes back to the person who entered it. That design order is covered in [why Japan CRM adoption stalls](/en/articles/why-sfa-adoption-fails/).
 
+- [CRM Rollout Reporting: How a Monthly Cadence Delays Decisions in Japan](/en/articles/report-cadence-sets-the-wait/)
+
 Other notes on the same problem are collected under [Change management](/en/category/adoption/).

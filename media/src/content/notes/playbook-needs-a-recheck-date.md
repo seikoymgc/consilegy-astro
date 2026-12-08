@@ -84,4 +84,7 @@ draft: false
 
 [ダッシュボードを増やす前に、判断基準を1行決める](/threshold-before-dashboard/)に書きました。
 
+- [営業会議を成果につなげる方法：受注1件と失注1件から学ぶ](/review-one-good-one-bad/)
+- [営業の属人化を解消する方法：トップ営業の受注3件から判断基準を抽出する](/top-seller-judgment-from-three-wins/)
+
 同じカテゴリの記事は「[データ・KPI](/category/data/)」にまとめています。

@@ -45,4 +45,7 @@ HubSpotでは削除したワークフローを復元できる場合もありま�
 
 交代前に判断の材料を残す方法は「[マーケの引き継ぎで残すのは、施策一覧ではなく3行](/marketing-handoff-keeps-the-why/)」に書いています。今回は、前任者がいない状態で変更の判断を進める話です。
 
+- [CRMの担当者を一括変更するときに、過去の受注担当者を残す方法](/reassign-owners-keep-who-closed/)
+- [MAのワークフローで同じ顧客に何度もメールが届く原因](/workflow-re-enrollment-loop/)
+
 同じ領域の記事は「[CRM・SFA](/category/crm/)」にまとめています。

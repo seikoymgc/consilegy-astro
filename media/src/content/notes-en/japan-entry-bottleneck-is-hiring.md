@@ -95,4 +95,6 @@ Designing the Japanese market as one continuous [revenue architecture](https://c
 
 The second thing headquarters tends to misread is deal length. [Why deals in Japan take 3 to 8 months](/en/articles/why-japan-deals-take-longer/) covers how to explain and forecast it.
 
+- [Japan Market Entry: What to Validate Before Setting Up a Local Entity](/en/articles/approval-test-before-japan-entity/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

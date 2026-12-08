@@ -49,3 +49,5 @@ draft: false
 ## 関連する記事
 
 買い手への承認支援は、[相手が数字を差し替えられる稟議資料](/draft-the-internal-approval-document/)で扱っています。画面への要望に操作の問題が混ざっている場合は、[慣れた操作とデータの置き場を分ける考え方](/asked-to-go-back-to-the-old-way/)も参考になります。
+
+- [CRMの権限設計はどこまで細かくするべきか？適切な設計の考え方](/crm-permissions-too-fine/)

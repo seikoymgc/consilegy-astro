@@ -100,4 +100,6 @@ draft: false
 
 何から訳すかの順番は「[日本語化を製品ページから始めて、問い合わせが増えなかった](/translate-evidence-before-product/)」に書きました。あちらは何を訳すかの話で、この記事は訳したメールの中で何が崩れるかの話です。
 
+- [海外本社のマーケ施策を日本でローカライズするとき、分けるものとそろえるもの](/split-campaigns-not-the-numbers/)
+
 同じ領域の記事は「[日本市場・GTM](/category/japan-gtm/)」にまとめています。

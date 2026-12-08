@@ -50,4 +50,6 @@ Consilegy代表の山口聖子は、[システム導入時の変化について�
 
 推進担当の役割と権限は、[顧客管理システムの推進担当を決める際の考え方](/who-owns-the-crm-rollout/)を参照してください。引き継ぎに使う記録が古い場合は、[ログイン率だけでは分からない定着の見方](/adoption-metric-is-not-login-rate/)も併せて確認できます。
 
+- [CRM導入後に「Excelに戻したい」と言われたら？新旧の操作を比較する方法](/asked-to-go-back-to-the-old-way/)
+
 同じカテゴリの記事は「[組織・運用定着](/category/adoption/)」にまとめています。

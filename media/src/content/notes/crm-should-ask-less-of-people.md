@@ -94,4 +94,7 @@ HubSpotやSalesforceを使っている会社でも、棚卸しと3方向の消�
 
 導入を進めた人が異動したあと、CRMがどうなるかは、[システムの推進役が異動する前に、使う理由と運用を引き継ぐ](/adoption-stops-when-the-sponsor-leaves/)に書いています。頼む仕事の重さと、それを引き受ける人の有無は、同じ問題の裏表です。
 
+- [CRMが使われないとき、マニュアルより先に週次の営業会議を見直す理由](/change-the-meeting-not-the-manual/)
+- [導入研修をしたのにツールが使われないときの立て直し方](/tool-training-once-is-not-enough/)
+
 同じカテゴリの記事は「[CRM・SFA](/category/crm/)」にまとめています。

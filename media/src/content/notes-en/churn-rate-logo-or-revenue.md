@@ -87,4 +87,7 @@ A country operation of a dozen accounts does not have a retention rate. It has a
 
 The same mistake shows up when headquarters benchmarks Japan against a market average. [Why Japan's "3% SaaS churn" benchmark misleads your HQ](/en/articles/japan-saas-churn-benchmark-median/) covers reading the median rather than the mean when the distribution is skewed.
 
+- [Customer Success Playbooks in Japan: Why Renewal Meetings Become Status Updates](/en/articles/customer-success-playbook-import/)
+- [How Japan's Fiscal Year Affects B2B Contract Renewals](/en/articles/renewal-falls-outside-the-budget-year/)
+
 Other notes on the same problem are collected under [Revenue data](/en/category/data/).

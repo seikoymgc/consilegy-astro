@@ -81,4 +81,7 @@ This is the same work as getting your [Japan GTM and messaging](https://consileg
 
 What to ask a Japanese customer so the case study answers the size and industry question is covered in [what to ask a customer when building a case study](/en/articles/what-to-ask-for-a-case-study/).
 
+- [How to Use Win-Loss Analysis to Improve Marketing Performance](/en/articles/loss-reasons-by-source-for-marketing/)
+- [How to Choose Marketing KPIs When Customer Retention Drives Revenue](/en/articles/marketing-kpi-when-the-main-number-moves/)
+
 Other notes on the same problem are collected under [Demand generation](/en/category/marketing/).

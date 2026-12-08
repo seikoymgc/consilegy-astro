@@ -44,4 +44,7 @@ The comparison will not guarantee that the old file can be retired. It will tell
 
 If entry and operating burdens remain after comparing the interfaces, examine the work itself. [A CRM that asks less of people gets used more](/en/articles/crm-should-ask-less-of-people/) considers what to reduce before adding more training. [Japan Market GTM and Messaging](https://consilegy.com/en/services/japan-market-gtm-messaging/) covers the wider context for aligning a Japan operation with its market.
 
+- [CRM Implementation: What to Do Before Your Project Sponsor Leaves](/en/articles/adoption-stops-when-the-sponsor-leaves/)
+- [How to Improve CRM Adoption Through Weekly Sales Meetings](/en/articles/change-the-meeting-not-the-manual/)
+
 Other notes on the same problem are collected under [Team and adoption](/en/category/adoption/).

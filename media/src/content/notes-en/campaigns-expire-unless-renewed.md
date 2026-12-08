@@ -141,4 +141,7 @@ Do not put the stop decision on one person in Japan. Put the ending in place bef
 
 Deciding the renewal metric by what moved to the next stage, rather than by how many people showed up, is worked through with a webinar example in [Your Japan webinars fill up. Your pipeline does not move.](/en/articles/webinar-next-step-not-attendance/).
 
+- [Marketing Attribution: What to Decide Before Choosing an Attribution Model](/en/articles/stop-debating-attribution-weights/)
+- [When to Restart a Paused Marketing Program](/en/articles/waiting-for-data-needs-a-restart-date/)
+
 Other notes on the same problem are collected under [Demand generation](/en/category/marketing/).

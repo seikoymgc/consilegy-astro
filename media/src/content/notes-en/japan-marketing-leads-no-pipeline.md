@@ -97,4 +97,7 @@ Run MA or SFA without these three, and the information you put in never converts
 
 The concrete criteria for that handoff are in [hand leads to sales on behavior, not on score](/en/articles/handoff-on-behavior-not-score/).
 
+- [Lead Response SLA: How to Handle Overdue Leads](/en/articles/lead-sla-what-happens-when-overdue/)
+- [How to Run an Effective Weekly Sales and Marketing Meeting](/en/articles/weekly-cadence-monthly-agenda/)
+
 Other notes on the same problem are collected under [Demand generation](/en/category/marketing/).

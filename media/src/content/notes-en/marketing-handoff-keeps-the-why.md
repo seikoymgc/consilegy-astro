@@ -99,4 +99,6 @@ The wider design of how Japan programmes connect to pipeline is part of our [Jap
 
 The rule for when a Japan programme ends, set before it starts, is in [Give Japan programmes a renewal date and a decision rule](/en/articles/campaigns-expire-unless-renewed/). The three lines here are what let a successor apply that rule.
 
+- [Why Email Open Rates Are Not a Reliable Marketing KPI](/en/articles/drop-open-rate-from-decisions/)
+
 Other notes on the same problem are collected under [Marketing](/en/category/marketing/).

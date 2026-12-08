@@ -134,4 +134,7 @@ ProFuture（マーケトランク編集部）とマクロミルが2026年3月4�
 
 更新日に見る数字を「参加者数」ではなく「次の一歩を踏んだ人数」に置く考え方は、[ウェビナーの目標を、参加者数から「次の一歩を踏んだ人数」に変えた](/webinar-next-step-not-attendance/)で、ウェビナーを例に書いています。
 
+- [アトリビューション分析の設計方法：先に決めるべき予算配分の判断基準](/stop-debating-attribution-weights/)
+- [データ不足でマーケティング施策が止まるときの再開条件の決め方](/waiting-for-data-needs-a-restart-date/)
+
 同じカテゴリの記事は「[マーケティング](/category/marketing/)」にまとめています。

@@ -88,4 +88,7 @@ Designing the operating rules before the tool is part of [Japan GTM and messagin
 
 What to settle before loading Japanese data into whichever system you choose is covered in [before importing your Japan contact lists, decide three things](/en/articles/clean-lists-before-crm-import/).
 
+- [HubSpot Lifecycle Stage vs Deal Stage: What's the Difference?](/en/articles/lifecycle-stage-vs-deal-stage/)
+- [Free vs Paid CRM: When Is It Time to Upgrade?](/en/articles/upgrade-when-manual-work-repeats/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

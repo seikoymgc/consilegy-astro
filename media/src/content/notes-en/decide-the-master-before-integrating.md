@@ -86,4 +86,7 @@ If they are not there, what your team is comparing is not connectors. It is a de
 
 The upstream version of the same problem, deciding what to fix in the Japanese contact data before it reaches the CRM at all, is covered in [Before importing your Japan contact lists, decide three things](/en/articles/clean-lists-before-crm-import/). Import hygiene and the matching key are the same question entering from two directions.
 
+- [CRM Data Deduplication: What to Decide Before Merging Records](/en/articles/merge-rules-need-a-signature/)
+- [CRM Migration: How to Decide Which Fields to Keep](/en/articles/migrate-everything-request/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

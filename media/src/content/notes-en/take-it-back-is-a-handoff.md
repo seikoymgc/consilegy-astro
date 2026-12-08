@@ -144,4 +144,7 @@ Measuring the Japan rep on touch frequency. A weekly call with nothing to ask da
 
 When the destination turns out to be a ringi, what to hand over so that it actually moves is in [Help the Japan buyer prepare a draft business case](/en/articles/draft-the-internal-approval-document/) This note is about learning where the deal went; that one is about what to send once you know.
 
+- [How to Predict a Long B2B Sales Cycle in Japan](/en/articles/long-deals-show-at-first-meeting/)
+- [How to Tell If a Stalled Sales Deal in Japan Is Still Active](/en/articles/stalled-or-queued-deals/)
+
 Other notes on the same problem are collected under [Sales process](/en/category/sales/).

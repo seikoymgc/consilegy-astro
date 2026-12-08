@@ -146,4 +146,7 @@ If more than half come back blank, what is being designed is not a CRM. It is a 
 
 The same failure mode appears one step earlier, when the question is which record in the Japanese master corresponds to which record in the global CRM. That decision also gets postponed into a tool evaluation and also has to be made before anything moves: [Before connecting Japan’s CRM, agree the matching key](/en/articles/decide-the-master-before-integrating/)
 
+- [CRM Data Deduplication: What to Decide Before Merging Records](/en/articles/merge-rules-need-a-signature/)
+- [CRM Go-Live Checklist: What to Test Beyond Data Migration](/en/articles/rehearsal-tests-people-not-data/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

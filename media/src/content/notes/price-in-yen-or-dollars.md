@@ -117,4 +117,6 @@ Salesforceなら日付ごとの為替レートを持つ設定、HubSpotなら複
 
 金額の1枚は、その添付資料にあたります。
 
+- [無料トライアルだけでは日本企業の稟議が通らない理由と必要な資料](/trial-builds-the-approval-case/)
+
 同じカテゴリの記事は「[日本市場・GTM](/category/japan-gtm/)」にまとめています。

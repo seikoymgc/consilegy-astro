@@ -75,4 +75,7 @@ Reading a region by its structure rather than by one ratio is what [Japan GTM an
 
 If Japan's conversion numbers will not reconcile with the global dashboard at all, the denominator is the place to start, and that is covered in [your Japan team's conversion rates don't match HQ's](/en/articles/define-the-denominator-first/).
 
+- [Why Sales Teams Mark Lost Deals as Price and How to Fix It](/en/articles/loss-reason-defaults-to-price/)
+- [How to Reduce Sales Dependency on Your Top-Performing Rep](/en/articles/top-seller-judgment-from-three-wins/)
+
 Other notes on the same problem are collected under [Revenue data](/en/category/data/).

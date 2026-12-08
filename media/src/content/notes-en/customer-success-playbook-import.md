@@ -86,4 +86,7 @@ Designing the post-sale motion for the market you are actually operating in, rat
 
 The one-page renewal document is the same artifact as a new-business approval draft, and it fails in the same places, so the drafting order carries over directly. That is covered in [in Japan, your champion cannot write the business case, write it for them](/en/articles/draft-the-internal-approval-document/).
 
+- [Logo Churn vs Revenue Churn: What a Healthy NRR Can Hide](/en/articles/churn-rate-logo-or-revenue/)
+- [Sales-to-Customer Success Handoff: What Most Teams Forget to Share](/en/articles/handoff-misses-why-it-was-approved/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

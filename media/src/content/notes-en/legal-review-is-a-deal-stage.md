@@ -91,4 +91,7 @@ This is the same work as the rest of your [Japan GTM and messaging](https://cons
 
 The money side of the same approval document, and why a USD price list hands the buyer work they cannot finish, is in [quoting Japan in USD stalls the approval](/en/articles/price-in-yen-or-dollars/). Commercial terms and contract terms arrive in the buyer's organisation as one filing.
 
+- [What to Do When a Japanese B2B Buyer Says They Have No Budget](/en/articles/no-budget-means-no-slot/)
+- [How to Answer the "No" Items on a Japanese Security Check Sheet](/en/articles/security-sheet-unsupported-rows/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

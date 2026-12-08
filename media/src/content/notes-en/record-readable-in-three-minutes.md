@@ -110,4 +110,6 @@ If they cannot, they will message the previous rep, and what that rep says is th
 
 Before reducing how much people enter, make a place where what they enter gets used. That argument is in [Japan CRM adoption: examine the work, the records and their use](/en/articles/why-sfa-adoption-fails/).
 
+- [How to Improve Customer Data Sharing Across Teams](/en/articles/company-record-four-lines/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

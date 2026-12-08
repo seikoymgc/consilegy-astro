@@ -129,4 +129,6 @@ Pick three Japan accounts renewing within ninety days. For each one, try to writ
 
 The same gap appears when a global customer success playbook is deployed in Japan without the role it assumes on the customer's side, which is someone who can explain outcomes internally. That dependency is in [importing a customer success playbook turned the renewal meeting into a status report](/en/articles/customer-success-playbook-import/).
 
+- [How to Identify Cross-Sell Opportunities Using a Customer-Product Matrix](/en/articles/cross-sell-customer-product-grid/)
+
 Other notes on the same problem are collected under [Sales process](/en/category/sales/).

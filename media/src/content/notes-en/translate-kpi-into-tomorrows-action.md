@@ -72,4 +72,7 @@ The wider view is in [Japan Market GTM and Messaging](https://consilegy.com/en/s
 
 If cutting the list raises the question of where the dropped metrics should go, see [assign owners to the metrics you drop](/en/articles/assign-owners-to-the-metrics-you-drop/).
 
+- [Why Business Dashboards Go Unused and How to Make Them Actionable](/en/articles/threshold-before-dashboard/)
+- [Why Conversion Rates Differ Across Teams and How to Fix Them](/en/articles/define-the-denominator-first/)
+
 Other notes on the same problem are collected under [Change management](/en/category/adoption/).

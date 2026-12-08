@@ -104,4 +104,7 @@ Salesforceなら、キャンペーンの階層で親にグローバルのキャ�
 
 [日本語化を製品ページから始めて、問い合わせが増えなかった](/translate-evidence-before-product/)に、その順番を書きました。
 
+- [英語の営業メールを日本語化する方法：相手との関係で変える冒頭3行](/email-opening-follows-the-relationship/)
+- [メルマガの開封率はKPIにすべきか？代わりに見るべき指標](/drop-open-rate-from-decisions/)
+
 同じカテゴリの記事は「[日本市場・GTM](/category/japan-gtm/)」にまとめています。

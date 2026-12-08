@@ -51,3 +51,5 @@ draft: false
 ## 関連する記事
 
 返事のない商談の見方は、[止まった商談と順番待ちの商談の区別](/stalled-or-queued-deals/)で扱っています。買い手の説明材料が不足している場合は、[買い手が数字を作れる費用対効果の資料](/let-buyers-calculate-the-roi/)も参照してください。
+
+- [社長営業から脱却するには？社員に同じ売り方を求めてはいけない理由](/founder-sales-without-a-founder-copy/)

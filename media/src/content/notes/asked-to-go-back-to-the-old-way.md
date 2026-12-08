@@ -46,4 +46,7 @@ Consilegy代表の山口聖子は、[2026年11月10日の公開note](https://not
 
 画面を比べても入力や運用の負担が残るなら、仕事そのものを減らせるかを見ます。[CRMが人に頼む仕事を減らすと、定着は変わる](/crm-should-ask-less-of-people/)では、研修を追加する前に確かめる負担を扱っています。接点から受注後までの仕事をつなぐ土台は[レベニューアーキテクチャとは](https://consilegy.com/revenue-architecture/)にまとめています。
 
+- [システム導入の推進担当者が退職・異動する前に引き継ぐべきこと](/adoption-stops-when-the-sponsor-leaves/)
+- [CRMが使われないとき、マニュアルより先に週次の営業会議を見直す理由](/change-the-meeting-not-the-manual/)
+
 同じ領域の記事は「[組織・運用定着](/category/adoption/)」にまとめています。

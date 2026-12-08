@@ -109,4 +109,6 @@ This sits inside the same work as getting your [Japan GTM and messaging](https:/
 
 Writing the approval document itself, rather than waiting for your champion to do it, is covered in [in Japan, your champion cannot write the business case](/en/articles/draft-the-internal-approval-document/). The fixed-price page is an attachment to that draft.
 
+- [Why Free Trials Fail to Convert Japanese Enterprise Buyers](/en/articles/trial-builds-the-approval-case/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

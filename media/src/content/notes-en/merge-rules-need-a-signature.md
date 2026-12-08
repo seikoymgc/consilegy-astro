@@ -108,4 +108,6 @@ Re-explaining the rule when approvals stall. The rule was never the blocker; the
 
 Merging can also shift past numbers; why reports recalculate history is in [Japan's conversion rate changed after you reported it to HQ](/en/articles/reports-recalculate-the-past/).
 
+- [CRM Integration: How to Choose the Right Record Matching Key](/en/articles/decide-the-master-before-integrating/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

@@ -96,4 +96,6 @@ This week, build the grid by hand for ten Japan accounts with renewals coming up
 
 The exclusion checks are faster when deal, renewal and support status already sit at the top of the account. That layout is in "[Japan accounts: four lines every team reads before calling](/en/articles/company-record-four-lines/)."
 
+- [How Japan's Fiscal Year Affects B2B Contract Renewals](/en/articles/renewal-falls-outside-the-budget-year/)
+
 Other notes on the same problem are collected under [Data & KPIs](/en/category/data/).

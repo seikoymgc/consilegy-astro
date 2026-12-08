@@ -128,4 +128,6 @@ Mixing the buyer's progress into the stage column. Keep the seller's stage and t
 
 Once a buyer says they will take it back, how to learn where it went is in [In Japan, 'we'll take it back' is a handoff, not an answer](/en/articles/take-it-back-is-a-handoff/). That note covers what to ask after the meeting; this one covers what to record at the start.
 
+- [Single vs Multiple Sales Pipelines: Which CRM Structure Is Better?](/en/articles/split-pipeline-by-department/)
+
 Other notes on the same problem are collected under [Sales process](/en/category/sales/).

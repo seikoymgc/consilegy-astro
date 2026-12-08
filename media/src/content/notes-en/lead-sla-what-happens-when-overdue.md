@@ -106,4 +106,6 @@ Start small. Take 20 leads handed to the Japan team last month and list the hand
 
 How to set who owns the first contact, and what triggers it, is covered in [Japan leads without pipeline: examine the handoff](/en/articles/japan-marketing-leads-no-pipeline/). This note picks up where that one ends: after the deadline has passed.
 
+- [MQL Handoff: Why Buyer Behavior Matters More Than Lead Scores](/en/articles/handoff-on-behavior-not-score/)
+
 Other notes on the same problem are collected under [Marketing](/en/category/marketing/).

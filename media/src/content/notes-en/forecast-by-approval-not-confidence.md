@@ -80,4 +80,7 @@ Build the approval axis into the local process alongside [Japan GTM and messagin
 
 What to put in front of the approver to move that second axis is covered in [Japanese enterprise sales: references matter alongside features](/en/articles/japanese-deals-win-on-precedent/).
 
+- [How to Improve Sales Forecast Accuracy With Better Deal Records](/en/articles/forecast-miss-needs-the-day-of-basis/)
+- [Why Japanese B2B Sales Cycles Are Longer and How to Explain Them to HQ](/en/articles/why-japan-deals-take-longer/)
+
 Other notes on the same problem are collected under [Sales process](/en/category/sales/).

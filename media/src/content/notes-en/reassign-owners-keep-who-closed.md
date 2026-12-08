@@ -76,4 +76,7 @@ Open one owner-based closed-won report in your CRM and check what it groups by. 
 
 Once the records have moved, the successor still has to be able to read them. How to write records a new owner can act on without calling their predecessor is covered in [When Japan reps ask the last owner instead of reading the CRM](/en/articles/record-readable-in-three-minutes/).
 
+- [Measuring a System Rollout's Impact Starts Before Go-Live](/en/articles/measure-before-go-live/)
+- [Why Marketing Automation Sends Duplicate Emails and How to Fix It](/en/articles/workflow-re-enrollment-loop/)
+
 Other notes on the same problem are collected under [CRM & SFA](/en/category/crm/).

@@ -54,4 +54,6 @@ For system configuration, handoff and reporting support, see [CRM / RevOps Imple
 
 For a related reporting decision, see [separating Japan’s pipeline and preserving regional visibility](/en/articles/split-pipeline-by-department/). Assess the access requirement before choosing the reporting structure.
 
+- [Global CRM Implementation: When to Add Local Custom Fields](/en/articles/global-crm-japan-only-fields/)
+
 Other notes are collected under [CRM adoption](/en/category/crm/).

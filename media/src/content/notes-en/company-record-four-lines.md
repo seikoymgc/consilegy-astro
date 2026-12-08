@@ -115,4 +115,6 @@ Next week, when someone in the Japan channel asks "what's happening with this ac
 
 What to keep on a single deal when the owner changes is covered in [When Japan reps ask the last owner instead of reading the CRM](/en/articles/record-readable-in-three-minutes/). That note is about one deal read by the next rep; this one is about one account read by other teams.
 
+- [How to Design CRM Fields That Support Better Business Decisions](/en/articles/crm-fields-from-missing-numbers/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

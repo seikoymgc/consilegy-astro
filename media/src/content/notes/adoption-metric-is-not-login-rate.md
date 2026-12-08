@@ -48,4 +48,6 @@ Consilegy代表の山口聖子は、[システム導入時の変化について�
 
 会議で使う記録を考える際は、[営業会議の議題とシステムの記録をつなぐ考え方](/change-the-meeting-not-the-manual/)も参照してください。情報は揃っているのに判断が進まない場合は、[ダッシュボードに載せる判断基準](/threshold-before-dashboard/)が次の論点になります。
 
+- [システム導入の推進担当者が退職・異動する前に引き継ぐべきこと](/adoption-stops-when-the-sponsor-leaves/)
+
 同じカテゴリの記事は「[組織・運用定着](/category/adoption/)」にまとめています。

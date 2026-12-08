@@ -102,4 +102,6 @@ Read the percentages as orders of magnitude and rankings, and do not mix them wi
 
 Once the model is in the buyer's hands, the next gap is the internal approval document itself, which your champion usually cannot write. We covered that in [Help the Japan buyer prepare a draft business case](/en/articles/draft-the-internal-approval-document/)
 
+- [What to Do When a Japanese B2B Buyer Says They Have No Budget](/en/articles/no-budget-means-no-slot/)
+
 Other notes on the same problem are collected under [Demand generation](/en/category/marketing/).

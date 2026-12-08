@@ -114,4 +114,6 @@ Designing what the local team hands the approver is part of [Japan GTM and messa
 
 How to keep stalled approvals out of the forecast in the first place is covered in [forecast your Japan pipeline on approval progress](/en/articles/forecast-by-approval-not-confidence/).
 
+- [How to Use Win-Loss Analysis to Improve Marketing Performance](/en/articles/loss-reasons-by-source-for-marketing/)
+
 Other notes on the same problem are collected under [Sales process](/en/category/sales/).

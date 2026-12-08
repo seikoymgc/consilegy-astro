@@ -98,4 +98,6 @@ This week, open the notes from three recent first meetings in Japan and write do
 
 Once the topic is set, who to contact after the webinar, and when, depends on what attendees did rather than on the fact that they attended. How to count that is in "[Your Japan webinars fill up. Your pipeline does not move.](/en/articles/webinar-next-step-not-attendance/)"
 
+- [How to Turn 900 Trade Show Business Cards Into Sales Pipeline](/en/articles/business-cards-after-the-trade-show/)
+
 Other notes on the same problem are collected under [Marketing](/en/category/marketing/).

@@ -49,3 +49,9 @@ Testing early leaves room for that work. After later changes, repeat the checks 
 The rollout decision should distinguish a blocker from an inconvenience with an accepted workaround. A user unable to perform an essential task needs resolution or an agreed alternative before that work starts. A task that takes more steps than before needs examination, but the extra steps alone do not prove that launch must stop. Make the consequence for the business explicit so that the authorised owners can decide on evidence rather than the pressure of the date.
 
 For the next Japan go-live review, take one essential local handover and trace the evidence supporting it. Who performed it, with which access, in which environment, and what remains unverified? If the answer is already in accepted test results, avoid a duplicate event. If it is missing, close that specific gap before treating migration success as readiness to operate.
+
+## Related reading
+
+- [CRM Migration: How to Decide Which Fields to Keep](/en/articles/migrate-everything-request/)
+- [System Migration: When to End Parallel Running](/en/articles/when-to-turn-off-the-old-system/)
+- [Measuring a System Rollout's Impact Starts Before Go-Live](/en/articles/measure-before-go-live/)

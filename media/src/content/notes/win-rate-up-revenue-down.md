@@ -97,4 +97,6 @@ IDEATECHと北川裕康氏の共同調査（2026年4月公表、n=307。年間�
 
 並べた数字に判断基準を付ける手順は[ダッシュボードを増やす前に、判断基準を1行決める](/threshold-before-dashboard/)にあります。
 
+- [CRMの失注理由が「価格」ばかりになる原因と、選択肢の設計方法](/loss-reason-defaults-to-price/)
+
 同じカテゴリの記事は「[データ・KPI](/category/data/)」にまとめています。

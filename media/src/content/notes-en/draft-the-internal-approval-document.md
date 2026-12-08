@@ -104,4 +104,7 @@ Three actions.
 
 How to keep those approval stages in your revenue forecast rather than in a rep's confidence rating is covered in [Forecast your Japan pipeline on approval progress, not rep confidence](/en/articles/forecast-by-approval-not-confidence/), which is the reporting layer on top of the handover described here.
 
+- [Japanese Ringi Approval: 3 Sales Materials That Help Buyers Get Approval](/en/articles/how-to-get-an-approval-through/)
+- [When to Send a Sales Quote in Japan: Understanding the Approval Cycle](/en/articles/quote-timing-one-step-later/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

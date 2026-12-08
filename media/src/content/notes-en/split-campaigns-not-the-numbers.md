@@ -107,4 +107,7 @@ Exact settings vary by tool and edition, so agree them once with the global oper
 
 Once content is a Japan-owned layer, the next question is which asset to build first. [Localising the product pages first is why your Japan launch produced no inbound](/en/articles/translate-evidence-before-product/) argues for starting with what the buyer checks before ever contacting sales.
 
+- [Email Localization for Japan: Why the First Three Lines Matter](/en/articles/email-opening-follows-the-relationship/)
+- [Why Email Open Rates Are Not a Reliable Marketing KPI](/en/articles/drop-open-rate-from-decisions/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

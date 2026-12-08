@@ -90,4 +90,6 @@ There is no published benchmark for how many Japanese buyers a missing local cas
 
 Why precedent, rather than feature superiority, is what clears internal approval in Japan is covered in [Japanese enterprise sales: references matter alongside features](/en/articles/japanese-deals-win-on-precedent/). Case studies are the artifact that makes that precedent visible from outside.
 
+- [Japan Marketing Localization: Why Case Studies Should Come Before Product Pages](/en/articles/translate-evidence-before-product/)
+
 Other notes on the same problem are collected under [Demand generation](/en/category/marketing/).

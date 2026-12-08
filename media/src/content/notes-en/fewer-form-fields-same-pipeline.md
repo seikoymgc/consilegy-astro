@@ -103,4 +103,6 @@ Read those together and the Japanese buyer is trying to assemble an internal cas
 
 Where to draw the handover line once you can tell the two groups apart is covered in [Japan lead handoffs: record the buyer action behind the score](/en/articles/handoff-on-behavior-not-score/). The free-text answer from the form is usable as that trigger.
 
+- [How to Run an Effective Weekly Sales and Marketing Meeting](/en/articles/weekly-cadence-monthly-agenda/)
+
 Other notes on the same problem are collected under [Demand generation](/en/category/marketing/).

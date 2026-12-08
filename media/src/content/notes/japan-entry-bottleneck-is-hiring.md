@@ -89,4 +89,6 @@ canonLabel: レベニューアーキテクチャとは
 
 採用の次に本社と衝突しやすいのが商談期間の説明です。[海外本社に「日本の商談はなぜ長いのか」を説明する方法](/japan-decision-speed-explained-to-hq/)にまとめています。
 
+- [日本法人を設立する前に検証すべき市場需要と顧客の意思決定プロセス](/approval-test-before-japan-entity/)
+
 同じカテゴリの記事は「[日本市場・GTM](/category/japan-gtm/)」にまとめています。

@@ -98,4 +98,7 @@ If you do one thing this week, ask one rep on the Japan team to count the screen
 
 What happens to a CRM when the person who pushed it through moves on is covered in [Keeping a Japan CRM rollout running after its sponsor leaves](/en/articles/adoption-stops-when-the-sponsor-leaves/). The load a tool puts on people and whether anyone owns it are two sides of the same problem.
 
+- [How to Improve CRM Adoption Through Weekly Sales Meetings](/en/articles/change-the-meeting-not-the-manual/)
+- [Why Sales Teams Don't Use CRM and How to Fix It](/en/articles/why-sfa-adoption-fails/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

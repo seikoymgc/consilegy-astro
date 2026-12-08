@@ -41,3 +41,7 @@ An editable calculation can reduce some of that work, but only if the buyer can 
 HQ can retain downloads as an acquisition measure while reviewing evidence appropriate to each asset's role. For approval support, buyer feedback can reveal whether to change the document, its recipient, or its timing. The number acquired does not settle those choices.
 
 See [Japan market GTM and messaging](https://consilegy.com/en/services/japan-market-gtm-messaging/) for the wider market-entry context. Related articles address [buyer-editable approval material](/en/articles/draft-the-internal-approval-document/) and [letting buyers calculate their own ROI](/en/articles/let-buyers-calculate-the-roi/).
+
+## Related reading
+
+- [How to Measure Marketing Campaign Success Beyond Lead Volume](/en/articles/effect-needs-a-closed-outcome/)

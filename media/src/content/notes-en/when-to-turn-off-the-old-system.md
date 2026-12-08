@@ -88,4 +88,7 @@ Parallel running is not the mistake. Starting one without writing its ending is.
 
 Turning the new system from something permitted into something required is the same move described here: [your Japan team will not read the guide, change the weekly meeting](/en/articles/change-the-meeting-not-the-manual/). The exit condition for a parallel run ends up sitting in that same meeting.
 
+- [Measuring a System Rollout's Impact Starts Before Go-Live](/en/articles/measure-before-go-live/)
+- [CRM Go-Live Checklist: What to Test Beyond Data Migration](/en/articles/rehearsal-tests-people-not-data/)
+
 Other notes on the same problem are collected under [Change management](/en/category/adoption/).

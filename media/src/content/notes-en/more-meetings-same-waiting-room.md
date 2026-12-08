@@ -72,3 +72,9 @@ A review may show that the Japan team has too few qualified conversations or can
 The distinction for headquarters is between effort that creates access and effort that helps an existing opportunity reach a decision. Both can matter in the same pipeline. The recommendation is to diagnose the outstanding work before assigning more of either, rather than inferring the answer from flat bookings alone.
 
 More notes on this topic are collected under [Sales & pipeline](/en/category/sales/).
+
+## Related reading
+
+- [What to Ask in Your First B2B Sales Meeting in Japan](/en/articles/first-meeting-five-questions/)
+- [Single vs Multiple Sales Pipelines: Which CRM Structure Is Better?](/en/articles/split-pipeline-by-department/)
+- [How to Predict a Long B2B Sales Cycle in Japan](/en/articles/long-deals-show-at-first-meeting/)

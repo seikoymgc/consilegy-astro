@@ -43,3 +43,7 @@ Where the uses are clear but reps must duplicate records or struggle to enter in
 Before the next Japan rollout review, compare what managers said the records were for with how they actually used them. Treat increased completion as increased completion, not proof of restored trust.
 
 For the wider operating context, see [Japan market GTM and messaging](https://consilegy.com/en/services/japan-market-gtm-messaging/). Related articles examine [why adoption depends on how information is used](/en/articles/why-sfa-adoption-fails/) and [how to compare familiar workflows with a new interface](/en/articles/asked-to-go-back-to-the-old-way/).
+
+## Related reading
+
+- [How to Manage Employee Resistance During System Implementation](/en/articles/bring-objectors-in-while-it-can-change/)

@@ -129,4 +129,6 @@ Once the reasons do reach your CRM, the next failure is the picklist itself.
 
 Global closed-lost values were designed for markets where deals are lost to a competitor, and they have no value for the way Japanese deals actually end. That rebuild is covered in [When Japan’s lost deals are all recorded as “price”](/en/articles/loss-reason-defaults-to-price/).
 
+- [Japan Marketing Localization: Why Case Studies Should Come Before Product Pages](/en/articles/translate-evidence-before-product/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

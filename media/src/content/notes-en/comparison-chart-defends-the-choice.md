@@ -61,4 +61,7 @@ For Consilegy’s service scope, see [Japan market GTM and messaging](https://co
 
 For the next internal discussion, see [helping a buyer prepare the internal approval document](/en/articles/draft-the-internal-approval-document/). Its use depends on the customer’s actual approval process.
 
+- [Why Customer References Matter in Japanese Enterprise Sales](/en/articles/japanese-deals-win-on-precedent/)
+- [How to Answer the "No" Items on a Japanese Security Check Sheet](/en/articles/security-sheet-unsupported-rows/)
+
 Other notes are collected under [Sales process](/en/category/sales/).

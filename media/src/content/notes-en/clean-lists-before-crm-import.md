@@ -100,4 +100,6 @@ Customer data is worth what you can explain about it later, not what it weighs. 
 
 The other design decision to settle before the load is how stages are modelled. See [don't merge lifecycle stage and deal stage](/en/articles/lifecycle-stage-vs-deal-stage/) for what breaks when they are combined.
 
+- [CRM Integration: How to Choose the Right Record Matching Key](/en/articles/decide-the-master-before-integrating/)
+
 Other notes on the same problem are collected under [CRM adoption](/en/category/crm/).

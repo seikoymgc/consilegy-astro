@@ -76,4 +76,7 @@ Localize this alongside the rest of your [Japan GTM and messaging](https://consi
 
 How to write those behaviors into the criteria your local sales team acts on is covered in [hand leads to sales on behavior, not on score](/en/articles/handoff-on-behavior-not-score/).
 
+- [How to Choose B2B Webinar Topics From Buyers' First-Meeting Questions](/en/articles/webinar-topics-from-first-meeting-questions/)
+- [How to Measure Marketing Campaign Success Beyond Lead Volume](/en/articles/effect-needs-a-closed-outcome/)
+
 Other notes on the same problem are collected under [Demand generation](/en/category/marketing/).

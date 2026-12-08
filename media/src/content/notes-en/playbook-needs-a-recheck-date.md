@@ -90,4 +90,7 @@ Leaving revisions to individual rep judgment produces exactly the silent improvi
 
 The same logic applies to any number sitting on a dashboard without a decision attached to it: [decide what a number has to hit before you add it to a dashboard](/en/articles/threshold-before-dashboard/).
 
+- [How to Run a Sales Review Meeting Using Won and Lost Deals](/en/articles/review-one-good-one-bad/)
+- [How to Reduce Sales Dependency on Your Top-Performing Rep](/en/articles/top-seller-judgment-from-three-wins/)
+
 Other notes on the same problem are collected under [Revenue data](/en/category/data/).

@@ -82,3 +82,8 @@ Then explain what the internal evidence supports. A concentrated loss among a pa
 The decision for headquarters is whether the observed losses require action, and on what basis. Keeping that decision separate from the external benchmark prevents a convenient average from doing work the evidence cannot support.
 
 More notes on metrics and reporting are collected under [Data & KPIs](/en/category/data/).
+
+## Related reading
+
+- [Why Business Dashboards Go Unused and How to Make Them Actionable](/en/articles/threshold-before-dashboard/)
+- [Why Historical Conversion Rates Change After Reporting](/en/articles/reports-recalculate-the-past/)

@@ -78,4 +78,6 @@ Once the meeting runs on the record, how to measure whether adoption is real is 
 
 If changing the meeting still does not move the data, the problem is upstream: read [why Japan CRM adoption stalls](/en/articles/why-sfa-adoption-fails/), which covers what the CRM has to return to the person entering it.
 
+- [Why Sales Teams Go Back to Excel After CRM Implementation](/en/articles/asked-to-go-back-to-the-old-way/)
+
 Other notes on the same problem are collected under [Change management](/en/category/adoption/).

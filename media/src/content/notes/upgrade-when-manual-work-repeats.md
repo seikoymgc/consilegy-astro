@@ -76,4 +76,6 @@ draft: false
 
 上げたあとに必ず起きるのは、「入力項目が増えて現場が疲れる」ことです。入力されない項目を必須にして失敗する構造は、[必須項目を増やすと、空欄は消えますが誤りが増えます](/dont-make-unknown-fields-required/)に書きました。
 
+- [kintoneが向いている会社・向いていない会社の違い](/choose-kintone-to-build-your-own-app/)
+
 同じカテゴリの記事は「[CRM・SFA](/category/crm/)」にまとめています。

@@ -98,4 +98,7 @@ Treating the fiscal year end as something only finance needs to know. It belongs
 
 The same fiscal-year mismatch shows up on the marketing side in [Adapt the Japan campaign, keep the global pipeline wiring](/en/articles/split-campaigns-not-the-numbers/). That note is about campaign timing; this one is about renewal timing.
 
+- [Logo Churn vs Revenue Churn: What a Healthy NRR Can Hide](/en/articles/churn-rate-logo-or-revenue/)
+- [How to Identify Cross-Sell Opportunities Using a Customer-Product Matrix](/en/articles/cross-sell-customer-product-grid/)
+
 Other notes on the same problem are collected under [Japan market entry](/en/category/japan-gtm/).

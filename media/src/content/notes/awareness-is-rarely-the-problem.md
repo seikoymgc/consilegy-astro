@@ -86,4 +86,7 @@ MAで、資料のダウンロードや料金ページの閲覧があったのに
 
 その事例を作るときに顧客へ何を聞くかは、[事例記事で聞くのは感想ではなく「自社と似ているか」の材料](/what-to-ask-for-a-case-study/)に書きました。規模と業界を先に押さえる理由が、この記事の続きになります。
 
+- [失注分析をマーケティングに活かす方法：流入経路別に分析する](/loss-reasons-by-source-for-marketing/)
+- [BtoBマーケティングのKPIの決め方：顧客獲得から継続まで測る](/marketing-kpi-when-the-main-number-moves/)
+
 同じカテゴリの記事は「[マーケティング](/category/marketing/)」にまとめています。

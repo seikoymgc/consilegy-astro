@@ -1,0 +1,322 @@
+---
+import { insightPhoto } from '../../../lib/editorial-photos';
+import NewsletterSidebar from '../../../components/NewsletterSidebar.astro';
+import InsightHead from '../../../components/InsightHead.astro';
+import InsightByline from '../../../components/InsightByline.astro';
+import InsightEvidence from '../../../components/InsightEvidence.astro';
+import evidenceGuides from '../../../data/insight-evidence.json';
+import InsightContents from '../../../components/InsightContents.astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const pubDate = '2026-05-07';
+const readTime = '約10分';
+
+const evidenceGuide = evidenceGuides["why-sales-meetings-become-number-reporting"];
+const evidenceDescription = evidenceGuide.answer.split("。").slice(0, 2).join("。") + "。";
+
+const articleSchema = {
+	'@context': 'https://schema.org',
+	'@type': 'Article',
+	headline: '営業会議が数字確認会になる理由',
+	description: evidenceDescription,
+	datePublished: pubDate,
+	dateModified: '2026-10-30',
+	citation: evidenceGuide.sources.map(source => new URL(source.url, 'https://consilegy.com').href),
+	author: { '@type': 'Person', name: '山口聖子', alternateName: 'Seiko Yamaguchi', jobTitle: 'Revenue Architect', url: 'https://consilegy.com/company/', worksFor: { '@type': 'Organization', name: 'Consilegy', url: 'https://consilegy.com' } },
+	publisher: { '@type': 'Organization', name: 'Consilegy', url: 'https://consilegy.com' },
+	url: 'https://consilegy.com/insights/why-sales-meetings-become-number-reporting/',
+	inLanguage: 'ja',
+};
+
+const breadcrumbSchema = {
+	'@context': 'https://schema.org',
+	'@type': 'BreadcrumbList',
+	itemListElement: [
+		{ '@type': 'ListItem', position: 1, name: 'ホーム', item: 'https://consilegy.com/' },
+		{ '@type': 'ListItem', position: 2, name: 'コラム', item: 'https://consilegy.com/insights/' },
+		{ '@type': 'ListItem', position: 3, name: '営業会議が数字確認会になる理由', item: 'https://consilegy.com/insights/why-sales-meetings-become-number-reporting/' },
+	],
+};
+
+// 見出しの id と目次を揃える。公開後は既存の id を変更しない。
+const headings = [
+	{ id: "direct-answer", text: "最初に押さえる結論" },
+	{ id: "decision-checklist", text: evidenceGuide.caption },
+	{ id: "verification-steps", text: "自社で確かめる手順" },
+	{ id: "evidence-scope", text: "根拠と、この解説の適用範囲" },
+	{"id": "section-1", "text": "あなたの組織は大丈夫か。5つの確認項目"},
+	{"id": "section-2", "text": "営業会議が数字確認で終わる3つのパターン"},
+	{"id": "section-3", "text": "設計を変えた後に何が起きたか"},
+	{"id": "section-4", "text": "今週から始められる3つのアクション"},
+	{"id": "section-5", "text": "まとめ：営業会議は「データ設計の問題」"},
+];
+
+---
+
+<BaseLayout
+	title="営業会議が数字確認会になる理由 | Consilegy"
+	description={evidenceDescription}
+	hasTranslation={false}
+	ogType="article"
+	lang="ja"
+>
+	<Fragment slot="head">
+		<InsightHead schema={articleSchema} />
+		<script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+	</Fragment>
+
+<div class="article-wrap">
+
+	<!-- ===== ARTICLE HEADER ===== -->
+	<header class="article-head container">
+		<nav class="breadcrumb" aria-label="パンくずリスト">
+			<a href="/">ホーム</a>
+			<span aria-hidden="true">›</span>
+			<a href="/insights/">コラム</a>
+			<span aria-hidden="true">›</span>
+			<span aria-current="page">営業会議が数字確認会になる理由</span>
+		</nav>
+		<div class="article-meta">
+			<span class="article-cat">RevOps</span>
+		</div>
+		<h1>営業会議が<br class="br-pc" />数字確認会になる理由</h1>
+		<p class="article-desc">{evidenceDescription}</p>
+		<InsightByline published={articleSchema.datePublished} modified={articleSchema.dateModified} />
+	</header>
+
+	<!-- ===== ARTICLE BODY ===== -->
+	<div class="article-body container">
+
+		<InsightContents headings={headings} />
+		<div class="article-eyecatch">
+			<img
+				src={insightPhoto("why-sales-meetings-become-number-reporting")}
+				alt=""
+				width="1200"
+				height="630"
+				class="article-eyecatch__img"
+				loading="eager"
+				aria-hidden="true"
+			/>
+		</div>
+
+		<InsightEvidence slug="why-sales-meetings-become-number-reporting" />
+
+		<div class="article-section">
+			<p><a href="/case-studies/hubspot-sales-handoff-lead-to-revenue/">ITバックオフィスSaaS企業（従業員約200名）</a>では、毎週の営業会議でパイプラインの数字を確認していました。「今月の見込みは〇〇円」「先週から△△円動いた」。</p>
+			<p>しかし翌週も同じ形式で同じ会話が繰り返され、会議で決まったことが行動に変わらない状態が続いていました。MQL→SQLの転換率が月ごとにブレ、売上予測が立てにくい状況でした。</p>
+			<p>行動スコアリングの導入・パイプライン可視化の再設計・引き渡し基準の自動化を経て、<strong>MQLを増やさずに商談への転換率が20%上がり、商談の件数も増加し、高スコアリードへの集中と低確度リードへの接触削減が実現しました</strong>。</p>
+			<p>会議の進め方を変えたのではなく、「会議に持ち込むデータの設計」を変えたことで変わりました。</p>
+		</div>
+
+		<div class="article-section">
+			<h2 id="section-1">あなたの組織は大丈夫か。5つの確認項目</h2>
+			<ol class="article-numbered">
+				<li>
+					<strong>会議の冒頭で数字を読み上げる時間が20分以上かかる</strong>
+					<p>会議開始時にCRMやExcelから数字を集計して確認する時間が長い場合、会議の目的が「確認」になっています。</p>
+				</li>
+				<li>
+					<strong>「なぜ先週から数字が変わったか」の説明が口頭になっている</strong>
+					<p>数字の変動理由を担当者が口頭で説明しており、データで確認できない場合、原因分析ができない構造になっています。</p>
+				</li>
+				<li>
+					<strong>会議での決定事項がフォローアップされない</strong>
+					<p>「〇〇さんにアプローチする」「△△の提案を送る」と決まっても、翌週の会議で「その後どうなりましたか」と聞かれるまで動かない場合、アクションが仕組みになっていません。</p>
+				</li>
+				<li>
+					<strong>「今月末に入るか」の判断が勘と経験に依存している</strong>
+					<p>月末予測を担当者のヒアリングで行っており、「このリードの行動から確度を判断する」基準が存在しない場合、予測精度が担当者によってブレます。</p>
+				</li>
+				<li>
+					<strong>会議が終わると「また来週確認しましょう」で終わる</strong>
+					<p>会議の結論が「次回も確認する」だけで、今週何をするかのアクションが明確にならない場合、会議が進捗管理ではなく状況確認の場になっています。</p>
+				</li>
+			</ol>
+			<p class="article-callout">当てはまる項目は、確認する順番を決める手がかりです。該当する数だけで原因は断定できません。実際のデータと作業を辿り、機能・設定・運用のどこで止まっているかを確かめてください。</p>
+		</div>
+
+		<div class="article-section">
+			<h2 id="section-2">営業会議が数字確認で終わる3つのパターン</h2>
+			<ol class="article-numbered">
+				<li>
+					<strong>会議に持ち込むデータが「先週との差分」しかない</strong>
+					<p>CRMに入力されている数字を読み上げることが会議の主な活動になっている場合、「なぜその数字か」「次に何をすべきか」を議論するための情報が存在しません。</p>
+					<p>前述のSaaS企業では、パイプラインの金額は見えていました。しかし「どのリードが受注に近いか」を行動データから判断する設計がなく、担当者の感覚に依存していました。</p>
+					<p>行動スコアリングを導入し「今週動かすべき優先リード」がCRM上で可視化されることで、会議の議題が「確認」から「判断と決定」に変わりました。</p>
+					<p><strong>判断基準：</strong>会議に入る前に「今週優先すべきリードとその理由」をCRMで確認できるかどうかで確認できます。</p>
+				</li>
+				<li>
+					<strong>引き渡し基準が属人的で、パイプラインの品質がブレる</strong>
+					<p>営業担当者がそれぞれの感覚でリードの優先度を判断している場合、同じ「確度70%」が担当者によって意味が違います。会議で予測を合わせても、前提になっているデータの定義が揃っていないため精度が出ません。</p>
+					<p>前述のSaaS企業では、一定のスコアに到達したリードが自動で営業に通知され、引き渡し時に必要な情報がセットで渡る設計にしました。属人的な判断をなくすことで、パイプライン品質が安定しました。</p>
+					<p><strong>判断基準：</strong>「このリードが商談に進む確度は何%か」をチームの誰が答えても同じ根拠になるかどうかで確認できます。</p>
+				</li>
+				<li>
+					<strong>会議での決定がシステムに記録されず、次回の確認待ちになる</strong>
+					<p>会議で「この商談にフォローアップメールを送る」と決まっても、それがCRMのタスクとして記録されず担当者の記憶に依存する場合、フォローアップの速度と品質がブレます。</p>
+					<p>参照事例では、一定スコアに達した際に必要な情報を営業へ自動通知しました。通知後の対応期限や次の行動は、営業側の受け入れ条件とともに決める必要があります。</p>
+					<p><strong>判断基準：</strong>今週の会議で決まったアクションが、翌日までにCRMのタスクとして全員に記録されているかどうかで確認できます。</p>
+				</li>
+			</ol>
+		</div>
+
+		<div class="article-section">
+			<h2 id="section-3">設計を変えた後に何が起きたか</h2>
+			<p>前述のSaaS企業では、会議の進め方を変えるのではなく、「会議に持ち込むデータの設計」と「会議の決定を行動に変えるトリガー」を整備しました。その結果、以下の変化が起きました。</p>
+			<ol class="article-numbered">
+				<li>
+					<strong>MQLを増やさずに商談への転換率が20%上がり、商談の件数も増加</strong>
+					<p>行動スコアリングにより優先リードが特定され、営業リソースが確度の高い商談に集中できるようになりました。</p>
+				</li>
+				<li>
+					<strong>低確度リードへの接触を削減し、高スコアリードへ集中できる状態を構築</strong>
+					<p>「とにかく全員にアプローチ」から「優先すべきリードを優先する」設計に変わり、営業の活動効率が改善しました。</p>
+				</li>
+				<li>
+					<strong>パイプラインが可視化され、会議の議論が「確認」から「判断」に変化</strong>
+					<p>リアルタイムのパイプラインデータが整備され、会議で「どこに集中すべきか」を数字をもとに議論できるようになりました。</p>
+				</li>
+			</ol>
+			<p class="article-callout">会議の形式を変えたのではなく、「会議に持ち込むデータの設計」を変えました。</p>
+		</div>
+
+		<div class="article-section">
+			<h2 id="section-4">今週から始められる3つのアクション</h2>
+			<ol class="article-numbered">
+				<li>
+					<strong>次の会議の冒頭に「今週優先すべきリードTop5」をCRMで出す</strong>
+					<p>会議開始前に、行動データ・スコア・最終接触日などを基準に「今週動かすべきリード」をリストアップします。これが「数字確認」から「行動判断」への転換の第一歩です。</p>
+				</li>
+				<li>
+					<strong>会議の最後に「各自の今週のアクション」をCRMに入力する時間を設ける</strong>
+					<p>会議終了前に5分、各担当者が今週のフォローアップアクションをCRMのタスクとして記録します。「次回確認」ではなく「今週中に完了」のサイクルを作ります。</p>
+				</li>
+				<li>
+					<strong>「商談に進んだリードの引き渡し前の行動」を書き出す</strong>
+					<p>直近3か月で商談化したリードが、引き渡し前にどんな行動をしていたかを確認します。共通パターンが「優先すべきリードの定義」の起点になります。</p>
+				</li>
+			</ol>
+		</div>
+
+		<div class="article-section">
+			<h2 id="section-5">まとめ：営業会議は「データ設計の問題」</h2>
+			<p>営業会議を数字の報告で終わらせないためには、案件の説明よりも、顧客の次の行動と社内で必要な支援を決めます。</p>
+			<p>「会議に持ち込むデータが差分確認のみであること」「引き渡し基準が属人的でパイプラインの品質がブレること」「会議での決定がシステムに記録されないこと」が構造的な原因です。</p>
+			<p>SaaS企業の事例が示すように、転換率20%向上と商談件数の増加を実現したのは会議の形式改革ではなく、「リアルタイムに確認できるパイプラインデータ」と「行動から自動で次のアクションが設定される設計」でした。</p>
+			<p>最初の一歩は、今週の会議で「今週優先すべきリードTop5」をCRMから出すことから始まります。</p>
+		</div>
+
+		<!-- ===== CTA ===== -->
+		<div class="article-cta">
+			<p class="article-cta__catch">「数字確認」から「行動判断」に変わる会議を設計する</p>
+			<p class="article-cta__body">Consilegyは行動スコアリング・パイプライン可視化・引き渡し自動化まで、営業会議を判断の場に変えるRevOps基盤構築を支援します。まずは会議に持ち込むべきデータの設計から整理しましょう。</p>
+			<a href="/diagnostic/" class="article-cta__btn">収益を自己診断</a>
+		</div>
+
+		<!-- ===== RELATED ===== -->
+		<nav class="article-related" aria-label="関連記事">
+			<h2 class="article-related__heading">関連記事</h2>
+			<ul>
+				<li><a href="/insights/why-kpi-meetings-become-status-update-sessions/">KPI会議がただの進捗報告会になる理由</a></li>
+				<li><a href="/insights/why-crm-does-not-align-sales-and-marketing/">CRMがあっても営業とマーケティングが連携できない理由</a></li>
+				<li><a href="/insights/why-sales-teams-stop-using-crm/">営業がCRMを使わなくなる理由</a></li>
+			</ul>
+		</nav>
+
+	</div><!-- /.article-body -->
+
+	<!-- ===== RELATED SERVICES ===== -->
+	<nav class="article-services" aria-label="関連サービス">
+		<h2 class="article-services__heading">関連サービス</h2>
+		<div class="article-services__grid">
+		<a href="/services/crm-revops-redesign/" class="article-services__card">
+				<span class="article-services__cat">サービス</span>
+				<span class="article-services__title">CRM / RevOps再設計支援</span>
+				<span class="article-services__arrow">→</span>
+			</a>
+		<a href="/services/revenue-architecture-design/" class="article-services__card">
+				<span class="article-services__cat">サービス</span>
+				<span class="article-services__title">レベニューアーキテクチャ設計</span>
+				<span class="article-services__arrow">→</span>
+			</a>
+		</div>
+	</nav>
+	<NewsletterSidebar />
+</div><!-- /.article-wrap -->
+
+<style>
+	/* ── Eyecatch ─── */
+	.article-eyecatch {
+		margin-bottom: 2rem;
+		border-radius: 8px;
+		overflow: hidden;
+		max-height: 360px;
+	}
+	.article-eyecatch__img {
+		width: 100%; height: auto; display: block;
+		max-height: 360px; object-fit: cover;
+	}
+/* ===== LAYOUT ===== */
+.article-wrap { background: #fff; padding-bottom: 80px; }
+.container { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+
+/* ===== HEADER ===== */
+.article-head { padding-top: 40px; padding-bottom: 40px; border-bottom: 1px solid var(--color-border, #e2e8f0); }
+.breadcrumb { font-size: 0.78rem; color: var(--color-text-muted); margin-bottom: 20px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.breadcrumb a { color: var(--color-text-muted); text-decoration: none; }
+.breadcrumb a:hover { color: var(--color-primary, #1e40af); }
+.article-meta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; font-size: 0.8rem; color: var(--color-text-muted); }
+.article-cat { background: #eff6ff; color: var(--color-navy); padding: 2px 10px; border-radius: 4px; font-weight: 600; font-size: 0.75rem; }
+.article-head h1 { font-size: clamp(1.5rem, 3.5vw, 2.1rem); font-weight: 600; color: var(--color-navy, #0f172a); line-height: 1.35; margin-bottom: 16px; }
+.article-desc { font-size: 1rem; color: var(--color-charcoal, #334155); line-height: 1.75; }
+.br-pc { display: inline; }
+
+/* ===== BODY ===== */
+.article-body { padding-top: 48px; }
+.article-section { margin-bottom: 56px; }
+.article-section h2 { font-size: 1.25rem; font-weight: 700; color: var(--color-navy, #0f172a); margin-bottom: 16px; padding-left: 14px; border-left: 4px solid var(--color-border-strong); line-height: 1.4; }
+.article-section p { font-size: 0.975rem; color: var(--color-charcoal, #334155); line-height: 1.85; margin-bottom: 16px; }
+.article-section p:last-child { margin-bottom: 0; }
+.article-callout { background: #f8fafc; border-left: 3px solid var(--color-border-strong); padding: 14px 18px; border-radius: 0 6px 6px 0; font-size: 0.95rem !important; color: var(--color-navy, #0f172a) !important; }
+
+/* ===== NUMBERED LIST ===== */
+.article-numbered { list-style: none; counter-reset: item; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 24px; }
+.article-numbered li { counter-increment: item; display: grid; grid-template-columns: 36px 1fr; gap: 0 16px; }
+.article-numbered li::before { content: counter(item); display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; background: var(--color-navy); color: #fff; border-radius: 50%; font-weight: 700; font-size: 0.85rem; flex-shrink: 0; margin-top: 2px; }
+.article-numbered li strong { grid-column: 2; display: block; font-size: 1rem; color: var(--color-navy, #0f172a); margin-bottom: 6px; line-height: 1.4; }
+.article-numbered li p { grid-column: 2; margin-bottom: 8px; }
+.article-numbered li p:last-child { margin-bottom: 0; }
+
+/* ===== CTA ===== */
+.article-cta { background: radial-gradient(ellipse at 70% 50%, rgba(59,130,246,0.18) 0%, transparent 60%), linear-gradient(135deg, #1e40af 0%, #1d4ed8 100%); border-radius: 12px; padding: 40px 36px; margin-bottom: 48px; color: #fff; }
+.article-cta__catch { font-size: 1.15rem; font-weight: 700; margin-bottom: 12px; line-height: 1.4; }
+.article-cta__body { font-size: 0.95rem; line-height: 1.8; margin-bottom: 24px; opacity: 0.92; }
+.article-cta__btn { display: inline-block; background: #fff; color: var(--color-primary, #1e40af); font-weight: 700; font-size: 0.95rem; padding: 12px 28px; border-radius: 6px; text-decoration: none; transition: opacity 0.15s; }
+.article-cta__btn:hover { opacity: 0.88; }
+
+/* ===== RELATED ARTICLES ===== */
+.article-related { margin-bottom: 48px; }
+.article-related__heading { font-size: 1rem; font-weight: 700; color: var(--color-navy, #0f172a); margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid var(--color-border, #e2e8f0); }
+.article-related ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.article-related li::before { content: none; }
+.article-related a { font-size: 0.9rem; color: var(--color-primary, #1e40af); text-decoration: none; line-height: 1.5; }
+.article-related a:hover { text-decoration: underline; }
+
+/* ===== RELATED SERVICES ===== */
+.article-services { background: #f8fafc; border-top: 1px solid var(--color-border, #e2e8f0); padding: 40px 24px; }
+.article-services__heading { max-width: 780px; margin: 0 auto 20px; font-size: 1rem; font-weight: 700; color: var(--color-navy, #0f172a); }
+.article-services__grid { max-width: 780px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.article-services__card { display: flex; align-items: center; gap: 12px; background: #fff; border: 1px solid var(--color-border, #e2e8f0); border-radius: 8px; padding: 16px 20px; text-decoration: none; transition: border-color 0.15s, box-shadow 0.15s; }
+.article-services__card:hover { border-color: var(--color-primary, #1e40af); box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08); }
+.article-services__cat { font-size: 0.7rem; color: var(--color-text-muted); background: #eff6ff; padding: 2px 8px; border-radius: 3px; white-space: nowrap; }
+.article-services__title { flex: 1; font-size: 0.9rem; font-weight: 600; color: var(--color-navy, #0f172a); line-height: 1.4; }
+.article-services__arrow { font-size: 1rem; color: var(--color-primary, #1e40af); }
+
+@media (max-width: 600px) {
+	.article-cta { padding: 28px 20px; }
+	.br-pc { display: none; }
+}
+</style>
+
+</BaseLayout>

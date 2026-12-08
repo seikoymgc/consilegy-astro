@@ -15,11 +15,11 @@ const article = {
   '@id': `${schema.url}#article`,
   mainEntityOfPage: { '@type': 'WebPage', '@id': schema.url },
   isPartOf: { '@id': 'https://consilegy.com/#website' },
-  author: { ...schema.author, '@id': 'https://consilegy.com/company/#founder' },
+  author: { ...schema.author, '@id': schema.author['@id'] ?? (schema.author['@type'] === 'Organization' ? 'https://consilegy.com/#organization' : 'https://consilegy.com/company/#founder') },
   publisher: { ...schema.publisher, '@id': 'https://consilegy.com/#organization' },
 };
 ---
-<meta name="author" content="山口 聖子 / Consilegy" />
+<meta name="author" content={schema.author['@type'] === 'Organization' ? String(schema.author.name) : '山口 聖子 / Consilegy'} />
 <meta property="article:published_time" content={schema.datePublished} />
 <meta property="article:modified_time" content={schema.dateModified} />
 <script type="application/ld+json" set:html={JSON.stringify(article).replace(/</g, '\\u003c')} />

@@ -129,7 +129,7 @@ export const articles: InsightArticle[] = [
   },
   {
     slug: 'why-companies-cannot-stop-using-excel-after-crm',
-    title: 'CRMを導入してもExcel集計が残る理由',
+    title: '顧客管理システム導入後に残る表は、なくすべきか',
     desc: '顧客管理システム導入後もスプレッドシートが残る理由を調べるには、その表が担う集計・承認・例外処理を分けて確認します。同じ情報の転記なら統合候補ですが、一時的な試算や個人の検討まで移す必要はありません。',
     cat: 'CRM',
     date: '2026-05-07',

@@ -1,5 +1,4 @@
 ---
-import { insightPhoto } from '../../../lib/editorial-photos';
 import NewsletterSidebar from '../../../components/NewsletterSidebar.astro';
 import InsightHead from '../../../components/InsightHead.astro';
 import InsightByline from '../../../components/InsightByline.astro';
@@ -12,17 +11,18 @@ const pubDate = '2026-05-07';
 const readTime = '約10分';
 
 const evidenceGuide = evidenceGuides["why-companies-cannot-stop-using-excel-after-crm"];
-const evidenceDescription = evidenceGuide.answer.split("。").slice(0, 2).join("。") + "。";
+const evidenceDescription = "システムを導入したのに表が残り、廃止すべきか迷う業務責任者へ。同じ情報の二重更新、承認や例外の記録、一時的な試算では、表を残す理由も見直す対象も異なります。";
 
 const articleSchema = {
 	'@context': 'https://schema.org',
 	'@type': 'Article',
-	headline: 'CRMを導入してもExcelが止まらない理由',
+	headline: '顧客管理システム導入後に残る表は、なくすべきか',
 	description: evidenceDescription,
 	datePublished: pubDate,
-	dateModified: '2026-10-30',
+	dateModified: '2026-12-08',
+	image: 'https://consilegy.com/images/editorial/spreadsheet-role-office-20261208a.webp',
 	citation: evidenceGuide.sources.map(source => new URL(source.url, 'https://consilegy.com').href),
-	author: { '@type': 'Person', name: '山口聖子', alternateName: 'Seiko Yamaguchi', jobTitle: 'Revenue Architect', url: 'https://consilegy.com/company/', worksFor: { '@type': 'Organization', name: 'Consilegy', url: 'https://consilegy.com' } },
+	author: { '@type': 'Organization', name: 'Consilegy', url: 'https://consilegy.com/company/' },
 	publisher: { '@type': 'Organization', name: 'Consilegy', url: 'https://consilegy.com' },
 	url: 'https://consilegy.com/insights/why-companies-cannot-stop-using-excel-after-crm/',
 	inLanguage: 'ja',
@@ -34,7 +34,7 @@ const breadcrumbSchema = {
 	itemListElement: [
 		{ '@type': 'ListItem', position: 1, name: 'ホーム', item: 'https://consilegy.com/' },
 		{ '@type': 'ListItem', position: 2, name: 'コラム', item: 'https://consilegy.com/insights/' },
-		{ '@type': 'ListItem', position: 3, name: 'CRMを導入してもExcelが止まらない理由', item: 'https://consilegy.com/insights/why-companies-cannot-stop-using-excel-after-crm/' },
+		{ '@type': 'ListItem', position: 3, name: '顧客管理システム導入後に残る表は、なくすべきか', item: 'https://consilegy.com/insights/why-companies-cannot-stop-using-excel-after-crm/' },
 	],
 };
 
@@ -44,20 +44,21 @@ const headings = [
 	{ id: "decision-checklist", text: evidenceGuide.caption },
 	{ id: "verification-steps", text: "自社で確かめる手順" },
 	{ id: "evidence-scope", text: "根拠と、この解説の適用範囲" },
-	{"id": "section-1", "text": "あなたの組織は大丈夫か。5つの確認項目"},
-	{"id": "section-2", "text": "Excelが止まらない3つのパターン"},
-	{"id": "section-3", "text": "設計を変えた後に何が起きたか"},
-	{"id": "section-4", "text": "今週から始められる3つのアクション"},
-	{"id": "section-5", "text": "まとめ：Excelが止まらない原因は「CRM設計の問題」"},
+	{"id": "section-1", "text": "二重更新を減らすなら、どちらを更新元にするかを決める"},
+	{"id": "section-2", "text": "表に残る承認や例外を、単なる転記として移さない"},
+	{"id": "section-3", "text": "繰り返す加工と、一時的な試算では移す理由が違う"},
+	{"id": "section-4", "text": "データ統合の事例と、表を残す判断の関係"},
+	{"id": "section-5", "text": "表の利用を止める前に、必要な判断を再現する"},
 ];
 
 ---
 
 <BaseLayout
-	title="CRMを導入してもExcelが止まらない理由 | Consilegy"
+	title="顧客管理システム導入後に残る表は、なくすべきか | Consilegy"
 	description={evidenceDescription}
 	hasTranslation={false}
 	ogType="article"
+	ogImage="/images/editorial/spreadsheet-role-office-20261208a.webp"
 	lang="ja"
 >
 	<Fragment slot="head">
@@ -74,12 +75,12 @@ const headings = [
 			<span aria-hidden="true">›</span>
 			<a href="/insights/">コラム</a>
 			<span aria-hidden="true">›</span>
-			<span aria-current="page">CRMを導入してもExcelが止まらない理由</span>
+			<span aria-current="page">顧客管理システム導入後に残る表は、なくすべきか</span>
 		</nav>
 		<div class="article-meta">
 			<span class="article-cat">CRM・MA・SFA</span>
 		</div>
-		<h1>CRMを導入しても<br class="br-pc" />Excelが止まらない理由</h1>
+		<h1>顧客管理システム導入後に残る表は、なくすべきか</h1>
 		<p class="article-desc">{evidenceDescription}</p>
 		<InsightByline published={articleSchema.datePublished} modified={articleSchema.dateModified} />
 	</header>
@@ -90,128 +91,28 @@ const headings = [
 		<InsightContents headings={headings} />
 		<div class="article-eyecatch">
 			<img
-				src={insightPhoto("why-companies-cannot-stop-using-excel-after-crm")}
-				alt=""
+				src="/images/editorial/spreadsheet-role-office-20261208a.webp"
+				alt="自然光の入るオフィスの木製テーブルに置かれた閉じたノートパソコンとノート"
 				width="1200"
 				height="630"
 				class="article-eyecatch__img"
 				loading="eager"
-				aria-hidden="true"
 			/>
 		</div>
 
 		<InsightEvidence slug="why-companies-cannot-stop-using-excel-after-crm" />
 
-		<div class="article-section">
-			<p><a href="/case-studies/healthcare-data-integration-ops-enablement/">医療DXを推進する医療テック企業（従業員約150名）</a>では、急成長フェーズにおいて顧客情報が国内データベース・kintone・Excelなど10箇所以上に分散していました。</p>
-			<p>HubSpotは導入済みでしたが、担当者は「HubSpotより自分のExcelの方が最新情報が早く確認できる」と感じていました。</p>
-			<p>CRMへの入力は義務として行われていましたが、実際の業務判断はExcelで行われる二重管理状態が続いていました。</p>
-			<p>HubSpotへのデータ統合・自動化基盤の構築・入力負荷の削減を経て、<strong>データ管理・抽出業務を約65%削減し、4名のチームで月約100時間の工数を創出しました</strong>。</p>
-			<p>Excelが止まらない原因は「CRMの使い方の問題」ではなく、「CRMが持っているデータが常に最新かつ自動で更新される設計になっていなかった」ことでした。</p>
-		</div>
-
-		<div class="article-section">
-			<h2 id="section-1">あなたの組織は大丈夫か。5つの確認項目</h2>
-			<ol class="article-numbered">
-				<li>
-					<strong>CRMの顧客情報が「最新かどうか分からない」という感覚がある</strong>
-					<p>「CRMのデータが更新されているか確認してから使う」という行動が発生している場合、CRMが信頼できるデータソースになっていません。</p>
-				</li>
-				<li>
-					<strong>レポート作成のためにExcelでデータを加工している</strong>
-					<p>CRMのデータをそのままレポートに使えず、毎回エクスポートして整形する工数が発生している場合、CRMが必要な形式でデータを提供できていません。</p>
-				</li>
-				<li>
-					<strong>CRMとExcelに「同じ情報」が別々に管理されている</strong>
-					<p>新規リードをCRMに登録した後、「念のためExcelにも記録しておく」という行動がある場合、CRMが信頼の中心になっていません。</p>
-				</li>
-				<li>
-					<strong>「最新の顧客リスト」を作るたびにExcelで手動整形している</strong>
-					<p>施策実行のたびに「まずExcelでリストを作る」という工程が入っている場合、CRMから直接リストを抽出する設計になっていません。</p>
-				</li>
-				<li>
-					<strong>CRMへの入力が「管理側のためのもの」と現場が感じている</strong>
-					<p>「入力しても自分の仕事に役立たない」という感覚が担当者にある場合、CRMが現場の業務判断を支援するツールになっていません。</p>
-				</li>
-			</ol>
-			<p class="article-callout">当てはまる項目は、確認する順番を決める手がかりです。該当する数だけで原因は断定できません。実際のデータと作業を辿り、機能・設定・運用のどこで止まっているかを確かめてください。</p>
-		</div>
-
-		<div class="article-section">
-			<h2 id="section-2">Excelが止まらない3つのパターン</h2>
-			<ol class="article-numbered">
-				<li>
-					<strong>CRMへの入力が手動のみで、データが常に最新でない</strong>
-					<p>CRMのデータが担当者の手動入力だけに依存している場合、入力のタイミングによってCRMの情報が遅れます。「CRMより自分のExcelの方が最新」という状況が生まれると、Excelが実質的なデータの中心になります。</p>
-					<p>前述の医療テック企業では、複数ツールに分散していたデータをHubSpotに自動で統合する設計を構築しました。公開事例では、データ管理・抽出業務の削減を報告しています。すべてのスプレッドシートを廃止したという意味ではありません。</p>
-					<p><strong>判断基準：</strong>「CRMのデータと手元のExcelのどちらが最新ですか」と担当者に聞いたとき、「CRM」と全員が答えるかどうかで確認できます。</p>
-				</li>
-				<li>
-					<strong>CRMから必要な形式でデータが取り出せない</strong>
-					<p>「施策用のリストが欲しい」「この条件の顧客を絞り込みたい」という要求に対して、CRMがそのまま答えられず毎回Excelで加工が必要な場合、Excelが「CRMのデータを使いやすくするためのツール」として機能し始めます。</p>
-					<p>参照事例では、顧客情報をHubSpotへ集約し、データ管理・抽出を自動化しました。自社では、必要な抽出条件と更新頻度を具体的に確認してください。</p>
-					<p><strong>判断基準：</strong>「来週の施策用のターゲットリストをCRMから直接出力できますか」を即答できるかどうかで確認できます。</p>
-				</li>
-				<li>
-					<strong>CRMへの入力が現場の仕事を楽にしない設計になっている</strong>
-					<p>CRMへの入力が追加業務として設計されており、「入力すると自分の仕事が楽になる」という体験がない場合、現場はExcelを続けます。</p>
-					<p>前述の医療テック企業では、重複入力や手動クレンジングに業務時間の30%以上を消費していました。データ統合により手動作業が自動化され、チームが「CRMに入力するより楽になった」と感じる設計に変わったことで、定着が進みました。</p>
-					<p><strong>判断基準：</strong>「CRMへの入力をやめると自分の仕事はどう変わりますか」と担当者に聞いたとき、「楽になる」ではなく「不便になる」という答えが返るかどうかで確認できます。</p>
-				</li>
-			</ol>
-		</div>
-
-		<div class="article-section">
-			<h2 id="section-3">設計を変えた後に何が起きたか</h2>
-			<p>前述の医療テック企業では「CRMへの入力を強制する」のではなく、「CRMのデータが自動で最新状態になり、現場がすぐ使える形で取り出せる設計」から始めました。その結果、以下の変化が起きました。</p>
-			<ol class="article-numbered">
-				<li>
-					<strong>データ管理・抽出業務を約65%削減</strong>
-					<p>手動で行っていた最新リスト作成・重複入力・データ整備が自動化され、業務工数が大幅に削減されました。</p>
-				</li>
-				<li>
-					<strong>月約100時間の工数を戦略業務へ転換</strong>
-					<p>Excelでの手動作業から解放されたチームが、施策設計・LTV向上・解約予防に集中できるようになりました。</p>
-				</li>
-				<li>
-					<strong>CRMが信頼できるデータソースとして機能するようになった</strong>
-					<p>担当者が「CRMを開けば最新状態が分かる」という体験を得たことで、Excelの二重管理が自然に解消されました。</p>
-				</li>
-			</ol>
-			<p class="article-callout">CRMの使い方を変えたのではなく、「CRMが常に最新で現場が使える設計」にしたことで変わりました。</p>
-		</div>
-
-		<div class="article-section">
-			<h2 id="section-4">今週から始められる3つのアクション</h2>
-			<ol class="article-numbered">
-				<li>
-					<strong>「CRMとExcelで二重管理されている情報」をリストアップする</strong>
-					<p>同じ情報がCRMとExcelの両方に存在する項目を書き出します。その項目が「自動でCRMに更新される設計」にできるかを確認することが、二重管理解消の出発点です。</p>
-				</li>
-				<li>
-					<strong>「施策用リスト作成の手順」を書き出す</strong>
-					<p>来月の施策で使うリストをどうやって作るかのステップを書き出します。「CRMから直接出力」以外の工程が含まれている場合、それがExcel依存の構造です。</p>
-				</li>
-				<li>
-					<strong>「CRMへの入力で担当者が得るメリット」を1つ設計する</strong>
-					<p>「このデータを入力すると、自動でフォローアップのリマインダーが設定される」など、CRMへの入力が担当者の仕事を楽にする体験を1つ作ります。強制ではなく、便利さでCRMを使う動機を作ることが先です。</p>
-				</li>
-			</ol>
-		</div>
-
-		<div class="article-section">
-			<h2 id="section-5">まとめ：Excelが止まらない原因は「CRM設計の問題」</h2>
-			<p>顧客管理システム導入後もスプレッドシートが残る理由を調べるには、その表が担う集計・承認・例外処理を分けて確認します。</p>
-			<p>「CRMのデータが常に最新でないこと」「CRMから必要な形式でデータが取り出せないこと」「CRMへの入力が現場の仕事を楽にしない設計になっていること」が構造的な原因です。</p>
-			<p>医療テック企業の事例が示すように、データ管理65%削減・月100時間の工数創出はExcelをなくすと決めた結果ではありません。「CRMが自動で最新状態になり、現場がすぐ使える設計」を整えたことで自然に実現しました。</p>
-			<p>最初の一歩は、CRMとExcelで二重管理されている情報を書き出すことから始まります。</p>
-		</div>
+<div class="article-section"><h2 id="section-1">二重更新を減らすなら、どちらを更新元にするかを決める</h2><p>顧客管理システムの導入後も表が残っている。それだけで失敗とは判断できません。編集部が勧めるのは、表の有無ではなく、同じ情報を二重に更新しているか、表だけで行っている判断があるかを確かめることです。</p><p>例えば、連絡先の変更をシステムと表の両方へ入力しているなら、片方だけ直したときに相違が生まれます。誰が怠ったかを問う前に、更新元をどちらに置くか、もう片方へどう反映するかを決める必要があります。</p><p>担当者にどちらが最新かを尋ねるだけでは、更新元を決める根拠として十分ではありません。回答がそろうことを合格基準にせず、実際の更新履歴と作業を照合します。更新の遅れが見つかっても、機能不足、連携の不備、更新担当の不明確さでは直す対象が異なります。</p></div>
+<div class="article-section"><h2 id="section-2">表に残る承認や例外を、単なる転記として移さない</h2><p>例えば、システムから出力した商談一覧に、上司が特別条件の承認を書き込んでいるとします。これは顧客情報のコピーであると同時に、承認の記録でもあります。元の一覧をシステムから出せるようにするだけでは、表が担う仕事はなくなりません。</p><p>その表を廃止するなら、誰が何を承認したかの記録を残し、次の担当者が確定内容を確認する場所を決める必要があります。例外の判断まで消せば、担当者は別の表や連絡手段で補わざるを得ません。</p><p>一方、今のシステムへ組み込む費用や運用負担が大きければ、表を残す選択もあります。その場合は、表とシステムのどちらが確定内容を持つかを明確にします。すべてを一つの画面に収めることが、この判断の目的ではありません。</p></div>
+<div class="article-section"><h2 id="section-3">繰り返す加工と、一時的な試算では移す理由が違う</h2><p>転記・照合のために毎回同じ条件でリストを作り、同じ列を並べ替えているなら、繰り返す加工を減らせるか検討する価値があります。必要な抽出条件や更新頻度を確かめれば、システムの設定変更で済むのか、データの不足から直すのかを分けられます。</p><p>ただし、出力した情報を表で加工する作業にも、残す意味がある場合があります。例えば、予算配分の条件を変えて試す表は、確定した顧客情報を管理する表とは役割が違います。試算のたびにシステムを改修する方が負担になる場合もあります。</p><p>残すなら、試算の値と業務で使う確定値が混ざらないようにします。検討を終えて承認された内容をどこへ反映するかが決まっていれば、表を使うことと、情報を二重管理することを切り離せます。</p></div>
+<div class="article-section"><h2 id="section-4">データ統合の事例と、表を残す判断の関係</h2><p><a href="/case-studies/healthcare-data-integration-ops-enablement/">Consilegyの医療テック企業のデータ統合事例</a>は、分散した顧客情報のHubSpotへの集約と運用支援を扱っています。</p><p>公開事例では、スプレッドシートやkintoneなどに顧客情報が分散し、重複入力が課題になっていました。HubSpotへの集約と自動連携に加え、入力ルールの整備も行っています。これは二重更新を見直す例ですが、表をすべて廃止した事例ではありません。統合の成果と、個々の表を残すかどうかの判断は分けて扱う必要があります。</p><p>自社で見直す際は、表が減ったかだけでなく、二重更新や数値の食い違いが減り、必要な判断を続けられるかを確かめます。</p></div>
+<div class="article-section"><h2 id="section-5">表の利用を止める前に、必要な判断を再現する</h2><p>まずは、業務で使う表を一つ選びます。元データを転記する列、承認や例外を決める列、条件を試すための列を見分ければ、同じ表でも移すべき部分と残す部分が違うと分かります。</p><p>表を止めた状態で、担当者が必要な情報を取り出し、承認された内容を確認して次の仕事へ渡せるかを確かめてください。できなければ、表を減らした件数を成果にするより、失われる仕事を埋める方が先です。</p><p>逆に、その仕事が既存の機能や運用でできており、表では同じ確定値を再入力しているだけなら、二重更新をやめる対象にできます。残っている表を一律に禁止するのではなく、なくしても仕事がつながる部分から減らします。</p></div>
 
 		<!-- ===== CTA ===== -->
 		<div class="article-cta">
-			<p class="article-cta__catch">Excelではなく「CRMを開けば分かる」状態を設計する</p>
-			<p class="article-cta__body">ConsilegyはCRMのデータ統合設計・自動化基盤構築・現場定着支援まで、「使われるCRM」の設計を支援します。まずはExcelとCRMの二重管理の構造を整理するところから始めましょう。</p>
-			<a href="/diagnostic/" class="article-cta__btn">収益を自己診断</a>
+			<p class="article-cta__catch">顧客管理システムと表の役割分担を整理する</p>
+			<p class="article-cta__body">Consilegyは、いま使っている顧客管理システムの入力項目、担当者への引き継ぎ、データ連携を見直します。表に残る仕事も含め、同じ情報を二重に更新する負担を整理します。</p>
+			<a href="/services/crm-revops-redesign/" class="article-cta__btn">顧客管理システムの導入・改善を見る</a>
 		</div>
 
 		<!-- ===== RELATED ===== -->
@@ -251,6 +152,15 @@ const headings = [
 </div><!-- /.article-wrap -->
 
 <style>
+@media (max-width: 640px) {
+ .article-body :global(.insight-evidence-table table) { min-width: 0; width: 100%; }
+ .article-body :global(.insight-evidence-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+ .article-body :global(.insight-evidence-table tbody), .article-body :global(.insight-evidence-table tr), .article-body :global(.insight-evidence-table th), .article-body :global(.insight-evidence-table td) { display: block; width: auto; }
+ .article-body :global(.insight-evidence-table tr) { padding: 16px; border-bottom: 1px solid #E2E8F0; }
+ .article-body :global(.insight-evidence-table tbody th), .article-body :global(.insight-evidence-table td) { padding: 4px 0; border: 0; font-size: 16px; }
+ .article-body :global(.insight-evidence-table td:last-child)::before { content: '対応の考え方：'; font-weight: 700; }
+}
+
 	/* ── Eyecatch ─── */
 	.article-eyecatch {
 		margin-bottom: 2rem;

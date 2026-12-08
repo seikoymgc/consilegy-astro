@@ -86,4 +86,4 @@ export function insightPhotoName(slug: string, category = ''): string {
   if (/architecture|構造/.test(slug + category)) return 'workshop';
   return 'workflow';
 }
-export const insightPhoto = (slug: string, category = '', width = 1200) => photoSrc(insightPhotoName(slug, category), width);
+export const insightPhoto = (slug: string, category = '', width = 1200) => slug === 'why-companies-cannot-stop-using-excel-after-crm' ? '/images/editorial/spreadsheet-role-office-20261208a.webp' : photoSrc(insightPhotoName(slug, category), width);

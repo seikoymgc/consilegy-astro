@@ -13,7 +13,8 @@
     "audit:ai-search": "node scripts/audit-ai-search.mjs",
     "audit:revenue-terms": "node scripts/audit-japanese-revenue-terms.mjs",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "postbuild": "node scripts/check-crm-media-image-consistency.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.4",

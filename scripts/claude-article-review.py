@@ -59,6 +59,10 @@ def validate(result, ids, article):
             raise ValueError('指摘の引用が原稿に実在しません: ' + f['id'])
         if any(not f[k].strip() for k in ['reason', 'proposal', 'evidence']):
             raise ValueError('指摘の理由・修正案・根拠が不足しています')
+    if result['verdict'] == 'OK' and any(c['status'] == '要確認' for c in checks):
+        raise ValueError('Claudeの総合OKと項目別の要確認が矛盾しています')
+    if unmapped_problems(result):
+        raise ValueError('問題ありの項目と個別指摘IDの対応がありません')
 
 def unmapped_problems(result):
     # A summary check can refer to several findings without repeating an issue.
@@ -81,7 +85,10 @@ def gate(report):
         return False
     for name, phase in report['phases'].items():
         ids = [i for i in re.findall(r'^- ([A-Z]\d+) ', checklist_text, re.M) if i[0] in PHASES[name]]
-        validate(phase['review'], ids, article)
+        try:
+            validate(phase['review'], ids, article)
+        except (ValueError, KeyError, TypeError):
+            return False
         if phase['review'].get('verdict') != 'OK':
             return False
         if unmapped_problems(phase['review']):
@@ -176,13 +183,14 @@ def main():
 原稿の編集・公開・外部への投稿は一切しない。まず本文だけから固有の主張を読み取り、その後根拠と照合してください。
 英語記事は英語のまま文法・自然さ・論理・日本市場との接点を審査する。日本語に特有の項目は理由付きの該当なしにし、英語を日本語へ翻訳する修正案を出さない。審査結果の説明は日本語でよい。
 チェックリストの全対象IDを各1回判定する。問題がなければ問題なし。未実施・外部ページを読めないものは要確認。
-事実検証では記事のリンクを実際に開き、一次情報の該当内容と照合する。資料に確認済みとあっても今回読めない情報を最新確認済みにしない。
+事実検証では記事のリンクを実際に開き、一次情報の該当内容と照合する。資料に確認済みとあっても今回読めない情報を最新確認済みにしない。取得制限が判明した同じURLを何度も試すことを目的にしない。一次資料の原文そのものが証拠として添付されている場合は、取得元URL・取得手段・記録日時を確認し、その原文で該当箇所を照合する。確認済みという作業者の説明だけで合格にしない。原文の写しで確認したことと、今回Webで再取得できたことは区別して記録する。出所や原文が不明、または鮮度を要する主張に古い資料しかない場合は要確認とする。
 使えるのはWebSearch/WebFetchと、提出された画像だけを読むReadです。提供画像は必ずReadで開き、構図・不自然な描写・本文やaltとの一致を確認する。画像未提供・本人未確認などを確認済みとしない。公開前の審査対象は提出された改訂原稿とプレビュー。旧本番の記述を新稿の欠陥として混同しない。公開後の本番反映確認は公開前には実施不能なため別工程として区別し、公開前のプレビューを検証する。本人の主張を創作していないかを審査し、本人の監修を受けていないものを本人監修済みと表示しない。
 指摘ごとに原文の連続部分を一字一句そのままquoteに引用し、理由・具体的修正案・確認URLか未確認理由を示す。
 Critical（公開不可）/Major（修正推奨）/Minor（改善任意）。重大な論理不足や根拠不足を表現のMinorへ落とさない。
 指摘の数を揃えない。主張・文体を勝手に変えない。根拠不足を数字・手順・閾値の創作で補わない。
 実体験がなくても一次情報の比較分析は独自性に含む。型や機械的なNG語だけで採点しない。
 verdictには必ず、あなた自身の総合判定をOK/要修正/要確認で明示する。未解決Critical/Major、未確認、確認不能、審査エラーがあればOKにしない。Minorがあっても公開を妨げないと判断した場合だけ、その理由をsummaryに記してOKを選べる。Codexや資料の合格自己申告に従わない。
+verdictと項目別判定を整合させる。要確認が一つでも残るならOKにしない。Minorの表現上の指摘を確認不能という意味の要確認にしない。問題ありの項目には同じIDのfindingを付けるか、reasonで対応するfindingのIDを明記する。
 この工程の最終出力は指定JSON schemaに従う。assessmentsの理由には本文箇所・確認根拠・該当しない理由を残す。
 <checklist>\n{checklist}\n</checklist>\n<article>\n{article}\n</article>\n'''
             instruction += '\n'.join(f'<evidence path={json.dumps(m["path"])}>\n{v}\n</evidence>' for m, v in evidence_pairs)

@@ -1,163 +1,69 @@
 ---
 wpId: 27397
-title: "【2025年版】主要MAツールを徹底比較！HubSpot・Systeme.ioほか5選の機能・料金まとめ"
+title: "MAツール比較：5製品の機能・料金体系と選び方"
 slug: "marketing-automation-tool"
 sourceUrl: "https://consilegy.com/marketing/marketing-automation-tool/"
 pubDate: "2025-04-22T17:29:48"
-updatedDate: "2025-04-22T18:51:01"
-description: " マーケティングオートメーション（MA）ツールとは？営業活動の自動化や顧客データの一元管理を実現する、デジタルマーケティングに不可欠なプラットフォームです。   本記事では、2025年におすすめのMAツール5選を徹底比較・解説します。   マーケティングオートメーション（MA）ツールを選ぶ基準って？"
-featuredImage: "/images/media/2025/04/MarketingAutomation.jpg"
-featuredImageAlt: ""
+updatedDate: "2026-12-08T09:00:00+09:00"
+description: "HubSpot、systeme.io、Adobe Marketo Engage、Salesforce Account Engagement、ActiveCampaignを比較。既存の顧客管理システム、販売方法、必要な自動化から候補と費用の見方を整理します。"
+featuredImage: "/images/editorial/ma-selection-20261208b.webp"
+featuredImageAlt: "自然光の入るオフィスの木製テーブルに、閉じたノートパソコン2台とノートを置いたイメージ"
+editorialAuthor: "Consilegy"
+searchIndexable: true
 draft: false
 categories:
   - "marketing"
   - "marketing-strategy"
 ---
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">マーケティングオートメーション（MA）ツールとは？営業活動の自動化や顧客データの一元管理を実現する、デジタルマーケティングに不可欠なプラットフォームです。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">本記事では、2025年におすすめのMAツール5選を徹底比較・解説します。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<h2>マーケティングオートメーション（MA）ツールを選ぶ基準って？</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">中小企業から大企業まで、MAツールの選定は事業成長に直結する重要な投資判断です。しかし、<strong>機能や価格が異なる数多くのMAツールから、自社に最適なものを選ぶのは容易ではありません</strong></p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">最新の市場調査によると、企業のマーケティング担当者の53%が価格を最重視し、47%が使いやすさを<strong>重視している</strong>というデータがあります[*]。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">つまり、投資対効果の高さと運用効率が、ツール選定の重要な判断基準となっているのです。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">そこで本記事では、2025年に国内外で高評価を獲得している代表的なMAツール5種を、以下の6つの重要な観点から詳しく比較・分析しました：</p>
-<!-- /wp:paragraph -->
-<!-- wp:list -->
-<ul><!-- wp:list-item -->
-<li><strong>機能性</strong>：導入後すぐに活用できる主要機能と拡張性</li>
-<!-- /wp:list-item -->
+<p data-no-terms>MAツール（マーケティング自動化ツール）は、月額の最安値を並べる前に、顧客情報をどこで管理し、何を自動化するかで候補を分けます。顧客情報と営業への引き継ぎをつなぎたいのか、オンライン販売や講座の決済までまとめたいのかでは、比較する機能が違うためです。</p>
+<p>本記事は、各社の公式機能表と料金ページを比較したConsilegy編集部の分析です。対象の5製品は旧版から引き継いだもので、国内製品を含む市場全体を網羅した選定ではありません。人気順のランキングや全製品の実機評価でもありません。確認日は2026年12月8日です。</p>
 
-<!-- wp:list-item -->
-<li><strong>コスト</strong>：初期費用・月額料金・追加料金の詳細</li>
-<!-- /wp:list-item -->
+<h2 id="selection">最初に分けるのは、営業につなぐ運用か、販売まで完結する運用か</h2>
+<p>フォームやメール配信は複数の製品にあります。違いが出るのは、その後の仕事です。問い合わせを営業担当者に渡して受注まで追うのか、案内メールから購入・講座受講までを同じ仕組みで扱うのかを先に決めてください。</p>
+<p>例えば、講座を販売する事業で重視するのは、購入後に受講者へ案内が届き、教材へアクセスできることです。一方、法人営業では、同じ会社から複数人が問い合わせた場合の扱いや、商談担当者への引き継ぎが選定に影響します。これは違いを説明する仮定例であり、実際の顧客事例ではありません。</p>
+<p>この観点から、顧客情報とマーケティングをまとめて扱うならHubSpot Marketing Hub、Salesforceを使う営業との接続を軸にするならAccount Engagement、販売ページと講座を含めて運営するならsysteme.ioを候補にします。メールを起点にした自動化にはActiveCampaign、見込み客と取引先の両面で施策を設計したい場合にはAdobe Marketo Engageの機能を比較します。以下は、こうした候補の絞り方と、各製品で確かめる条件です。</p>
 
-<!-- wp:list-item -->
-<li><strong>導入容易性</strong>：セットアップ手順と必要な技術レベル</li>
-<!-- /wp:list-item -->
+<h2 id="comparison">5製品の比較表：候補にする理由と契約前の確認点</h2>
+<div class="ma-selection-table"><table>
+<caption>製品の優劣ではなく、比較に入れる条件の整理</caption>
+<thead><tr><th scope="col">製品</th><th scope="col">候補にする条件</th><th scope="col">料金体系</th><th scope="col">契約前に確かめること</th></tr></thead>
+<tbody>
+<tr><th scope="row">HubSpot Marketing Hub</th><td data-label="候補にする条件">顧客情報とフォーム・メール・自動化をまとめて扱いたい</td><td data-label="料金体系">エディション・マーケティングコンタクト・シート。Professional・Enterpriseは導入支援料別途</td><td data-label="契約前に確かめること">必要な自動化が入るエディション、配信対象のコンタクト数、利用者数、導入支援料</td></tr>
+<tr><th scope="row">systeme.io</th><td data-label="候補にする条件">メールから販売ページ、オンライン講座までをまとめて運営したい</td><td data-label="料金体系">無料と有料のプラン。コンタクトや講座などの上限で区分</td><td data-label="契約前に確かめること">コンタクト・販売ページ・講座などの上限と、利用する決済サービスとの接続</td></tr>
+<tr><th scope="row">Adobe Marketo Engage</th><td data-label="候補にする条件">見込み客と取引先の両面でマーケティングを設計したい</td><td data-label="料金体系">コンタクト数を基準にした利用単位。パッケージと追加契約の範囲を照合</td><td data-label="契約前に確かめること">取引先単位の施策に必要な追加機能、パッケージ、既存システムとの連携、設定を保守する担当</td></tr>
+<tr><th scope="row">Salesforce Account Engagement</th><td data-label="候補にする条件">Salesforceを使う営業と、見込み客の育成・評価をつなぎたい</td><td data-label="料金体系">Growth+は150,000円/組織/月（年間契約）の公式表示</td><td data-label="契約前に確かめること">エディションと追加機能、既存契約との関係、営業へ渡す情報と更新方法</td></tr>
+<tr><th scope="row">ActiveCampaign</th><td data-label="候補にする条件">メール配信を起点に、段階的な自動化を組みたい</td><td data-label="料金体系">コンタクト数と請求周期。必要なエディション・追加機能も照合</td><td data-label="契約前に確かめること">コンタクト数・送信数、必要な自動化、営業管理やスコアリングの追加契約</td></tr>
+</tbody></table></div>
+<p>機能の掲載範囲は、各製品の節でリンクした公式資料に基づきます。「候補にする条件」はその機能を基にした編集部の判断で、特定の製品がその用途を独占しているという意味ではありません。追加機能（アドオン）を使う場合は、その契約範囲も含めます。</p>
 
-<!-- wp:list-item -->
-<li><strong>サポート体制</strong>：日本語対応の充実度と技術サポート</li>
-<!-- /wp:list-item -->
+<h2 id="products">各製品で、何が選定の分かれ目になるか</h2>
+<h3 id="hubspot">HubSpot：無料機能と、必要な自動化を含む契約を分けて考える</h3>
+<p>HubSpot Marketing Hubは、顧客情報を使ったマーケティングを同じプラットフォームで扱う候補です。無料機能は試せますが、無料で使える範囲を、そのまま本番で必要な自動化の範囲と考えないでください。公式のワークフロー作成ガイドでは、対象製品のProfessionalまたはEnterpriseが利用条件になっています。<a href="https://knowledge.hubspot.com/workflows/create-workflows">HubSpot公式：ワークフローの作成</a></p>
+<p>料金はエディションだけでなく、マーケティングコンタクト（メール配信などの対象となる登録者）とシート（操作する利用者の枠）の条件も見ます。メールを送る対象と、情報を保存するだけの対象を分けずに見積もると、想定する契約数がずれるためです。Marketing Hub Professional・Enterpriseには導入支援料も別途あります。操作性は、実際に使う担当者がフォーム作成や配信対象の変更を試して判断します。<a href="https://www.hubspot.jp/pricing/marketing">HubSpot公式：Marketing Hubの価格・機能比較</a></p>
 
-<!-- wp:list-item -->
-<li><strong>企業適性</strong>：業種・規模別の導入実績と成功事例</li>
-<!-- /wp:list-item -->
+<h3 id="systeme">systeme.io：オンライン販売と講座運営を含むなら比較対象になる</h3>
+<p>systeme.ioは、メール配信、販売へつなぐページ、オンライン講座、支払い受付のページをまとめて提供しています。複数のサービスをつないで商品や講座を販売する構成を見直す場合に、比較へ入れる理由があります。<a href="https://systeme.io/features">systeme.io公式：機能一覧</a></p>
+<p>無料プランと有料プランでは、登録できるコンタクト数や講座などの上限が異なります。無料で小さく始められても、販売方法や商品数が増えたときに、同じプランのまま運営できるとは限りません。法人営業の複雑な承認や権限まで必要なら、販売機能の一覧だけで適合すると判断せず、具体的な運用をデモで確認します。<a href="https://systeme.io/pricing">systeme.io公式：料金とプランの上限</a></p>
 
-<!-- wp:list-item -->
-<li><strong>導入効果</strong>：具体的なROIと期待できる業務改善</li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">各ツールの特長や機能を実例とともに詳しく解説し、導入企業の声も交えた比較表を用意しました。自社に最適なMAツール選びにぜひご活用ください。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<h2>主要MAツールの紹介</h2>
-<!-- /wp:heading -->
-<!-- wp:image {"linkDestination":"none","className":"size-large"} -->
-<figure class="wp-block-image size-large"><img src="/images/media/2025/04/image-4-1024x683.jpg" alt=""/></figure>
-<!-- /wp:image -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">注目の人気MAツール5種（HubSpot／Systeme.io／Adobe Marketo Engage／Salesforce Pardot／ActiveCampaign）について、導入事例や最新機能、運用のポイントを具体的に解説します。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"style":{"color":{"text":"rgb(0, 0, 0)"}},"level":3} -->
-<h3><strong>1. HubSpot - 世界中で使われるオールインワンMA</strong></h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)"><strong>HubSpot</strong>は、インバウンドマーケティングを総合的に支援する、国内外で圧倒的な支持を得ているMAプラットフォームです。世界135か国以上で23万8,000社を超える企業に導入されています。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">ユーザーフレンドリーな操作性と豊富なテンプレートにより、メールマーケティング、ウェブサイト制作、SNS運用、CRMまでをシームレスに統合管理できます。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">最大の特徴は、無料プランでも本格的なMA機能を試せる点です。また、手厚い日本語サポートと充実した学習リソースにより、MAツール未経験者でも短期間で効果的な運用を開始できます。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"style":{"color":{"text":"rgb(0, 0, 0)"}},"level":3} -->
-<h3><strong>2. Sy</strong>steme.io - 低コストで始められる次世代型オールインワンMA</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)"><strong>Systeme.io</strong>は、2025年に急成長している注目の次世代MAプラットフォームです。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">メール配信、会員サイト構築、セールスファネル作成、決済機能まで、オンラインビジネスに必要な機能をオールインワンで提供します。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">充実した無料プランと手頃な価格設定が特徴で、技術的な知識がなくても直感的に操作できる設計により、個人事業主や小規模企業のデジタルマーケティングを強力に支援します。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"style":{"color":{"text":"rgb(0, 0, 0)"}},"level":3} -->
-<h3><strong>3. Adobe Marketo Engage - エンタープライズ向け高機能MAツール</strong></h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)"><strong>Adobe Marketo Engage（旧称：Marketo）</strong>は、大規模マーケティング活動に求められる高度な機能を搭載した、エンタープライズ向けの次世代MAツールです。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">AI駆動の顧客データ分析、精密なリードスコアリング、複雑なマーケティング施策の自動化など、先進的なデジタルマーケティングを実現できます。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">特にABM（アカウントベースドマーケティング）機能が充実しており、BtoB企業の大口顧客開拓を強力にサポートします。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">ただし、専門的な知識やスキルが必要となるため、導入時には認定コンサルタントによる支援をおすすめします。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"style":{"color":{"text":"rgb(0, 0, 0)"}},"level":3} -->
-<h3><strong>4. Salesforce Account Engagement - セールスフォースと完全連携するBtoB特化型MA</strong></h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)"><strong>Salesforce Account Engagement（旧称：Pardot）</strong>は、世界最大のCRMプラットフォームであるSalesforceとのシームレスな連携が最大の強みです。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">高機能なフォーム作成、自動メール配信、AI搭載のリードスコアリングなど、BtoB営業に特化した機能が満載。既存のSalesforceユーザーなら、顧客データの統合管理と詳細な分析をすぐに開始できます。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">特に営業部門とマーケティング部門の緊密な連携を重視する中堅・大企業のBtoB企業に最適なソリューションです。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"style":{"color":{"text":"rgb(0, 0, 0)"}},"level":3} -->
-<h3><strong>5. ActiveCampaign - コストパフォーマンス抜群の中小企業向けMA</strong></h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)"><strong>ActiveCampaign</strong>は、スモールビジネスから中堅企業まで幅広く支持される高コスパなMAツールです。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">直感的なドラッグ＆ドロップのワークフロー設計や、豊富なテンプレートを活用したLP（ランディングページ）作成機能により、マーケティング未経験者でも効率的な運用が可能です。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">グローバル対応の充実したサポートコミュニティがある一方、日本語の公式サポートは限定的なため、英語ドキュメントを参照できる担当者の確保をおすすめします。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<h2><strong>【2025年最新】主要MAツール徹底比較表</strong></h2>
-<!-- /wp:heading -->
-<!-- wp:table -->
-<figure class="wp-block-table"><table><tbody><tr><td><strong>ツール名</strong></td><td><strong>月額費用（参考）</strong></td><td><strong>主な特長・機能</strong></td><td><strong>最適な企業規模</strong></td></tr><tr><td><strong>HubSpot</strong></td><td>無料版あり／有料版は月額2万円〜</td><td>国内No.1シェアのオールインワンMA。CMS・CRM・メール配信・SNS管理を完全統合。充実の日本語サポート体制</td><td>スモール〜大企業</td></tr><tr><td><strong>Systeme.io</strong></td><td>無料版あり／有料版は月額3500円〜</td><td>次世代オールインワンMA。メール・LP・会員サイト・決済を統合。低コストで導入可能</td><td>個人〜小規模企業</td></tr><tr><td><strong>Adobe Marketo Engage</strong></td><td>要見積（一般的に月額数十万円～）</td><td>最新AI搭載の次世代MA。高度なABM機能とデータ分析。柔軟なカスタマイズ性</td><td>大企業・エンタープライズ</td></tr><tr><td><strong>Salesforce Account Engagement</strong></td><td>月額1,250ドル〜（約17万円〜）</td><td>Salesforce完全統合。BtoB特化型リードナーチャリング。AI活用の商談確度予測</td><td>中堅〜大企業（BtoB）</td></tr><tr><td><strong>ActiveCampaign</strong></td><td>月額数千円～（1,000件で29ドル〜）</td><td>直感的UI設計。高機能メール配信。SMS・チャットボット連携。コスパ重視</td><td>小規模〜中堅企業</td></tr></tbody></table></figure>
-<!-- /wp:table -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">※価格は2025年3月時点の参考値です。為替レートの変動や契約条件により、実際の料金は変動する可能性があります。</p>
-<!-- /wp:paragraph -->
-<!-- wp:separator {"className":"is-style-wide"} -->
-<hr class="wp-block-separator has-alpha-channel-opacity is-style-wide"/>
-<!-- /wp:separator -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">MAツールの導入は、マーケティングのデジタル化と業務効率化を加速させる重要な戦略的投資です。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">自社の規模とニーズに最適なMAツールを選定し、効率的なデジタルマーケティングを実現しましょう。</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">MAツールの導入に関して、不安や気になることがある方、以下よりお気軽にご連絡ください！</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">&nbsp;</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph {"style":{"color":{"text":"rgb(0, 0, 0)"}}} -->
-<p class="has-text-color" style="color: rgb(0, 0, 0)">&nbsp;</p>
-<!-- /wp:paragraph -->
+<h3 id="marketo">Adobe Marketo Engage：必要な機能を含むパッケージと、保守の担い手を確認する</h3>
+<p>Adobeの公式製品説明では、見込み客を購買の各段階で管理する製品とされています。取引先を単位にした施策に関わるTarget Account Management（TAM）も追加機能の一覧にあります。ABM（重点取引先を定めたマーケティング）に使う場合は、必要な機能がパッケージや追加契約のどこに含まれるかを確認します。</p>
+<p>見積もりでは、登録するコンタクト数と、必要なパッケージ・追加機能をそろえます。また、高機能であることを導入理由にする前に、対象者の条件や営業への引き継ぎルールを変更・保守する担当を決めます。機能を使える契約と、自社で運用できる体制は別の問題だからです。<a href="https://helpx.adobe.com/legal/product-descriptions/adobe-marketo-engage---product-description.html">Adobe公式：Marketo Engageの製品説明と利用条件</a></p>
+
+<h3 id="account-engagement">Account Engagement：Salesforceを使う営業との接続を検討する</h3>
+<p>Salesforceを使う営業と、見込み客の育成・評価をつなぎたい場合は、Account Engagementを比較対象にします。公式価格ページのGrowth+は、1組織当たり月額150,000円、年間契約の表示です。これは月払いでいつでも解約できる契約や、導入作業を含む総額を意味しません。税の扱い、既存のSalesforce契約に追加される費用、導入支援の範囲は見積もりで確認してください。</p>
+<p>同じ公式ページでも、見込み客を評価するAIスコアリングはPlus+の説明にあります。最小エディションの価格で、上位エディションや追加機能まで使えると見積もらないことが重要です。すでにSalesforceを使っていても、営業に何を渡し、どの情報を更新するかは設計が必要です。<a href="https://www.salesforce.com/jp/marketing/b2b-automation/pricing/">Salesforce公式：Account Engagementの価格・機能比較</a></p>
+
+<h3 id="activecampaign">ActiveCampaign：メール自動化と営業管理の契約範囲を分ける</h3>
+<p>ActiveCampaignの公式比較表では、段階的なマーケティング自動化やメール配信が案内されています。一方、LP（広告や案内から訪問する専用ページ）、細かな配信対象の絞り込み、営業管理の追加機能などは、エディションによって範囲が異なります。</p>
+<p>例えば、公式表ではリードスコアリングがPipelinesアドオンに含まれるとされています。営業への引き継ぎに使うなら、必要な追加機能も含め、コンタクト数と配信上限をそろえて比較します。契約画面ではコンタクト数と請求周期を指定し、その条件で表示される金額を確認します。<a href="https://www.activecampaign.com/pricing">ActiveCampaign公式：価格・機能比較</a></p>
+
+<h2 id="cost">料金比較は、同じ仕事を実行できる契約同士で行う</h2>
+<p>無料プラン、利用者ごとの契約、組織ごとの年間契約、個別見積もりを、最安月額だけで順位付けしても、自社の費用の違いは分かりません。比較表には「やりたい仕事を実行できる最小の契約」を載せるのが、編集部の推奨です。</p>
+<p>例えば、メール配信に加えて営業担当者へ条件付きで引き継ぐなら、その処理を含むエディションや追加機能で比べます。見積もる対象者数と利用者数、支払い周期をそろえたうえで、導入支援・データ移行・既存システムとの接続は、作業範囲と費用を製品費用と分けて契約前に確認します。</p>
+<p>日本での運用では、管理画面と問い合わせ対応で日本語を使える範囲、サポートの受付時間も確認します。請求が円建てか外貨建てか、税の扱い、外貨の場合の換算条件も見積もりにそろえてください。対応言語の範囲を未確認のまま「日本語サポートあり」と評価しないことも、比較の条件です。</p>
+<p>本記事では、取得した公式資料で条件を確認できない金額を補っていません。掲載した価格は確認時点の表示であり、実際の契約価格は見積もりと契約条件を優先します。</p>
+
+<h2 id="decision">候補を決める前に、顧客情報の引き継ぎを試す</h2>
+<p>デモでは、画面の印象だけでなく、実際に行いたい処理を試してください。問い合わせ後の配信、営業への引き継ぎ、購入後の案内など、自社で必要な流れを選び、担当者がどの情報を受け取るかまで見ます。ここで手作業が残るなら、設定で解消できるのか、追加契約や外部連携が必要なのかを費用と合わせて判断できます。</p>
+<p>機能の多さと運用のしやすさが両立するかは、自社の仕事と担当者で確かめる必要があります。製品名から選び始めるのではなく、つなぐ仕事を決めてから、その仕事を無理なく実行できる候補を選びます。</p>
+<p>既存の顧客情報や営業への引き継ぎから整理する場合は、<a href="/services/crm-revops-redesign/">Consilegyの顧客管理システムの導入・改善支援</a>をご覧ください。</p>

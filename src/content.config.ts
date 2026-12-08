@@ -186,6 +186,10 @@ export const collections = {
 
       featuredImageAlt: z.string().optional().default(''),
 
+      editorialAuthor: z.literal('Consilegy').optional(),
+
+      searchIndexable: z.boolean().optional().default(false),
+
       draft: z.boolean().optional().default(false),
 
     }),

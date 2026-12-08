@@ -22,7 +22,9 @@ export default defineConfig({
 			// noindex の旧記事・診断フォームと転送先のあるURLも検索への案内から外す。
 			filter: (page) => {
 				const { pathname } = new URL(page);
-				return !/^\/(marketing|marketing-strategy|project-management|my-opinion|others)(\/|$)/.test(pathname)
+				// 全文訂正とClaude全3工程の明示OKを経て公開する既刊だけを個別に戻す。
+				const reviewedComparison = pathname === '/marketing/marketing-automation-tool/';
+				return (reviewedComparison || !/^\/(marketing|marketing-strategy|project-management|my-opinion|others)(\/|$)/.test(pathname))
 					&& !/^\/(en\/)?diagnostic\/start\/$/.test(pathname)
 					&& !/^\/crm\/referral\/kit\/$/.test(pathname)
 					&& !/^\/(en\/)?ga4-utilization-(check|assessment|checklist)\/$/.test(pathname);

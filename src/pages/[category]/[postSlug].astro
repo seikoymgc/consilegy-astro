@@ -55,6 +55,15 @@ const title = entry.data.title ?? '';
 const description = entry.data.description ?? '';
 const featuredImage = entry.data.featuredImage ?? '';
 const pubDate = entry.data.pubDate;
+const updatedDate = entry.data.updatedDate;
+const editorialSchema = entry.data.editorialAuthor ? {
+  '@context': 'https://schema.org', '@type': 'Article',
+  headline: title, description, url: entry.data.sourceUrl,
+  datePublished: pubDate?.toISOString(), dateModified: updatedDate?.toISOString(),
+  author: { '@type': 'Organization', '@id': 'https://consilegy.com/#organization', name: 'Consilegy', url: 'https://consilegy.com/company/' },
+  publisher: { '@type': 'Organization', '@id': 'https://consilegy.com/#organization', name: 'Consilegy' },
+  image: new URL(featuredImage, 'https://consilegy.com').href, inLanguage: 'ja',
+} : null;
 const category = Astro.params.category;
 
 const categoryLabel = category
@@ -72,10 +81,11 @@ const isLegacy = LEGACY_CATEGORIES.includes(category ?? '');
   imageAlt={entry.data.featuredImageAlt ?? ''}
   eyebrow={categoryLabel}
   ogType="article"
-  noindex={isLegacy}
+  noindex={isLegacy && !entry.data.searchIndexable}
   backHref="/insights/"
   backLabel="コラム一覧"
 >
+  <Fragment slot="head">{editorialSchema && <script type="application/ld+json" set:html={JSON.stringify(editorialSchema).replace(/</g, '\\u003c')} />}</Fragment>
   <div class="post-meta">
     {pubDate && (
       <time datetime={pubDate.toISOString()}>
@@ -83,5 +93,23 @@ const isLegacy = LEGACY_CATEGORIES.includes(category ?? '');
       </time>
     )}
   </div>
-  <div class="wp-content" set:html={entry.body ?? ''} />
+  {entry.data.editorialAuthor && <p class="post-editorial-byline">執筆・編集：<a href="/company/">Consilegy編集部</a>{updatedDate && <> ／ 更新日：<time datetime={updatedDate.toISOString()}>{updatedDate.toLocaleDateString('ja-JP', {year: 'numeric', month: 'long', day: 'numeric'})}</time></>}</p>}
+  <div class="wp-content" data-post-slug={entry.data.slug} set:html={entry.body ?? ''} />
 </ArticleLayout>
+
+<style>
+:global(.article:has([data-post-slug="marketing-automation-tool"]) .article__cover) { object-position: center bottom; }
+.post-editorial-byline { font-size: 14px; color: var(--color-text-muted); }
+:global([data-post-slug="marketing-automation-tool"] .ma-selection-table) { margin: 2rem 0; border: 1px solid #E2E8F0; border-radius: 6px; overflow: hidden; }
+:global([data-post-slug="marketing-automation-tool"] table) { width: 100%; min-width: 0; border-collapse: collapse; }
+:global([data-post-slug="marketing-automation-tool"] :is(th,td)) { font-size: 16px; padding: 16px; text-align: left; vertical-align: top; border-bottom: 1px solid #E2E8F0; }
+:global([data-post-slug="marketing-automation-tool"] :is(caption,thead)) { background: #F1F5F9; }
+:global([data-post-slug="marketing-automation-tool"] caption) { padding: 16px; text-align: left; font-weight: 700; }
+@media(max-width:640px) {
+ :global([data-post-slug="marketing-automation-tool"] thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+ :global([data-post-slug="marketing-automation-tool"] :is(tbody,tr,th,td)) { display: block; width: auto; }
+ :global([data-post-slug="marketing-automation-tool"] tr) { padding: 16px; border-bottom: 1px solid #E2E8F0; }
+ :global([data-post-slug="marketing-automation-tool"] :is(th,td)) { border: 0; padding: 4px 0; }
+ :global([data-post-slug="marketing-automation-tool"] td)::before { content: attr(data-label) '：'; font-weight: 700; }
+}
+</style>

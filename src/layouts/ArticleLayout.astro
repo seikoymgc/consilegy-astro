@@ -23,6 +23,7 @@ const showLede = !hideLede && !!base.description;
 ---
 
 <BaseLayout {...base} ogImage={effectiveOgImage} ogType={base.ogType ?? 'article'}>
+	<Fragment slot="head"><slot name="head" /></Fragment>
 	<article class="article">
 		{featuredImage && (
 			<div class="article__visual">

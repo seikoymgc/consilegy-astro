@@ -135,14 +135,19 @@ def brighten(ph):
 def make(slug, meta, copy, photo_path, icons):
     seg = 'b2c' if meta['segment'] == 'b2c' else 'b2b'
     st = STYLE[seg]
-    src = Image.open(photo_path).convert('RGB')
+    cw = TOP_X + STRIPE
+    if photo_path is None:
+        # 写真がまだ無い記事：右1/3は地の色に薄いエディション色を混ぜた無地（写真ができたら作り直す）
+        tint = tuple(round(c * 0.18 + 255 * 0.82) for c in st['accent'])
+        src = Image.new('RGB', (W, H), tint)
+    else:
+        src = Image.open(photo_path).convert('RGB')
     if src.size != (W, H):
         r = max(W / src.width, H / src.height)
         src = src.resize((round(src.width * r), round(src.height * r)), Image.LANCZOS)
         l, t = (src.width - W) // 2, (src.height - H) // 2
         src = src.crop((l, t, l + W, t + H))
-    cw = TOP_X + STRIPE
-    x0 = OVERRIDES[slug] if slug in OVERRIDES else choose_x0(src, cw)
+    x0 = OVERRIDES[slug] if slug in OVERRIDES else (0 if photo_path is None else choose_x0(src, cw))
     ph = brighten(src.crop((x0, 0, x0 + cw, H)))
     outs = {}
     for lang in ('ja', 'en'):
@@ -194,14 +199,20 @@ def main():
     args = sys.argv[1:]
     if '--suffix' in args:
         i = args.index('--suffix'); SUFFIX = args[i + 1]; del args[i:i + 2]
+    placeholder = '--placeholder' in args
+    args = [a for a in args if a != '--placeholder']
     only = set(args)
     made, skipped = [], []
     for f in sorted(os.listdir(os.path.join(ROOT, 'src/content/crm-media/ja'))):
         slug = f[:-3]
         if only and slug not in only: continue
         photo = os.path.join(HERO, names.get(slug, slug) + '.webp')
-        if not os.path.exists(photo) or slug not in copy:
+        if slug not in copy:
             skipped.append(slug); continue
+        if not os.path.exists(photo):
+            if not (placeholder and only):
+                skipped.append(slug); continue
+            photo = None
         meta = front(os.path.join(ROOT, 'src/content/crm-media/ja', f))
         _, x0 = make(slug, meta, copy[slug], photo, icons)
         made.append(slug)

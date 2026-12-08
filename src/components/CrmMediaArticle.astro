@@ -4,7 +4,7 @@ import CrmMediaB2BCategories from './CrmMediaB2BCategories.astro';
 import { render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CrmMediaCard from './CrmMediaCard.astro';
-import { CATEGORIES, COPY, SEGMENTS, articlePath, crmMediaArticles, eyecatchPath, fmtDate, mediaPath, ogImagePath, type Article } from '../lib/crm-media';
+import { CATEGORIES, COPY, SEGMENTS, articlePath, crmMediaArticles, thumbPath, fmtDate, mediaPath, ogImagePath, type Article } from '../lib/crm-media';
 
 interface Props { a: Article }
 const { a } = Astro.props;
@@ -64,7 +64,7 @@ const jsonLd = {
     <h1>{a.data.title}</h1>
     <div class="byline">{t.author}</div>
 
-    <img class="eyecatch" src={eyecatchPath(lang, a.data.slug)} alt="" width="1200" height="630" loading="eager" aria-hidden="true" />
+    <img class="eyecatch" src={thumbPath(lang, a.data.slug)} alt="" width="1200" height="630" loading="eager" aria-hidden="true" />
 
     <div class="prose body">
       <Content />

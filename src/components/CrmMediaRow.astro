@@ -1,11 +1,11 @@
 ---
-// 入口ページのブロック用。サムネ左＋タイトル＋矢印の小さい行。
-import { articlePath, eyecatchPath, type Article } from '../lib/crm-media';
+// 入口ページのブロック用。見出し入りサムネ左＋タイトル＋矢印の小さい行。
+import { articlePath, thumbPath, type Article } from '../lib/crm-media';
 interface Props { a: Article }
 const { a } = Astro.props;
 ---
 <a class="row" href={articlePath(a)}>
-  <img src={eyecatchPath(a.data.lang, a.data.slug)} alt="" width="1200" height="630" loading="lazy" />
+  <img src={thumbPath(a.data.lang, a.data.slug)} alt="" width="1200" height="630" loading="lazy" />
   <span class="title">{a.data.title}</span>
   <span class="chev" aria-hidden="true">›</span>
 </a>

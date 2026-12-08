@@ -209,6 +209,19 @@ export function fmtDate(d: Date, lang: Lang): string {
  * 無い記事は scripts/generate-eyecatches.mjs が出す文字の SVG に落ちる（写真ができたら差し替える）。
  */
 const HERO_FILENAMES: Record<string, string> = {
+  'ai-policy-undecided-so-the-whole-rollout-stalls': 'ai-policy-undecided-so-the-whole-rollout-stalls-recraft-api-20261208',
+  'closed-days-still-count-as-missed-lessons': 'closed-days-still-count-as-missed-lessons-recraft-api-20261208',
+  'crm-data-pasted-into-chatgpt-by-hand': 'crm-data-pasted-into-chatgpt-by-hand-recraft-api-20261208',
+  'english-interface-still-shows-the-wrong-business-day': 'english-interface-still-shows-the-wrong-business-day-recraft-api-20261208',
+  'inquiry-form-emails-retyped-by-hand': 'inquiry-form-emails-retyped-by-hand-recraft-api-20261208',
+  'lesson-notes-vanish-when-the-teacher-changes': 'lesson-notes-vanish-when-the-teacher-changes-recraft-api-20261208',
+  'line-says-connected-but-nothing-comes-in': 'line-says-connected-but-nothing-comes-in-recraft-api-20261208',
+  'managers-chase-reps-for-the-monday-numbers': 'managers-chase-reps-for-the-monday-numbers-recraft-api-20261208',
+  'monday-meetings-end-without-deciding-what-to-focus-on': 'monday-meetings-end-without-deciding-what-to-focus-on-recraft-api-20261208',
+  'new-teachers-share-the-owners-login': 'new-teachers-share-the-owners-login-recraft-api-20261208',
+  'partners-and-vendors-counted-as-leads': 'partners-and-vendors-counted-as-leads-recraft-api-20261208',
+  'staff-ask-who-changed-the-student-status': 'staff-ask-who-changed-the-student-status-recraft-api-20261208',
+  'teachers-ask-the-owner-for-every-manual': 'teachers-ask-the-owner-for-every-manual-recraft-api-20261208',
   'school-invitation-arrives-in-the-wrong-language': 'school-invitation-arrives-in-the-wrong-language-recraft-api-20261208',
   'activity-import-added-the-wrong-records': 'activity-import-added-the-wrong-records-recraft-api-20261208',
   'homework-reminders-for-lessons-with-no-homework': 'homework-reminders-for-lessons-with-no-homework-recraft-api-20261207',

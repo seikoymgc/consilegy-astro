@@ -1,5 +1,4 @@
 ---
-import { insightPhoto } from '../../../lib/editorial-photos';
 import NewsletterSidebar from '../../../components/NewsletterSidebar.astro';
 import InsightHead from '../../../components/InsightHead.astro';
 import InsightByline from '../../../components/InsightByline.astro';
@@ -9,20 +8,20 @@ import InsightContents from '../../../components/InsightContents.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 
 const pubDate = '2026-05-07';
-const readTime = '約10分';
 
 const evidenceGuide = evidenceGuides["why-sfa-becomes-just-a-pipeline-sheet"];
-const evidenceDescription = evidenceGuide.answer.split("。").slice(0, 2).join("。") + "。";
+const evidenceDescription = "営業支援システム（SFA）に金額や進捗はあるのに、次の対応を決める情報が見つからない。記録・商談との関連付け・表示を分け、入力項目や連携を増やす前の見直し方を解説します。";
 
 const articleSchema = {
 	'@context': 'https://schema.org',
 	'@type': 'Article',
-	headline: 'SFAがパイプライン管理表になってしまう理由',
+	headline: 'SFAが商談一覧で止まるとき、何を見直すか',
 	description: evidenceDescription,
 	datePublished: pubDate,
-	dateModified: '2026-10-30',
+	dateModified: '2026-12-09',
+	image: 'https://consilegy.com/images/editorial/sfa-record-context-20261209a.webp',
 	citation: evidenceGuide.sources.map(source => new URL(source.url, 'https://consilegy.com').href),
-	author: { '@type': 'Person', name: '山口聖子', alternateName: 'Seiko Yamaguchi', jobTitle: 'Revenue Architect', url: 'https://consilegy.com/company/', worksFor: { '@type': 'Organization', name: 'Consilegy', url: 'https://consilegy.com' } },
+	author: { '@type': 'Organization', name: 'Consilegy', url: 'https://consilegy.com/company/' },
 	publisher: { '@type': 'Organization', name: 'Consilegy', url: 'https://consilegy.com' },
 	url: 'https://consilegy.com/insights/why-sfa-becomes-just-a-pipeline-sheet/',
 	inLanguage: 'ja',
@@ -34,7 +33,7 @@ const breadcrumbSchema = {
 	itemListElement: [
 		{ '@type': 'ListItem', position: 1, name: 'ホーム', item: 'https://consilegy.com/' },
 		{ '@type': 'ListItem', position: 2, name: 'コラム', item: 'https://consilegy.com/insights/' },
-		{ '@type': 'ListItem', position: 3, name: 'SFAがパイプライン管理表になってしまう理由', item: 'https://consilegy.com/insights/why-sfa-becomes-just-a-pipeline-sheet/' },
+		{ '@type': 'ListItem', position: 3, name: 'SFAが商談一覧で止まるとき、何を見直すか', item: 'https://consilegy.com/insights/why-sfa-becomes-just-a-pipeline-sheet/' },
 	],
 };
 
@@ -44,20 +43,21 @@ const headings = [
 	{ id: "decision-checklist", text: evidenceGuide.caption },
 	{ id: "verification-steps", text: "自社で確かめる手順" },
 	{ id: "evidence-scope", text: "根拠と、この解説の適用範囲" },
-	{"id": "section-1", "text": "あなたの組織は大丈夫か。5つの確認項目"},
-	{"id": "section-2", "text": "SFAがパイプライン管理表になる3つのパターン"},
-	{"id": "section-3", "text": "設計を変えた後に何が起きたか"},
-	{"id": "section-4", "text": "今週から始められる3つのアクション"},
-	{"id": "section-5", "text": "まとめ：SFAの問題は「データフロー設計の問題」"},
+	{"id": "section-1", "text": "商談の一覧があることと、次の対応を決められることは別"},
+	{"id": "section-2", "text": "入力を増やす前に、情報がどこで途切れるかをたどる"},
+	{"id": "section-3", "text": "連携する情報は、営業が確かめる問いから選ぶ"},
+	{"id": "section-4", "text": "接触の優先順位と、受注確率の推定を区別する"},
+	{"id": "section-5", "text": "変更した後は、元の情報までたどれるか確かめる"},
 ];
 
 ---
 
 <BaseLayout
-	title="SFAがパイプライン管理表になってしまう理由 | Consilegy"
+	title="SFAが商談一覧で止まるとき、何を見直すか | Consilegy"
 	description={evidenceDescription}
 	hasTranslation={false}
 	ogType="article"
+	ogImage="/images/editorial/sfa-record-context-20261209a.webp"
 	lang="ja"
 >
 	<Fragment slot="head">
@@ -74,12 +74,12 @@ const headings = [
 			<span aria-hidden="true">›</span>
 			<a href="/insights/">コラム</a>
 			<span aria-hidden="true">›</span>
-			<span aria-current="page">SFAがパイプライン管理表になってしまう理由</span>
+			<span aria-current="page">SFAが商談一覧で止まるとき、何を見直すか</span>
 		</nav>
 		<div class="article-meta">
 			<span class="article-cat">CRM・MA・SFA</span>
 		</div>
-		<h1>SFAがパイプライン<br class="br-pc" />管理表になってしまう理由</h1>
+		<h1>SFAが商談一覧で止まるとき、何を見直すか</h1>
 		<p class="article-desc">{evidenceDescription}</p>
 		<InsightByline published={articleSchema.datePublished} modified={articleSchema.dateModified} />
 	</header>
@@ -90,140 +90,52 @@ const headings = [
 		<InsightContents headings={headings} />
 		<div class="article-eyecatch">
 			<img
-				src={insightPhoto("why-sfa-becomes-just-a-pipeline-sheet")}
-				alt=""
+				src="/images/editorial/sfa-record-context-20261209a.webp"
+				alt="自然光が入るオフィスの木製デスクに、背面を向けたモニターとノート、書類トレーを置いたイメージ"
 				width="1200"
-				height="630"
+				height="600"
 				class="article-eyecatch__img"
 				loading="eager"
-				aria-hidden="true"
 			/>
 		</div>
 
 		<InsightEvidence slug="why-sfa-becomes-just-a-pipeline-sheet" />
 
-		<div class="article-section">
-			<p><a href="/case-studies/marketing-data-integration-hubspot-migration/">国内トップクラスのDX知見を持つコンサルティング企業（従業員約150名）</a>では、Salesforceを中心にした営業管理体制を構築していました。パイプラインの数字は入力されていました。</p>
-			<p>しかし、Webサイトでの顧客行動はCRMに反映されず、MAのスコアリング情報は商談レコードにつながっていませんでした。Sansanの名刺データとSalesforceの顧客データは、別物として存在していました。</p>
-			<p>SFAは「入力する場所」として機能していましたが、「顧客の状態を判断する場所」にはなっていませんでした。</p>
-			<p>MA移行・データパイプライン再設計・Web統合を経て、<strong>問い合わせ前から商談までの行動を同じ画面で追える状態、分析工数30%削減・全ツールの整合性確立を実現しました</strong>。</p>
-			<p>この事例では、MarketoからHubSpotへの移行と既存システムの連携再設計を実施しました。営業支援システムだけの変更で成果が出た事例ではありません。</p>
-		</div>
 
-		<div class="article-section">
-			<h2 id="section-1">あなたの組織は大丈夫か。5つの確認項目</h2>
-			<ol class="article-numbered">
-				<li>
-					<strong>SFAのデータと営業担当者の「感覚」が乖離している</strong>
-					<p>「SFAの数字より自分の感覚の方が正確」という認識が担当者にある場合、SFAが意思決定の根拠として機能していません。</p>
-				</li>
-				<li>
-					<strong>商談レコードに「顧客がどこから来たか」が記録されていない</strong>
-					<p>どのマーケティング施策・どのチャネルから来た顧客かがSFAの商談に紐づいていない場合、施策と受注の対応を追いにくくなります。データを結ぶだけでは因果関係を証明できません。</p>
-				</li>
-				<li>
-					<strong>SFAのデータを使って「次にどのリードを優先すべきか」を判断できない</strong>
-					<p>今週のアクション優先度を決めるためにSFAを使わず、担当者の経験値で判断している場合、SFAがパイプライン記録ツールになっています。</p>
-				</li>
-				<li>
-					<strong>SFAとMAが別システムとして動いており、データが一致しない</strong>
-					<p>MAでのリードスコアや行動履歴がSFAの商談レコードに反映されていない場合、マーケティングと営業のデータが分断しています。</p>
-				</li>
-				<li>
-					<strong>月末に「SFAの数字を集計してレポートを作る」工数が発生している</strong>
-					<p>SFAからレポートを作るたびに手動でデータを抽出・整形している場合、SFAが自動でレポーティングできる設計になっていません。</p>
-				</li>
-			</ol>
-			<p class="article-callout">当てはまる項目は、確認する順番を決める手がかりです。該当する数だけで原因は断定できません。実際のデータと作業を辿り、機能・設定・運用のどこで止まっているかを確かめてください。</p>
-		</div>
-
-		<div class="article-section">
-			<h2 id="section-2">SFAがパイプライン管理表になる3つのパターン</h2>
-			<ol class="article-numbered">
-				<li>
-					<strong>SFAが「報告のためのシステム」として機能している</strong>
-					<p>「上司に報告するために入力する」という認識が現場に定着している場合、SFAは情報収集ツールとして機能しますが、担当者が活用するツールにはなりません。</p>
-					<p>前述のコンサルティング企業では、SFAへの入力は行われていましたが、その情報が「次のアクションを判断する材料」として返ってこない設計でした。公開事例で確認できるのは、HubSpotへの情報統合とSalesforce・Sansanの連携再設計です。案件画面で何を判断できるかは、利用目的に沿って別途設計します。</p>
-					<p><strong>判断基準：</strong>「SFAを開くと、今日優先すべきアクションが分かる」と担当者が感じているかどうかで確認できます。</p>
-				</li>
-				<li>
-					<strong>SFAに流れ込むデータが「手入力のみ」で完結している</strong>
-					<p>担当者が手動で入力した情報だけがSFAに存在し、Webサイトでの行動・MAでのスコアリング・名刺管理ツールの接点情報が自動で統合されていない場合、SFAのデータは「担当者が知っていること」しか反映しません。</p>
-					<p>参照事例ではWeb・マーケティング自動化・顧客情報をHubSpotへ統合し、SalesforceとSansanの連携を再設計しました。すべての情報がSalesforceへ自動で入る設計と同一ではありません。</p>
-					<p><strong>判断基準：</strong>「昨日顧客がWebサイトの価格ページを見た」という情報がSFAの商談レコードに自動で入っているかどうかで確認できます。</p>
-				</li>
-				<li>
-					<strong>SFAのデータをレポートするために毎回集計が必要</strong>
-					<p>SFAに入力されているデータを活用するために、毎回Excelにエクスポートして集計する工数が発生している場合、SFAが自動でインサイトを提供できる設計になっていません。</p>
-					<p>参照事例は、自動化ロジックの再設計を含む基盤全体の改善として、分析工数を約30%削減したと報告しています。営業支援システムの利用頻度だけを測った成果ではありません。</p>
-					<p><strong>判断基準：</strong>「今月の商談別の進捗レポート」を追加作業なしでSFAから出せるかどうかで確認できます。</p>
-				</li>
-			</ol>
-		</div>
-
-		<div class="article-section">
-			<h2 id="section-3">設計を変えた後に何が起きたか</h2>
-			<p>前述のコンサルティング企業では、HubSpot移行とSalesforce・Sansanの連携再設計を一体で進めました。その結果、以下の変化が起きました。</p>
-			<ol class="article-numbered">
-				<li>
-					<strong>問い合わせ前から商談までの行動を同じ画面で追える状態を実現</strong>
-					<p>WebサイトでのGA4行動データからSalesforceの商談ステータスまで、顧客の動きが一本のタイムラインで確認できるようになりました。</p>
-				</li>
-				<li>
-					<strong>分析工数を約30%削減</strong>
-					<p>ツールをまたいだ手動集計が自動化され、SFAのデータがそのまま意思決定の材料として使えるようになりました。</p>
-				</li>
-				<li>
-					<strong>SFAが「報告ツール」から「意思決定ツール」に変化</strong>
-					<p>担当者がSFAを開くと顧客の最新状態が分かり、次のアクションを判断できる状態が整いました。</p>
-				</li>
-			</ol>
-			<p class="article-callout">HubSpotを中心とする情報の統合と、Salesforce・Sansanの連携を再設計した事例です。</p>
-		</div>
-
-		<div class="article-section">
-			<h2 id="section-4">今週から始められる3つのアクション</h2>
-			<ol class="article-numbered">
-				<li>
-					<strong>SFAの商談レコードで、標準の流入元の項目が埋まっているか確認する</strong>
-					<p>新しい項目は作りません。SalesforceのリードソースやHubSpotの元のソースのように、SFA・CRMには標準の流入元の項目が用意されています。まず、その項目が埋まっているか、選択肢がマーケティング施策の区分と揃っているかを確認します。</p>
-					<p>受注した商談の流入元が同じ定義で蓄積されることで、「どの施策が受注につながるか」が可視化できます。</p>
-				</li>
-				<li>
-					<strong>MAのリードスコアをSFAの商談ビューに表示する</strong>
-					<p>HubSpotなどのMAのスコアリング情報をSFAのビューに統合します。担当者がSFAを開いたとき、そのリードが「今どの程度の確度か」をスコアで確認できる状態を作ります。</p>
-				</li>
-				<li>
-					<strong>「SFAのデータで答えられること・答えられないこと」をリストアップする</strong>
-					<p>「今月のパイプライン」は答えられるが「先月との差分の理由」は答えられない。この形で確認します。答えられないことの数が、SFA設計の改善余地の大きさです。</p>
-				</li>
-			</ol>
-		</div>
-
-		<div class="article-section">
-			<h2 id="section-5">まとめ：SFAの問題は「データフロー設計の問題」</h2>
-			<p>営業支援システムが案件金額の一覧だけになるときは、顧客の課題、進行条件、次の行動が案件に結び付いているかを確認します。</p>
-			<p>「SFAが報告のためのシステムになっていること」「SFAに流れ込むデータが手入力のみであること」「SFAのデータをレポートするたびに集計が必要なこと」が構造的な原因です。</p>
-			<p>DXコンサルティング企業の事例では、HubSpotへの情報統合、Salesforce・Sansanの連携再設計、自動化ロジックの整理を実施しました。分析工数の約30%削減は、この基盤全体の改善として報告されています。</p>
-			<p>最初の一歩は、SFAの商談レコードで標準の流入元の項目が埋まっているかを確認することから始まります。</p>
-		</div>
+<div class="article-section">
+<h2 id="section-1">商談の一覧があることと、次の対応を決められることは別</h2>
+<p>営業支援システムに金額・受注予定日・進捗が並んでいても、次の提案を誰にどう進めるかは分かりません。ここで項目を増やす前に、一覧で把握したいことと、個別の商談で確かめたいことを分けます。</p>
+<p>金額や時期をそろえて確認することが目的なら、一覧は必要な役割を果たしています。一方、提案内容や支援の要否を決めるには、顧客が何を確認し、何に返答を求めているかが必要です。例えば、同じ「提案中」でも、仕様の質問に答える段階と、契約条件の確認を待つ段階では、担当者が探す記録は違います。これは違いを説明するための仮定例です。</p>
+<p>編集部が勧めるのは、すべての記録を一覧に詰め込むことではありません。担当者が判断に使う情報へ、その商談からたどれる状態を目指すことです。必要な記録が既に見つかるなら、一覧の項目数だけを理由に設計を変える必要はありません。</p>
+</div>
+<div class="article-section">
+<h2 id="section-2">入力を増やす前に、情報がどこで途切れるかをたどる</h2>
+<p>情報が見つからないときは、未記録なのか、別の記録にあるのか、権限や表示のために見えないのかを確かめます。同じ空欄でも対処は違います。顧客にまだ聞いていない条件は、データ連携を作っても埋まりません。既にメールに残っている回答なら、同じ内容を入力させる前に、そのメールを商談から参照できるかを見ます。</p>
+<p>HubSpotでは、活動をコンタクト（連絡先）・会社・取引（商談）などの記録へ関連付けられます。ただし、<a href="https://knowledge.hubspot.com/records/associate-activities-with-records">公式資料</a>によると、自動での関連付けは活動の種類、最初に記録した場所、既存の関連付けに左右されます。コンタクトと取引を関連付けただけで、過去を含むすべての活動が自動でそろうとは考えないでください。</p>
+<p>記録が存在するのに商談で見えない場合は、元の記録と商談との関連付け、表示の絞り込み、閲覧権限を順に確認します。権限を変えるなら、管理者と情報の所有部門に共有範囲を確認します。見やすくするために、担当者が本来見てはいけない情報まで開く変更はしません。</p>
+</div>
+<div class="article-section">
+<h2 id="section-3">連携する情報は、営業が確かめる問いから選ぶ</h2>
+<p>外部の情報を取り込むかは、その情報で何を判断するかから決めます。問い合わせの内容を参照したいのか、顧客が指定した検証条件を知りたいのかで、必要な記録も更新元も変わります。取得できる情報を先に集めると、件数は増えても必要な回答を探す仕事が残りかねません。</p>
+<p>Consilegyの<a href="/case-studies/marketing-data-integration-hubspot-migration/">マーケティング基盤の再設計事例</a>では、HubSpotへの移行とあわせ、Salesforce・Sansanとの連携を再設計しています。この記事では、既存システムを含めて情報の流れを見直した事例として参照します。個々の商談で何を判断するかは、自社の営業に合わせて別途決める必要があります。</p>
+<p>例えば、同じ会社で複数の商談が進んでいるとき、会社に届いた連絡をすべての商談へ結び付ければよいとは限りません。別製品の打ち合わせが混ざれば、どの検討が進んだのか読み違えるおそれがあります。これは設計上の仮定例です。どの商談に関係する情報か、更新されたのはいつか、誰が参照できるかを確かめられる範囲から扱います。</p>
+</div>
+<div class="article-section">
+<h2 id="section-4">接触の優先順位と、受注確率の推定を区別する</h2>
+<p>スコアを商談画面に表示する場合も、そのスコアが何を表すかを先に確認します。Web上の行動や企業属性に点数を付けた値と、商談の受注確率を予測した値は、同じ意味ではありません。</p>
+<p>HubSpotの<a href="https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool">スコアリングの公式資料</a>は、行動に基づくエンゲージメント、属性に基づく適合性、それらを組み合わせたスコアを説明しています。別の<a href="https://knowledge.hubspot.com/records/use-deal-scores">商談スコアの公式資料</a>では、AIによる受注確率の予測を扱い、それだけで事業上の意思決定をしないよう注意しています。両者を同じ意味の項目として扱わないことが前提です。利用できる機能は契約や権限によって異なります。</p>
+<p>接触の優先順位を決めるスコアが高くても、顧客の導入条件や承認状況が確認済みとは限りません。スコアの用途を明示し、その商談で確認した事実とあわせて読みます。点数を表示すること自体を、判断に必要な情報がそろった証拠にしないためです。</p>
+</div>
+<div class="article-section">
+<h2 id="section-5">変更した後は、元の情報までたどれるか確かめる</h2>
+<p>設定変更後は、商談画面に値が出るだけでなく、対象の商談に関係する情報か、更新元と更新時点を確かめられるかを見ます。既存のレポート・自動化・閲覧権限が意図どおり動いているかも、管理者と確認します。</p>
+</div>
 
 		<!-- ===== CTA ===== -->
-		<div class="article-cta">
-			<p class="article-cta__catch">SFAを「報告ツール」から「意思決定ツール」に変える</p>
-			<p class="article-cta__body">ConsilegyはSFA・MA・Webアナリティクス・名刺管理のデータ統合設計から、自動レポーティング基盤の構築まで支援します。まずはSFAに流れ込むべきデータの整理から始めましょう。</p>
-			<a href="/diagnostic/" class="article-cta__btn">収益を自己診断</a>
-		</div>
+		<div class="article-cta"><p class="article-cta__catch">必要な情報を、商談からたどれる状態へ</p><p class="article-cta__body">Consilegyは、顧客管理システムの入力項目、データ連携、担当者への引き継ぎを見直します。既存の記録を確かめ、判断に必要な情報の不足と、参照しづらさを分けて整理します。</p><a href="/services/crm-revops-redesign/" class="article-cta__btn">顧客管理システムの導入・改善を見る</a></div>
 
 		<!-- ===== RELATED ===== -->
-		<nav class="article-related" aria-label="関連記事">
-			<h2 class="article-related__heading">関連記事</h2>
-			<ul>
-				<li><a href="/insights/why-salesforce-implementations-fail/">Salesforce導入が失敗する理由</a></li>
-				<li><a href="/insights/why-sales-teams-stop-using-crm/">営業がCRMを使わなくなる理由</a></li>
-				<li><a href="/insights/what-is-revenue-data-flow/">Revenue Data Flowとは何か</a></li>
-			</ul>
-		</nav>
+		<nav class="article-related" aria-label="関連記事"><h2 class="article-related__heading">関連記事</h2><ul><li><a href="/insights/why-sales-meetings-become-number-reporting/">営業会議が数字の報告で終わるとき、何を見直すか</a></li></ul></nav>
 
 	</div><!-- /.article-body -->
 
@@ -257,6 +169,16 @@ const headings = [
 </div><!-- /.article-wrap -->
 
 <style>
+.article-body :global(.article-section h2) { font-size: clamp(1.5rem, 2.2vw, 1.75rem); }
+@media (max-width: 640px) {
+ .article-body :global(.insight-evidence-table table) { min-width: 0; width: 100%; }
+ .article-body :global(.insight-evidence-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+ .article-body :global(.insight-evidence-table tbody), .article-body :global(.insight-evidence-table tr), .article-body :global(.insight-evidence-table th), .article-body :global(.insight-evidence-table td) { display: block; width: auto; }
+ .article-body :global(.insight-evidence-table tr) { padding: 16px; border-bottom: 1px solid #E2E8F0; }
+ .article-body :global(.insight-evidence-table tbody th), .article-body :global(.insight-evidence-table td) { padding: 4px 0; border: 0; font-size: 16px; }
+ .article-body :global(.insight-evidence-table td:last-child)::before { content: '対応の考え方：'; font-weight: 700; }
+}
+
 	/* ── Eyecatch ─── */
 	.article-eyecatch {
 		margin-bottom: 2rem;
@@ -286,7 +208,7 @@ const headings = [
 /* ===== BODY ===== */
 .article-body { padding-top: 48px; }
 .article-section { margin-bottom: 56px; }
-.article-section h2 { font-size: 1.25rem; font-weight: 700; color: var(--color-navy, #0f172a); margin-bottom: 16px; padding-left: 14px; border-left: 4px solid var(--color-border-strong); line-height: 1.4; }
+.article-section h2 { font-size: clamp(1.5rem, 2.2vw, 1.75rem); font-weight: 700; color: var(--color-navy, #0f172a); margin-bottom: 16px; padding-left: 14px; border-left: 4px solid var(--color-border-strong); line-height: 1.4; }
 .article-section p { font-size: 0.975rem; color: var(--color-charcoal, #334155); line-height: 1.85; margin-bottom: 16px; }
 .article-section p:last-child { margin-bottom: 0; }
 .article-callout { background: #f8fafc; border-left: 3px solid var(--color-border-strong); padding: 14px 18px; border-radius: 0 6px 6px 0; font-size: 0.95rem !important; color: var(--color-navy, #0f172a) !important; }

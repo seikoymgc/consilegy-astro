@@ -1,0 +1,678 @@
+{
+  "created_at": "2026-12-09T00:09:28.102525+00:00",
+  "provider": "Claude Code",
+  "article": {
+    "path": "/Users/seikoyamaguchi/.codex/worktrees/all-published-review-20261130/media/content-ops/reviews/2026-12-09-sfa-pipeline-repair/rendered-v2.md",
+    "sha256": "8f85f9b8fd8972f652ed6f9dac73c2272db579eb75e231fa9d50d55cc00c9d1e"
+  },
+  "article_url": "https://consilegy.com/insights/why-sfa-becomes-just-a-pipeline-sheet/",
+  "checklist": {
+    "path": "/Users/seikoyamaguchi/.codex/worktrees/all-published-review-20261130/media/content-ops/claude-review/checklist.md",
+    "sha256": "1fbedfaefb2ef3305071671fb1023963064b8646bbda4846f09277004e40f33c"
+  },
+  "evidence": [
+    {
+      "path": "/Users/seikoyamaguchi/.codex/worktrees/all-published-review-20261130/media/content-ops/reviews/2026-12-09-sfa-pipeline-repair/evidence-v2.md",
+      "sha256": "b42ff1a7e4da9a164069d4650300f7b9a7d2a1ac68b74092807573e69afec558"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/.local/state/consilegy/source-evidence/sfa-pipeline-20261209-primary.json",
+      "sha256": "cc6c9467433fd5027e4a6a6e9ab9b12c490c3251554ac46a90b34683dd92a169"
+    }
+  ],
+  "images": [
+    {
+      "path": "/Users/seikoyamaguchi/.codex/worktrees/all-published-review-20261130/public/images/editorial/sfa-record-context-20261209a.webp",
+      "sha256": "101aaf22154e95f21a5ded6bb413f1720c59ae03243016b4f0e5fb9fe3d50f41"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/.codex/worktrees/all-published-review-20261130/media/content-ops/reviews/2026-12-09-sfa-pipeline-repair/preview-v2/desktop.png",
+      "sha256": "b06c81f0eebda0f2e341764697d099f2152066e3dde7ab39e06f3b2b6c4124ce"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/.codex/worktrees/all-published-review-20261130/media/content-ops/reviews/2026-12-09-sfa-pipeline-repair/preview-v2/mobile.png",
+      "sha256": "b0177810cc26e44042d4f870054605005ea26bad47dc0b567e54874eae261d84"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/.codex/worktrees/all-published-review-20261130/media/content-ops/reviews/2026-12-09-sfa-pipeline-repair/preview-v2/mobile-row-1.png",
+      "sha256": "7bf35808fc51776b82e9685d04db9b590b09b574224f3709ff60f5f8b07eee5f"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/.codex/worktrees/all-published-review-20261130/media/content-ops/reviews/2026-12-09-sfa-pipeline-repair/preview-v2/mobile-row-2.png",
+      "sha256": "060c3ce620fed25e86b229c3c2bacd7d574b788771f65e7af28631adf20255e7"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/.codex/worktrees/all-published-review-20261130/media/content-ops/reviews/2026-12-09-sfa-pipeline-repair/preview-v2/mobile-row-3.png",
+      "sha256": "645c0144491bb29a8a6d4808af6a21e23009820ba19a90a8c3ab3c0a82942f38"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/.codex/worktrees/all-published-review-20261130/media/content-ops/reviews/2026-12-09-sfa-pipeline-repair/preview-v2/listing-card.png",
+      "sha256": "5564305cc1e0a1beda21be1b75ae45dea0008049a2140d5972b188162b48279f"
+    }
+  ],
+  "completed": true,
+  "ai_clear": true,
+  "publication_authorized": false,
+  "phases": {
+    "facts": {
+      "session_id": "1677f29a-2027-447f-a2bf-238b3daf5c1d",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 6,
+          "outputTokens": 4793,
+          "cacheReadInputTokens": 29298,
+          "cacheCreationInputTokens": 30946,
+          "webSearchRequests": 0,
+          "costUSD": 0.34931160000000006,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 770,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 30946,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 48392,
+          "outputTokens": 4441,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.0070597,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 2959,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "OK",
+        "summary": "事実検証の工程として、記事内の4件の出典リンクと、CTA・プライバシーポリシーの内部リンクを今回WebFetchで開き直し、本文の主張と照合しました。HubSpotの3ページの最終更新日は、関連付けが2026-09-21、スコアリングが2026-11-16、商談スコアが2026-11-09です。添付JSON（2026-12-09、web.openで取得）の原文写しとも一致しました。本文の主張は次のとおり原典と合っています。①自動関連付けは活動の種類・最初に記録した場所・既存の関連付けに左右される。②スコアにはエンゲージメント・適合性・組み合わせの3種類があり、使える機能は契約や権限で異なる。③商談スコアはAIで受注確率を予測し、それだけで事業上の判断をしないよう注意している。④自社事例ではHubSpotへの移行とSalesforce・Sansan連携の再設計を扱っている。どれも原典の範囲内に限定して紹介されており、誇張はありません。旧稿にあった30%削減や「国内トップクラス」などの数値・表現は使われていません。仮の例は本文で仮定例と明記されています。著者はConsilegy（組織）名義で、本人監修を名乗る表示もありません。画像は実物のWebP、デスクトップ版・スマホ版のプレビュー、スマホ表示の表3行、一覧カードをReadで開いて確認しました。背面を向けたモニター・ノート・書類トレーが写っておりaltと一致し、不自然な描写もありません。今回のチェック対象IDに、未解決のCritical・Major・Minorはありません。本番への反映確認は公開後に別工程で行うもので、今回は実施していません。以上から、事実検証工程の判定はOKです。",
+        "assessments": [
+          {
+            "id": "F01",
+            "status": "問題なし",
+            "reason": "本文に数値・統計・金額は使われていません。旧稿の30%などは削除済みで、数値を新たに作った箇所もありません。"
+          },
+          {
+            "id": "F02",
+            "status": "問題なし",
+            "reason": "製品仕様はHubSpot公式ナレッジベース3件という一次情報で裏付けています。自社事例も自社の一次ページです。"
+          },
+          {
+            "id": "F03",
+            "status": "問題なし",
+            "reason": "HubSpot・Salesforce・Sansan・Consilegyの表記は正確です。リンク名「マーケティング基盤の再設計事例」も、事例ページのタイトルと内容に合っています。"
+          },
+          {
+            "id": "F04",
+            "status": "問題なし",
+            "reason": "更新日は2026年12月9日です。参照したHubSpotページの更新日（2026-09-21、11-09、11-16）はいずれもそれより前で、時系列に矛盾はありません。"
+          },
+          {
+            "id": "F05",
+            "status": "問題なし",
+            "reason": "HubSpotの仕様は2026年9〜11月更新の現行ページで今回再確認しました。料金や閾値は断定せず、「契約や権限によって異なります」という限定も原典と一致します。"
+          },
+          {
+            "id": "F06",
+            "status": "該当なし",
+            "reason": "原文をそのまま引用した文はありません。HubSpot資料は要約・言い換えのみで、その内容は原典と一致しています（F09参照）。"
+          },
+          {
+            "id": "F07",
+            "status": "問題なし",
+            "reason": "HubSpotの3ページ、事例、crm-revops-redesign、privacy-policyの6件を今回WebFetchで開きました。いずれも説明どおりのページが表示されました。"
+          },
+          {
+            "id": "F08",
+            "status": "問題なし",
+            "reason": "「業界No.1」や「多くの企業」のような、根拠なく一般化した表現はありません。"
+          },
+          {
+            "id": "F09",
+            "status": "問題なし",
+            "reason": "自動関連付けの条件（活動の種類・最初に記録した場所・事前に関連付けがあること）は原典と一致します。「過去を含むすべての活動が自動でそろうとは考えないでください」も、活動の作成前に関連付けが必要という原典の記述に合っています。スコア3種類の区分と、商談スコアの『shouldn't be used as the only factor』という注意も正確に要約されています。"
+          },
+          {
+            "id": "F10",
+            "status": "問題なし",
+            "reason": "2つの例は本文で「仮定例」と明記されています。自社事例も原典にある移行と連携再設計の範囲だけを紹介しており、成果は作っていません。"
+          },
+          {
+            "id": "F11",
+            "status": "問題なし",
+            "reason": "「Consilegyの確認観点」「Consilegy編集部の提案」「本稿で実証するものではありません」と書かれており、事実と提案が分けられています。"
+          },
+          {
+            "id": "F12",
+            "status": "問題なし",
+            "reason": "断定している事実はすべて、リンクした出典で確認できました。"
+          },
+          {
+            "id": "P01",
+            "status": "問題なし",
+            "reason": "タイトル「何を見直すか」は、未記録・関連付け・表示の切り分けを扱う見出しや本文と一致しています。"
+          },
+          {
+            "id": "P02",
+            "status": "問題なし",
+            "reason": "日付・固有名詞・URLは今回Webで再確認しました。本文に数値はありません。"
+          },
+          {
+            "id": "P03",
+            "status": "問題なし",
+            "reason": "仮置きの文章やTODO、未確認の記述はありません。"
+          },
+          {
+            "id": "P04",
+            "status": "問題なし",
+            "reason": "外部の文章や画像を転載した箇所はなく、要約とリンクにとどめています。画像は新たに生成したもので、実在の人物は写っていません。"
+          },
+          {
+            "id": "P05",
+            "status": "問題なし",
+            "reason": "「根拠と、この解説の適用範囲」に4件の出典と、それぞれが何を裏付けるかが明記されています。"
+          },
+          {
+            "id": "P06",
+            "status": "問題なし",
+            "reason": "WebP・デスクトップ版・スマホ版・表3行・一覧カードの実物をReadで開きました。altどおりモニター背面・ノート・書類トレーが写っており、破綻はありません。表の3行はスマホでも読めることを確認しました。"
+          },
+          {
+            "id": "P07",
+            "status": "問題なし",
+            "reason": "根拠記録にある中心の主張（未記録と、参照できない情報を分ける）から外れた主張は加わっていません。本人の体験や新しい見解の追加もありません。"
+          },
+          {
+            "id": "P08",
+            "status": "問題なし",
+            "reason": "体験・実績・成果を作った箇所はありません。事例の成果数値も使われていません。"
+          },
+          {
+            "id": "P09",
+            "status": "問題なし",
+            "reason": "冒頭の結論・表と後半の章で論点は一部重なりますが、要約と詳しい説明という役割の違いがあり、問題になる重複ではありません。"
+          },
+          {
+            "id": "P10",
+            "status": "問題なし",
+            "reason": "著者はConsilegy（組織）と表示されています。本人監修や人によるレビュー済みといった表示はなく、実際の関与と一致しています。"
+          }
+        ],
+        "findings": []
+      }
+    },
+    "editorial": {
+      "session_id": "4c1a44af-fde4-4506-9fd2-95f03ffceef6",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 8,
+          "outputTokens": 5636,
+          "cacheReadInputTokens": 62572,
+          "cacheCreationInputTokens": 31415,
+          "webSearchRequests": 0,
+          "costUSD": 0.3765864,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 900,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 31415,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 38250,
+          "outputTokens": 3159,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.0054045000000000004,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 1948,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "OK",
+        "summary": "判定はOKです。公開を妨げる未解決のCritical・Majorはなく、要確認の項目も残っていません。根拠の確認として、本文中のHubSpot公式資料3件（最終更新日はそれぞれ2026-09-21／11-16／11-09）、自社事例ページ、CTAのリンク先サービスページを、今回WebFetchで実際に開いて照合しました。照合した内容は、自動関連付けが活動の種類・最初に記録した場所・既存の関連付けで決まること、スコアの3類型（エンゲージメント・適合性・組み合わせ）、スコア機能の契約・権限要件、取引スコアがAIで受注確率を予測し、それだけで事業判断しないよう注意していること、事例のHubSpot移行とSalesforce・Sansan連携の再設計です。いずれも本文の記述と一致しました。添付の原文写し（2026-12-09、web.open）とも食い違いはありません。写しでの照合と今回のWeb再取得は区別して記録しています。事例ページにある30%削減や「国内トップクラス」などの表現は本稿で使っておらず、仮定例も仮定例と明記されています。成果や体験の創作はありません。画像はアイキャッチ1点とプレビュー6点をReadで確認しました。アイキャッチはモニター背面・ノート・書類トレーで、altと一致し、人物も不自然な描写もありません。PC・スマホ・表の3行・一覧カードの表示に崩れはありません。ただし、スマホ全体のスクリーンショットは縮小されていて細部は読めないため、表の3行の個別画像で補って確認しました。Minorは1件（S12）で、最終章の締めが冒頭の結論と一部重複しています。読者の判断を誤らせるものではないため、許容してOKとしました。今回の審査は公開前のプレビューを対象にしたものです。公開後の本番反映・デプロイ成功の確認は未実施で、別工程です。本人の監修や人間によるレビューは確認していません。著者は組織名義（Consilegy編集部の提案）として示されており、実際の関与と矛盾しません。",
+        "assessments": [
+          {
+            "id": "S01",
+            "status": "問題なし",
+            "reason": "タイトル「SFAが商談一覧で止まるとき、何を見直すか」に対し、本文は記録・関連付け・表示の見直し方を扱っており一致する。"
+          },
+          {
+            "id": "S02",
+            "status": "問題なし",
+            "reason": "Quick Answerで、未記録なら確認と記録、別の記録にあるなら関連付けや表示の見直し、既に参照できるなら変更不要、という答えを最初に示している。"
+          },
+          {
+            "id": "S03",
+            "status": "問題なし",
+            "reason": "冒頭に切り分けの表と手順があり、読者がすぐ使える情報が優先されている。"
+          },
+          {
+            "id": "S04",
+            "status": "問題なし",
+            "reason": "章の流れ（一覧と判断の違い→途切れる箇所の追跡→連携の選び方→スコアの区別→変更後の確認）が論理的につながっている。"
+          },
+          {
+            "id": "S05",
+            "status": "問題なし",
+            "reason": "表と本文で3つの軸が再び出てくるが、本文ではHubSpotの関連付け仕様や権限の注意を追加しており、単純な重複ではない。"
+          },
+          {
+            "id": "S06",
+            "status": "問題なし",
+            "reason": "関連付けとスコアの章に公式資料に基づく説明が厚く、章の長さも均等ではない。"
+          },
+          {
+            "id": "S07",
+            "status": "問題なし",
+            "reason": "表・箇条書き・本文・仮定例・事例参照が使い分けられており、全章が同じ構造ではない。"
+          },
+          {
+            "id": "S08",
+            "status": "問題なし",
+            "reason": "主張は「確かめる」「とは限らない」と条件付きで、公式資料の範囲を超えていない。効果は実証しないと明記している。"
+          },
+          {
+            "id": "S09",
+            "status": "問題なし",
+            "reason": "スコアの高さと条件の確認済みを区別し、データ連携では未取得の情報が埋まらないと述べており、因果の混同はない。"
+          },
+          {
+            "id": "S10",
+            "status": "問題なし",
+            "reason": "一般論の前置きがなく、すぐに本題に入っている。"
+          },
+          {
+            "id": "S11",
+            "status": "問題なし",
+            "reason": "事例への言及は情報の流れを見直した例に限定しており、脱線していない。"
+          },
+          {
+            "id": "S12",
+            "status": "問題あり",
+            "reason": "最終章の締めの2文が、Quick Answerの結論とほぼ同じ内容の繰り返しになっている。Minorのfinding（S12）を参照。"
+          },
+          {
+            "id": "C01",
+            "status": "問題なし",
+            "reason": "「さまざまな」「多くの」などの曖昧語の過用はない。"
+          },
+          {
+            "id": "C02",
+            "status": "問題なし",
+            "reason": "HubSpotの記録の種類（コンタクト・会社・取引）、スコアの類型、Salesforce・Sansanなどの固有名詞を伴っている。数字の創作はない。"
+          },
+          {
+            "id": "C03",
+            "status": "問題なし",
+            "reason": "自動関連付けの仕様の限界、権限を開きすぎないこと、既存のレポート・自動化への影響確認など、実務上の示唆がある。"
+          },
+          {
+            "id": "C04",
+            "status": "問題なし",
+            "reason": "公式資料のリードスコアと取引スコアを比較し、用途の違いを整理した分析がある。編集部の提案として帰属も明示されている。"
+          },
+          {
+            "id": "C05",
+            "status": "問題なし",
+            "reason": "「未記録・別の記録・見えない」の切り分けと、スコアの意味の区別を組み合わせた判断材料は、他の記事では得にくい。"
+          },
+          {
+            "id": "C06",
+            "status": "問題なし",
+            "reason": "同じ「提案中」でも段階が違う例や、同じ会社で複数の商談が進む例が、主張の理解に役立っている。"
+          },
+          {
+            "id": "C07",
+            "status": "問題なし",
+            "reason": "どちらの例にも「仮定例」と明記している。"
+          },
+          {
+            "id": "C08",
+            "status": "問題なし",
+            "reason": "機能が契約や権限で異なること、自動関連付けの限界、権限変更の注意、効果は実証しないことが示されている。"
+          },
+          {
+            "id": "C09",
+            "status": "問題なし",
+            "reason": "営業企画・管理者が読む水準として適切。"
+          },
+          {
+            "id": "C10",
+            "status": "問題なし",
+            "reason": "「同じ空欄でも対処は違う」などのように、理由を添えて説明している。"
+          },
+          {
+            "id": "C11",
+            "status": "問題なし",
+            "reason": "切り分けの表、3ステップの手順、変更後の確認観点（更新元・更新時点・権限）があり、実務で使える判断基準になっている。"
+          },
+          {
+            "id": "R01",
+            "status": "問題なし",
+            "reason": "SFAに商談一覧はあるのに次の対応を決められない、と感じている運用担当者・管理者が対象だと読み取れる。"
+          },
+          {
+            "id": "R02",
+            "status": "問題なし",
+            "reason": "何を見直すかという問いに、切り分けと対処で答えている。"
+          },
+          {
+            "id": "R03",
+            "status": "問題なし",
+            "reason": "リード文とQuick Answerで、記事の価値と範囲が伝わる。"
+          },
+          {
+            "id": "R04",
+            "status": "問題なし",
+            "reason": "冗長な箇所は少ない。S12のMinorは離脱を招くほどではない。"
+          },
+          {
+            "id": "R05",
+            "status": "問題なし",
+            "reason": "理解に必要な前提（関連付けの仕様、スコアの意味）が説明されている。"
+          },
+          {
+            "id": "R06",
+            "status": "問題なし",
+            "reason": "SFAに営業支援システム、HubSpotの用語にコンタクト（連絡先）・取引（商談）を併記している。"
+          },
+          {
+            "id": "R07",
+            "status": "問題なし",
+            "reason": "スコア2種の比較と仮定例が、理解を助けている。"
+          },
+          {
+            "id": "R08",
+            "status": "問題なし",
+            "reason": "見出しが主張の形になっており、見出しだけでも要点が分かる。"
+          },
+          {
+            "id": "R09",
+            "status": "問題なし",
+            "reason": "プレビューで目次があることを確認した。表もスマホで縦に積まれて読める。"
+          },
+          {
+            "id": "R10",
+            "status": "問題なし",
+            "reason": "自社の困った商談から確認を始める手順が明確。"
+          },
+          {
+            "id": "R11",
+            "status": "問題なし",
+            "reason": "CTAのリンク先（/services/crm-revops-redesign/）を開き、本文に合う顧客管理システムの導入・改善のページだと確認した。ニュースレター登録への導線も自然。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "S12",
+            "severity": "Minor",
+            "quote": "既存の記録を参照すれば判断できるなら、重複入力を増やす理由はありません。逆に、顧客から回答を得ていないなら、画面の変更より顧客への確認が先です。",
+            "reason": "Quick Answerの「未記録の情報なら確認と記録が必要」「既に参照できるなら…増やす必要はありません」と内容がほぼ同じで、まとめが冒頭の繰り返しになっている。判断を誤らせるものではないため、改善は任意。",
+            "proposal": "任意の修正案として、最終章を変更後の確認観点（更新元・更新時点・権限、既存のレポート・自動化への影響）に絞り、結論の再掲を1文に短くすることを提案する。主張の追加はしない。",
+            "evidence": "本文内での比較（Quick Answerと最終章）による。外部の確認は不要。"
+          }
+        ]
+      }
+    },
+    "copy": {
+      "session_id": "60ac7e8c-0111-40f4-929d-9685d8894a17",
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 6,
+          "outputTokens": 7354,
+          "cacheReadInputTokens": 29604,
+          "cacheCreationInputTokens": 30638,
+          "webSearchRequests": 0,
+          "costUSD": 0.3981288,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 1885,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 30638,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 48327,
+          "outputTokens": 3706,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.006685700000000001,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 2549,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "OK",
+        "summary": "私の総合判定はOKです。校正・推敲工程として、提出された改訂原稿v2、プレビュー画像（デスクトップ、モバイル、表のモバイル表示3行、一覧カード）、アイキャッチ画像の実物をReadで確認しました。あわせて、本文のリンク先6件を今回WebFetchで開き直しました。\n\n【今回Webで再取得して確認したこと】\n- HubSpotの3ページは、最終更新日（2026年9月21日／11月16日／11月9日）と本文の記述（自動関連付けの条件、スコアの種類、商談スコアがAIによる予測で単独の判断材料にしない旨）がいずれも一致しました。\n- 自社事例は、HubSpotへの移行とSalesforce・Sansan連携の再設計の記述が一致しました。\n- サービスページとプライバシーポリシーは、リンクの説明どおりのページに遷移しました。\n- 添付JSONの原文の写し（web.open、2026-12-09）とも矛盾はありません。\n\n【文章の確認】\n文体は敬体で統一されています。表記ゆれ、誤字、誇張表現、定型の締めは見当たりません。商談スコアを「接触の優先順位」と「受注確率」の別の用途として書き分けている点も、一次資料と整合しています。\n\n【残る指摘】\nMinorが1件です。「既に参照できるなら入力や項目を増やさない」という同じ趣旨が、冒頭の結論・第1章・最終章で3回繰り返されています。主張や事実の誤りではなく、読みやすさの改善提案なので公開を妨げないと判断し、OKとしました。\n\n【別工程として残すこと】\n次の3点はこの工程では確認しておらず、確認済みとはしていません。\n- 公開後に本番へ正しく反映されたかの確認（公開前には実施できないため、公開後に別途記録します）\n- 本人の監修や人間のレビュー（実施されていません）\n- OGP・構造化データの実際の出力（今回は未検証です）\n\n著者はOrganization名義で、本人監修を名乗る表示はないため、表示上の偽りはありません。",
+        "assessments": [
+          {
+            "id": "J01",
+            "status": "問題なし",
+            "reason": "「ではないでしょうか」「と言えるでしょう」は本文に一度も出てきません。"
+          },
+          {
+            "id": "J02",
+            "status": "問題なし",
+            "reason": "記事の最後は「この区別が、システムで補うべき不足を決める出発点になります。」で、定型の締めは使われていません。"
+          },
+          {
+            "id": "J03",
+            "status": "問題なし",
+            "reason": "「近年」「昨今」などの導入はありません。冒頭は具体的な状況から始まっています。"
+          },
+          {
+            "id": "J04",
+            "status": "問題なし",
+            "reason": "「また」「さらに」「加えて」が続けて使われる箇所はありません。"
+          },
+          {
+            "id": "J05",
+            "status": "問題なし",
+            "reason": "「重要です」「大切です」「ポイントです」の反復はありません。"
+          },
+          {
+            "id": "J06",
+            "status": "問題なし",
+            "reason": "過剰な共感や必要以上にへりくだった表現はなく、実務的な語り口です。"
+          },
+          {
+            "id": "J07",
+            "status": "問題なし",
+            "reason": "「革新的」「画期的」などの誇張はありません。効果を保証しないことも本文で明記しています。"
+          },
+          {
+            "id": "J08",
+            "status": "問題なし",
+            "reason": "HubSpotの英語資料を紹介する部分も自然な日本語で、翻訳調の不自然さはありません。"
+          },
+          {
+            "id": "J09",
+            "status": "問題なし",
+            "reason": "「確かめる」「確認」が多めですが、記事のテーマ上必要な語で、文型は変化しています。機械的な反復とまでは言えません。"
+          },
+          {
+            "id": "J10",
+            "status": "問題なし",
+            "reason": "「〜ます」「〜です」「〜ません」が混在しており、不自然に同じ語尾が続く箇所はありません。"
+          },
+          {
+            "id": "J11",
+            "status": "問題なし",
+            "reason": "一番長い文は「設定変更後は、商談画面に値が出るだけでなく…確かめられるかを見ます。」ですが、読点で区切られていて読める長さです。"
+          },
+          {
+            "id": "J12",
+            "status": "問題なし",
+            "reason": "v2でスコアの意味の違いと契約条件を別の文に分けています。一文に複数の主張を詰め込んだ箇所は見当たりません。"
+          },
+          {
+            "id": "J13",
+            "status": "問題なし",
+            "reason": "「HubSpotの[スコアリングの公式資料]は…説明しています」など、主語と述語は対応しています。"
+          },
+          {
+            "id": "J14",
+            "status": "問題なし",
+            "reason": "「両者」「この区別」「これは…仮定例です」は、いずれも直前の文を指していることが明確です。"
+          },
+          {
+            "id": "J15",
+            "status": "問題なし",
+            "reason": "冗長な言い回しは目立ちません。"
+          },
+          {
+            "id": "J16",
+            "status": "問題なし",
+            "reason": "「既に参照できるなら増やさない」という趣旨が3回出てきますが、意図的な要約と考えられるため問題ありとはしません。整理の提案はP09のMinorとして記録しました。"
+          },
+          {
+            "id": "J17",
+            "status": "問題なし",
+            "reason": "本文に体言止めや疑問形の多用はありません。見出しの体言止めは自然な範囲です。"
+          },
+          {
+            "id": "J18",
+            "status": "問題なし",
+            "reason": "段落は2〜4文でまとまっており、一文ごとの機械的な改行はありません。プレビューでも確認しました。"
+          },
+          {
+            "id": "J19",
+            "status": "問題なし",
+            "reason": "各段落は、関連付けの仕様、権限、連携の選び方など一つの話題ごとに区切られています。"
+          },
+          {
+            "id": "J20",
+            "status": "問題なし",
+            "reason": "箇条書きは「自社で確かめる手順」と出典一覧の2か所だけで、どちらも適切な使い方です。"
+          },
+          {
+            "id": "J21",
+            "status": "問題なし",
+            "reason": "誤字脱字や変換ミスは見当たりません。"
+          },
+          {
+            "id": "J22",
+            "status": "問題なし",
+            "reason": "本文・手順・注記は敬体で統一されています（v2で修正済み）。表のセルは体言・常体の短い句で、表としては自然です。"
+          },
+          {
+            "id": "J23",
+            "status": "問題なし",
+            "reason": "冒頭で「営業支援システム（SFA）」、HubSpotの段落で「コンタクト（連絡先）」「取引（商談）」と併記し、その後の呼び方は統一されています。"
+          },
+          {
+            "id": "J24",
+            "status": "問題なし",
+            "reason": "日付の表記は「2026年12月9日」に統一されています。数値はほとんど使われていません。"
+          },
+          {
+            "id": "J25",
+            "status": "問題なし",
+            "reason": "HubSpot、Salesforce、Sansan、Consilegyの表記は、いずれも公式表記どおりです。"
+          },
+          {
+            "id": "J26",
+            "status": "問題なし",
+            "reason": "「エンゲージメント」「適合性」などの用語は、営業企画・管理者向けの読者層に合っています。SFAは日本語での説明つきで出てきます。"
+          },
+          {
+            "id": "J27",
+            "status": "問題なし",
+            "reason": "「まだ未記録」のような二重表現はありません。"
+          },
+          {
+            "id": "J28",
+            "status": "問題なし",
+            "reason": "括弧は全角の（）、引用は「」に統一され、中黒「・」の使い方も一貫しています。"
+          },
+          {
+            "id": "P01",
+            "status": "問題なし",
+            "reason": "タイトル「SFAが商談一覧で止まるとき、何を見直すか」と、見出しの流れ（切り分け→関連付け→連携→スコア→変更後の確認）、本文の内容は矛盾していません。デスクトップのプレビューと一覧カードでも一致を確認しました。"
+          },
+          {
+            "id": "P02",
+            "status": "問題なし",
+            "reason": "HubSpotの3ページ（最終更新日 2026年9月21日／11月16日／11月9日）、自社事例、/services/crm-revops-redesign/、/privacy-policy/ を今回WebFetchで開き、本文の記述と一致することを確認しました。固有名詞や日付にも誤りはありません。"
+          },
+          {
+            "id": "P03",
+            "status": "問題なし",
+            "reason": "仮置きの文章やTODOはありません。仮定例は「これは…仮定例です」と明記されています。"
+          },
+          {
+            "id": "P04",
+            "status": "問題なし",
+            "reason": "外部からの直接引用や転載はなく、要約して出典リンクを付ける形です。画像はRecraftで新規に生成したものと記録されており、実在の人物は写っていません。"
+          },
+          {
+            "id": "P05",
+            "status": "問題なし",
+            "reason": "「根拠と、この解説の適用範囲」の章に出典4件を挙げ、編集部による提案の範囲と、本稿で実証していないことを明記しています。"
+          },
+          {
+            "id": "P06",
+            "status": "問題なし",
+            "reason": "画像の実物をReadで確認しました。窓辺のオフィス、木製デスク、背面を向けたモニター、ノート、書類トレーが写っており、altの記述と一致します。altにないキーボードも写っていますが、誤解を招くものではありません。不自然な描写や、実際の顧客と誤認される要素もありません。表のモバイル表示3行、デスクトップ、一覧カードの表示も正常です。"
+          },
+          {
+            "id": "P07",
+            "status": "問題なし",
+            "reason": "根拠記録の範囲（関連付けの仕様、スコアの区別、事例の限定的な参照）を超える主張はありません。成果の数値や「国内トップクラス」などの表現は除かれています。"
+          },
+          {
+            "id": "P08",
+            "status": "問題なし",
+            "reason": "体験や実績の創作はありません。事例は「移行と連携再設計」の範囲にとどめて参照し、営業成果への効果は主張しないと明記しています。"
+          },
+          {
+            "id": "P09",
+            "status": "問題なし",
+            "reason": "一部に同じ趣旨の繰り返しがあります（finding P09、Minor）。ただし、冒頭の要約から本文で詳しく説明する構成として成り立っており、公開を妨げる重複ではありません。"
+          },
+          {
+            "id": "P10",
+            "status": "問題なし",
+            "reason": "著者はConsilegy（Organization）名義で、「Consilegy編集部の提案」と明記されています。本人の監修や体験を名乗る表示はありません。本人の確認は実施されておらず、確認済みとはしていません。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "P09",
+            "severity": "Minor",
+            "quote": "既存の記録を参照すれば判断できるなら、重複入力を増やす理由はありません。",
+            "reason": "「既に参照できるなら入力や項目を増やさない」という同じ趣旨が、3か所に出てきます。冒頭の結論「必要な情報を既に参照できるなら、一覧の項目や入力を増やす必要はありません。」、第1章「必要な記録が既に見つかるなら、一覧の項目数だけを理由に設計を変える必要はありません。」、そして最終章のこの文です。意味は正しいものの、最終章では新しい情報が加わっていません。",
+            "proposal": "最終章のこの文は、筆者の判断で削るか、前の段落（変更後の確認）を受けた結論に絞ることを提案します。主張は変えないでください。任意の改善です。",
+            "evidence": "本文の照合のみで判断しました（外部の根拠は不要です）。"
+          }
+        ]
+      }
+    }
+  }
+}

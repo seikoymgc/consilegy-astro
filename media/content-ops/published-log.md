@@ -318,3 +318,12 @@
 - 画像は既存development-japan-2026c-20261113nを維持。新規生成・同名差し替えなし。元画像/配信WebP/JPEG/記事/カテゴリ/トップを確認。最新のトップ枠には旧記事のため表示なし。
 - 実Claude v1→v2→v3の各3工程、最終Critical/Major0・Minor保持。人による独立審査・本人の全文最終OKは未実施。今回の通常訂正の事前承認と区別する。--check exit2を合格と偽らず、ハッシュ一致と画像・表示の別検証を記録。
 - 対応・根拠・実審査・ビルド/表示：`reviews/2026-12-04-rehearsal-ja-review/`。push/Actions/本番の確認は同ディレクトリのpublication-status.jsonへ別途実測を保存する。
+
+
+## 2026-12-09：本体SFA記事の通常訂正
+
+- 本体 JA `why-sfa-becomes-just-a-pipeline-sheet`（CRM）：SFAが商談一覧で止まるとき、何を見直すか。情報が未記録か、既存記録へたどれないかを分け、入力・連携・表示のどれを直すか選ぶ説明へ改訂。出典にない営業担当者の利用状況、GA4から商談までの一本のタイムライン、判断が変わったという成果を削除。30%削減・トップクラス等の不要な数値や評価も不使用。組織Consilegy名義。本人監修とは表示しない。
+- 出典：HubSpot公式 `https://knowledge.hubspot.com/records/associate-activities-with-records` / `https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool` / `https://knowledge.hubspot.com/records/use-deal-scores`、自社公開事例 `https://consilegy.com/case-studies/marketing-data-integration-hubspot-migration/`。2026-12-09に原典取得。
+- 実Claude v1→v2→v3の3工程で再審査。最終v3は全3工程の明示OK、ai_clear true、--check終了コード0。未解決Critical/Major・要確認0。任意の語の反復Minor1はClaude自身が許容理由とOKを明記。
+- 画像はRecraft API、新規ファイル `sfa-record-context-20261209a.webp`。プロンプト・元PNG・配信WebP・PC/スマホ・表3行・CRMカテゴリ絞り込みを確認。トップには当該リンクなし。OGP/Article.image/canonicalの実出力をClaudeへ追加提出した。
+- 根拠・訂正・審査・公開前の両ビルドとプレビュー：`reviews/2026-12-09-sfa-pipeline-repair/`。push・Actions・本番反映の結果は同フォルダのpublication-status.jsonに別途実測を保存する。

@@ -10,6 +10,8 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 
 const CRM_URL = '/crm/meishi/';
 const SIGNUP_URL = 'https://crm.consilegy.com/signup';
+const APP_STORE_URL = 'https://apps.apple.com/jp/app/meishi-thanks-%E5%90%8D%E5%88%BA%E7%AE%A1%E7%90%86-%E3%81%8A%E7%A4%BC%E3%83%A1%E3%83%BC%E3%83%AB/id6844152769';
+const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.consilegy.meishithanks';
 
 const steps = [
 	{ no: '01', title: '名刺を10枚まで並べて、1回撮る', text: '交流会でもらった名刺を机に並べて、スマートフォンで1回撮るだけ。AIがまとめて読み取って、相手の名前・会社・連絡先を入れます。' },
@@ -55,7 +57,17 @@ const faqs = [
 				<li>10枚まとめて読み取り</li>
 				<li>お礼のメールを下書き・翻訳</li>
 			</ul>
-			<p class="hero-status"><a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.consilegy.meishithanks">Google Playで入手</a></p>
+			<div class="store-downloads">
+				<div class="store-badges">
+					<a href={APP_STORE_URL}>
+						<img src="/images/crm/meishi-thanks/app-store-ja.svg" alt="App Storeからダウンロード" />
+					</a>
+					<a href={GOOGLE_PLAY_URL}>
+						<img src="/images/crm/meishi-thanks/google-play-ja.svg" alt="Google Playで手に入れよう" />
+					</a>
+				</div>
+				<img src="/images/crm/meishi/app-store-qr-6844152769-v2.png" width="96" height="96" alt="App Storeを開くQRコード" />
+			</div>
 		</div>
 		<figure class="hero-media">
 			<!-- 操作動画（YouTube限定公開 DjTulYFd-2U、/crm/meishi/ と同じもの。2026-12-03 代表指示）。押したときだけ読み込む。
@@ -266,7 +278,21 @@ const faqs = [
 		font-weight: 600;
 	}
 
-	.hero-status { margin: 1rem 0 0; color: var(--color-text-muted); }
+	.store-downloads,
+	.store-badges {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.75rem;
+	}
+
+	.store-downloads { margin-top: 1rem; }
+
+	.store-badges img {
+		display: block;
+		width: auto;
+		height: 44px;
+	}
 
 	.hero-media { margin: 0; }
 	.hero-media figcaption { margin-top: 0.75rem; color: var(--color-text-muted); font-size: 0.875rem; line-height: 1.6; }

@@ -57,16 +57,13 @@ const faqs = [
 				<li>10枚まとめて読み取り</li>
 				<li>お礼のメールを下書き・翻訳</li>
 			</ul>
-			<div class="store-downloads">
-				<div class="store-badges">
-					<a href={APP_STORE_URL}>
-						<img src="/images/crm/meishi-thanks/app-store-ja.svg" alt="App Storeからダウンロード" />
-					</a>
-					<a href={GOOGLE_PLAY_URL}>
-						<img src="/images/crm/meishi-thanks/google-play-ja.svg" alt="Google Playで手に入れよう" />
-					</a>
-				</div>
-				<img src="/images/crm/meishi/app-store-qr-6844152769-v2.png" width="96" height="96" alt="App Storeを開くQRコード" />
+			<div class="store-badges">
+				<a href={APP_STORE_URL}>
+					<img src="/images/crm/meishi-thanks/app-store-ja.svg" alt="App Storeからダウンロード" />
+				</a>
+				<a href={GOOGLE_PLAY_URL}>
+					<img src="/images/crm/meishi-thanks/google-play-ja.svg" alt="Google Playで手に入れよう" />
+				</a>
 			</div>
 		</div>
 		<figure class="hero-media">
@@ -278,15 +275,13 @@ const faqs = [
 		font-weight: 600;
 	}
 
-	.store-downloads,
 	.store-badges {
 		display: flex;
 		flex-wrap: wrap;
 		align-items: center;
 		gap: 0.75rem;
+		margin-top: 1rem;
 	}
-
-	.store-downloads { margin-top: 1rem; }
 
 	.store-badges img {
 		display: block;

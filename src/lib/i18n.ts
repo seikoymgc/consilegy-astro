@@ -20,6 +20,7 @@ export const jaToEn: Record<string, string> = {
   '/security-policy/': '/en/security-policy/',
   '/security/': '/en/security/',
   '/crm/': '/en/crm/',
+  '/crm/meishi-thanks/': '/en/crm/meishi-thanks/',
   '/crm/school/': '/en/crm/school/',
   '/crm/pricing/': '/en/crm/pricing/',
   '/crm/features/': '/en/crm/features/',

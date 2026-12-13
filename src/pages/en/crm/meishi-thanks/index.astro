@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import MeishiVideo from '../../../../components/MeishiVideo.astro';
+
+const steps = [
+	{ title: 'Photograph up to 10 cards at once', text: 'Lay the cards out and take one photo. AI reads the names, companies, and contact details.' },
+	{ title: 'Record where you met', text: 'Enter the event name once and save it with every contact from that batch.' },
+	{ title: 'Review and send a thank-you email', text: 'AI drafts a first email for each person. You can edit or translate the draft before sending it yourself.' },
+];
+
+const faqs = [
+	{ question: 'Is there a limit on card scans?', answer: 'Business card scanning is free, with no limit on the total number of cards.' },
+	{ question: 'What happens after 20 AI drafts?', answer: 'You can keep sending thank-you emails using a template. Your 20 free AI drafts reset on the first day of each month, Japan time.' },
+	{ question: 'Will the app send emails automatically?', answer: 'Emails are sent only when you review the draft and press Send.' },
+	{ question: 'Is my data used to train AI models?', answer: 'Our AI providers are contractually prohibited from using your data to train their models.' },
+];
+---
+
+<BaseLayout
+	title="Meishi &gt; Thanks | Scan Business Cards and Draft Thank-You Emails"
+	description="Scan up to 10 business cards with one photo and draft a thank-you email for each person. Scan for free and get 20 free AI drafts a month."
+	lang="en"
+>
+	<section class="hero">
+		<div class="container">
+			<div class="hero-copy">
+				<p class="product">Meishi &gt; Thanks</p>
+				<h1>Scan business cards. Follow up the same day.</h1>
+				<p>Take one photo of up to 10 business cards. Meishi &gt; Thanks reads the cards and drafts a thank-you email for each person. Review and send when you’re ready.</p>
+				<div class="actions">
+					<a class="store primary" href="https://apps.apple.com/app/id6844152769">Download on the App Store</a>
+					<a class="store" href="https://play.google.com/store/apps/details?id=com.consilegy.meishithanks">Get it on Google Play</a>
+				</div>
+			</div>
+			<MeishiVideo lang="en" />
+		</div>
+	</section>
+
+	<section class="band">
+		<div class="container">
+			<h2>From business card to thank-you email</h2>
+			<ol class="steps">
+				{steps.map(step => (
+					<li>
+						<h3>{step.title}</h3>
+						<p>{step.text}</p>
+					</li>
+				))}
+			</ol>
+		</div>
+	</section>
+
+	<section>
+		<div class="container details">
+			<div>
+				<h2>Unlimited free scans</h2>
+				<p>Scan as many business cards as you like and get 20 free AI email drafts each month.</p>
+			</div>
+			<div>
+				<h2>Keep following up with Revenue CRM</h2>
+				<p>Bring your contacts and sent emails into Revenue CRM to coordinate follow-ups and manage deals with your team.</p>
+				<a href="/en/crm/">Explore Revenue CRM</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="band" id="support">
+		<div class="container">
+			<h2>Frequently asked questions</h2>
+			<dl>
+				{faqs.map(({ question, answer }) => (
+					<div>
+						<dt>{question}</dt>
+						<dd>{answer}</dd>
+					</div>
+				))}
+			</dl>
+			<p>Need help? <a href="/en/contact/">Contact Consilegy</a> or read our <a href="/en/privacy-policy/">privacy policy</a>.</p>
+		</div>
+	</section>
+</BaseLayout>
+
+<style>
+	section { --container: 1120px; padding: var(--space-lg) 0; }
+	.hero { background: radial-gradient(60% 80% at 85% 20%, #3b82f61a, transparent 70%), #fff; }
+	.hero-copy { max-width: 850px; margin-bottom: var(--space-md); }
+	.product { color: var(--color-navy); font-size: 1.25rem; font-weight: 600; }
+	h1, h2 { color: var(--color-navy); line-height: 1.2; text-wrap: balance; }
+	h1 { font-size: var(--fs-h1); margin: 0.75rem 0 1rem; }
+	h2 { font-size: var(--fs-h2); margin: 0 0 1rem; }
+	h3 { font-size: 1.125rem; margin: 0 0 0.5rem; }
+	p, dd { line-height: 1.7; }
+	.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+	.store { display: inline-flex; align-items: center; min-height: 44px; padding: 0.65rem 1rem; border: 1px solid var(--color-navy); border-radius: 4px; color: var(--color-navy); text-decoration: none; font-weight: 600; }
+	.primary { background: var(--color-primary); border-color: var(--color-primary); color: #fff; }
+	.primary:hover { background: var(--color-primary-dark); color: #fff; }
+	.band { background: #f1f5f9; }
+	.steps, .details { display: grid; gap: 1rem; }
+	.steps { grid-template-columns: repeat(3, minmax(0, 1fr)); list-style-position: inside; padding: 0; }
+	.steps li, dl div { padding: 1.25rem; background: #fff; border: 1px solid var(--color-border); border-radius: 6px; }
+	.steps h3 { display: inline; }
+	.steps p { margin: 0.5rem 0 0; }
+	.details { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
+	dl { display: grid; gap: 0.75rem; }
+	dt { font-weight: 600; }
+	dd { margin: 0.5rem 0 0; }
+	@media (max-width: 760px) {
+		.steps, .details { grid-template-columns: 1fr; }
+	}
+</style>

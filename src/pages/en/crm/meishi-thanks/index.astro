@@ -1,4 +1,5 @@
 ---
+import '../../../../styles/meishi-hero.css';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import MeishiVideo from '../../../../components/MeishiVideo.astro';
 
@@ -22,17 +23,19 @@ const faqs = [
 	lang="en"
 >
 	<section class="hero">
-		<div class="container">
-			<div class="hero-copy">
+		<div class="container meishi-hero-grid">
+			<div class="hero-title">
 				<p class="product">Meishi &gt; Thanks</p>
 				<h1>Scan business cards. Follow up the same day.</h1>
+			</div>
+			<MeishiVideo lang="en" />
+			<div class="hero-copy">
 				<p>Take one photo of up to 10 business cards. Meishi &gt; Thanks reads the cards and drafts a thank-you email for each person. Review and send when you’re ready.</p>
 				<div class="actions">
 					<a class="store primary" href="https://apps.apple.com/app/id6844152769">Download on the App Store</a>
 					<a class="store" href="https://play.google.com/store/apps/details?id=com.consilegy.meishithanks">Get it on Google Play</a>
 				</div>
 			</div>
-			<MeishiVideo lang="en" />
 		</div>
 	</section>
 
@@ -83,10 +86,10 @@ const faqs = [
 <style>
 	section { --container: 1120px; padding: var(--space-lg) 0; }
 	.hero { background: radial-gradient(60% 80% at 85% 20%, #3b82f61a, transparent 70%), #fff; }
-	.hero-copy { max-width: 850px; margin-bottom: var(--space-md); }
 	.product { color: var(--color-navy); font-size: 1.25rem; font-weight: 600; }
 	h1, h2 { color: var(--color-navy); line-height: 1.2; text-wrap: balance; }
-	h1 { font-size: var(--fs-h1); margin: 0.75rem 0 1rem; }
+	h1 { font-size: clamp(2rem, 3vw, 2.85rem); margin: 0.75rem 0 0; }
+	.hero-copy > p { margin: 0; }
 	h2 { font-size: var(--fs-h2); margin: 0 0 1rem; }
 	h3 { font-size: 1.125rem; margin: 0 0 0.5rem; }
 	p, dd { line-height: 1.7; }

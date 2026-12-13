@@ -1,0 +1,36 @@
+.container.meishi-hero-grid {
+	max-width: 1320px;
+	display: grid;
+	grid-template-columns: minmax(0, 2fr) minmax(0, 3.8fr);
+	grid-template-rows: auto 1fr;
+	column-gap: clamp(1.75rem, 4vw, 3.5rem);
+	row-gap: 1rem;
+	align-items: start;
+}
+
+.meishi-hero-grid .hero-title {
+	grid-area: 1 / 1;
+}
+
+.meishi-hero-grid .hero-copy {
+	grid-area: 2 / 1;
+}
+
+.meishi-hero-grid > figure {
+	grid-area: 1 / 2 / 3 / 3;
+	align-self: center;
+}
+
+@media (max-width: 900px) {
+	.container.meishi-hero-grid {
+		grid-template-columns: minmax(0, 1fr);
+		grid-template-rows: auto;
+		row-gap: 1rem;
+	}
+
+	.meishi-hero-grid .hero-title,
+	.meishi-hero-grid .hero-copy,
+	.meishi-hero-grid > figure {
+		grid-area: auto;
+	}
+}

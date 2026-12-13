@@ -1,5 +1,6 @@
 ---
 import MeishiVideo from '../../../components/MeishiVideo.astro';
+import '../../../styles/meishi-hero.css';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 
 // Meishi Thanks（名刺アプリ）の紹介・サポートページ（2026-12-03 代表依頼）。
@@ -45,11 +46,13 @@ const faqs = [
 
 <!-- ===================== HERO ===================== -->
 <section class="hero">
-	<div class="container hero-grid">
-		<div class="hero-copy">
-			<p class="eyebrow">Meishi Thanks</p>
+	<div class="container meishi-hero-grid">
+		<div class="hero-title">
 			<p class="wordmark" aria-label="Meishi Thanks">meishi<span class="wordmark__arrow">&gt;</span>thanks</p>
-			<h1><span class="nw">名刺を撮って、</span><br /><span class="nw">その日のうちに</span><span class="nw">お礼まで。</span></h1>
+			<h1><span class="nw">名刺を撮って、</span><br /><span class="nw">その日のうちに</span><wbr /><span class="nw">お礼まで。</span></h1>
+		</div>
+		<MeishiVideo lang="ja" />
+		<div class="hero-copy">
 			<p class="hero-lead">
 				交流会の帰りに、もらった名刺を10枚まで並べて1回撮るだけ。AIが読み取って、一人ずつお礼のメールを下書きします。確かめて送れば、その日のうちにお礼まで終わります。
 			</p>
@@ -67,7 +70,6 @@ const faqs = [
 				</a>
 			</div>
 		</div>
-		<MeishiVideo lang="ja" />
 	</div>
 </section>
 
@@ -164,7 +166,6 @@ const faqs = [
 <style>
 	.nw { display: inline-block; }
 
-	.eyebrow,
 	.section-eyebrow {
 		margin: 0;
 		color: var(--color-text-muted);
@@ -173,13 +174,6 @@ const faqs = [
 		letter-spacing: 0.12em;
 		line-height: 1.4;
 		text-transform: uppercase;
-	}
-
-	.eyebrow {
-		display: block;
-		margin-bottom: var(--space-sm, 1rem);
-		padding-top: 0.875rem;
-		border-top: 1px solid var(--color-border);
 	}
 
 	h2 {
@@ -210,15 +204,6 @@ const faqs = [
 		border-bottom: 1px solid var(--color-border);
 	}
 
-	.hero-grid {
-		display: grid;
-		grid-template-columns: minmax(0, 1fr);
-		gap: var(--space-lg);
-		align-items: center;
-	}
-
-	.hero-copy { max-width: 850px; }
-
 	.wordmark {
 		margin: 0 0 1rem;
 		color: var(--color-navy);
@@ -232,12 +217,12 @@ const faqs = [
 	.hero h1 {
 		margin: 0;
 		color: var(--color-text);
-		font-size: var(--fs-h1);
+		font-size: clamp(1.85rem, 3vw, 2.55rem);
 		font-weight: 500;
 		line-height: 1.25;
 	}
 
-	.hero-lead { margin: 1.25rem 0 0; }
+	.hero-lead { margin: 0; }
 
 	.hero-badges {
 		display: flex;
@@ -380,7 +365,6 @@ const faqs = [
 	.support-box a { color: var(--color-primary); }
 
 	@media (max-width: 1020px) {
-		.hero-grid,
 		.scene-grid { grid-template-columns: 1fr; }
 	}
 

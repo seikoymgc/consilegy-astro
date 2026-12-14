@@ -30,6 +30,124 @@ export const EDITION_LABEL: Record<UpdateEdition, { ja: string; en: string }> = 
 
 export const CRM_UPDATES: CrmUpdate[] = [
   {
+    date: '2026-12-09',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'ホームに「次に連絡する人」が並びます',
+      en: 'See who to contact next on Home',
+    },
+    body: {
+      ja: '名刺から登録してまだ連絡していない人、未対応の有望リード、優先度が高いのに14日以上連絡していない人を、理由つきで最大5人まで並べます。メールや電話で連絡した人は欄から外れ、LinkedInやLINEなどCRMに入らない連絡は「連絡済みにする」を押すと記録して外せます。',
+      en: 'Home now lists up to five people to contact next, each with a reason: people from scanned cards you have not contacted, qualified leads nobody has picked up, and high-priority contacts with no contact for 14 days or more. For contacts that happen outside the CRM, such as LinkedIn or LINE, press Mark contacted to log it and clear the row.',
+    },
+    prs: [557, 572],
+  },
+  {
+    date: '2026-12-09',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'LinkedInの会話を、Chrome拡張機能からCRMに記録できます',
+      en: 'Log LinkedIn conversations to the CRM from the Chrome extension',
+    },
+    body: {
+      ja: 'LinkedInのメッセージの画面に「この会話をRevenue CRMに記録」を足しました。押したスレッドだけが、相手のコンタクトの活動として残ります。相手はLinkedInのURL、同じ名前の1人、なければ新規作成の順で探し、同じスレッドをもう一度押すと上書きします。',
+      en: 'The Chrome extension adds Log this conversation to Revenue CRM on LinkedIn message threads. Only the thread you press is saved, as an activity on the other person’s contact. The contact is matched by LinkedIn URL, then by a single contact with the same name, and a new one is created if none is found. Pressing the same thread again updates the earlier log.',
+    },
+    prs: [572],
+  },
+  {
+    date: '2026-12-09',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '会社の登録で、法人番号やドメインから入力できます',
+      en: 'Fill in a company from its corporate number or domain',
+    },
+    body: {
+      ja: '会社の入力画面に「法人番号から入力」と「ドメインから調べる」を足しました。国税庁のデータやAIの調査から空欄だけを埋め、保存するまでは確定しません。人が入れた値は書き換えません。',
+      en: 'The company form now has Fill from number and Look up by domain. They fill only empty fields, using the National Tax Agency registry and AI research. Nothing is saved until you save, and values you typed are never overwritten.',
+    },
+    prs: [562, 566, 571],
+    jaOnly: true,
+  },
+  {
+    date: '2026-12-09',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '返事が止まっている商談を、朝のまとめの一番上に出します',
+      en: 'Stalled deals now come first in the morning digest',
+    },
+    body: {
+      ja: '進行中の商談で、最後のやり取りから設定した日数（初期値は7日）がたち、次の予定も先の期日のタスクもないものを、確度の高い順に最初に出します。連絡先が付いていない商談も対象になります。',
+      en: 'Open deals with no activity for the set number of days (7 by default), and no next step or upcoming task, now appear first, with the most likely to close at the top. Deals with no contact attached are included too.',
+    },
+    prs: [568],
+  },
+  {
+    date: '2026-12-09',
+    editions: ['all'],
+    title: {
+      ja: 'サイドバーの「業務」の表示を、どの端末でも引き継げます',
+      en: 'Your sidebar work view now follows you across devices',
+    },
+    body: {
+      ja: 'サイドバーで選んだ「業務」の表示を、ブラウザではなくアカウントごとに覚えます。PCで選んだ表示がスマホや別のPCでも同じになり、複数の組織を行き来しても表示が混ざりません。共用のデモアカウントでは保存しません。',
+      en: 'The work view you pick in the sidebar is now saved to your account instead of your browser. It stays the same on your phone and other computers, and does not mix up when you switch between organizations. Shared demo accounts do not save it.',
+    },
+    prs: [467],
+  },
+  {
+    date: '2026-12-08',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '表示する範囲を絞っているときは、画面の上でお知らせします',
+      en: 'A banner shows when your view is limited to one scope',
+    },
+    body: {
+      ja: '表示する範囲を「全体」以外にしていると、「○○の記録だけを表示しています」という帯と「全体を表示する」ボタンを出します。絞ったことを忘れて、ほかの人の記録が消えたように見えることを防ぎます。上部の切り替えの名前も「表示する範囲」に変えました。',
+      en: 'When the view is limited to anything other than All, a banner says only that scope’s records are shown, with a Show all button. This keeps a forgotten filter from making other people’s records look missing. The switcher at the top is now labeled for the display scope.',
+    },
+    prs: [548],
+  },
+  {
+    date: '2026-12-07',
+    editions: ['all'],
+    title: {
+      ja: '招待メールを日本語・英語・繁体字で送れます',
+      en: 'Send invitation emails in Japanese, English or Traditional Chinese',
+    },
+    body: {
+      ja: 'メンバーを招待する画面に「メールの言語」を足しました。最初は自分の画面の言語で、相手に合わせて変えられます。招待リンクを開いた先の画面も同じ言語になり、再送も同じ言語で届きます。',
+      en: 'The invite screen now has an Email language option. It starts with your own screen language and you can change it to suit the person you invite. The page the invite link opens uses the same language, and resent invites keep it.',
+    },
+    prs: [546],
+  },
+  {
+    date: '2026-12-07',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '活動履歴を削除でき、取り込みもまとめて取り消せます',
+      en: 'Delete activities, and undo an activity import in one step',
+    },
+    body: {
+      ja: 'コンタクト・会社・商談・チケットのタイムラインと活動の一覧に削除ボタンを足しました。設定 → 権限 でアクティビティの削除が許された人にだけ出ます。活動の一覧ではチェックを付けて最大500件までまとめて消せ、取り込み直後の画面の「この取り込みを取り消す」で、その取り込みで入った活動をまとめて消せます。どれも削除すると元に戻せません。',
+      en: 'Timelines for contacts, companies, deals and tickets, and the activity list, now have a delete button. It shows only for people allowed to delete activities under Settings → Permissions. In the activity list you can select up to 500 activities and delete them together. Right after an import, Undo this import removes everything that import added. Deleted activities cannot be restored.',
+    },
+    prs: [540, 543],
+  },
+  {
+    date: '2026-12-07',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'メンバーの氏名を登録でき、名字だけのコンタクトも作れます',
+      en: 'Set member names, and add contacts with only a last name',
+    },
+    body: {
+      ja: '設定 → メンバー に「氏名を登録／変更」を足しました（オーナー・管理者・マネージャー）。氏名が未登録の人は、使い始める前に氏名の入力画面が出ます。コンタクトは姓だけで登録でき、CSVの取り込みでも名が空のままで入ります。',
+      en: 'Settings → Members now has Add name and Edit name for owners, admins and managers. People with no name are asked to enter one before they start using the CRM. Contacts can be saved with only a last name, and CSV import accepts rows with a blank first name.',
+    },
+    prs: [541, 543],
+  },
+  {
     date: '2026-12-04',
     editions: ['b2b', 'contractor', 'reseller'],
     title: {

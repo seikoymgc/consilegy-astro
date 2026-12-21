@@ -30,6 +30,97 @@ export const EDITION_LABEL: Record<UpdateEdition, { ja: string; en: string }> = 
 
 export const CRM_UPDATES: CrmUpdate[] = [
   {
+    date: '2026-12-17',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'リストの条件に「会った場所」を使えます',
+      en: 'Build lists by where you met',
+    },
+    body: {
+      ja: '展示会など、コンタクトに残した「会った場所」でリストを絞り込めます。一部が合えば対象になり、カンマで区切るとどれかに合う人が入ります。',
+      en: 'List criteria now include Where we met, such as a trade show. A partial match is enough, and a comma-separated list matches any of them.',
+    },
+    prs: [612],
+  },
+  {
+    date: '2026-12-16',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '連絡先・会社・商談・タスクの入力欄に、音声で入力できます',
+      en: 'Dictate into contact, company, deal and task fields',
+    },
+    body: {
+      ja: '連絡先、会社、商談、タスクの入力欄にマイクのボタンを足しました。話した内容がそのまま文字になります。聞き取りは画面の言語に合わせます。',
+      en: 'Contact, company, deal and task fields now have a microphone button. Your speech is typed into the field as you said it, in the language of your screen.',
+    },
+    prs: [604, 605],
+  },
+  {
+    date: '2026-12-09',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'LinkedInの会話を、Chrome拡張からCRMに記録できます',
+      en: 'Log LinkedIn conversations from the Chrome extension',
+    },
+    body: {
+      ja: 'LinkedInのメッセージ画面に「この会話をRevenue CRMに記録」を足しました。押した1つのスレッドだけを記録します。相手が未登録なら、コンタクトを新しく作ります。',
+      en: 'The Chrome extension adds a Log this conversation to Revenue CRM button on LinkedIn message threads. Only the thread you click is logged. If the person is not in your CRM yet, a new contact is created.',
+    },
+    prs: [572],
+  },
+  {
+    date: '2026-12-09',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'ホームの「次に連絡する人」から、連絡済みにできます',
+      en: 'Mark people as contacted from Home',
+    },
+    body: {
+      ja: 'ホームの「次に連絡する人」の各行に「連絡済みにする」を足しました。LinkedIn、LINE、電話、会った、その他から選ぶと、活動として記録して一覧から外します。',
+      en: 'Each row in Who to contact next on Home now has a Mark as contacted button. Choose LinkedIn, LINE, phone, in person or other, and it is logged as an activity and removed from the list.',
+    },
+    prs: [572],
+  },
+  {
+    date: '2026-12-09',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '朝のまとめで、返事が止まっている商談を一番上に出します',
+      en: 'Stalled deals now come first in the morning summary',
+    },
+    body: {
+      ja: '進行中の商談で、最後のやり取りから日数がたち、次の予定もタスクも無いものを、朝のまとめの最初に出します。確度の高い順に並びます。',
+      en: 'Open deals with no recent contact and no next step or task are listed first in the morning summary, with the most likely to close at the top.',
+    },
+    prs: [568],
+  },
+  {
+    date: '2026-12-09',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'ChatGPT・Claudeから、期限つきのタスクを作れます',
+      en: 'Create tasks with due dates from ChatGPT and Claude',
+    },
+    body: {
+      ja: 'つないだAIから、タスクを作る・一覧する・更新できます。担当を省くと、AIをつないだ人になります。期限の前日と当日の通知も、ふだんのタスクと同じく届きます。',
+      en: 'From a connected AI, you can create, list and update tasks. If you leave out the owner, the person who connected the AI is used. Due-date reminders work like any other task.',
+    },
+    prs: [433],
+  },
+  {
+    date: '2026-12-09',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'サイドバーの「業務」の表示を、アカウントごとに覚えます',
+      en: 'The sidebar view is remembered per account',
+    },
+    body: {
+      ja: 'サイドバーの「業務」で選んだ表示を、ブラウザではなくアカウントと組織ごとに覚えます。パソコンで選んだ表示が、スマホや別のパソコンでも同じになります。',
+      en: 'The view you pick in the sidebar is now saved per account and organization, not per browser. What you choose on your computer also shows on your phone and other computers.',
+    },
+    prs: [467],
+  },
+  {
     date: '2026-12-04',
     editions: ['b2b', 'contractor', 'reseller'],
     title: {

@@ -30,6 +30,110 @@ export const EDITION_LABEL: Record<UpdateEdition, { ja: string; en: string }> = 
 
 export const CRM_UPDATES: CrmUpdate[] = [
   {
+    date: '2026-12-22',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '請求書を日本語・英語・中国語で、通し番号で管理できます',
+      en: 'Manage invoices in Japanese, English or Chinese with sequential numbers',
+    },
+    body: {
+      ja: '見積書から品目・税率・通貨を引き継いで請求書を作れます。番号は通し番号で付き、下書き・入金待ち・期限超過・入金済みで絞り込めます。英語版は、海外で使われる並びの書式です。',
+      en: 'Create an invoice from a quote, carrying over line items, tax rates and currency. Invoices are numbered in sequence and can be filtered by draft, awaiting payment, overdue or paid. The English version follows international invoice layout.',
+    },
+    prs: [615, 616],
+  },
+  {
+    date: '2026-12-16',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '入力欄に、声で入力できます',
+      en: 'Fill in fields by voice',
+    },
+    body: {
+      ja: 'コンタクト・会社・商談・タスク・メモなどの入力欄で、話した内容をそのまま入力できます。日本語・英語・中国語に対応しています。',
+      en: 'Speak to fill fields on contacts, companies, deals, tasks and notes. Japanese, English and Chinese are supported.',
+    },
+    prs: [604, 605],
+  },
+  {
+    date: '2026-12-15',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '名刺の確認画面で、会社のメモを残せます',
+      en: 'Add a company note while reviewing a business card',
+    },
+    body: {
+      ja: '読み取った名刺を確認する画面に「会社のメモ」欄を足しました。保存すると、会社のメモに追加されます。',
+      en: 'The card review screen now has a company note field. What you write is added to the company’s notes when you save.',
+    },
+    prs: [596],
+  },
+  {
+    date: '2026-12-15',
+    editions: ['all'],
+    title: {
+      ja: 'Appleアカウントでログインできます',
+      en: 'Sign in with Apple',
+    },
+    body: {
+      ja: 'ログイン画面に「Apple で続行」を足しました。',
+      en: 'The login screen now has a Continue with Apple button.',
+    },
+    prs: [595],
+  },
+  {
+    date: '2026-12-09',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '会社のサイトのドメインから、会社情報を入力できます',
+      en: 'Fill in company details from a website domain',
+    },
+    body: {
+      ja: '会社の作成・編集画面の「ドメインから調べる」で、AIがサイトを読み、空欄の業種・説明・従業員数などを埋めます。内容を確かめてから保存します。',
+      en: 'On the company form, look up a domain and AI reads the website to fill empty fields such as industry, description and headcount. You review before saving.',
+    },
+    prs: [566, 571],
+  },
+  {
+    date: '2026-12-09',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: 'ChatGPT・Claudeから、期限つきのタスクを作れます',
+      en: 'Create tasks with due dates from ChatGPT or Claude',
+    },
+    body: {
+      ja: 'つないだAIから、タスクの作成・確認・更新ができます。商談には「次にやること」とステージ、受注予定日も指定できます。',
+      en: 'A connected AI can create, list and update tasks. It can also set the next step, stage and expected close date on a deal.',
+    },
+    prs: [433],
+  },
+  {
+    date: '2026-12-07',
+    editions: ['all'],
+    title: {
+      ja: '招待メールの言語を選べます',
+      en: 'Choose the language of invitation emails',
+    },
+    body: {
+      ja: 'メンバーを招待するときに、メールの言語を日本語・English・繁體中文から選べます。スクール版は日本語と英語です。',
+      en: 'When inviting a member, pick Japanese, English or Traditional Chinese for the email. The school edition offers Japanese and English.',
+    },
+    prs: [546],
+  },
+  {
+    date: '2026-12-07',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '活動履歴を、画面から削除できます',
+      en: 'Delete activities from the screen',
+    },
+    body: {
+      ja: '削除の権限があるメンバーは、活動を1件ずつ、またはまとめて削除できます。取り込んだ直後なら、その取り込みをまとめて取り消せます。',
+      en: 'Members with delete permission can remove activities one at a time or in bulk. Right after an import, the whole import can be undone.',
+    },
+    prs: [540, 543],
+  },
+  {
     date: '2026-12-04',
     editions: ['b2b', 'contractor', 'reseller'],
     title: {

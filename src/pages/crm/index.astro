@@ -3,6 +3,7 @@ import SitePhoto from '../../components/SitePhoto.astro';
 import { featureCount } from '../../data/crm-features';
 import { crmSupports } from '../../data/crm-support';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CrmUpdatesLatest from '../../components/CrmUpdatesLatest.astro';
 import CrmSubnav from '../../components/CrmSubnav.astro';
 import CrmLanguages from '../../components/CrmLanguages.astro';
 import { timeTables, timeSavedNote } from '../../data/crm-time-saved';
@@ -188,6 +189,8 @@ const readings = [
 		</div>
 	</div>
 </section>
+
+<CrmUpdatesLatest lang="ja" />
 
 <!-- ===================== EDITIONS（ファーストビューの直下。業態を選ぶ入口。受託開発・制作と支援会社は別のLP） ===================== -->
 <section class="edition-strip" aria-labelledby="edition-strip-title">

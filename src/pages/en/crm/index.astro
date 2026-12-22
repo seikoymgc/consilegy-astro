@@ -2,6 +2,7 @@
 import SitePhoto from '../../../components/SitePhoto.astro';
 import { featureCount } from '../../../data/crm-features';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CrmUpdatesLatest from '../../../components/CrmUpdatesLatest.astro';
 import CrmSubnav from '../../../components/CrmSubnav.astro';
 import CrmLanguages from '../../../components/CrmLanguages.astro';
 import { timeTablesEn, timeSavedNoteEn } from '../../../data/crm-time-saved';
@@ -181,6 +182,8 @@ const readings = [
 		</div>
 	</div>
 </section>
+
+<CrmUpdatesLatest lang="en" />
 
 <!-- ===================== EDITIONS (right below the hero: choose your business) ===================== -->
 <section class="edition-strip" aria-labelledby="edition-strip-title">

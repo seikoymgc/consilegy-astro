@@ -14,7 +14,7 @@ const MEISHI_GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=co
 	<link
 		rel="preload"
 		as="image"
-		href="/images/crm/screen-dashboard-2026-10c.webp"
+		href="/images/top/fv-forecast-2026-12a.webp"
 		type="image/webp"
 		fetchpriority="high"
 		slot="head"
@@ -34,7 +34,7 @@ const MEISHI_GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=co
 <div class="tp">
 <section class="tp-hero">
 <div style="max-width: 1120px; margin: 0 auto; padding: 88px 24px 96px; display: flex; gap: 56px; align-items: center; flex-wrap: wrap">
-<div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 24px">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 24px">
 <p style="margin: 0; font-size: 15px; font-weight: 600; color: #FFFFFF; letter-spacing: .02em">顧客管理と、マーケティング・営業の仕組みづくりの会社</p>
 <h1 class="tp-hero-h1" style="margin: 0; font-size: 40px; line-height: 1.35; font-weight: 600; color: #FFFFFF">売上が伸びる。<br>仕事が楽になる。<br><span class="tp-h1-line"><span class="tp-nb">「あの人しか知らない」</span>が、</span><span class="tp-h1-line">なくなる。</span></h1>
 <p style="margin: 0; font-size: 17px; color: rgba(255,255,255,.9); max-width: 560px">マーケティング・営業から契約後の顧客対応まで。業務の流れと仕組みを、貴社のやり方に合わせて整えます。</p>
@@ -44,11 +44,21 @@ const MEISHI_GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=co
 </div>
 <p style="margin: 0; font-size: 14px; color: rgba(255,255,255,.85)">支援実績 <span style="font-weight: 600; color: #FFFFFF">40社以上</span>　／　経済産業省 DX認定事業者</p>
 </div>
-<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 12px">
-<div style="background: #FFFFFF; border-radius: 6px; padding: 10px; box-shadow: 0 20px 48px rgba(15,23,42,.35)">
-<img fetchpriority="high" src="/images/crm/screen-dashboard-2026-10c.webp" width="1600" height="1000" alt="自社開発の顧客管理システム Revenue CRM の画面" style="width: 100%; height: auto; display: block; border-radius: 4px">
+<div class="tp-proof">
+<div class="tp-proof__card">
+<p class="tp-proof__label">売上の見込みが、ひと目でわかる</p>
+<img fetchpriority="high" src="/images/top/fv-forecast-2026-12a.webp" width="734" height="246" alt="Revenue CRM の画面。確度を掛けた売上の見込み額が表示されている">
 </div>
-<p style="margin: 0; font-size: 14px; color: rgba(255,255,255,.85)">自社開発の顧客管理システム「Revenue CRM」の画面</p>
+<div class="tp-proof__card">
+<p class="tp-proof__label">頼むだけで、AIが入力する</p>
+<img src="/images/top/fv-ai-ask-2026-12a.webp" width="646" height="70" alt="Revenue CRM のAIへの依頼。「サンプル商事の田中健太さんを追加して、来週火曜に電話するタスクも入れて」">
+<img class="tp-proof__done" src="/images/top/fv-ai-done-2026-12a.webp" width="420" height="40" alt="AIの返答。コンタクトを作成しました、タスクを作成しました">
+</div>
+<div class="tp-proof__card tp-proof__card--row">
+<p class="tp-proof__label">商談の状況を、<br>誰でも見られる</p>
+<img src="/images/top/fv-deal-2026-12a.webp" width="520" height="330" alt="Revenue CRM の商談カード。金額、確度、クローズ予定日が表示されている">
+</div>
+<p class="tp-proof__note">自社開発の顧客管理システム「Revenue CRM」の画面（デモデータ）</p>
 </div>
 </div>
 </section>
@@ -279,6 +289,15 @@ const MEISHI_GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=co
 		.tp .tp-meishi h2 { font-size: 30px !important; }
 	}
 	.tp-hero { background-color: #1E40AF; }
+	.tp-proof { flex: 1 1 440px; min-width: 0; max-width: 490px; display: flex; flex-direction: column; gap: 14px; }
+	.tp-proof__card { background: #FFFFFF; border-radius: 6px; padding: 16px 18px 18px; box-shadow: 0 16px 40px rgba(15,23,42,.3); display: flex; flex-direction: column; gap: 10px; }
+	.tp .tp-proof p.tp-proof__label { margin: 0; font-size: 16px; font-weight: 600; color: #0F172A; line-height: 1.5; }
+	.tp-proof__card img { display: block; width: 100%; height: auto; border-radius: 4px; }
+	.tp-proof__card img.tp-proof__done { width: 82%; }
+	.tp-proof__card--row { flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; }
+	.tp-proof__card--row img { width: 58%; border: 1px solid #E2E8F0; }
+	.tp .tp-proof p.tp-proof__note { margin: 0; font-size: 14px; color: rgba(255,255,255,.85); }
+	@media (max-width: 767px) { .tp-proof { max-width: none; } }
 	.tp .tp-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; box-sizing: border-box; border-radius: 4px; font-weight: 600; font-size: 16px; text-decoration: none; padding: 14px 28px; transition: background-color .15s; }
 	.tp .tp-btn:focus-visible { outline: 3px solid #1E40AF; outline-offset: 3px; }
 	.tp .tp-btn--primary { background: #8758C9; color: #FFFFFF; }

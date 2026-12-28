@@ -1,0 +1,803 @@
+{
+  "created_at": "2026-12-28T22:19:36.121802+00:00",
+  "provider": "Claude Code",
+  "article": {
+    "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/src/content/crm-media/en/photo-homework-shows-no-image.md",
+    "sha256": "b263a79e68f881cc1d72d471ca393ae6bf6536f0811dd1b318a91f03716fc14c"
+  },
+  "article_url": "https://consilegy.com/en/crm/media/b2c/photo-homework-shows-no-image/",
+  "checklist": {
+    "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/media/content-ops/claude-review/checklist.md",
+    "sha256": "1fbedfaefb2ef3305071671fb1023963064b8646bbda4846f09277004e40f33c"
+  },
+  "evidence": [
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/b2c-evidence-photo-v1.md",
+      "sha256": "c11e7f878820f82e590dcd8ba8ef52ef6528f6df410c2be8c0c3e98d449e5cce"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/review-context-school-photo-v1.md",
+      "sha256": "44dda3582883a41c437197554bb58ceb7a58ee3fb3aa6aeeb46670b5285c8036"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/docs/crm-media/article-quality-checklist.md",
+      "sha256": "e55fe5fe440325b4d890741afdc48e0d0e98146d154f8a6baf511b062e199ab2"
+    }
+  ],
+  "images": [
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/covers/photo-homework-shows-no-image.webp",
+      "sha256": "c70ff51143fbd1cd5c74d9e351693246841d819025620df2b74908153594a5f3"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/public/images/crm/media/thumb/en/photo-homework-shows-no-image-2026a.webp",
+      "sha256": "30445e36016b1fb08aa9aee4a349e8906a2f483778ad332d3bbcdb5300c76de5"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/preview-b2c-en.jpg",
+      "sha256": "dee8973aebbfde7aefef4cac6d4d285ecca23e7a56740b14ba8f75b906deae6a"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/cover-comparison.jpg",
+      "sha256": "b7c28245bd9e308828dcb0daa05a0edd57b9ceec93b2988324bfa55382280183"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/thumb-comparison.jpg",
+      "sha256": "55c29e78b131e8b75b993dea7aab3bff39561db836a5d9a32f1b9e442c12ea05"
+    }
+  ],
+  "completed": true,
+  "ai_clear": false,
+  "publication_authorized": false,
+  "phases": {
+    "facts": {
+      "session_id": "ca45247b-c125-4e24-a567-6f5ffcf81830",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 6,
+          "outputTokens": 8901,
+          "cacheReadInputTokens": 69714,
+          "cacheCreationInputTokens": 73233,
+          "webSearchRequests": 0,
+          "costUSD": 0.3889254,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 4311,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 73233,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 21135,
+          "outputTokens": 2375,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.003301,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 1807,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "総合判定は要修正です。未解決のMajorが1件（F09）、要確認が1件（F05）あります。\n\n**Major（F09）**: 英語表示の写真カードとカルテの案内文は、日本語のまま表示される可能性が高いのに、本文は触れていません。\n- 添付の html-en.ts 抜粋にある案内文の翻訳パターンは、音声用だけです。\n- 実関数のローカル実行も音声しか試していません。\n- 2026-11-24付の既刊英語記事は、写真などの案内は日本語のままの場合があると書いています。\n\n**確認できた内容（添付のCRM原典の写し、commit ac0701b で照合。GitHubからの再取得はしていません）**\n- 写真の中身をCRMに保存しないこと\n- 未確認カードは一度に10枚まで表示し、担当種別で絞ること\n- カルテは最新20件まで表示すること\n- JST表示\n- LINEボタンの表示条件\n- レッスン編集権限が必要なこと\n\n**今回Webで再取得した内容**\n- LINE公式チャットマニュアル（2026.08.18更新）: 保存期間は半年とチャットPro 5年で、チャットは「オン」が必要です。\n- デモ一覧: 取得できた表示は日本語で、「オンラインスクール」のカードがあります。英語名「Online schools」は添付の demos-client.tsx で確認しました。\n\n**画像とプレビュー**: 5点すべてを開いて確認しました。プレビューの本文は原稿と一致し、残る指摘は改善任意（Minor 2件）です。\n\n公開後の本番反映の確認は別工程で、今回は実施していません。",
+        "assessments": [
+          {
+            "id": "F01",
+            "status": "問題なし",
+            "reason": "数値は10枚（render.ts の INBOX_VISIBLE=10）、最新20件（slice(0,20)）、半年と5年（LINE公式マニュアルを今回取得）の4つで、いずれも根拠と一致する。コードは添付の原典の写しで照合した。"
+          },
+          {
+            "id": "F02",
+            "status": "問題なし",
+            "reason": "製品の挙動はCRM実装の原文の写し（commit・SHA・行番号・取得日時あり）、LINEの仕様は公式マニュアルを根拠にしている。"
+          },
+          {
+            "id": "F03",
+            "status": "問題なし",
+            "reason": "Revenue CRM、LINE Official Account Manager、Homework inbox、Homework submissions、Mark as reviewed、Open profile は i18n-data.ts と実行結果に一致する。Online schools は demos-client.tsx の CARD_TITLE に一致する。人名と役職名はない。"
+          },
+          {
+            "id": "F04",
+            "status": "問題なし",
+            "reason": "公開日2026-12-29は、原典の取得（12-28 UTC）およびマニュアルの更新日（2026.08.18）と矛盾しない。JSTの記述は jst.ts と一致する。"
+          },
+          {
+            "id": "F05",
+            "status": "要確認",
+            "reason": "LINEの保存期間とチャット設定は今回の取得で確認した。一方、ac0701bの英語画面で写真の案内文がどの言語で出るかは、提供された抜粋と実行結果（音声のみ）では確定できない。対応は F09 の指摘。"
+          },
+          {
+            "id": "F06",
+            "status": "該当なし",
+            "reason": "本文に原典からの直接引用文はない。LINEマニュアルは要約で、内容は原文と一致する。"
+          },
+          {
+            "id": "F07",
+            "status": "問題なし",
+            "reason": "LINE公式マニュアルとデモ一覧（crm.consilegy.com/demos?edition=demo-school&lang=en）を今回開き、説明に合うページであることを確認した。デモの認証後の画面は未確認だが、本文はそこまでを約束していない。"
+          },
+          {
+            "id": "F08",
+            "status": "該当なし",
+            "reason": "業界順位や導入実績などの主張はない。"
+          },
+          {
+            "id": "F09",
+            "status": "問題あり",
+            "reason": "英語画面での写真の案内文について、日本語表示の可能性を示さず、英語で説明されるように読める。同IDの指摘（Major）を参照。そのほかの操作説明は render.ts、review/route.ts、webhook/route.ts と一致する。"
+          },
+          {
+            "id": "F10",
+            "status": "問題なし",
+            "reason": "冒頭の教師の場面は一般的な状況の説明で、実話、人物、調査結果、実績としては示していない。"
+          },
+          {
+            "id": "F11",
+            "status": "問題なし",
+            "reason": "記録の意味（到着を示すだけで内容確認ではない）と運用上の助言は、命令形などで仕様の記述と区別できる。"
+          },
+          {
+            "id": "F12",
+            "status": "問題なし",
+            "reason": "保存期間は公式マニュアルへのリンク付き。音声の再生手順など、裏付けのない操作は書いていない。"
+          },
+          {
+            "id": "P01",
+            "status": "問題なし",
+            "reason": "タイトル、見出し、本文、サムネイルの見出し「Where is the image?」は、画像がCRMになくLINEで見るという内容で一貫している。"
+          },
+          {
+            "id": "P02",
+            "status": "問題なし",
+            "reason": "数値、日付、固有名詞、本文の2つのURLは照合した。画面の表示言語の未確認は F05 と F09 に記録した。"
+          },
+          {
+            "id": "P03",
+            "status": "問題なし",
+            "reason": "原稿とプレビューに仮置きの文章はない。表示言語に関する未確認は F05 に記録した。"
+          },
+          {
+            "id": "P04",
+            "status": "問題なし",
+            "reason": "長文の転載はなく、LINE資料は要約とリンクのみ。画像は提出資料の記録では Recraft API による生成で、実在の顧客や提出物として扱っていない。"
+          },
+          {
+            "id": "P05",
+            "status": "問題なし",
+            "reason": "LINEの保存期間には公式マニュアルを明記している。製品仕様は自社の操作解説で、内部の根拠は front matter の sources にある。"
+          },
+          {
+            "id": "P06",
+            "status": "問題あり",
+            "reason": "プレビュー、表紙、サムネイル、比較画像2点を Read で確認した。文字切れや不自然な描写はないが、写真は課題を見る場面ではなく撮影する場面に見える。同IDの指摘（Minor）を参照。製品画面の証拠としては使っていない。"
+          },
+          {
+            "id": "P07",
+            "status": "問題なし",
+            "reason": "個人の見解や意図を示す記述はなく、運用上の助言は組織名義の製品解説の範囲にある。"
+          },
+          {
+            "id": "P08",
+            "status": "問題なし",
+            "reason": "体験談や実績の創作はない。写真は本文の操作証拠として掲載していない。"
+          },
+          {
+            "id": "P09",
+            "status": "問題あり",
+            "reason": "「中身はCRMにないのでLINEで見る」という説明が、冒頭、第1章、第3章で繰り返される。同IDの指摘（Minor）を参照。既刊記事とは主題が異なり、独立記事として成り立つ。"
+          },
+          {
+            "id": "P10",
+            "status": "問題なし",
+            "reason": "著者は Revenue CRM Customer Support の組織名義で、本人の執筆や監修とは表示していない。本人確認済みとも扱わない。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "F09",
+            "severity": "Major",
+            "quote": "For photo submissions, the card explains that the content is not stored in CRM and asks you to select the student in LINE Official Account Manager.",
+            "reason": "英語記事の読者は、英語画面に英語の案内が出ると理解する。しかし提供された html-en.ts の抜粋にある案内文の翻訳は「音声の中身は…」のパターンだけで、写真用は見当たらない。ローカル実行の確認も音声だけである。既刊の英語記事（long-homework-looks-cut-off-before-the-last-paragraph）は、写真、動画、ファイルの案内は日本語のままの場合があると明記している。そのとおりなら、読者は案内を見つけられないか読めない。カルテについての「Photo entries there also direct you to LINE to check the content.」にも同じ問題がある。",
+            "proposal": "ac0701bの tr() に写真の案内文「写真の中身はCRMに保存していません。LINE公式アカウントマネージャーのチャットで、〇〇 さんを選んで確認してください。」を通して確認する。日本語のままなら、該当文の直後に次を加える。「On the English screen, this photo notice may still appear in Japanese. It begins 写真の中身はCRMに保存していません (“The photo content is not stored in CRM”).」第3章のカルテの説明にも適用する。英訳されることが確認できた場合は、その実行結果を証拠に追加し、本文は変えない。",
+            "evidence": "添付evidenceの src/school-app/lib/html-en.ts L200–216（L206–207は音声のみ）、「英語表示の実関数をローカル実行」の結果（音声のみ）、既刊 en 記事の「The on-screen instructions for photo, video, and file submissions may still be in Japanese.」。html-en.ts の全文は提供されておらず、非公開リポジトリのため今回の再取得はしていない。"
+          },
+          {
+            "id": "P09",
+            "severity": "Minor",
+            "quote": "Text stored in CRM can be read there. Photos, audio, videos and files have a different route because their content is not stored in CRM. Knowing which format you are checking prevents a search for an in-app preview that does not exist.",
+            "reason": "冒頭と第1章で説明した内容の繰り返しで、「未確認カードが消えた場合」という章の主題からも少し外れる。理解を誤らせるものではないため、公開は妨げない。",
+            "proposal": "最後の一文を削るか、段落を「Text submissions can be read in the profile; photo, audio, video and file content cannot.」の一文にまとめる。",
+            "evidence": "原稿の冒頭第2段落、第1章第2段落、第3章の比較。内容自体は render.ts L503–508 と一致する。"
+          },
+          {
+            "id": "P06",
+            "severity": "Minor",
+            "quote": "title: \"Photo homework arrived, but the image is missing\"",
+            "reason": "表紙写真は、人物が壁際の色面パネルをスマートフォンで撮影している場面に見える。記事の主題である、届いた写真をLINEで確認する場面とは少しずれる。サムネイルでは斜めの区切りがスマートフォンの端にかかる。装飾画像であり、製品画面や実例とは示していないため、公開は妨げない。",
+            "proposal": "差し替えや調整をする場合は、講師が手元の画面を見ている構図にするか、サムネイルの写真位置を右へ寄せてスマートフォン全体を見せる。",
+            "evidence": "covers/photo-homework-shows-no-image.webp、thumb/en の2026a画像、preview-b2c-en.jpg を Read で確認した。"
+          }
+        ]
+      }
+    },
+    "editorial": {
+      "session_id": "9e01b32d-7a6e-4d1e-ae2a-631ea2462029",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 6,
+          "outputTokens": 10732,
+          "cacheReadInputTokens": 69946,
+          "cacheCreationInputTokens": 73068,
+          "webSearchRequests": 0,
+          "costUSD": 0.40659860000000003,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 5260,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 73068,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 21128,
+          "outputTokens": 2004,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.0031148,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 1634,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "判定は要修正です。Criticalはなく、Majorが1件、Minorが5件あります。\n\n**Major（R05）**\n- 英語画面では、写真提出の案内文が日本語のまま表示される可能性が高いのに、本文が触れていません。\n- 添付の html-en.ts の抜粋にある案内文の英訳パターンは音声用だけです。実関数の実行記録も音声のみです。\n- 同じ媒体の既刊英語記事は「写真・動画・ファイルの案内は日本語のままの場合がある」と明記しています。\n- 写真の文言で実表示を確認し、日本語なら注記を足してください。英訳されると確認できた場合は、その記録を添えて再提出してください。\n\n**照合できた点（添付のCRM原典の写し ac0701b による。今回Webで再取得したものではありません）**\n- 写真の中身はCRMに保存されません。\n- 未確認カードは10枚まで表示され、担当種別で絞られます。\n- LINEボタンは接続済みのときに chat.line.biz を開きます。\n- 時刻はJSTで表示され、カルテは最新20件です。\n- 確認済みの保存にはレッスン編集の権限が必要です。\n\n**今回Webで取得した点**\n- LINE公式チャットマニュアル（2026.08.18更新）の保存期間（無料は半年、チャットProは5年）とチャットのオンが必要という記述は、本文と一致します。\n- デモ一覧にはオンラインスクールのカードがあります。取得結果は日本語表示で、英語名「Online schools」はコードの写しで確認しました。\n\n**画像とプレビュー**\n- 表紙・サムネイル・比較画像・プレビューはReadで確認し、目立つ不自然な描写や本文との矛盾は見当たりません。\n- 表紙は作品を撮影している構図ですが、装飾写真の範囲と判断しました。\n\n本番公開後の反映確認は別工程で、未実施です。",
+        "assessments": [
+          {
+            "id": "S01",
+            "status": "問題なし",
+            "reason": "題名の「写真が届いたが画像がない」に、冒頭と手順でLINEの元メッセージを見るという答えが対応している。サムネイルの見出しとも整合する。"
+          },
+          {
+            "id": "S02",
+            "status": "問題なし",
+            "reason": "第2段落で、CRMは写真を保存せずLINE公式アカウントマネージャーで開くと答えている。"
+          },
+          {
+            "id": "S03",
+            "status": "問題なし",
+            "reason": "所在、照合手順、カードが消えた場合の順で、必要な情報を優先している。"
+          },
+          {
+            "id": "S04",
+            "status": "問題あり",
+            "reason": "「カードが消えた場合」の章に、カード上のOpen profileの説明が入っている。finding S04を参照。"
+          },
+          {
+            "id": "S05",
+            "status": "問題あり",
+            "reason": "第3章の形式説明が冒頭・第1章と重複している。finding S05を参照。"
+          },
+          {
+            "id": "S06",
+            "status": "問題なし",
+            "reason": "中心となる照合手順と、権限・接続の条件に十分な分量がある。"
+          },
+          {
+            "id": "S07",
+            "status": "問題なし",
+            "reason": "説明、番号手順、例外対応、最初の一歩と、章の構造は一様ではない。"
+          },
+          {
+            "id": "S08",
+            "status": "問題なし",
+            "reason": "受信記録は内容確認の証明にならないという主張は、webhook（L260-272）とreview APIの分離から導ける。"
+          },
+          {
+            "id": "S09",
+            "status": "問題なし",
+            "reason": "因果や相関を推定する記述はない。"
+          },
+          {
+            "id": "S10",
+            "status": "問題なし",
+            "reason": "前置きや一般論による水増しはない。章内の反復はS05で指摘した。"
+          },
+          {
+            "id": "S11",
+            "status": "問題なし",
+            "reason": "保存期間や権限の説明は、元の写真を確認する作業に関係している。"
+          },
+          {
+            "id": "S12",
+            "status": "問題なし",
+            "reason": "末尾は、1件を通して試す行動と権限・保存エラー時の対応を加えており、単なる反復ではない。"
+          },
+          {
+            "id": "C01",
+            "status": "問題なし",
+            "reason": "曖昧な量や効果の語を多用していない。"
+          },
+          {
+            "id": "C02",
+            "status": "問題なし",
+            "reason": "画面名、10枚、20件、JST、半年・5年が具体的で、原典の写しおよび今回取得したLINEマニュアルと一致する。"
+          },
+          {
+            "id": "C03",
+            "status": "問題なし",
+            "reason": "時刻と生徒の照合、CRMとLINEの権限が別であること、保存期間など実務上の示唆がある。"
+          },
+          {
+            "id": "C04",
+            "status": "問題なし",
+            "reason": "到着記録と内容確認を分けて扱うという分析があり、実装とLINE公式資料を組み合わせている。本人の体験は装っていない。"
+          },
+          {
+            "id": "C05",
+            "status": "問題なし",
+            "reason": "既刊の全文展開記事にも写真はLINEで見るという短い記述はある。本稿は時刻照合、権限、ボタンが出る条件、保存期間を加えていて、独立した情報価値がある。"
+          },
+          {
+            "id": "C06",
+            "status": "問題なし",
+            "reason": "1件の写真提出を追う番号手順が理解を助ける。"
+          },
+          {
+            "id": "C07",
+            "status": "該当なし",
+            "reason": "架空の事例を実話として紹介していない。冒頭の場面は一般的な状況の提示である。"
+          },
+          {
+            "id": "C08",
+            "status": "問題なし",
+            "reason": "閲覧者による表示条件、20件の上限、LINEの権限、保存期間、保存エラーを示している。"
+          },
+          {
+            "id": "C09",
+            "status": "問題なし",
+            "reason": "教室の講師向けとして難度は適切である。"
+          },
+          {
+            "id": "C10",
+            "status": "問題なし",
+            "reason": "中身がCRMに保存されないという理由と、記録と確認が別である理由を説明している。"
+          },
+          {
+            "id": "C11",
+            "status": "問題あり",
+            "reason": "写真が課題でない場合や、元の写真が見つからない場合の扱いがない。finding C11を参照。"
+          },
+          {
+            "id": "R01",
+            "status": "問題なし",
+            "reason": "スクール版で課題を確認する講師が対象であることが冒頭から分かる。"
+          },
+          {
+            "id": "R02",
+            "status": "問題なし",
+            "reason": "画像がどこにあり、どう確認して記録するかに答えている。"
+          },
+          {
+            "id": "R03",
+            "status": "問題なし",
+            "reason": "最初の2段落で、待っても表示されない理由と確認先が伝わる。"
+          },
+          {
+            "id": "R04",
+            "status": "問題なし",
+            "reason": "全体は短く読み切れる。部分的な反復はS05のMinorとした。"
+          },
+          {
+            "id": "R05",
+            "status": "問題あり",
+            "reason": "英語画面で写真の案内文が日本語表示になりうることの説明がない。実表示は未確認である。finding R05を参照。"
+          },
+          {
+            "id": "R06",
+            "status": "問題あり",
+            "reason": "1対1チャットに限る理由と、リンク先が日本語であることの説明がない。finding R06を参照。"
+          },
+          {
+            "id": "R07",
+            "status": "問題なし",
+            "reason": "テキストとメディアの確認経路の比較と番号手順が理解を助ける。"
+          },
+          {
+            "id": "R08",
+            "status": "問題なし",
+            "reason": "4つの見出しで、未表示は未提出ではない、時刻で照合、カルテを使う、1件通すという要点が分かる。"
+          },
+          {
+            "id": "R09",
+            "status": "問題なし",
+            "reason": "状況別の見出しと番号手順で情報を探しやすい。プレビューでも確認した。"
+          },
+          {
+            "id": "R10",
+            "status": "問題なし",
+            "reason": "通常の流れでは、元の写真を見てから確認済みにする行動が明確である。例外の分岐はC11で指摘した。"
+          },
+          {
+            "id": "R11",
+            "status": "問題あり",
+            "reason": "末尾のデモ導線に目的の説明がない。finding R11を参照。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "R05",
+            "severity": "Major",
+            "quote": "For photo submissions, the card explains that the content is not stored in CRM and asks you to select the student in LINE Official Account Manager.",
+            "reason": "英語版の読者は、英語の案内文が出ると受け取る。しかし添付の英訳コードの抜粋では、この案内文の英訳パターンは音声用しか確認できない。写真の文は生徒名を含むため、固定の辞書では一致しない。日本語のまま表示されると、読者は本文の言う案内を見つけられず、読むこともできないおそれがある。カルテの写真行（本文の「Photo entries there also direct you to LINE」）も同じ文を使う。",
+            "proposal": "写真の文言（写真の中身はCRMに保存していません。…）を英語表示の実関数に通すか、英語プレビューで実表示を確認する。日本語のままなら、該当文の後に次を足す。「In the English interface, this instruction may still appear in Japanese. It tells you that the photo is not stored in CRM and to check it in that student's chat in LINE Official Account Manager.」英語で表示されると確認できた場合は、その記録を審査資料に添える。",
+            "evidence": "添付原典 https://github.com/seikoymgc/crm/blob/ac0701bcf638ffd470b70462ecfed02d067b67a1/src/school-app/lib/html-en.ts のL200-216（音声のパターンのみ。L217-268は未提供）、同L276-294のtr()、render.ts L905・L957。実行記録も音声のみ。既刊 en/long-homework-looks-cut-off-before-the-last-paragraph に「The on-screen instructions for photo, video, and file submissions may still be in Japanese.」とある。写真の実表示は今回未確認（非公開リポジトリ・認証画面のため）。"
+          },
+          {
+            "id": "C11",
+            "severity": "Minor",
+            "quote": "Return to the same submission in CRM and select **Mark as reviewed**.",
+            "reason": "本文は、写真が指定の課題とは限らないと述べている。しかし手順は写真を見たら確認済みにする流れだけで、課題でない写真だった場合や、元の写真が見つからない場合にどうするかが書かれていない。冒頭の再提出を頼む前の確認という話も、判断の終点がない。",
+            "proposal": "手順の後に、本文の範囲で分岐を足す。例：「If the photo is not the assigned work, or you cannot find the original, leave the submission unreviewed and check with the responsible teacher before asking the student to send it again.」",
+            "evidence": "本文第1章「It does not prove that the image is the assigned work」との照合。webhook route.ts L260により、写真・動画などは常に提出として記録される（添付原典の写し）。"
+          },
+          {
+            "id": "S04",
+            "severity": "Minor",
+            "quote": "When **Open profile** appears on a homework card, it takes you to that student's profile.",
+            "reason": "章の前提は未確認カードが消えた場合なのに、カード上のボタンを説明していて、読者が一瞬混乱する。",
+            "proposal": "この1文を第1章の「If a card is missing, open the profile from **Students** to check.」の近くへ移す。第3章は「The profile shows only the latest 20 submissions, …」から続ける。",
+            "evidence": "render.ts L969-973（Open profileは未確認カード内のボタン）とL988（確認済みは一覧から外れる）。添付原典の写しで確認。"
+          },
+          {
+            "id": "S05",
+            "severity": "Minor",
+            "quote": "Knowing which format you are checking prevents a search for an in-app preview that does not exist.",
+            "reason": "メディアの中身はCRMに保存されないという説明は、冒頭と第1章で済んでいる。この段落は同じ内容の繰り返しで、第3章の主題（カルテでの探し方）からも外れる。",
+            "proposal": "「Text stored in CRM can be read there.」から始まる段落を削るか、形式による違いの1文だけを第1章に統合する。",
+            "evidence": "本文の冒頭2段落と第1章との照合。"
+          },
+          {
+            "id": "R06",
+            "severity": "Minor",
+            "quote": "This guide concerns one-to-one chats.",
+            "reason": "限定する理由が分からない。公式マニュアルではグループ・複数人トークの保存期間が大きく短い。また、英語記事から張るリンク先が日本語ページであることも示されていない。",
+            "proposal": "「These periods apply to one-to-one chats; group chats have much shorter periods.」とし、リンク文言を「official LINE chat manual (in Japanese)」にする。",
+            "evidence": "https://www.lycbiz.com/jp/manual/OfficialAccountManager/chats/ を今回WebFetchで取得。グループ・複数人トークは画像・動画が2週間、ファイルが1週間。更新日は2026.08.18。"
+          },
+          {
+            "id": "R11",
+            "severity": "Minor",
+            "quote": "Choose **Online schools** in the [Revenue CRM demo list](https://crm.consilegy.com/demos?edition=demo-school&lang=en).",
+            "reason": "デモで何を見るのかが示されておらず、記事の作業とのつながりが弱い。下に共通のCTAもあるため、本文の1文は唐突に読める。",
+            "proposal": "確認済みの範囲にとどめて目的を添える。例：「To explore the school edition, choose **Online schools** in the Revenue CRM demo list.」写真カードが見られるとは約束しない。",
+            "evidence": "https://crm.consilegy.com/demos?edition=demo-school&lang=en を今回取得し、オンラインスクールのカードを確認した。認証後の画面は未確認。"
+          }
+        ]
+      }
+    },
+    "copy": {
+      "session_id": "4fb5ea18-e54c-4e0c-ad38-0cf12d158fbd",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 6,
+          "outputTokens": 11367,
+          "cacheReadInputTokens": 70020,
+          "cacheCreationInputTokens": 73254,
+          "webSearchRequests": 0,
+          "costUSD": 0.41369999999999996,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 5743,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 73254,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 21121,
+          "outputTokens": 2457,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.0033406000000000004,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 1904,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "校正・推敲の総合判定は「要修正」です。未解決のCriticalはありません。Majorが1件、確認不能な点が残っています。\n\n**Major（P02・P03）**\n- 本文は、写真提出のカードに「CRMに保存していないのでLINEで生徒を選ぶ」という案内が出ると書いています。\n- 英語画面でこの案内が英語になるかは、添付原典で確認できません。抜粋にある英訳パターンと実行結果は音声の分だけです。\n- 既刊の英語記事は、写真・動画・ファイルの案内は日本語のままかもしれないと明記しています。英語読者が案内を読めない可能性があります。\n\n**今回確認できたこと**\n- LINE公式チャットマニュアルは今回Webで再取得し、保存期間（半年／チャットProオプションで5年）とチャットをオンにする前提を照合しました。\n- デモ一覧も今回取得し、オンラインスクールのカードがあることを確認しました。取得結果は日本語表示で、英語表記「Online schools」は添付原典で照合しました。\n- CRMの実装は、添付の原文写し（commit ac0701b）で照合しました。WebでのGitHub再取得はしていません。\n- 提供画像5点はすべてReadで開きました。\n\n**Minor**\n指示語、LINEの呼び方、言い回し、重複、日本語の出典であることの明示です。公開を妨げませんが、Majorの修正と一緒に直すことを勧めます。\n\n公開後の本番反映確認は別工程で、今回は実施していません。",
+        "assessments": [
+          {
+            "id": "J01",
+            "status": "該当なし",
+            "reason": "「ではないでしょうか」等は日本語特有の表現。英語本文にも同種の曖昧な問いかけや推量の多用はない。"
+          },
+          {
+            "id": "J02",
+            "status": "該当なし",
+            "reason": "日本語の定型の締めの項目。英語の末尾はデモ一覧の案内で、定型句はない。"
+          },
+          {
+            "id": "J03",
+            "status": "該当なし",
+            "reason": "「近年」等の日本語導入の項目。冒頭は教師の具体的な場面から始まり、不要な時代背景はない。"
+          },
+          {
+            "id": "J04",
+            "status": "問題なし",
+            "reason": "also や in addition などの累加語の連続は全4節にない。"
+          },
+          {
+            "id": "J05",
+            "status": "問題なし",
+            "reason": "important や the point is の反復はない。check の反復はJ09で扱う範囲だが、意味は通る。"
+          },
+          {
+            "id": "J06",
+            "status": "問題なし",
+            "reason": "過剰な共感や丁寧表現はない。"
+          },
+          {
+            "id": "J07",
+            "status": "問題なし",
+            "reason": "誇張表現はない。straightforward は手順の性質を述べる程度。"
+          },
+          {
+            "id": "J08",
+            "status": "問題あり",
+            "reason": "第2段落末の Check that distinction と、最終節の The shared rule が不自然。J08のfindingを参照。"
+          },
+          {
+            "id": "J09",
+            "status": "問題なし",
+            "reason": "Check で始まる指示文が冒頭から第1節に続くが、対象が異なり理解を妨げない。指示語の問題はJ14で扱う。"
+          },
+          {
+            "id": "J10",
+            "status": "該当なし",
+            "reason": "日本語の語尾連続の項目で、英語記事には適用しない。"
+          },
+          {
+            "id": "J11",
+            "status": "問題なし",
+            "reason": "英文の最長級はHomework inboxの段落と保存期間の文だが、構造は追える。"
+          },
+          {
+            "id": "J12",
+            "status": "問題なし",
+            "reason": "各文の主張は概ね一つ。CRMの時刻の文はセミコロンで関連事項を適切に分けている。"
+          },
+          {
+            "id": "J13",
+            "status": "問題なし",
+            "reason": "全段落で主語と動詞の対応・数の一致に誤りはない。"
+          },
+          {
+            "id": "J14",
+            "status": "問題あり",
+            "reason": "its arrival、read there、This guide の指す対象が曖昧。J14のfinding参照。"
+          },
+          {
+            "id": "J15",
+            "status": "問題なし",
+            "reason": "目立つ冗長表現はない。内容の繰り返しはP09で扱う。"
+          },
+          {
+            "id": "J16",
+            "status": "問題なし",
+            "reason": "同義文の直接の反復はない。節をまたぐ説明の重なりはP09のMinorとする。"
+          },
+          {
+            "id": "J17",
+            "status": "問題なし",
+            "reason": "不自然な断片文や疑問文はない。サムネイルの疑問形は見出しとして自然。"
+          },
+          {
+            "id": "J18",
+            "status": "問題なし",
+            "reason": "段落は複数の文でまとまっており、機械的な改行はない。プレビューでも確認した。"
+          },
+          {
+            "id": "J19",
+            "status": "問題なし",
+            "reason": "段落は意味ごとに区切られている。"
+          },
+          {
+            "id": "J20",
+            "status": "問題なし",
+            "reason": "箇条書きは第2節の4手順の番号リストだけで適切。"
+          },
+          {
+            "id": "J21",
+            "status": "問題なし",
+            "reason": "全文とプレビューで綴り・文法の誤りは見当たらない。"
+          },
+          {
+            "id": "J22",
+            "status": "該当なし",
+            "reason": "敬体・常体は日本語の項目。英語の文体は二人称と命令文で一貫している。"
+          },
+          {
+            "id": "J23",
+            "status": "問題あり",
+            "reason": "LINE Official Account Manager を手順内で単に LINE と呼んでおり、一般のLINEアプリと混同し得る。J23のfinding参照。"
+          },
+          {
+            "id": "J24",
+            "status": "問題なし",
+            "reason": "10 cards、latest 20、six months、five years、JSTの表記は文脈上一貫している。"
+          },
+          {
+            "id": "J25",
+            "status": "問題なし",
+            "reason": "Revenue CRM、LINE Official Account Manager、画面名の大小文字は、添付の英訳辞書（Homework inbox、Homework submissions、Mark as reviewed、Open profile）と一致する。"
+          },
+          {
+            "id": "J26",
+            "status": "問題なし",
+            "reason": "スクール運営者向けの語彙で、JSTは Japan time と併記している。"
+          },
+          {
+            "id": "J27",
+            "status": "問題なし",
+            "reason": "二重表現は見当たらない。"
+          },
+          {
+            "id": "J28",
+            "status": "問題なし",
+            "reason": "アポストロフィ、ハイフン、列挙のコンマの使い方は本文内で揃っている。"
+          },
+          {
+            "id": "P01",
+            "status": "問題なし",
+            "reason": "タイトル、4見出し、本文、サムネイルの見出しは「写真はCRMになく、LINEで確認する」で一致する。"
+          },
+          {
+            "id": "P02",
+            "status": "要確認",
+            "reason": "英語画面で写真の案内文がどう表示されるかが未確認（P02のfinding）。保存期間は今回Webで照合した。10件・20件・権限・JSTは添付原典の写しで照合した。"
+          },
+          {
+            "id": "P03",
+            "status": "要確認",
+            "reason": "仮置き文言はないが、写真の案内が英語画面で読めるという前提が未確認。P02のfindingに対応する。"
+          },
+          {
+            "id": "P04",
+            "status": "問題なし",
+            "reason": "LINEマニュアルは要約とリンクで、長い引用や転載はない。"
+          },
+          {
+            "id": "P05",
+            "status": "問題あり",
+            "reason": "出典リンクは実在し内容も合うが、日本語ページであることを英語読者に示していない。P05のfinding参照。"
+          },
+          {
+            "id": "P06",
+            "status": "問題なし",
+            "reason": "画像5点をReadで確認した。サムネイルの文字切れはなく、本文と一致する。右側の写真は端末が斜線で一部隠れる程度。元写真は小さな作品を撮影する構図だが、掲載に使うサムネイルでは作品は写らない。製品画面の証拠としては扱っていない。比較画像上も反復構図の問題はない。"
+          },
+          {
+            "id": "P07",
+            "status": "問題なし",
+            "reason": "本人の見解や体験として追加した主張はない。著者表示は組織名義。"
+          },
+          {
+            "id": "P08",
+            "status": "問題なし",
+            "reason": "実話めかした事例や実績はなく、冒頭の教師の場面は一般的な状況説明。"
+          },
+          {
+            "id": "P09",
+            "status": "問題あり",
+            "reason": "第3節のText stored段落が、冒頭と第1節の「内容は保存しない」を繰り返している。P09のfinding参照（Minor）。"
+          },
+          {
+            "id": "P10",
+            "status": "問題なし",
+            "reason": "Revenue CRM Customer Support名義で、本人監修済みとは表示していない。本人確認済みとは扱わない。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "P02",
+            "severity": "Major",
+            "quote": "For photo submissions, the card explains that the content is not stored in CRM and asks you to select the student in LINE Official Account Manager.",
+            "reason": "英語版の読者は英語画面を使う想定です。添付の html-en.ts の抜粋にある英訳パターンは音声の案内だけで、実関数の実行結果も音声のみです。写真の案内が英訳される根拠がありません。既刊の英語記事は、写真・動画・ファイルの画面案内は日本語のままかもしれないと書いています。日本語で表示される場合、読者は本文の言う説明を画面で読み取れません。第3節の Photo entries there also direct you to LINE も同じ前提です。",
+            "proposal": "最新の原典で、写真の案内文を英訳関数（tr / translateHtmlEn）に通して出力を記録してください。日本語のままなら、この文の後に次の一文を足します。\"In the English interface, this instruction may still appear in Japanese.\" 英訳されると確認できた場合は、現文のままで構いません。その場合は実行結果を証拠に追加してください。",
+            "evidence": "添付原典 src/school-app/lib/html-en.ts L205–207（音声専用パターン）、render.ts L905・L957（案内文は日本語の原文）、「英語表示の実関数をローカル実行」（写真の例なし）、既刊 en/long-homework-looks-cut-off-before-the-last-paragraph の記述。https://github.com/seikoymgc/crm は非公開のため、今回Webでは再取得していません。抜粋外の行に写真用パターンがあるかは未確認です。"
+          },
+          {
+            "id": "J14",
+            "severity": "Minor",
+            "quote": "Check the content as well as its arrival.",
+            "reason": "its が content を指すようにも読め、何の到着かが分かりにくいです。",
+            "proposal": "\"Check what the image shows, not just that it arrived.\"",
+            "evidence": "本文第1節第1段落（文面上の確認）。"
+          },
+          {
+            "id": "J14",
+            "severity": "Minor",
+            "quote": "Text stored in CRM can be read there.",
+            "reason": "段落の冒頭にある there の指す先が、直前の文にありません。",
+            "proposal": "\"Text stored in CRM can be read in the student profile.\"",
+            "evidence": "本文第3節。render.ts L506–508（カルテで本文を表示）。"
+          },
+          {
+            "id": "J14",
+            "severity": "Minor",
+            "quote": "This guide concerns one-to-one chats.",
+            "reason": "直前が公式マニュアルの話なので、This guide がマニュアルとも本記事とも読めます。マニュアルはグループトークも扱っています。",
+            "proposal": "\"This article covers one-to-one chats only.\"",
+            "evidence": "https://www.lycbiz.com/jp/manual/OfficialAccountManager/chats/ （今回取得。グループ・複数人トークの別の保存期間も記載）。"
+          },
+          {
+            "id": "J23",
+            "severity": "Minor",
+            "quote": "Find that student's chat in LINE, match the time and look at the photo.",
+            "reason": "ここで開くのは LINE Official Account Manager です。LINE だけだと、個人のLINEアプリと混同するおそれがあります。",
+            "proposal": "\"Find that student's chat in LINE Official Account Manager, match the time and look at the photo.\"",
+            "evidence": "本文第2節の手順2・3と、render.ts L898–901（https://chat.line.biz/ を開く）。"
+          },
+          {
+            "id": "J08",
+            "severity": "Minor",
+            "quote": "Check that distinction before asking a student to submit the same work again.",
+            "reason": "distinction を check するという組み合わせは不自然です。",
+            "proposal": "\"Keep that distinction in mind before asking a student to submit the same work again.\"",
+            "evidence": "本文冒頭第2段落（文面上の確認）。"
+          },
+          {
+            "id": "J08",
+            "severity": "Minor",
+            "quote": "The shared rule for the teaching team is straightforward:",
+            "reason": "読者の教室にすでに共通ルールがあるように読めます。実際には記事からの提案です。",
+            "proposal": "\"A simple rule to share with your teaching team:\" とし、後半の文は変えません。",
+            "evidence": "本文最終節（添付資料に、そのような既定ルールの根拠はありません）。"
+          },
+          {
+            "id": "P09",
+            "severity": "Minor",
+            "quote": "Photos, audio, videos and files have a different route because their content is not stored in CRM.",
+            "reason": "内容がCRMに保存されないことは、冒頭と第1節で説明済みです。写真の記事の第3節で繰り返すと、流れが少し戻ります。",
+            "proposal": "この段落を次の一文にまとめます。\"Unlike text, photos cannot be previewed in the profile, so use the same LINE route there.\"",
+            "evidence": "本文冒頭第2段落、第1節第2段落、第3節第3段落の比較。"
+          },
+          {
+            "id": "P05",
+            "severity": "Minor",
+            "quote": "The [official LINE chat manual](https://www.lycbiz.com/jp/manual/OfficialAccountManager/chats/) lists",
+            "reason": "英語記事からのリンク先は日本語ページです。そのことが書かれていないため、読者は開くまで分かりません。",
+            "proposal": "\"The [official LINE chat manual](https://www.lycbiz.com/jp/manual/OfficialAccountManager/chats/) (in Japanese) lists\"",
+            "evidence": "同URLを今回取得し、日本語のページで、保存期間の記述が本文と一致することを確認しました。"
+          }
+        ]
+      }
+    }
+  }
+}

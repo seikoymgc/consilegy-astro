@@ -1,0 +1,779 @@
+{
+  "created_at": "2026-12-28T22:12:57.922751+00:00",
+  "provider": "Claude Code",
+  "article": {
+    "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/src/content/crm-media/ja/retyping-quote-items-to-create-an-invoice.md",
+    "sha256": "73dfb9a8a38ad0ca456bfc5a87b32bffadb29dc8af87d882a1677bf95579521f"
+  },
+  "article_url": "https://consilegy.com/crm/media/b2b/retyping-quote-items-to-create-an-invoice/",
+  "checklist": {
+    "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/media/content-ops/claude-review/checklist.md",
+    "sha256": "1fbedfaefb2ef3305071671fb1023963064b8646bbda4846f09277004e40f33c"
+  },
+  "evidence": [
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/b2b-evidence.md",
+      "sha256": "36d26a86f813859dd6d9d9b4409cbc13012f74256424af146d87e1c5e2ba83f7"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/review-context.md",
+      "sha256": "0b3d50f28885916a87e2050706e0ebd047eebac7d7919824f6c36af98398fd62"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/docs/crm-media/article-quality-checklist.md",
+      "sha256": "e55fe5fe440325b4d890741afdc48e0d0e98146d154f8a6baf511b062e199ab2"
+    }
+  ],
+  "images": [
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/covers/retyping-quote-items-to-create-an-invoice.webp",
+      "sha256": "95d1551102eb23e8a1c7180da76f94a99d3dd79e4546ad146e7603ddcc62c231"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/public/images/crm/media/thumb/ja/retyping-quote-items-to-create-an-invoice-2026a.webp",
+      "sha256": "adb9c9cd3e88c11a20d94ccf0cf3ffe71e05cdb6ff500cb51a07b812bb10015c"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/preview-b2b-ja.jpg",
+      "sha256": "90aae065db52bbc0c3afe063251d558934a145476b25702d578889b6a692dfb7"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/cover-comparison.jpg",
+      "sha256": "4e6de4ca9528a424b2941e64d02ad09c5f5437d31c2710597d83dc3a226401d2"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/thumb-comparison.jpg",
+      "sha256": "a038fe1dd339ac9109c2072101ce3d336d9fbb375c6a8069f4a892d22c0c333f"
+    }
+  ],
+  "completed": true,
+  "ai_clear": false,
+  "publication_authorized": false,
+  "phases": {
+    "facts": {
+      "session_id": "0137c2d4-7b8f-43da-985f-2bfc19447bc9",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 8,
+          "outputTokens": 9121,
+          "cacheReadInputTokens": 133376,
+          "cacheCreationInputTokens": 75013,
+          "webSearchRequests": 0,
+          "costUSD": 0.40461559999999996,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 4212,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 75013,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 27428,
+          "outputTokens": 3439,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 1,
+          "costUSD": 0.0144623,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 2143,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "総合判定は要修正です。Criticalはなく、Majorが3件、Minorが1件あります。\n\n**照合できたこと**\n- 次の内容は、添付されたCRM実装原文の写し（commit ac0701b、取得日時 2026-12-28T22:11Z）と一致しました。\n  - 「請求書を作る」からの遷移と、品目・数量・単価・税率の引き継ぎ\n  - 件名と関連先の引き継ぎ、削除済み関連先の除外\n  - 空欄で開く項目、通貨の固定\n  - 既存請求書の案内、下書きに番号がないこと\n- GitHubの原典は非公開のため、今回Webでの再取得はしていません。\n- 公開の更新履歴（https://consilegy.com/crm/updates/）は今回取得し、2026-12-22の機能追加と対象エディションを確認しました。\n\n**直すべきこと（Major）**\n1. 日本の会社では「取引日」がないと発行できないのに、本文は「必要に応じて」と書いています。\n2. デモリンクの edition=demo-b2b が有効か確認できません。公開済みの既刊は edition=demo を使っています。\n3. デモで請求書の画面まで確かめられるという断定に、根拠がありません。\n\n**画像とプレビュー**\n指定の画像5点はすべて開きました。表紙とサムネイルに不自然な描写や文字切れは見当たらず、プレビューの本文は原稿と一致しています。公開後の本番反映確認は別工程で、今回は未実施です。",
+        "assessments": [
+          {
+            "id": "F01",
+            "status": "該当なし",
+            "reason": "本文に統計・割合・金額・実績件数の主張はない。「一件」は行動の提案で、「品目の件数が表示されます」は画面仕様（new-invoice-form.tsx L121）。"
+          },
+          {
+            "id": "F02",
+            "status": "問題なし",
+            "reason": "核心の操作は、実装ファイル原文の写し（URL・SHA256・commit・取得日時・手段の記録あり）で照合した。非公開GitHubのWeb再取得はしていない。更新履歴は今回Webで取得した。"
+          },
+          {
+            "id": "F03",
+            "status": "問題なし",
+            "reason": "「請求書を作る」「新規請求書」「下書きを作る」「支払期限」「取引日（期間なら開始日）」「期間の終了日」「発注番号（PO）」「発行日」「通貨」「請求書の言語」「発行する」は、UI文字列の原文と一致した。対象エディション名は editions/index.ts と更新履歴に整合する。"
+          },
+          {
+            "id": "F04",
+            "status": "問題なし",
+            "reason": "公開日2026-12-29は、機能追加の2026-12-22（更新履歴）より後。本文内の時系列（作成、下書き、発行）もmigration 304・305と整合する。"
+          },
+          {
+            "id": "F05",
+            "status": "問題あり",
+            "reason": "多くの仕様は2026-12-28取得のmain原文と一致する。ただし、日本の会社では取引日が発行に必須という現行仕様（305 L65-69）が反映されていない。F09の指摘を参照。"
+          },
+          {
+            "id": "F06",
+            "status": "問題なし",
+            "reason": "画面文言の引用「この見積書からは、すでに請求書を作っています」は new-invoice-form.tsx L126 と一致する。外部文献の引用はない。"
+          },
+          {
+            "id": "F07",
+            "status": "要確認",
+            "reason": "デモURLは開けてデモ一覧が表示された。ただし、edition=demo-b2b が有効な値か、どのデモが選ばれるかは確認できない。F07の指摘を参照。"
+          },
+          {
+            "id": "F08",
+            "status": "該当なし",
+            "reason": "業界順位や「多くの企業が導入」に類する主張はない。"
+          },
+          {
+            "id": "F09",
+            "status": "問題あり",
+            "reason": "発行に必要な項目の説明が不正確（Major）。通貨の段落は、読者が取るべき対応が分からない（Minor）。F09の指摘2件を参照。"
+          },
+          {
+            "id": "F10",
+            "status": "問題なし",
+            "reason": "架空の事例・人物・調査・実績は本文にない。"
+          },
+          {
+            "id": "F11",
+            "status": "問題なし",
+            "reason": "画面仕様の説明と、「見てください」「確認します」などの勧めは区別して読める。"
+          },
+          {
+            "id": "F12",
+            "status": "要確認",
+            "reason": "末尾の「デモで、見積書と請求書の画面を確かめられます」を裏づける根拠がない。F12の指摘を参照。"
+          },
+          {
+            "id": "P01",
+            "status": "問題なし",
+            "reason": "タイトル、見出し、本文、サムネイルの見出し「見積書の品目を請求書へ打ち直している」は同じ主題で矛盾しない。"
+          },
+          {
+            "id": "P02",
+            "status": "要確認",
+            "reason": "日付と固有名詞は照合した。デモURLのパラメータと遷移先の内容が未確認（F07・F12の指摘）。"
+          },
+          {
+            "id": "P03",
+            "status": "要確認",
+            "reason": "仮置き文はない。ただし、デモで請求書画面を確認できるという未確認情報が残る（F12の指摘）。"
+          },
+          {
+            "id": "P04",
+            "status": "問題なし",
+            "reason": "第三者の文章の引用や転載はない。表紙はレビュー資料でRecraft生成と記録され、実在の顧客や画面の証拠としては使われていない。"
+          },
+          {
+            "id": "P05",
+            "status": "問題なし",
+            "reason": "自社製品の操作説明で、外部の統計や法令の解説に依拠していない。frontmatterに実装ソースが記録されている。"
+          },
+          {
+            "id": "P06",
+            "status": "問題なし",
+            "reason": "表紙（二人が青いファイルを受け渡す場面）、サムネイル、プレビュー、比較画像2点をReadで確認した。手や人物に目立つ破綻はなく、見出しの文字切れもない。サムネイルはトリミングで一人の構図になるが、主題と矛盾しない。プレビューの本文は原稿と一致する。製品画面の画像はなく、操作の実証写真としても扱われていない。"
+          },
+          {
+            "id": "P07",
+            "status": "問題なし",
+            "reason": "著者は組織名義の「Revenue CRM CS担当」。本人の意図として特定の見解を付け加えた箇所はない。"
+          },
+          {
+            "id": "P08",
+            "status": "問題なし",
+            "reason": "体験談や導入実績の記述はない。"
+          },
+          {
+            "id": "P09",
+            "status": "問題なし",
+            "reason": "末尾の章は確認の勧めを短く繰り返すが、次の行動を示す役割があり、公開を妨げる重複ではない。"
+          },
+          {
+            "id": "P10",
+            "status": "問題なし",
+            "reason": "組織名義の実務案内として文体は一貫している。本人監修や人間レビュー済みとの表示は、原稿にもプレビューにもない。本人確認済みとは扱わない。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "F09",
+            "severity": "Major",
+            "quote": "「支払期限」「取引日（期間なら開始日）」「期間の終了日」「発注番号（PO）」などは、必要に応じて入力してください。",
+            "reason": "発行する会社の国が日本の場合、取引日が空だと発行できない（invoice_no_service_date）。本文は任意項目のように読め、日本の読者が発行の段階で止まる。請求先の会社名か担当者名のどちらかも、発行に必須である。",
+            "proposal": "例：「会社の国が日本の場合、『取引日（期間なら開始日）』は発行に必要です。請求先の会社名か担当者名も入れてください。『支払期限』『期間の終了日』『発注番号（PO）』は、取引に応じて入力します。」",
+            "evidence": "https://github.com/seikoymgc/crm/blob/ac0701bcf638ffd470b70462ecfed02d067b67a1/supabase/migrations/305_invoice_intl_format.sql の L62-69（添付原文の写しで照合、Web再取得はしていない）。calc.ts の ERRORS.invoice_no_service_date も同趣旨。"
+          },
+          {
+            "id": "F07",
+            "severity": "Major",
+            "quote": "[Revenue CRMのデモ](https://crm.consilegy.com/demos?edition=demo-b2b&lang=ja)",
+            "reason": "公開済みの既刊は、標準版のデモに edition=demo を使っている。demo-b2b が有効な値だと示す根拠は、添付資料にも取得したページにもない。無効な値なら、読者は意図したデモが選ばれない。",
+            "proposal": "demo.ts などの実装でパラメータを確認する。標準版の値が demo であれば https://crm.consilegy.com/demos?edition=demo&lang=ja に直す。demo-b2b が正しい場合は、その実装原文を添えて再提出する。",
+            "evidence": "今回 https://crm.consilegy.com/demos?edition=demo-b2b&lang=ja を取得すると、5種類のデモ一覧が表示されたが、パラメータの値は確認できなかった。https://consilegy.com/crm/media/b2b/quotes-get-retyped-just-to-make-a-pdf/ を今回取得し、リンク先が edition=demo であることを確認した。"
+          },
+          {
+            "id": "F12",
+            "severity": "Major",
+            "quote": "で、見積書と請求書の画面を確かめられます。",
+            "reason": "デモのワークスペースには入れておらず、請求書の画面や「請求書を作る」がデモで表示・操作できるかは未確認である。請求書機能は2026-12-22に公開されたばかりで、デモへの反映を示す資料もない。",
+            "proposal": "デモ内で見積詳細の「請求書を作る」と請求書画面を実際に確認し、記録を添える。確認できない場合は「Revenue CRMのデモ一覧は、こちらから開けます。」のように、画面の確認を約束しない文にする。",
+            "evidence": "review-context.md には、デモ一覧は開いたが認証済みワークスペースに入れなかったと記録されている。今回のWeb取得（https://crm.consilegy.com/demos?edition=demo-b2b&lang=ja）でも、請求書画面の有無は確認できなかった。"
+          },
+          {
+            "id": "F09",
+            "severity": "Minor",
+            "quote": "別の通貨で請求するつもりなら、単価をそのまま別通貨の金額として読まないでください。",
+            "reason": "何に注意し、どう対応すればよいかが読み取りにくい。この画面で通貨を変えられないという事実は、直前の文で正しく説明されている。",
+            "proposal": "例：「この方法で作る請求書の通貨は、見積書と同じです。別の通貨で請求する場合は、この下書きをそのまま使わないでください。」代わりの作成手順は、実装で確認できた場合だけ追記する。",
+            "evidence": "https://github.com/seikoymgc/crm/blob/ac0701bcf638ffd470b70462ecfed02d067b67a1/src/app/(dashboard)/invoices/new/new-invoice-form.tsx の L134-135（添付原文の写しで照合）。"
+          }
+        ]
+      }
+    },
+    "editorial": {
+      "session_id": "3bcdbb72-8815-4c57-ad63-5dfcd5534299",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 8,
+          "outputTokens": 13554,
+          "cacheReadInputTokens": 137141,
+          "cacheCreationInputTokens": 76227,
+          "webSearchRequests": 0,
+          "costUSD": 0.4541781,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 7582,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 76227,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 28358,
+          "outputTokens": 4252,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 1,
+          "costUSD": 0.0149618,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 2349,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "総合判定は要修正です。未解決のMajorが3件、Minorが1件、要確認が1項目（R11）あります。\n\n【主な指摘】\n1. 日本の会社では、取引日がないと請求書を発行できません。本文は「必要に応じて」と任意のように書いています。\n2. 発行後は内容を変更できないこと、下書きで直す方法が書かれていません。\n3. 末尾のデモの説明は、デモ内に請求書の画面があることも、edition=demo-b2bの指定の効果も確認できていません。\n\n【確認方法と範囲】\n- 操作と仕様は、添付された原典の写し（crm main ac0701b、2026-12-28T22:11Z取得、ファイル・行・SHA付き）で照合しました。非公開GitHubは今回Webで再取得していません。\n- consilegy.com/crm/updates/は今回取得し、2026-12-22の更新「見積書から品目・税率・通貨を引き継いで請求書を作れます」を確認しました。\n- 本文のデモURLは今回開けました。5種類の版のカードが表示されましたが、認証後の画面は未確認です。\n\n【画像】\n- 表紙、サムネイル、プレビュー、比較2枚を実際に開きました。文字切れや目立つ不自然な描写はなく、プレビューの本文は原稿と一致しています。\n- サムネイルでは切り抜きのため、手元の青いフォルダーがスマートフォンのように見えます。改善は任意で、公開を妨げる理由にはしていません。\n- alt・aria-hiddenの実装は、画像からは確認していません。\n\n公開後の本番反映確認は別工程で、今回は未実施です。",
+        "assessments": [
+          {
+            "id": "S01",
+            "status": "問題なし",
+            "reason": "題名の「同じ品目を二度入力」に対し、本文は見積書から請求書の下書きへ品目を引き継ぐ操作を説明している。サムネイルの見出しも同じ趣旨。"
+          },
+          {
+            "id": "S02",
+            "status": "問題なし",
+            "reason": "第2段落で「見積書の詳細から請求書の下書きを作れます」と答えを示し、状況と対象者も述べている。"
+          },
+          {
+            "id": "S03",
+            "status": "問題あり",
+            "reason": "発行に必須の取引日や、発行後は編集できないことなど、読者が優先して知るべき条件が抜けている。C08・C10のfindingに対応。"
+          },
+          {
+            "id": "S04",
+            "status": "問題なし",
+            "reason": "開始操作、引き継ぎと入力の区別、作成後の確認、最初の一歩の順で流れがつながっている。"
+          },
+          {
+            "id": "S05",
+            "status": "問題なし",
+            "reason": "各章の役割は分かれている。末尾の章は短い行動の提示で、大きな重複はない。"
+          },
+          {
+            "id": "S06",
+            "status": "問題あり",
+            "reason": "第2章と第3章は、発行の必須条件と発行後の制約の情報が足りない。C08・C10のfindingに対応。"
+          },
+          {
+            "id": "S07",
+            "status": "問題なし",
+            "reason": "章ごとに段落数と内容の構成が異なり、同じ型の反復はない。"
+          },
+          {
+            "id": "S08",
+            "status": "問題なし",
+            "reason": "引き継ぎの項目、通貨の固定、二重作成の案内などは、添付原典のnew/page.tsxとnew-invoice-form.tsxに対応し、論理の飛躍はない。理由の不足はC10で扱う。"
+          },
+          {
+            "id": "S09",
+            "status": "該当なし",
+            "reason": "本文に相関や因果効果を主張する箇所がない。"
+          },
+          {
+            "id": "S10",
+            "status": "問題なし",
+            "reason": "冒頭から具体的な転記の場面に入り、一般論の水増しはない。"
+          },
+          {
+            "id": "S11",
+            "status": "問題なし",
+            "reason": "すべての段落が見積書から請求書を作る仕事に関係している。"
+          },
+          {
+            "id": "S12",
+            "status": "問題なし",
+            "reason": "末尾は「次の請求を一件」という行動と、転記と確認の切り分けを示しており、手順の単純な再掲にとどまらない。"
+          },
+          {
+            "id": "C01",
+            "status": "問題なし",
+            "reason": "「さまざまな」「多くの」などの曖昧語はない。「必要に応じて」の正確性の問題はC08で扱う。"
+          },
+          {
+            "id": "C02",
+            "status": "問題なし",
+            "reason": "ボタン名、欄名、引き継ぐ項目が固有名で示され、添付原典のラベルと一致する。数字の創作はない。"
+          },
+          {
+            "id": "C03",
+            "status": "問題なし",
+            "reason": "二重作成の案内は禁止の仕組みではないことや、見積のメモが備考に入らないことなど、実務上の示唆がある。原典で裏付けられる。"
+          },
+          {
+            "id": "C04",
+            "status": "問題なし",
+            "reason": "実装を読み、引き継がれる情報と引き継がれない情報を切り分けた分析がある。体験の創作はない。"
+          },
+          {
+            "id": "C05",
+            "status": "問題なし",
+            "reason": "提供された既刊の本文・題名一覧には、見積書から請求書の下書きを作る操作を扱う記事が見当たらない。引き継ぎの境界は独自の判断材料になる。"
+          },
+          {
+            "id": "C06",
+            "status": "該当なし",
+            "reason": "事例や例示は使っておらず、実際の操作の説明で構成されている。"
+          },
+          {
+            "id": "C07",
+            "status": "該当なし",
+            "reason": "架空の事例や人物は登場しない。写真は本文の実証写真として使われていない。"
+          },
+          {
+            "id": "C08",
+            "status": "問題あり",
+            "reason": "第2章で取引日を任意のように書いており、発行時の必須条件（305_invoice_intl_format.sql L62-69、L108-112）と合わない。"
+          },
+          {
+            "id": "C09",
+            "status": "問題なし",
+            "reason": "利用者向けの操作説明として、深さと用語の水準は適切。内容の欠落はC08・C10で扱う。"
+          },
+          {
+            "id": "C10",
+            "status": "問題あり",
+            "reason": "第3章で確認前に発行しないよう求めているが、核心の理由である「発行後は変更できない」が書かれていない。"
+          },
+          {
+            "id": "C11",
+            "status": "問題あり",
+            "reason": "発行できる条件と、照合で違いがあった場合の直し方がない。C08・C10のfindingに対応。"
+          },
+          {
+            "id": "R01",
+            "status": "問題なし",
+            "reason": "第2段落で、見積書を使う標準版・受託開発・制作向け・代理店向けの利用者と明記している。"
+          },
+          {
+            "id": "R02",
+            "status": "問題なし",
+            "reason": "品目を打ち直さずに下書きを作る方法に答えている。原典のquote-detail.tsx L288-289と一致し、更新履歴の今回の再取得でも機能の公開を確認した。"
+          },
+          {
+            "id": "R03",
+            "status": "問題なし",
+            "reason": "冒頭2段落で、転記の負担と解決手段が分かる。"
+          },
+          {
+            "id": "R04",
+            "status": "問題なし",
+            "reason": "本文は短く、離脱を招く冗長さはない。"
+          },
+          {
+            "id": "R05",
+            "status": "問題あり",
+            "reason": "発行の必須欄と発行後の制約の説明が欠けている（C08・C10）。通貨の段落は次の行動が分からない（R05のfinding）。"
+          },
+          {
+            "id": "R06",
+            "status": "問題なし",
+            "reason": "POは「発注番号」と併記されている。ほかの用語は画面のラベルか一般的な業務用語。"
+          },
+          {
+            "id": "R07",
+            "status": "問題なし",
+            "reason": "第2章の「引き継がれる情報」と「今回入力する情報」の対比が理解を助けている。"
+          },
+          {
+            "id": "R08",
+            "status": "問題なし",
+            "reason": "3つの操作見出しと最初の一歩の見出しで、流れが分かる。"
+          },
+          {
+            "id": "R09",
+            "status": "問題なし",
+            "reason": "プレビュー画像で、見出しごとに情報を探せることを確認した。"
+          },
+          {
+            "id": "R10",
+            "status": "問題あり",
+            "reason": "一件試すという行動は明確だが、見比べて違いがあった場合にどう直すかが示されていない。C10のfindingに対応。"
+          },
+          {
+            "id": "R11",
+            "status": "要確認",
+            "reason": "デモURLは今回開けたが、edition指定の効果と、デモ内に見積書・請求書の画面があることは確認できていない。R11のfindingに対応。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "C08",
+            "severity": "Major",
+            "quote": "「支払期限」「取引日（期間なら開始日）」「期間の終了日」「発注番号（PO）」などは、必要に応じて入力してください。",
+            "reason": "日本の会社（会社の国がJP）では、取引日が空だと請求書を発行できません。「必要に応じて」では任意の欄だと読めます。日本語記事の読者は、下書きの作成後、発行の段階でエラーになる恐れがあります。請求先の会社名と担当者名がどちらも空の場合も発行できません。また、日本の会社が登録番号を設定し、消費税を含む外貨の請求書を出すときは、円換算レートがないと発行できません。",
+            "proposal": "例：「会社の国が日本の場合、「取引日（期間なら開始日）」がないと発行できません。請求先の会社名か担当者名も必要です。「支払期限」「期間の終了日」「発注番号（PO）」などは、必要に応じて入力してください。」外貨の段落には「外貨で消費税を含む請求書は、発行前に円換算レートが必要になる場合があります」を加える。",
+            "evidence": "添付原典（commit ac0701b、2026-12-28取得の写し）の supabase/migrations/305_invoice_intl_format.sql L62-69、L108-112。src/lib/invoices/calc.ts L119-121（invoice_no_bill_to、invoice_no_service_date、invoice_no_fx_rate）。https://github.com/seikoymgc/crm/blob/ac0701bcf638ffd470b70462ecfed02d067b67a1/supabase/migrations/305_invoice_intl_format.sql （非公開のため今回Webでは再取得していない）"
+          },
+          {
+            "id": "C10",
+            "severity": "Major",
+            "quote": "下書きにはまだ請求書番号が付きません。番号は「発行する」で発行したときに付くので、内容の確認前に番号を得るためだけに発行しないでください。",
+            "reason": "確認前に発行してはいけない最大の理由は、発行後に内容を変更できないことですが、本文にありません。誤りは取り消して作り直すことになり、取り消した番号は残ります。また、照合で違いが見つかった場合に下書きを直せることも書かれていません。",
+            "proposal": "例：「発行すると内容は変更できません。誤りがあれば取り消して作り直すことになり、取り消した番号も残ります。見積書との違いは、発行する前に、下書きの「編集」や品目の編集で直してください。」",
+            "evidence": "添付原典の supabase/migrations/304_invoices.sql L9-16、L130-155（invoice_locked）。invoice-detail.tsx L175-176（発行後は修正できないという確認文）、L185-190（取消しても番号は残る）、L244-248、L320-321（下書きの編集）。calc.ts L124。https://github.com/seikoymgc/crm/blob/ac0701bcf638ffd470b70462ecfed02d067b67a1/supabase/migrations/304_invoices.sql （非公開のため今回Webでは再取得していない）"
+          },
+          {
+            "id": "R05",
+            "severity": "Minor",
+            "quote": "別の通貨で請求するつもりなら、単価をそのまま別通貨の金額として読まないでください。",
+            "reason": "この画面では通貨を変えられないと書いた直後の文で、何を避けて何をすればよいのかが読み取りにくくなっています。",
+            "proposal": "例：「別の通貨で請求する場合は、この手順は使えません。見積書を経由せずに新規で請求書を作ると通貨を選べますが、品目は引き継がれないため、その通貨の単価で入力してください。」",
+            "evidence": "添付原典の new-invoice-form.tsx L45、L134-137（見積から作るときだけ通貨の選択が無効）、L90（品目のコピーは見積がある場合のみ）。非公開GitHubは今回再取得していない。"
+          },
+          {
+            "id": "R11",
+            "severity": "Major",
+            "quote": "[Revenue CRMのデモ](https://crm.consilegy.com/demos?edition=demo-b2b&lang=ja)で、見積書と請求書の画面を確かめられます。",
+            "reason": "デモで請求書の画面を確認できるという断定に、根拠がありません。請求書は2026-12-22に公開された機能で、提供資料ではデモの認証後の画面に入れていません。デモの定義ファイルの原文もありません。edition=demo-b2bの効果も確認できず、既刊記事は edition=demo を使っています。デモの入口には5種類の版が並ぶため、読者がどれを選ぶかも示されていません。",
+            "proposal": "公開前に、デモの標準版に入って見積書の詳細の「請求書を作る」と請求書の画面があることを確認するか、demo.tsなどの原文でeditionの値とデモの内容を裏付ける。確認後は「デモで「スタートアップ・中小企業（標準版）」を選ぶと…」と、選ぶ版を明記する。確認できない場合は、画面を確かめられるという断定を外す。",
+            "evidence": "今回 https://crm.consilegy.com/demos?edition=demo-b2b&lang=ja を取得し、5種類の版のカードを確認した。「請求書」という語はなく、選択中の版の表示もなかった（認証後の画面は未確認）。https://consilegy.com/crm/media/b2b/quotes-get-retyped-just-to-make-a-pdf/ の末尾リンクは edition=demo。"
+          }
+        ]
+      }
+    },
+    "copy": {
+      "session_id": "2906736f-0d68-42d9-a30d-0ffabae7827b",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 6,
+          "outputTokens": 10828,
+          "cacheReadInputTokens": 65280,
+          "cacheCreationInputTokens": 68677,
+          "webSearchRequests": 0,
+          "costUSD": 0.389528,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 5031,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 68677,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 842,
+          "outputTokens": 1338,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.0007532,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 848,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "公開不可の状態です。未解決のMajorが3件あります。(1) 日本の会社では「取引日」がないと請求書を発行できませんが、本文は「必要に応じて」入力する欄として書いています（P02）。(2) 別通貨で請求する場合の一文は意味が取りにくく、どう操作すればよいかも書かれていません（J08）。(3) デモで請求書の画面を確認できるという案内は、今回裏付けが取れていません（P03、要確認）。Minorは4件で、これらだけなら公開は妨げません。\n\n主な操作（引き継ぐ項目、空欄で開く日付欄、通貨の固定、既存請求書の案内、採番の時点）は、添付の実装原文の写し（commit ac0701b、2026-12-28T22:11Z取得）と照合して一致しました。これは写しでの照合で、非公開GitHubをWebで再取得してはいません。Webで開けたのはデモ一覧ページだけです。提供画像5点はすべてReadで確認しました。公開後の本番反映の確認は別工程で、未実施です。",
+        "assessments": [
+          {
+            "id": "J01",
+            "status": "問題なし",
+            "reason": "本文全体に「ではないでしょうか」「と言えるでしょう」はない。"
+          },
+          {
+            "id": "J02",
+            "status": "問題なし",
+            "reason": "末尾はデモへの案内で、定型の締めはない。"
+          },
+          {
+            "id": "J03",
+            "status": "問題なし",
+            "reason": "冒頭は転記の場面から直接始まり、「近年」などの導入はない。"
+          },
+          {
+            "id": "J04",
+            "status": "問題なし",
+            "reason": "「また」「さらに」「加えて」の連続使用はない。"
+          },
+          {
+            "id": "J05",
+            "status": "問題なし",
+            "reason": "「重要です」「大切です」「ポイントです」は使われていない。"
+          },
+          {
+            "id": "J06",
+            "status": "問題なし",
+            "reason": "過剰な敬語や共感表現はない。"
+          },
+          {
+            "id": "J07",
+            "status": "問題なし",
+            "reason": "「革新的」「画期的」などの誇張表現はない。"
+          },
+          {
+            "id": "J08",
+            "status": "問題あり",
+            "reason": "第2節の通貨の段落にある「単価をそのまま別通貨の金額として読まないでください」が不自然で、意図が伝わらない。J08のfindingを参照。"
+          },
+          {
+            "id": "J09",
+            "status": "問題なし",
+            "reason": "「確認する」「確かめる」は多いが、手順記事として文脈上許容できる。同じ文型の目立つ反復はない。"
+          },
+          {
+            "id": "J10",
+            "status": "問題なし",
+            "reason": "各段落は「ます」「ません」「ください」が交じる。同じ敬体の語尾が続く箇所も読みにくさはない。"
+          },
+          {
+            "id": "J11",
+            "status": "問題なし",
+            "reason": "最長は冒頭の対象読者の文や番号発行の文で、読解を妨げる長さではない。"
+          },
+          {
+            "id": "J12",
+            "status": "問題なし",
+            "reason": "各文の主張はおおむね一つか、条件と操作の組にとどまる。"
+          },
+          {
+            "id": "J13",
+            "status": "問題あり",
+            "reason": "第3節の二重作成の文で、理由と確認対象の対応が狭い（下書きだけを挙げている）。J13のfinding（Minor）を参照。"
+          },
+          {
+            "id": "J14",
+            "status": "問題なし",
+            "reason": "「ここを見てください」は直前の見積書名と件数を指していて、対象が分かる。"
+          },
+          {
+            "id": "J15",
+            "status": "問題なし",
+            "reason": "「することができます」などの冗長な言い方はない。発行の反復はJ27で扱う。"
+          },
+          {
+            "id": "J16",
+            "status": "問題なし",
+            "reason": "末尾節は確認の要点を再掲しているが、次の一件で試す行動を示す役割がある。"
+          },
+          {
+            "id": "J17",
+            "status": "問題なし",
+            "reason": "不自然な体言止めや疑問形の多用はない。"
+          },
+          {
+            "id": "J18",
+            "status": "問題なし",
+            "reason": "一文ごとの機械的な改行はない。"
+          },
+          {
+            "id": "J19",
+            "status": "問題なし",
+            "reason": "段落は操作、引き継ぎ、入力欄、通貨と言語、保存後の確認で分かれている。"
+          },
+          {
+            "id": "J20",
+            "status": "問題なし",
+            "reason": "本文に箇条書きはなく、過用はない。"
+          },
+          {
+            "id": "J21",
+            "status": "問題なし",
+            "reason": "本文とプレビューを確認し、誤字脱字や変換ミスは見当たらない。"
+          },
+          {
+            "id": "J22",
+            "status": "問題あり",
+            "reason": "敬体の本文の冒頭一文だけが常体。J22のfinding（Minor）を参照。"
+          },
+          {
+            "id": "J23",
+            "status": "問題なし",
+            "reason": "「請求書を作る」「下書きを作る」「新規請求書」「取引日（期間なら開始日）」などのUI名は、実装原文の写しの表記と一致する。"
+          },
+          {
+            "id": "J24",
+            "status": "問題なし",
+            "reason": "「二度」「一行」「一件」は漢数字でそろい、記号の混在もない。"
+          },
+          {
+            "id": "J25",
+            "status": "問題なし",
+            "reason": "「Revenue CRM」「PO」の大文字・小文字は正しい。"
+          },
+          {
+            "id": "J26",
+            "status": "問題なし",
+            "reason": "「PO」は「発注番号」を併記しており、対象読者の水準に合う。"
+          },
+          {
+            "id": "J27",
+            "status": "問題あり",
+            "reason": "番号発行の文で「発行」が重なる。J27のfinding（Minor）を参照。"
+          },
+          {
+            "id": "J28",
+            "status": "問題あり",
+            "reason": "対象版の列挙で、「・」が区切りと名称内の両方に使われている。J28のfinding（Minor）を参照。"
+          },
+          {
+            "id": "P01",
+            "status": "問題なし",
+            "reason": "タイトル、3つの操作見出し、本文、見出し入り画像の文言は同じ課題を扱っていて矛盾しない。"
+          },
+          {
+            "id": "P02",
+            "status": "問題あり",
+            "reason": "UI名と引き継ぎ項目は原文の写しと一致した。ただし「取引日」の必須条件が305_invoice_intl_format.sqlと食い違う説明になっている。P02のfindingを参照。デモURLは今回開けた。"
+          },
+          {
+            "id": "P03",
+            "status": "要確認",
+            "reason": "仮置き文はない。末尾の「デモで見積書と請求書の画面を確かめられます」は、今回裏付けが取れていない。P03のfindingを参照。"
+          },
+          {
+            "id": "P04",
+            "status": "問題なし",
+            "reason": "他者の文章の引用・転載はない。写真は審査資料でRecraft生成の業務イメージと説明されていて、操作の実証写真としては使われていない。"
+          },
+          {
+            "id": "P05",
+            "status": "問題なし",
+            "reason": "自社製品の操作説明で、外部の統計や引用はない。根拠の実装ファイルはfrontmatterのsourcesに記録されている。"
+          },
+          {
+            "id": "P06",
+            "status": "問題なし",
+            "reason": "表紙、サムネイル、プレビュー、比較2点をReadで確認した。2人が青いファイルを受け渡す写真で、手や顔に目立つ破綻はない。サムネイルは右の人物に切り抜かれるが、顔や文字は切れていない。見出しは主題と一致する。製品画面の証拠ではない。alt・aria-hiddenとOGのURLは提供物からは確認対象外。"
+          },
+          {
+            "id": "P07",
+            "status": "問題なし",
+            "reason": "著者は組織名の「Revenue CRM CS担当」で、個人の意見や監修済みの表示はない。本人の見解を足した記述もない。"
+          },
+          {
+            "id": "P08",
+            "status": "問題なし",
+            "reason": "架空の顧客事例、体験、実績、数値は含まれない。"
+          },
+          {
+            "id": "P09",
+            "status": "問題なし",
+            "reason": "転記と確認の対比は冒頭と末尾に再登場するが、各節の説明は重複していない。既刊のPDF化の記事とは扱う操作が異なる。"
+          },
+          {
+            "id": "P10",
+            "status": "問題なし",
+            "reason": "組織名義の操作案内として文体は一貫し、本人監修・人間レビュー済みとは表示していない。本人の確認は取れていないので、本人確認済みとは扱わない。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "P02",
+            "severity": "Major",
+            "quote": "「支払期限」「取引日（期間なら開始日）」「期間の終了日」「発注番号（PO）」などは、必要に応じて入力してください。",
+            "reason": "会社の国が日本の場合、取引日が空だと請求書は発行できず、invoice_no_service_date になる。日本語記事の読者には必須に近い欄なのに、任意の欄と並べて「必要に応じて」と書いている。読者は下書きを完成したと考え、発行の時点で止まる。",
+            "proposal": "取引日を分けて書く。例：「日本の会社として請求書を発行するには、「取引日（期間なら開始日）」の入力が必要です。「支払期限」「期間の終了日」「発注番号（PO）」などは、取引に応じて入力してください。」",
+            "evidence": "添付の原文の写しで確認（Web再取得はしていない）。supabase/migrations/305_invoice_intl_format.sql L65–69（if v_country = 'JP' and v_inv.service_from is null then raise exception 'invoice_no_service_date'）。src/lib/invoices/calc.ts L120「取引日を入れてから発行してください。日本の請求書では記載が必要です。」 https://github.com/seikoymgc/crm/blob/ac0701bcf638ffd470b70462ecfed02d067b67a1/supabase/migrations/305_invoice_intl_format.sql"
+          },
+          {
+            "id": "J08",
+            "severity": "Major",
+            "quote": "別の通貨で請求するつもりなら、単価をそのまま別通貨の金額として読まないでください。",
+            "reason": "「別通貨の金額として読む」が何を指すのか分からない。通貨はこの画面で変えられず、下書きの編集欄にも通貨の項目がないのに、別通貨で請求したい読者が次に何をすればよいかが書かれていない。そのまま下書きを作り、誤った通貨で進める恐れがある。",
+            "proposal": "例：「別の通貨で請求する場合は、この方法で下書きを作らないでください。見積書から入らずに請求書を新規作成すると通貨を選べます。品目と単価は、その通貨の金額で入力します。」採用前に、見積書を経由しない新規作成の入口の画面名を確認する。",
+            "evidence": "添付の原文の写しで確認。new-invoice-form.tsx L135（disabled={!!source}で、見積書を経由しない場合は選択可）。invoice-fields.tsx L46–118（編集欄に通貨の項目がない）。 https://github.com/seikoymgc/crm/blob/ac0701bcf638ffd470b70462ecfed02d067b67a1/src/app/(dashboard)/invoices/new/new-invoice-form.tsx"
+          },
+          {
+            "id": "P03",
+            "severity": "Major",
+            "quote": "[Revenue CRMのデモ](https://crm.consilegy.com/demos?edition=demo-b2b&lang=ja)で、見積書と請求書の画面を確かめられます。",
+            "reason": "デモ一覧ページは今回開けたが、「請求書」という語はなかった。審査資料でもデモのワークスペースには入れていない。請求書は2026-12-22公開の新しい機能で、デモ内で画面を開けること、edition=demo-b2bの指定が有効であることは確認できていない。",
+            "proposal": "デモに実際に入り、見積書と請求書の画面が開けることを記録する。または、demo-b2bの割り当てと請求書画面の利用可否を示す実装原文（src/lib/demo.tsなど）を添付して再審査する。確認できない場合は「見積書と請求書の画面を確かめられます」という断定を外し、デモへの案内だけにする。",
+            "evidence": "https://crm.consilegy.com/demos?edition=demo-b2b&lang=ja を2026-12-29にWebFetchで取得。標準版ほか業態別デモの案内はあるが、「見積書」「請求書」の語はない。認証後の画面は未確認。"
+          },
+          {
+            "id": "J13",
+            "severity": "Minor",
+            "quote": "案内は二重作成を禁止する仕組みではないため、途中まで作った下書きを忘れていないかを確認します。",
+            "reason": "案内に並ぶのは取消以外のすべての請求書で、発行済みも含む。確認対象を下書きだけにすると、二重請求の確認が抜けて読める。直前にリンクを開く指示があるためMinorとする。",
+            "proposal": "例：「案内は二重作成を禁止する仕組みではありません。発行済みの請求書と重ならないか、途中の下書きが残っていないかを確認します。」",
+            "evidence": "添付の原文の写し。invoices/new/page.tsx L24（.neq('status', 'void')）。"
+          },
+          {
+            "id": "J22",
+            "severity": "Minor",
+            "quote": "見積書で合意した品目を、請求書でもう一度入力する。",
+            "reason": "本文は敬体だが、冒頭の一文だけ常体になっている。場面を示す書き出しとしては成立するので、改善は任意。",
+            "proposal": "このままでもよい。そろえる場合は「見積書で合意した品目を、請求書でもう一度入力していませんか」ではなく、「見積書で合意した品目を、請求書でもう一度入力します。」とする。",
+            "evidence": "原稿の冒頭段落。表記の指摘のため外部確認は不要。"
+          },
+          {
+            "id": "J27",
+            "severity": "Minor",
+            "quote": "番号は「発行する」で発行したときに付くので、内容の確認前に番号を得るためだけに発行しないでください。",
+            "reason": "一文に「発行」が3回出て、「番号」も繰り返される。",
+            "proposal": "例：「番号は「発行する」を押したときに付きます。番号を得る目的だけで、内容の確認前に押さないでください。」",
+            "evidence": "原稿の第3節。採番の時点は304_invoices.sqlの冒頭コメント（L4–8）と一致。"
+          },
+          {
+            "id": "J28",
+            "severity": "Minor",
+            "quote": "この記事は、見積書を使う標準版・受託開発・制作向け・代理店向けの利用者が対象です。",
+            "reason": "「受託開発・制作」は一つの区分名だが、列挙の区切りにも「・」を使っているため、区分の切れ目が分かりにくい。",
+            "proposal": "「この記事は、標準版、受託開発・制作向け、代理店向けで見積書を使う方が対象です。」",
+            "evidence": "src/lib/editions/index.tsの写し（contractorのlabelは「受託開発・制作」）。"
+          }
+        ]
+      }
+    }
+  }
+}

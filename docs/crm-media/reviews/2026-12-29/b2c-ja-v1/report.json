@@ -1,0 +1,804 @@
+{
+  "created_at": "2026-12-28T22:12:57.922889+00:00",
+  "provider": "Claude Code",
+  "article": {
+    "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/src/content/crm-media/ja/audio-homework-has-no-play-button.md",
+    "sha256": "bb5a2d14e40b258259498fba6df17af51077a8bd09469485f20aecdb5397c66a"
+  },
+  "article_url": "https://consilegy.com/crm/media/b2c/audio-homework-has-no-play-button/",
+  "checklist": {
+    "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/media/content-ops/claude-review/checklist.md",
+    "sha256": "1fbedfaefb2ef3305071671fb1023963064b8646bbda4846f09277004e40f33c"
+  },
+  "evidence": [
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/b2c-evidence.md",
+      "sha256": "c5a29db4bce6efad9349ce7a86ca1a20d4dc55d0998741578d09a3a046e32328"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/review-context.md",
+      "sha256": "0b3d50f28885916a87e2050706e0ebd047eebac7d7919824f6c36af98398fd62"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/docs/crm-media/article-quality-checklist.md",
+      "sha256": "e55fe5fe440325b4d890741afdc48e0d0e98146d154f8a6baf511b062e199ab2"
+    }
+  ],
+  "images": [
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/covers/audio-homework-has-no-play-button.webp",
+      "sha256": "9f81e3a0fb0d343f2094a14988b64b964ac62dead1afe8f68060f326b0c7f858"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/public/images/crm/media/thumb/ja/audio-homework-has-no-play-button-2026a.webp",
+      "sha256": "20a88656def0c558eef458d1519e4d8809ee183e0050bc053218b701200a5d5b"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/preview-b2c-ja.jpg",
+      "sha256": "ffb4125f7a5676472b86f64bc1675462c33f7a19d169cf13be61f8be08373689"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/cover-comparison.jpg",
+      "sha256": "4e6de4ca9528a424b2941e64d02ad09c5f5437d31c2710597d83dc3a226401d2"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-29/thumb-comparison.jpg",
+      "sha256": "a038fe1dd339ac9109c2072101ce3d336d9fbb375c6a8069f4a892d22c0c333f"
+    }
+  ],
+  "completed": true,
+  "ai_clear": false,
+  "publication_authorized": false,
+  "phases": {
+    "facts": {
+      "session_id": "7f193ce5-d9b5-4386-ac91-57450728d4be",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 18,
+          "outputTokens": 11945,
+          "cacheReadInputTokens": 539202,
+          "cacheCreationInputTokens": 85833,
+          "webSearchRequests": 0,
+          "costUSD": 0.5167381999999999,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 4964,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 85833,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 139920,
+          "outputTokens": 14186,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 7,
+          "costUSD": 0.091085,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 6979,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "総合判定は「要修正」で、現状では公開不可です。CRM側の記述（UI文言、ボタンの表示条件と遷移先、最新20件、必要な権限、エラー時の扱い）は、添付のcommit ac0701bの原文と一致しました。これは写しとの照合で、非公開GitHubを今回再取得したものではありません。\n\n未解決の問題は次のとおりです。\n1. Major（F05）：LINE公式のチャットマニュアルでは、無料の範囲の保存期間は半年で、チャットは「オン」にする必要があります。記事はどちらにも触れず、古い提出もLINEで確認するよう案内しています。\n2. Major（F09）：受信した音声をLINE公式アカウントマネージャーで再生できることを、LINE側の資料で確認できませんでした。記事の核心にあたる操作です。\n3. Major（P02）：デモで「課題欄と確認状態の表示」を確かめられるという記述は、デモ内に入れず、デモのソースも添付がないため未確認です。\n4. Minor（F09）：未確認でもカードが出ない条件（表示は10枚まで、担当種別で絞り込み）の説明がありません。\n\n画像は提供された5点をすべて確認し、公開を妨げる問題はありませんでした。記事の公開URLは今回404で、公開前として想定どおりです。公開後の本番確認は別工程で、未実施です。原稿は変更していません。",
+        "assessments": [
+          {
+            "id": "F01",
+            "status": "問題なし",
+            "reason": "本文の数値は「最新20件」と「一件」です。20件はrender.ts L499のslice(0,20)と一致します。統計や金額はありません。"
+          },
+          {
+            "id": "F02",
+            "status": "問題なし",
+            "reason": "CRMの仕様は実装原文（URL・SHA・commit・取得日時2026-12-28の記録あり）と照合しました。写しでの照合で、Webでの再取得はしていません。LINE側の仕様の不足はF05とF09に記載します。"
+          },
+          {
+            "id": "F03",
+            "status": "問題なし",
+            "reason": "Revenue CRM、スクール版、LINE公式アカウントマネージャーの名称と、ボタン名「💬 LINE公式アカウントマネージャー」はrender.ts L907・L960と一致します。"
+          },
+          {
+            "id": "F04",
+            "status": "問題なし",
+            "reason": "date 2026-12-29はプレビューの公開日表示と一致します。CRMの提出日時は日本時間で表示され（render.ts L501・L941）、時系列の矛盾はありません。"
+          },
+          {
+            "id": "F05",
+            "status": "問題あり",
+            "reason": "LINE公式のチャットマニュアル（今回取得）にある保存期間（無料は半年）と、チャット「オン」の条件が本文にありません。F05のfindingを参照してください。"
+          },
+          {
+            "id": "F06",
+            "status": "問題なし",
+            "reason": "「音声が届いています」はrender.ts L971、「📩 届いた課題」はL991、「カルテを開く」「確認済みにする」はL973、「📩 課題の提出」はL452と一致します。"
+          },
+          {
+            "id": "F07",
+            "status": "問題なし",
+            "reason": "本文のリンクはデモURL1件です。今回取得でき、オンラインスクールのデモ入口（メールアドレスの入力が必要）であることを確認しました。入った先の内容はP02に記載します。chat.line.bizはLINEのログイン画面への302を確認しました。"
+          },
+          {
+            "id": "F08",
+            "status": "該当なし",
+            "reason": "「業界No.1」や「多くの企業が導入」に当たる優位性・普及の主張はありません。"
+          },
+          {
+            "id": "F09",
+            "status": "要確認",
+            "reason": "受信音声をLINE公式アカウントマネージャーで再生できることは、公式のチャットマニュアルにも検索結果にも明記がありませんでした。カードが出ない条件の説明不足もあります。F09の2件のfindingを参照してください。CRM側の説明は原文と一致します。"
+          },
+          {
+            "id": "F10",
+            "status": "問題なし",
+            "reason": "冒頭の先生の場面は、一般的な状況の描写として読めます。実在の事例、人物、実績、調査結果としては提示していません。"
+          },
+          {
+            "id": "F11",
+            "status": "問題なし",
+            "reason": "製品仕様の説明と、「そろえるのは…順番です」などの運用上の提案は区別して読めます。"
+          },
+          {
+            "id": "F12",
+            "status": "問題あり",
+            "reason": "LINE側で元の内容を確認できることを無条件に断定しています。根拠と条件の不足はF05とF09のfindingを参照してください。"
+          },
+          {
+            "id": "P01",
+            "status": "問題なし",
+            "reason": "タイトル「再生ボタンが見つからない」、見出し4件、本文の結論は矛盾しません。サムネイルの「再生ボタンがない」も同じ趣旨です。"
+          },
+          {
+            "id": "P02",
+            "status": "要確認",
+            "reason": "デモ内で課題欄と確認状態が表示されることは、今回確認できていません。P02のfindingを参照してください。LINE側の仕様の確認も未完了です（F05・F09）。"
+          },
+          {
+            "id": "P03",
+            "status": "問題なし",
+            "reason": "本文とfrontmatterに仮置きや未記入はありません。未確認の事項はP02とF09で扱います。"
+          },
+          {
+            "id": "P04",
+            "status": "問題なし",
+            "reason": "外部の文章の引用や転載はありません。表紙はRecraftで生成した業務イメージと記録されており、実顧客や製品画面の証拠としては使っていません。生成サービスの利用条件は今回確認していません。"
+          },
+          {
+            "id": "P05",
+            "status": "問題なし",
+            "reason": "frontmatterのsourcesに実装ファイルを記録しています。F05の修正でLINEの保存期間を追記する場合は、公式マニュアルへの参照も加えてください。"
+          },
+          {
+            "id": "P06",
+            "status": "問題なし",
+            "reason": "表紙、見出し入りサムネイル、プレビュー、比較画像2点をReadで確認しました。イヤホンを着けてスマートフォンを持つ人物は音声の確認という主題に合い、顔や手の破綻、文字切れはありません。直近の画像と比べても極端な構図の反復はありません。見出し・著者・CTAは原稿と整合し、プレビューの「CRM（顧客管理システム）」は用語の補足です。H1が「再／生ボタン」で折り返すのは任意の改善点です。製品画面の画像は本文にありません。alt空とaria-hiddenは画像からは確認できず、資料の記載によります。"
+          },
+          {
+            "id": "P07",
+            "status": "問題なし",
+            "reason": "本人の見解や意図を追加した記述はありません。著者はRevenue CRM CS担当という組織名義で、本人監修の表示はありません。"
+          },
+          {
+            "id": "P08",
+            "status": "問題なし",
+            "reason": "体験談、実績、顧客事例の記述はありません。CRMの機能はいずれも添付の原文にあります。"
+          },
+          {
+            "id": "P09",
+            "status": "問題なし",
+            "reason": "「中身を保存していない」「聞いてから確認済み」は複数回出ますが、導入、手順、まとめの役割があり、公開を妨げる重複ではありません。既刊の全文展開・確認取消・未確認一覧の記事とは主題が異なります。"
+          },
+          {
+            "id": "P10",
+            "status": "問題なし",
+            "reason": "組織名義の製品解説として、敬体で一貫しています。本人確認済みとは表示していません。本人による確認はしていません。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "F05",
+            "severity": "Major",
+            "quote": "すでに確認済みにした提出は、未確認の一覧から外れます。対象の生徒を開き、「📩 課題の提出」で日時と形式を探してください。音声の行には、同じくLINE側で確認する案内が出ます。",
+            "reason": "LINE公式のチャットマニュアルは、テキスト、コンテンツメッセージ、ファイルの保存期間を「無料範囲では半年、チャットProオプションでは5年間」としています。CRMのカルテには、それより古い提出の行が残り得ます。その場合、案内どおりにLINEを開いても音声を確認できないおそれがあります（音声はコンテンツメッセージに含まれると解されますが、ページに「音声」の明記はありません）。同じマニュアルは、チャットの利用には「オン」にする必要があるとしており、この前提も本文にありません。",
+            "proposal": "LINE側の節に前提と制約を追記してください。案：「LINE側のチャット機能がオンになっていることが前提です。チャットの保存期間は、無料の範囲では半年、チャットProオプションでは5年間とされています（2026年12月29日確認）。古い提出は、LINE側で確認できないことがあります。」あわせて公式マニュアルへのリンクを付けてください。",
+            "evidence": "https://www.lycbiz.com/jp/manual/OfficialAccountManager/chats/ と https://www.lycbiz.com/jp/service/line-official-account/chat-pro-option/ を2026-12-29にWebFetchで取得しました（要約取得）。後者は無料の保存期間を6か月、履歴のダウンロードを不可としています。"
+          },
+          {
+            "id": "F09",
+            "severity": "Major",
+            "quote": "音声の中身はCRMに保存していないため、LINE公式アカウントマネージャーで元の内容を確認します。",
+            "reason": "CRMの実装原文で分かるのは、CRMがそう案内することまでです。生徒から届いた音声を、LINE公式アカウントマネージャー（Web版チャット）で再生して聞けることは、LINE側の一次資料で確認できていません。記事の核心にあたる操作です。これは誤りと確認したものではなく、未確認です。",
+            "proposal": "LINEの公式資料、または実際の管理画面で、受信音声の再生かダウンロードの方法を確認してください。取得元、日時、画面などの記録を添えて再審査に出してください。再生にダウンロードなどの操作が要る場合は、確認した内容だけを手順3に反映してください。",
+            "evidence": "https://www.lycbiz.com/jp/manual/OfficialAccountManager/chats/ には、今回の取得範囲で音声の扱いの記載がありませんでした。日本語と英語のWeb検索でも、受信音声の再生を説明する公式ページは見つかりませんでした（2026-12-29）。"
+          },
+          {
+            "id": "P02",
+            "severity": "Major",
+            "quote": "で、スクール版の課題欄と確認状態の表示を確かめられます。",
+            "reason": "デモの入口ページは確認できましたが、中に入るにはメールアドレスの入力が必要で、課題欄や確認状態が現在表示されるかは確認していません。資料でも認証済みワークスペースには入れておらず、デモのサンプルデータの原文も添付されていません。既刊記事の記述は、現在の内容の一次証拠にはなりません。",
+            "proposal": "デモのサンプルデータを定義するソース（commit・行付き）か、現在のデモ画面の取得記録を添付して再審査してください。用意できない場合は、表示内容を約束しない文にします。例：「[Revenue CRMのデモ](リンクは現行のまま)で、スクール版の画面を確かめられます。」",
+            "evidence": "https://crm.consilegy.com/demos?edition=demo-school&lang=ja を2026-12-29に取得し、オンラインスクールのデモがあることと、メールアドレスの入力が必要なことまで確認しました。デモ内の画面は未確認です。"
+          },
+          {
+            "id": "F09",
+            "severity": "Minor",
+            "quote": "ホームや「タスク」の「📩 届いた課題」には、対象となる未確認の提出が並びます。",
+            "reason": "未確認の提出でもカードが見えない場合があります。一度に表示するのは10枚までで、担当している生徒については担当種別に合わない提出が除かれます。本文は、確認済みで外れる場合しか説明していません。「対象となる」だけでは、この条件が読者に伝わりません。",
+            "proposal": "次の一文を追加してください。「カードは一度に10枚まで表示し、担当している種別によっても表示される提出が変わります。未確認でも見当たらなければ、生徒のカルテを確認してください。」",
+            "evidence": "添付原文 https://github.com/seikoymgc/crm/blob/ac0701bcf638ffd470b70462ecfed02d067b67a1/src/school-app/lib/render.ts のL922（INBOX_VISIBLE = 10）、L962、L2213–2236（scopeToMyTypes）を写しで照合しました。"
+          }
+        ]
+      }
+    },
+    "editorial": {
+      "session_id": "f6a06365-c187-4c1f-b194-f02cd582aa52",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 18,
+          "outputTokens": 10498,
+          "cacheReadInputTokens": 533970,
+          "cacheCreationInputTokens": 84024,
+          "webSearchRequests": 0,
+          "costUSD": 0.494509,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 3564,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 84024,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 141674,
+          "outputTokens": 12788,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 7,
+          "costUSD": 0.09056139999999999,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 6892,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "編集レビューの判定は「要修正」です。未解決のMajorが2件（C08、S08）あり、うちS08は要確認です。Minorは2件です。\n\n- **C08（Major）:** LINE側で音声を確認するための条件が抜けています。LINEヤフーの公式マニュアル（今回取得）には、チャットを「オン」にする必要があること、保存期間が無料の範囲で半年であることが書かれています。CRMに提出の行が残っていても、LINE側で中身を開けるとは限りません。\n- **S08（Major・要確認）:** 受信した音声をLINE公式アカウントマネージャーのチャットで再生できることは、一次情報で確認できませんでした。記事の中心となる操作なので、実機か公式資料で確かめてください。誤りだと分かったわけではありません。\n- **Minor:** カードが見当たらない他の原因の説明（R05）と、意味の取りにくい一文（S11）の2点です。\n\n**CRMの操作の記述:** 案内文、ボタンが出る条件、最新20件、確認済みの権限、エラー時の扱いは、添付された原典の写し（commit ac0701b、取得日時の記録あり）と一致しました。GitHubの再取得はしていません。\n\n**画像とプレビュー:** 表紙、サムネイル、比較画像2枚、プレビューは実物を開いて確認し、公開を妨げる破綻はありませんでした。本番への反映確認は公開後の別工程で、未実施です。",
+        "assessments": [
+          {
+            "id": "S01",
+            "status": "問題なし",
+            "reason": "題名の「再生ボタンが見つからない」に対し、冒頭と全章がCRMに中身がないことと確認場所を扱っている。サムネイルの「再生ボタンがない」も本文と矛盾しない。"
+          },
+          {
+            "id": "S02",
+            "status": "問題なし",
+            "reason": "2段落目で、CRMに音声を保存せずLINE側で確認するという答えを示している。"
+          },
+          {
+            "id": "S03",
+            "status": "問題なし",
+            "reason": "未提出ではないこと、LINE側での照合、カルテ、最初の行動の順で、知りたい情報が先に来る。前提条件の欠落はC08で扱う。"
+          },
+          {
+            "id": "S04",
+            "status": "問題なし",
+            "reason": "切り分け、確認手順、カードがない場合、行動の順につながっている。"
+          },
+          {
+            "id": "S05",
+            "status": "問題なし",
+            "reason": "各章の役割は分かれている。CRMに中身がないという説明の再登場は短く、文脈上必要な範囲。"
+          },
+          {
+            "id": "S06",
+            "status": "問題なし",
+            "reason": "中心となる照合の章に手順、注意、ボタンが出ない場合があり、分量は役割に見合う。"
+          },
+          {
+            "id": "S07",
+            "status": "問題なし",
+            "reason": "手順の番号リストがある章と説明の章があり、同じ型の反復はない。"
+          },
+          {
+            "id": "S08",
+            "status": "要確認",
+            "reason": "本文は「LINE側で音声を確認する」を前提にしているが、OA Managerのチャットで受信音声を再生できることは今回の調査で一次確認できなかった。CRM内の案内文は、LINE側の再生仕様の根拠にはならない。S08のfindingを参照。"
+          },
+          {
+            "id": "S09",
+            "status": "問題なし",
+            "reason": "再生ボタンがないことと未提出を明確に分けており、因果の混同はない。"
+          },
+          {
+            "id": "S10",
+            "status": "問題なし",
+            "reason": "冒頭は具体的な場面から入り、一般論の前置きはない。"
+          },
+          {
+            "id": "S11",
+            "status": "問題あり",
+            "reason": "カルテの章の末尾の一文が抽象的で、結論に寄与していない（S11のfinding、Minor）。"
+          },
+          {
+            "id": "S12",
+            "status": "問題なし",
+            "reason": "末尾は一件を最後まで確認する行動と、担当間でそろえる順番を示し、単なる要約ではない。"
+          },
+          {
+            "id": "C01",
+            "status": "問題なし",
+            "reason": "「さまざま」「多くの」などの曖昧語の多用はない。"
+          },
+          {
+            "id": "C02",
+            "status": "問題なし",
+            "reason": "画面名、ボタン名、最新20件、4段階の手順がある。20件はrender.tsのslice(0,20)と一致する。"
+          },
+          {
+            "id": "C03",
+            "status": "問題なし",
+            "reason": "届いた表示と聞き終えたことの区別、LINE側のアクセス権、同じような名前の生徒の注意など、実務上の示唆がある。"
+          },
+          {
+            "id": "C04",
+            "status": "問題なし",
+            "reason": "提出記録と中身の確認場所を分けて考える分析がある。体験の創作はなく、著者は組織名義。"
+          },
+          {
+            "id": "C05",
+            "status": "問題なし",
+            "reason": "既刊の全文展開の記事にもメディア提出の注意書きはあるが、本稿はカード、LINE、確認済みまでの往復とカルテでの探し方を独立して扱っている。"
+          },
+          {
+            "id": "C06",
+            "status": "問題なし",
+            "reason": "冒頭の場面と手順は理解を助ける。実話や実績としては示していない。"
+          },
+          {
+            "id": "C07",
+            "status": "問題なし",
+            "reason": "架空の教室や人物を実話として紹介していない。表紙は操作の実証として使っておらず、altは空と申告されている。"
+          },
+          {
+            "id": "C08",
+            "status": "問題あり",
+            "reason": "権限、20件の上限、保存エラーの扱いはあるが、LINE側のチャット設定と保存期間の制約がない（C08のfinding、Major）。"
+          },
+          {
+            "id": "C09",
+            "status": "問題なし",
+            "reason": "教室の担当者向けの深さで、内部実装の説明は持ち込んでいない。"
+          },
+          {
+            "id": "C10",
+            "status": "問題なし",
+            "reason": "再生できない理由（CRMに中身を保存していない）を示し、render.tsのmediaNoteとinboxCardsの案内文と一致する。"
+          },
+          {
+            "id": "C11",
+            "status": "問題なし",
+            "reason": "番号手順、ボタンがない場合の対応、エラー時の判断がある。確認済みの権限はreview/route.tsのlesson/can_editと一致する。"
+          },
+          {
+            "id": "R01",
+            "status": "問題なし",
+            "reason": "スクール版で課題を確認する先生と担当者が対象だと、冒頭と本文から分かる。"
+          },
+          {
+            "id": "R02",
+            "status": "問題なし",
+            "reason": "どこで確認するか、未提出かどうか、という疑問に答えている。LINE側の条件はC08とS08で扱う。"
+          },
+          {
+            "id": "R03",
+            "status": "問題なし",
+            "reason": "冒頭2段落で、再提出を頼む前に確かめるという価値が伝わる。"
+          },
+          {
+            "id": "R04",
+            "status": "問題なし",
+            "reason": "短く、離脱を招くほどの冗長さはない。"
+          },
+          {
+            "id": "R05",
+            "status": "問題あり",
+            "reason": "カードが見当たらない原因が確認済みの場合しか示されていない（R05のfinding、Minor）。LINE側の前提条件の欠落はC08のfindingを参照。"
+          },
+          {
+            "id": "R06",
+            "status": "問題なし",
+            "reason": "CRM、LINE公式アカウントマネージャー、カルテは文脈で理解できる。プレビューでは原稿にない「（顧客管理システム）」の補足が表示されている。ビルド時の用語補足と推定するが、意味の相違はない。"
+          },
+          {
+            "id": "R07",
+            "status": "問題なし",
+            "reason": "テキスト課題と音声などの確認場所の比較と、番号手順が理解を助ける。"
+          },
+          {
+            "id": "R08",
+            "status": "問題なし",
+            "reason": "4つの見出しだけで、未提出とは別、LINEで照合、カルテを見る、一件確認する、という流れが分かる。"
+          },
+          {
+            "id": "R09",
+            "status": "問題なし",
+            "reason": "見出しが状況別で、探しやすいことをプレビューで確認した。"
+          },
+          {
+            "id": "R10",
+            "status": "問題なし",
+            "reason": "今日の音声を一件選び、聞いてから確認済みを残すという行動が明確。"
+          },
+          {
+            "id": "R11",
+            "status": "問題なし",
+            "reason": "末尾にデモへの導線がある。デモURLは今回開け、ログイン不要でメール入力と業態選択で入ると記載されていて、記事下のCTAと一致する。認証後の画面は確認していない。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "C08",
+            "severity": "Major",
+            "quote": "音声の中身はCRMに保存していないため、LINE公式アカウントマネージャーで元の内容を確認します。",
+            "reason": "LINE側で確認できる条件が書かれていない。公式マニュアルでは、チャットの利用には「オン」の設定が必要で、テキスト・画像やビデオなどのコンテンツメッセージ・ファイルの保存期間は無料の範囲で半年（チャットProオプションは5年）とされている。CRMには提出の行が残るため、特にカルテから古い音声を探す読者は、LINE側にも必ず残っていると誤解しうる。",
+            "proposal": "「LINE側で、生徒と提出日時を照合する」の章に次の趣旨を追記する。「LINE側でチャットを使うには、応答設定でチャットを『オン』にしておく必要があります。チャットの保存期間は無料の範囲では半年、チャットProオプションでは5年です（LINEヤフーの公式マニュアル、2026年12月29日確認）。古い提出は、CRMに記録があってもLINE側で開けないことがあります。」公式マニュアルへのリンクも付ける。音声は期間の説明で個別に名指しされていないため、音声固有の日数は書かない。チャットがオフだった期間の受信分の扱いは未確認なので断定しない。",
+            "evidence": "https://www.lycbiz.com/jp/manual/OfficialAccountManager/chats/ （2026-12-29にWebFetchで取得。「チャットを利用するにはチャットを「オン」にする必要があります」「保存期間は無料範囲では半年、チャットProオプションでは5年間です」）。補足として https://developers.line.biz/ja/docs/messaging-api/receiving-messages/ に「ユーザーが送ったコンテンツは一定期間後、自動的に削除されます」とある（Messaging APIでの取得についての記述）。"
+          },
+          {
+            "id": "S08",
+            "severity": "Major",
+            "quote": "3. 開いたLINE側で対象の生徒のチャットを探し、日時を照合して音声を確認する。",
+            "reason": "記事の核心は「CRMで再生できない音声はLINE側で聞ける」ことだが、LINE公式アカウントマネージャーのチャットで受信音声を再生できるという一次情報を確認できなかった。添付の原典はCRMの案内文を示すだけで、LINE側の再生仕様は裏づけない。誤りだと確認したわけではない。",
+            "proposal": "実際の公式アカウントで受信した音声を、chat.line.biz（PCブラウザ）で再生できるか確かめ、日時、端末、結果を記録するか、LINEの公式資料を添付する。PCで再生できずスマートフォンの管理アプリが必要な場合は、手順をその結果に合わせて直す。確認が取れるまで公開しない。",
+            "evidence": "未確認。2026-12-29に日英でWeb検索し、公式マニュアル https://www.lycbiz.com/jp/manual/OfficialAccountManager/chats/ も取得したが、受信音声の再生に関する記述はなかった。https://chat.line.biz/ はログイン画面へ転送されるため、画面は確認していない。"
+          },
+          {
+            "id": "R05",
+            "severity": "Minor",
+            "quote": "すでに確認済みにした提出は、未確認の一覧から外れます。",
+            "reason": "この章は「カードが見当たらなければ」と始まるが、理由は確認済みしか挙げていない。実装では、担当する種別で一覧が絞られ、最初に表示するカードは10枚までである。読者が、誰かが確認済みにしたと思い込む可能性がある。カルテを見る対処は有効なので、公開を妨げる指摘ではない。",
+            "proposal": "「担当の種別が違う場合や、未確認が多く一覧に出きっていない場合も、カードが見当たらないことがあります。カルテで確認状態を確かめてください。」の趣旨を一文加える。",
+            "evidence": "添付原典 src/school-app/lib/render.ts（commit ac0701b）の scopeToMyTypes（L2213–2219）と、INBOX_VISIBLE = 10（L922、L962）。写しでの照合で、GitHubは再取得していない。"
+          },
+          {
+            "id": "S11",
+            "severity": "Minor",
+            "quote": "形式によって確認する場所を分けると、画面を行き来する理由がはっきりします。",
+            "reason": "「理由がはっきりします」は読者の判断や行動につながらず、意味が取りにくい。",
+            "proposal": "この一文を削除するか、「テキストはCRMで読み、音声・写真・動画・ファイルはLINE側で確認します。」のように行動として言い切る。",
+            "evidence": "本文の論理にもとづく指摘。形式による扱いの違いは、添付原典 render.ts の mediaNote と inboxCards で確認した。"
+          }
+        ]
+      }
+    },
+    "copy": {
+      "session_id": "78c82629-c85d-428d-ac54-1012da31055f",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 10,
+          "outputTokens": 14123,
+          "cacheReadInputTokens": 217850,
+          "cacheCreationInputTokens": 78911,
+          "webSearchRequests": 0,
+          "costUSD": 0.478679,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 6856,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 78911,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 62515,
+          "outputTokens": 7249,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 4,
+          "costUSD": 0.049876000000000004,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 3240,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "総合判定は要修正です。Majorが1件、要確認が2項目（P02・P06）あり、公開条件を満たしません。\n\n【Major】音声はCRMに残らないのに、LINE側の履歴に保存期間があることが書かれていません。LINEヤフー for Businessの公式ページは、無料プランの履歴保存を6か月としています（今回Webで取得）。\n\n【要確認】\n・デモで「課題欄と確認状態の表示」を確かめられるかは未確認です。\n・指定されたサムネイル実物のパスは「File does not exist」で開けませんでした。比較画像とプレビュー内の表示だけ確認しています。\n\n【照合できた点】画面文言、ボタンの表示条件、個別トークへ直接飛ばないこと、最新20件、権限（lesson/can_edit）、テキスト以外の中身を保存しないことは、添付のCRM原典の写し（commit ac0701b、2026-12-28取得記録）と一致しました。非公開GitHubからの再取得はしていません。\n\n【Minor】敬体と常体の混在、「トーク」と「チャット」の揺れ、重複、意味の取りにくい一文、サムネイル見出しと記事タイトルの違い、H1の改行位置などです。これらだけなら公開を妨げません。\n\n著者は組織名義で、本人監修や実体験の創作はありません。公開後の本番反映確認は別工程で、今回は実施していません。",
+        "assessments": [
+          {
+            "id": "J01",
+            "status": "問題なし",
+            "reason": "「ではないでしょうか」「と言えるでしょう」は本文にありません。"
+          },
+          {
+            "id": "J02",
+            "status": "問題なし",
+            "reason": "定型の締めはなく、末尾は行動の提示とデモ導線です。"
+          },
+          {
+            "id": "J03",
+            "status": "問題なし",
+            "reason": "不要な時代背景の導入はなく、冒頭は具体的な場面です。"
+          },
+          {
+            "id": "J04",
+            "status": "問題なし",
+            "reason": "「また」「さらに」「加えて」の連続はありません。"
+          },
+          {
+            "id": "J05",
+            "status": "問題なし",
+            "reason": "「重要」「大切」「ポイント」の反復はありません。"
+          },
+          {
+            "id": "J06",
+            "status": "問題なし",
+            "reason": "過剰な丁寧さや共感表現はありません。"
+          },
+          {
+            "id": "J07",
+            "status": "問題なし",
+            "reason": "誇張表現はありません。"
+          },
+          {
+            "id": "J08",
+            "status": "問題あり",
+            "reason": "第3章末尾の「理由がはっきりします」の文が不自然です。J08のfindingを参照。"
+          },
+          {
+            "id": "J09",
+            "status": "問題なし",
+            "reason": "同じ文型の目立つ連続はありません。内容の反復はJ16で扱います。"
+          },
+          {
+            "id": "J10",
+            "status": "問題なし",
+            "reason": "各段落で「ます」「です」「ません」「ください」が交じり、不自然な3連続はありません。"
+          },
+          {
+            "id": "J11",
+            "status": "問題なし",
+            "reason": "長めの文はありますが、読解を妨げるものはありません。"
+          },
+          {
+            "id": "J12",
+            "status": "問題なし",
+            "reason": "一文への主張の詰め込みは目立ちません。"
+          },
+          {
+            "id": "J13",
+            "status": "問題なし",
+            "reason": "主語と述語の対応を全段落で確認し、破綻はありません。"
+          },
+          {
+            "id": "J14",
+            "status": "問題あり",
+            "reason": "カードが消えた場面の「カードに」が何を指すか不明で、「届いた印」も未定義です。J14の2件を参照。"
+          },
+          {
+            "id": "J15",
+            "status": "問題なし",
+            "reason": "目立つ冗長表現はありません。"
+          },
+          {
+            "id": "J16",
+            "status": "問題あり",
+            "reason": "最終章が番号手順をほぼ繰り返しています。J16のfindingを参照。"
+          },
+          {
+            "id": "J17",
+            "status": "問題なし",
+            "reason": "体言止めや疑問形の多用はありません。"
+          },
+          {
+            "id": "J18",
+            "status": "問題なし",
+            "reason": "原稿に機械的な一文改行はありません。"
+          },
+          {
+            "id": "J19",
+            "status": "問題なし",
+            "reason": "段落は意味のまとまりで区切られています。"
+          },
+          {
+            "id": "J20",
+            "status": "問題なし",
+            "reason": "箇条書きは操作の4手順だけです。"
+          },
+          {
+            "id": "J21",
+            "status": "問題なし",
+            "reason": "誤字脱字や変換ミスは見つかりませんでした。"
+          },
+          {
+            "id": "J22",
+            "status": "問題あり",
+            "reason": "冒頭段落で常体と敬体が混在しています。J22のfindingを参照。"
+          },
+          {
+            "id": "J23",
+            "status": "問題あり",
+            "reason": "「トーク」と「チャット」が混在しています。J23のfindingを参照。"
+          },
+          {
+            "id": "J24",
+            "status": "問題なし",
+            "reason": "「一件」は慣用的な言い方で、件数の「20件」と使い分けても支障ありません。"
+          },
+          {
+            "id": "J25",
+            "status": "問題なし",
+            "reason": "「Revenue CRM」「LINE公式アカウントマネージャー」の表記は一貫し、原典のボタン文言と一致します。"
+          },
+          {
+            "id": "J26",
+            "status": "問題なし",
+            "reason": "用語は教室の担当者向けとして適切です。プレビューでは「CRM（顧客管理システム）」と補足されています。"
+          },
+          {
+            "id": "J27",
+            "status": "問題なし",
+            "reason": "文内の二重表現はありません。"
+          },
+          {
+            "id": "J28",
+            "status": "問題なし",
+            "reason": "句読点とかぎ括弧は統一されています。"
+          },
+          {
+            "id": "P01",
+            "status": "問題あり",
+            "reason": "サムネイル内の見出しが記事タイトルと異なります（Minor）。見出しと本文の内容は対応しています。原稿にない「（顧客管理システム）」がプレビューにありますが、意味は変わらないビルド側の補足とみられます。"
+          },
+          {
+            "id": "P02",
+            "status": "要確認",
+            "reason": "固有名詞と数値（20件）は原典の写しと一致し、chat.line.biz はLINEビジネスIDの認可画面へ302転送されることを確認しました。デモ内の課題欄は確認できていません。P02のfindingを参照。"
+          },
+          {
+            "id": "P03",
+            "status": "問題あり",
+            "reason": "LINE側でいつでも音声を確認できるように読め、保存期間の条件がありません。P03のfindingを参照。"
+          },
+          {
+            "id": "P04",
+            "status": "問題なし",
+            "reason": "他者の文章の引用や転載はありません。写真は提供記録上、Recraftで生成した業務イメージで、実在の顧客や提出物とは表示していません。"
+          },
+          {
+            "id": "P05",
+            "status": "問題なし",
+            "reason": "製品仕様は自社実装が根拠で、frontmatterに参照ファイルがあります。LINE保存期間を追記する場合は、P03の公式ページを出典として添えてください。"
+          },
+          {
+            "id": "P06",
+            "status": "要確認",
+            "reason": "表紙実物は開き、イヤホンを着けスマートフォンを持つ人物で主題に合うことを確認しました。比較画像とプレビューに大きな不自然さはありません。サムネイル実物は指定パスで開けず、一覧・OGPで同じURLを使うかも未確認です。製品画面の掲載はありません。"
+          },
+          {
+            "id": "P07",
+            "status": "問題なし",
+            "reason": "本人の発言や見解を引用・改変した箇所はなく、内容は実装の説明と一般的な運用提案の範囲です。"
+          },
+          {
+            "id": "P08",
+            "status": "問題なし",
+            "reason": "冒頭の場面は一般的な状況説明で、実話、実績、体験談の主張はありません。"
+          },
+          {
+            "id": "P09",
+            "status": "問題なし",
+            "reason": "既刊の全文展開・確認取消・未確認一覧の記事とは、主題（音声を聞く場所をたどる）が区別できます。記事内の反復はJ16のMinorとして扱います。"
+          },
+          {
+            "id": "P10",
+            "status": "問題なし",
+            "reason": "著者表示は「Revenue CRM CS担当」の組織名義で、本人執筆や人間監修とは表示していません。本人確認済みとは判断していません。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "P03",
+            "severity": "Major",
+            "quote": "音声の中身はCRMに保存していないため、LINE公式アカウントマネージャーで元の内容を確認します。",
+            "reason": "CRMに音声がない以上、確認できるかはLINE側の履歴の残り方に左右されます。公式ページではチャット履歴の保存は無料プランで6か月、チャットProオプションで最長5年で、対象にコンテンツメッセージが含まれます（音声という語の明記はありません）。本文は条件を示さず、古いカルテの行からもLINEで確認するよう案内しています。期限後に音声を探し続けたり、聞かないまま後回しにして失ったりするおそれがあります。あわせて、教室側のチャット設定がオフの場合の扱いは、今回の公式マニュアルでは確認できませんでした。",
+            "proposal": "第2章に次の趣旨を追記し、出典リンクを付けてください。「LINE側のチャット履歴には保存期間があります（公式案内では、無料プランは6か月、チャットProオプションは最長5年）。期間を過ぎると確認できなくなることがあるため、届いた音声は早めに聞いてください。」チャット設定の前提は、公式情報で確認できた場合だけ書いてください。",
+            "evidence": "https://www.lycbiz.com/jp/service/line-official-account/chat-pro-option/ （今回WebFetchで取得）。応答設定は https://www.lycbiz.com/jp/manual/OfficialAccountManager/account-settings_response/ に、オフ時の受信確認についての記載がありませんでした。"
+          },
+          {
+            "id": "P02",
+            "severity": "Major",
+            "quote": "で、スクール版の課題欄と確認状態の表示を確かめられます。",
+            "reason": "デモの一覧ページには課題欄の記載がありません。認証後の画面には入れておらず、添付原典にもデモデータ（demo.ts）がないため、音声の提出や確認状態が実際に表示されるか裏付けがありません。これは誤りと確定したものではなく、未確認です。",
+            "proposal": "デモの課題欄の画面記録、またはデモデータの原文（取得元・日時つき）を添付して再審査してください。確認できない場合は、「スクール版のデモを開けます」など、確認できる範囲の表現にしてください。",
+            "evidence": "https://crm.consilegy.com/demos?edition=demo-school&lang=ja を今回WebFetchで取得し、課題欄の記載がないことを確認しました。デモ内部は未確認です。review-context.mdにも、認証済みワークスペースに入れなかったと記録されています。"
+          },
+          {
+            "id": "P06",
+            "severity": "Minor",
+            "quote": "音声課題が届いたのに、再生ボタンが見つからない",
+            "reason": "プレビューの記事冒頭のH1が「再／生ボタン」と、単語の途中で改行されています。またサムネイル実物は指定パスで開けず、比較画像とプレビュー内の表示でしか確認できていません。",
+            "proposal": "タイトルの改行位置を調整してください（読点の後で折るなど）。サムネイル実物を開けるパスで再提出し、一覧・記事冒頭・OGが同じURLであることの記録も添えてください。",
+            "evidence": "preview-b2c-ja.jpgを今回Readで確認。public/images/crm/media/thumb/ja/audio-homework-has-no-play-button-2026a.webp はReadで「File does not exist」でした。"
+          },
+          {
+            "id": "P01",
+            "severity": "Minor",
+            "quote": "音声課題が届いたのに、再生ボタンが見つからない",
+            "reason": "サムネイル内の見出しは「再生ボタンがない」です。記事は「ボタンがCRMにない」場合を説明しているので誤りではありませんが、一覧・OGと記事タイトルの言い回しがそろっていません。",
+            "proposal": "意図した短縮でなければ、サムネイルを「再生ボタンが見つからない」にそろえてください。",
+            "evidence": "thumb-comparison.jpgとpreview-b2c-ja.jpgを今回Readで確認しました。"
+          },
+          {
+            "id": "J14",
+            "severity": "Minor",
+            "quote": "ホームや「タスク」のカードに「カルテを開く」があれば、そこから進めます。",
+            "reason": "直前の見出しは「カードが見当たらなければ」で、確認済みの提出はカードが一覧から消えると説明しています。そのため、どのカードのボタンを指すのか分かりません。",
+            "proposal": "「カードが残っている提出なら、「カルテを開く」からも進めます。消えた場合は「生徒」から対象の生徒を開きます。」としてください。",
+            "evidence": "添付原典render.ts L969–973（カルテを開くは届いた課題のカード内）とL987–989（未確認だけを表示）。"
+          },
+          {
+            "id": "J14",
+            "severity": "Minor",
+            "quote": "担当者間でそろえるのは、「届いた印を見た」ではなく「中身を聞いてから、CRMに確認済みを残す」という順番です。",
+            "reason": "「届いた印」は本文のほかの箇所にない言い方で、何を指すかが曖昧です。また「見た」は順番ではないため、対比も崩れています。",
+            "proposal": "「担当者間では、「届いた表示を見た」だけで済ませず、中身を聞いてからCRMに確認済みを残す、という順番をそろえます。」",
+            "evidence": "本文内の照合による指摘です。"
+          },
+          {
+            "id": "J08",
+            "severity": "Minor",
+            "quote": "形式によって確認する場所を分けると、画面を行き来する理由がはっきりします。",
+            "reason": "「分けると理由がはっきりする」という因果が分かりにくく、翻訳調です。読者が何をすればよいかも伝わりません。",
+            "proposal": "「テキストはCRMで読み、それ以外はLINE側で確認する、と形式で分けて覚えてください。」",
+            "evidence": "添付原典render.ts L506–508、L955–957。"
+          },
+          {
+            "id": "J16",
+            "severity": "Minor",
+            "quote": "今日届いた音声を一件選び、CRMの生徒名・日時からLINEの元の提出へたどってください。確認できたらCRMに戻り、同じ提出を確認済みにします。",
+            "reason": "第2章の4手順をほぼ繰り返しています。「CRMに保存していない」という説明も複数回出ます。",
+            "proposal": "最終章は「今日届いた音声を一件、上の手順で最後まで確認してください」と短くし、権限と保存失敗の注意を中心にしてください。",
+            "evidence": "本文内の照合による指摘です。"
+          },
+          {
+            "id": "J22",
+            "severity": "Minor",
+            "quote": "先生が課題の一覧を開くと、「音声が届いています」と出ている。けれど、カードに再生ボタンがありません。",
+            "reason": "同じ段落で「出ている」「再生されない」の常体と、「ありません」の敬体が混在しています。",
+            "proposal": "場面描写を意図した文体でなければ、「出ています」「再生されません」にそろえてください。",
+            "evidence": "本文内の照合による指摘です。"
+          },
+          {
+            "id": "J23",
+            "severity": "Minor",
+            "quote": "は、対象生徒のトークへ直接飛ぶボタンではありません。",
+            "reason": "同じものを、ここでは「トーク」、手順や案内文では「チャット」と呼んでいます。",
+            "proposal": "「対象の生徒のチャットへ直接飛ぶボタンではありません」にそろえてください。",
+            "evidence": "添付原典render.ts L905の画面文言は「チャット」です。"
+          }
+        ]
+      }
+    }
+  },
+  "error": "[Errno 2] No such file or directory: '/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261229/src/content/crm-media/ja/audio-homework-has-no-play-button.md'"
+}

@@ -13,12 +13,13 @@ help_slug: "（記事なし。操作動画台本6「最初にONにする自動�
 video: "6"
 sources: "lib/revops/recommend.ts / lib/revops/catalog.ts / app/(dashboard)/automations/diagnosis-card.tsx / src/lib/revops/recommend.ts / src/lib/revops/status.ts / src/lib/revops/catalog.ts / src/lib/editions/index.ts / src/app/(dashboard)/automations/diagnosis-card.tsx / src/app/(dashboard)/automations/automations-view.tsx"
 date: 2026-09-28
-updated: 2026-11-20
+updated: 2026-12-28
 featured: 2
 author: "Revenue CRM CS担当"
 ---
 顧客管理システムの管理者になった人が、ワークフローの一覧を前に固まる。どれも便利そうに見えて、どれが自分の会社に要るのか分からない。避けたいのは、何もONにできないまま時間がたつことと、良さそうなものを全部ONにして、通知を確かめる負担を増やすことです。
 
+Revenue CRMでは、自動化の画面で4つの質問に答えると、最初にONにする自動化が多くても8本に絞られて出ます。
 
 ## 自動化は、増やすより減らす方が難しい
 

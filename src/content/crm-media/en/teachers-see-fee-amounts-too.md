@@ -10,12 +10,14 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/authz.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/permissions/route.ts / src/app/api/school-app/copilot/route.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/demo-seed.ts / supabase/migrations/194_school_beyonders_copy.sql / src/school-app/lib/html-en.ts / src/app/school/page.tsx"
 date: 2026-10-07
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 In most small schools the roster is one spreadsheet. Name, contact details, teacher, course, and on the same row the monthly fee and whether it has been paid.
 
 Then a new teacher joins and the owner hesitates. Share the sheet and every family's fee and every late payment is visible to the whole staff. Keep it private and the teacher has to ask the owner for a student's phone number. So the sheet stays with the owner, and the owner answers "Has this family paid this month?" one message at a time.
+
+In Revenue CRM for schools, student and lesson records are visible to everyone, while fee amounts are closed to everyone but managers from the start.
 
 ## The loss is not the time spent answering. It is everything else that stays locked up with the fees
 

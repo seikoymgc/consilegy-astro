@@ -3,7 +3,7 @@ title: "活動履歴を誤って取り込んだら、結果画面から1回分�
 slug: "activity-import-added-the-wrong-records"
 lang: "ja"
 category: "operate"
-pain: "活動履歴を誤って取り込んだら、結果画面から1回分を取り消す"
+pain: "確認前のCSVで活動履歴を取り込んでしまい、間違った記録が顧客の履歴に混ざったまま、どこまで消せばよいか分からない"
 feature: "活動履歴CSVの取り込み取り消し"
 screens: "アクティビティ → CSVインポート → この取り込みを取り消す"
 segment: "b2b"
@@ -11,6 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/csv-import-dialog.tsx / src/app/(dashboard)/activities/activities-table.tsx / src/app/(dashboard)/activities/page.tsx / src/app/api/activities/import/[batchId]/route.ts / src/lib/crm/activities.ts / src/lib/crm/csv-import.ts / src/lib/permissions.ts"
 date: "2026-12-08"
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 活動履歴のCSVを間違えて取り込んだ場合は、取り込み直後の結果画面にある「この取り込みを取り消す」で、その1回分の活動履歴をまとめて削除できます。ただし、削除は元に戻せず、取り込み時に作られたコンタクトは残ります。

@@ -11,11 +11,14 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-03
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Tuesday's meeting went well. Your rep said the quote would go out by Friday. The customer's manager said they'd come back with requirements next week.
 
 A week later, the call opens with "So, about that quote..." and "Sorry, we haven't got to the requirements either." Nobody was careless. Nobody was watching the promises, that's all.
+
+In Revenue CRM, the After-meeting record on the deal page captures the agreements and each commitment with an owner and a due date, and commitments become tasks.
 
 ## What you lose is the next meeting and a little trust
 

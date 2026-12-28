@@ -10,12 +10,14 @@ sources: "src/school-app/lib/lang.ts / src/school-app/lib/render.ts / src/school
 segment: "b2c"
 edition: "school"
 date: 2026-11-04
-updated: 2026-12-08
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 It's 9 p.m. at a language school in Japan. After the last lesson, your English teacher leaves a handwritten note on the office desk and heads home. A great teacher. But the admin screens are in Japanese, so they never open them.
 
 The next morning someone in the office deciphers the note and types it in. Nobody's doing anything wrong. But when the screens are Japanese only, keeping the record stops being part of the teacher's job.
+
+In Revenue CRM for schools, pressing EN at the top right switches the screen to English in that teacher's browser only.
 
 ## What you lose is office time and fresh records
 

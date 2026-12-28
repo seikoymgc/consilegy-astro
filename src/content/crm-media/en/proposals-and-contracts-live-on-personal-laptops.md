@@ -11,12 +11,14 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-10-28
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Friday afternoon, a customer calls. "About the quote you sent last month, can we go over the terms again?" The account owner started a week of leave this morning.
 
 A teammate opens the deal. The amount is there, the stage is there. The quote itself is not. The PDF sits on the owner's desktop and in their sent folder. The only honest answer is "they'll call you back on Monday."
+
+In Revenue CRM, a document uploaded to a deal, contact or company stays on that record, where anyone who can open the record can get it.
 
 ## What you lose is the record of what the company actually sent
 

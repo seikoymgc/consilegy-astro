@@ -11,10 +11,12 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/settings-index.tsx / src/app/(dashboard)/settings/export/page.tsx / src/app/(dashboard)/settings/export/export-view.tsx / src/lib/export/full-export.ts / src/lib/export/read-pages.ts / src/app/api/export/[dataset]/route.ts / src/lib/csv.ts / src/app/(dashboard)/settings/audit-log/audit-log-view.tsx / src/app/api/contacts/export/route.ts / src/components/csv-import-dialog.tsx / src/app/(dashboard)/layout.tsx / src/app/api/demo/seed/route.ts / src/app/api/activities/import/route.ts / src/app/(dashboard)/activities/activities-import-button.tsx / src/app/(dashboard)/activities/page.tsx / src/app/trial-expired/page.tsx / src/lib/region/server.ts / src/lib/outlook-sync.ts"
 date: 2026-10-21
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 期末の監査の前に、経理から営業部長へ依頼が来ます。「この取引先と、いつ誰が何を話したか、記録を一式ください」。部長はコンタクトの一覧画面からCSVを落とします。出てきたのは氏名と会社と電話番号の表でした。電話の記録も、商談の経緯も、先方から届いた見積の添付も入っていません。結局、画面を1件ずつ開いて写すことになります。
+
+Revenue CRMでは、「設定」の「データの書き出し」から、コンタクト・会社・商談・活動履歴など8種類の記録を、1種類ずつ全件CSVで書き出せます。
 
 ## 失っているのは、記録をシステムの外に出せないことで手放している、選び直す自由
 

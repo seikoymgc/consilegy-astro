@@ -13,12 +13,13 @@ help_slug: "card-scan"
 video: "4"
 sources: "supabase/migrations/146_product_help_articles_seed.sql (card-scan) / app/(dashboard)/contacts/scan/card-scan-view.tsx / lib/outbound/draft.ts / lib/consent.ts / components/outbound-draft-editor.tsx / lib/revops/recommend.ts (mkt-05) / src/lib/consent.ts / src/app/(dashboard)/contacts/scan/card-scan-view.tsx / src/lib/cards/consent.ts / src/components/outbound-draft-editor.tsx / src/lib/revops/execution.ts / src/lib/revops/catalog.ts / src/lib/revops/recommend.ts"
 date: 2026-09-28
-updated: 2026-11-20
+updated: 2026-12-28
 featured: 1
 author: "Revenue CRM Customer Support"
 ---
 A sales rep comes back from a trade show, wraps the business cards in a rubber band and puts them in a desk drawer. Forty cards. "I'll enter them when things calm down." Things never calm down. Six months later the rep resigns, the successor opens the drawer and finds a stack that tells them a company name and a person's name. What was discussed, what was promised next, all of it left with the person who quit.
 
+In Revenue CRM, by the time a scanned card is saved, the first email to that person is already drafted.
 
 ## The loss is not 40 cards. It is 40 people who never heard back
 

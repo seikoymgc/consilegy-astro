@@ -12,12 +12,14 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 video: "3"
 sources: "components/home/home-workspace.tsx / app/(dashboard)/page.tsx / app/(dashboard)/forecast/forecast-view.tsx / app/(dashboard)/deals/[id]/edit/page.tsx / components/app-sidebar.tsx / lib/editions/context.tsx / lib/i18n/translations.ts / app/demos/demos-client.tsx / lib/demo.ts / docs/product/操作動画_台本.md / src/components/home/home-workspace.tsx / src/lib/home/department-view.ts / src/components/app-sidebar.tsx / src/lib/i18n/translations.ts / src/lib/personas.ts"
 date: 2026-10-04
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Friday, late afternoon. The founder messages the head of sales: "Where are we on that deal?" The head of sales pings the rep. The rep answers from a train. Thirty minutes later the founder gets one line back: "Waiting to hear from them."
 
 The quarter works the same way. Once a week someone walks the floor, collects answers, and types them into a spreadsheet. By the time the founder reads it, the numbers are a few days old.
+
+In Revenue CRM, four numbers on Home give the first answer, before you ask anyone.
 
 ## What you lose is not the time. It is a shared definition
 

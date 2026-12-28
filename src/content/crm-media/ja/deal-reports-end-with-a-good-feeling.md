@@ -3,7 +3,7 @@ title: "商談の報告が「手応えあり」で終わり、予算も決裁者
 slug: "deal-reports-end-with-a-good-feeling"
 lang: "ja"
 category: "input"
-pain: "1時間話した商談の報告が「前向きでした」の一言で終わり、予算・決裁者・時期が聞けたのか聞けていないのかがCRMに残らないまま、見込みに計上される"
+pain: "1時間話した商談の報告が「前向きでした」の一言で終わり、予算・決裁者・時期が聞けたのか聞けていないのかが顧客管理システムに残らないまま、見込みに計上される"
 feature: "コールインテリジェンス（商談の文字起こしを貼り付けると、BANTやMEDDPICCの項目ごとに話の中身を書き出し、要約を付ける）"
 screens: "サイドバー「コール」→「コールインテリジェンス」／「新規コール」の「タイトル」「コンタクト」「商談」「メソドロジー」（MEDDPICC・BANT・CHAMP・SPIN・カスタム）「通話日時」「通話時間（秒）」「トランスクリプト（貼り付け）」「保存」／詳細の「AI分析」「AI サマリー」「BANT 分析」「未抽出」「分析済み」「未分析」／自動化「取引項目自動補完ワークフロー」"
 segment: "b2b"
@@ -11,10 +11,12 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/calls/page.tsx / src/app/(dashboard)/calls/calls-view.tsx / src/app/(dashboard)/calls/new/page.tsx / src/app/(dashboard)/calls/[id]/page.tsx / src/app/(dashboard)/calls/[id]/call-detail.tsx / src/app/api/calls/analyze/route.ts / src/lib/ai-fuel.ts / src/lib/ai-quota.ts / src/lib/revops/sales-ai.ts / src/lib/revops/catalog.ts / src/lib/revops/execution.ts / src/lib/personas.ts / src/components/app-sidebar.tsx / src/lib/i18n/translations.ts / src/lib/demo/extras.ts / supabase/migrations/004_custom_objects_ai_calls.sql / src/lib/pipelines/provision.ts / src/lib/deals-i18n.ts"
 date: 2026-10-16
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 月曜の営業会議。「先週のA社、どうだった」「手応えありました。前向きです」「予算は」「そこまでは聞けていません」「決めるのは誰」「たぶん部長です」。システムを開くと、商談のステージが「ヒアリング」に進んでいるだけで、1時間の話の中身は一行もありません。その商談は、来月の見込みに金額付きで乗っています。
+
+Revenue CRMでは、商談の文字起こしを貼り付けて「AI分析」を押すと、予算・権限・ニーズ・時期の4項目に話の中身が書き出され、話に出なかった項目は「不明」と残ります。
 
 ## 失っているのは、「手応え」を数字に変える材料
 

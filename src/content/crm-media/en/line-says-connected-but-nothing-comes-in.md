@@ -10,12 +10,14 @@ sources: "src/school-app/lib/render.ts (integrations) / src/school-app/component
 segment: "b2c"
 edition: "school"
 date: 2026-11-08
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 A school owner pastes the LINE Official Account's Channel ID and Channel secret into the admin screen and saves. Homework photos and new followers should start flowing in now. A week goes by.
 
 The homework inbox on the home screen is still empty. Ask a student and they'll tell you they sent it days ago. The cause: a switch on LINE's side called the webhook was off. With it off, LINE doesn't send the school's system anything at all.
+
+In Revenue CRM for schools, opening Integrations asks LINE directly and shows whether messages can currently get through.
 
 ## What you lose is every submission until someone notices, and the first impression
 

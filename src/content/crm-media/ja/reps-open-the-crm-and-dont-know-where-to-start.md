@@ -3,7 +3,7 @@ title: "朝CRMを開いても、何から手をつければいいか分からな
 slug: "reps-open-the-crm-and-dont-know-where-to-start"
 lang: "ja"
 category: "operate"
-pain: "CRMにタスクは溜まっているのに、どれが今日の仕事か一目で分からない。営業は目に入ったメールから片付け始め、期限を過ぎた約束が後回しになる"
+pain: "顧客管理システムにタスクは溜まっているのに、どれが今日の仕事か一目で分からない。営業は目に入ったメールから片付け始め、期限を過ぎた約束が後回しになる"
 feature: "ホームの「今やること」（自分が担当の未完了タスクのうち、期限切れ・今日まで・期限なしを、期限 → 優先度 → 商談の金額の順に並べる。丸を押せば完了）"
 screens: "サイドバー「ホーム」の「今やること」「すべて見る」「N日超過」「今日まで」「優先」「完了にする」「ほかN件」「今やることはありません」／サイドバー「タスク」の「新しいタスクを追加...」「優先度: 高/中/低」「追加」「未着手」「進行中」「完了」「未完了に戻す」／「自動化」の「商談停滞アラートワークフロー」"
 segment: "b2b"
@@ -11,10 +11,12 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/page.tsx / src/lib/home/today-actions.ts / src/components/home/today-actions-panel.tsx / src/components/home/home-workspace.tsx / src/app/(dashboard)/tasks/tasks-view.tsx / src/app/api/tasks/route.ts / src/app/api/tasks/[id]/route.ts / src/app/(dashboard)/tasks/page.tsx / src/components/app-sidebar.tsx / src/lib/deals/last-touch.ts / src/lib/revops/deals.ts / src/lib/revops/util.ts / src/lib/revops/catalog.ts / src/lib/editions/index.ts / src/lib/workflow-engine.ts / src/lib/agent/tools.ts / src/app/api/chat-imports/[id]/confirm/route.ts / src/app/api/demo/seed/route.ts / src/lib/demo.ts / src/lib/region/server.ts / src/app/(dashboard)/settings/region/region-view.tsx / supabase/migrations/255_sales_playbooks.sql / src/components/deal-next-action.tsx / src/app/(dashboard)/deals/[id]/page.tsx"
 date: 2026-10-19
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 月曜の朝9時、営業が顧客管理システムを開きます。「タスク」の画面には、先週の自動化が作ったものと自分で入れたものが30件ほど、「未着手」に並んでいます。どれが今日の分なのか、一目では分かりません。結局メールを開き、昨日返事が来たお客様から返し始めます。金曜が期限だった「提案書を再送」は、今日も手つかずのまま終わります。
+
+Revenue CRMでは、ホームの「今やること」に、自分が担当の未完了タスクが、期限・優先度・商談の金額の順に並びます。
 
 ## 失っているのは、毎朝の順番を自分で決め直す時間と、期限を過ぎた約束
 

@@ -10,12 +10,14 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/homework.ts / src/school-app/lib/supabase.ts / src/school-app/lib/authz.ts / src/school-app/lib/notify.ts / src/school-app/lib/audit.ts / src/school-app/lib/mock-body.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/demo-seed.ts / src/app/school/page.tsx / src/app/api/school-app/submission/review/route.ts / src/app/api/school-app/line/webhook/route.ts / src/app/api/school-app/student/detail/route.ts / src/app/api/school-app/automation/run/route.ts / src/lib/demo.ts / supabase/migrations/131_beyonders_homework_submissions.sql / supabase/migrations/194_school_beyonders_copy.sql"
 date: 2026-10-12
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 水曜の夜。生徒が、スクールのLINE公式アカウントに、課題の作文と音声を送ります。同じアカウントを、先生3人が見ています。メッセージには既読が付きます。3人とも、誰かが見たのだと思います。
 
 翌週のレッスンで、生徒が聞きます。「先週の作文、どうでしたか」。誰も、中身を読んでいませんでした。
+
+Revenue CRMのスクール版では、LINEで届いた課題が未確認の一覧に並び、誰かが「確認済みにする」を押すまでホームに残ります。
 
 ## 失っているのは、「出せば見てもらえる」という生徒の信頼
 

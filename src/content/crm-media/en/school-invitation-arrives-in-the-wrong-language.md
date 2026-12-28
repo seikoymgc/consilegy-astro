@@ -3,13 +3,14 @@ title: "Choose English before you issue a school invitation"
 slug: "school-invitation-arrives-in-the-wrong-language"
 lang: "en"
 category: "setup"
-pain: "Choose English before you issue a school invitation"
+pain: "A teacher who cannot read Japanese receives a Japanese invitation email and needs someone to explain which link to open"
 feature: "スクール招待メールの言語選択と再送"
 screens: "ユーザー管理 → メール：英語 → ＋ 招待リンクを発行 → 再送信"
 segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/html-en.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/invite/route.ts / src/app/api/school-app/invite/resend/route.ts / src/school-app/lib/invite-email.ts / src/school-app/lib/authz.ts / src/school-app/lib/lang.ts / src/app/api/school-app/invite/link/route.ts / src/school-app/lib/invite-link.ts / src/app/school/page.tsx / src/school-app/lib/mock-body.ts / src/school-app/lib/i18n-data.ts"
 date: "2026-12-08"
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 In the school edition of Revenue CRM, select **Email: English** before issuing an invitation to send its subject and instructions in English. An administrator can keep using the Japanese interface while sending an English invitation to a teacher.

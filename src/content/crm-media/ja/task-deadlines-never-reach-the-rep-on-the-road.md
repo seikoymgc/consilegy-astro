@@ -3,7 +3,7 @@ title: "外出中の営業に、今日やることが届かない"
 slug: "task-deadlines-never-reach-the-rep-on-the-road"
 lang: "ja"
 category: "setup"
-pain: "CRMに入れたタスクの期限は、CRMを開いた人にしか見えない。客先直行の営業は夕方まで開かず、見積の送付や折り返しの約束が翌日にずれる"
+pain: "顧客管理システムに入れたタスクの期限は、システムを開いた人にしか見えない。客先直行の営業は夕方まで開かず、見積の送付や折り返しの約束が翌日にずれる"
 feature: "通知（タスクの期限を担当者のスマホ・PCに前日と当日の朝10時に届ける。Slackにも流せる。新しくMQLになった人はSlackとメールで営業に知らせる）"
 screens: "サイドバー「設定」→「通知」／「タスクの期限をこの端末に通知」の「この端末で通知を受け取る」「この端末で受け取り中」「テスト通知を送る」「この端末では止める」／「通知設定」の「Slack通知を有効化」「Slack Incoming Webhook URL」「タスクの期限（前日・当日の朝10時）もこのSlackに流す」「メール通知を有効化」「営業通知メール(担当未設定時の宛先)」「マネージャーメール(Critical時に追加通知)」「保存」／通知「明日が期限: タスク名」「今日が期限 2件 / 明日が期限 1件」／Slack「新規MQL: 氏名」「優先度」「理由」「次アクション」「対応期限」／「設定」→「週次ダイジェスト」"
 segment: "b2b"
@@ -11,14 +11,16 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/page.tsx / src/app/(dashboard)/settings/notifications/page.tsx / src/app/(dashboard)/settings/notifications/notifications-view.tsx / src/app/(dashboard)/settings/notifications/push-device-card.tsx / src/app/api/notification-settings/route.ts / src/app/api/push/subscribe/route.ts / src/app/api/push/test/route.ts / public/push-sw.js / src/app/manifest.ts / src/lib/push.ts / src/lib/task-reminders.ts / src/lib/notify.ts / src/lib/mql-handoff.ts / src/lib/lead-scoring-run.ts / src/lib/routing.ts / src/lib/revops/deals.ts / src/lib/revops/util.ts / src/lib/digest/weekly.ts / src/app/(dashboard)/settings/weekly-digest/weekly-digest-view.tsx / src/app/api/cron/workflows/route.ts / vercel.json / supabase/migrations/039_notification_settings.sql / supabase/migrations/224_task_reminders_push.sql / supabase/migrations/071_secret_rls_hardening.sql / src/app/api/demo/seed/route.ts / src/lib/slack-notify.ts / src/lib/followups/digest.ts / supabase/migrations/276_followup_suggestions.sql"
 date: 2026-10-15
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
-朝8時、営業は客先に直行します。昨日の帰り際、CRMに「A社へ見積を送る」を期限「今日」で入れました。商談が2件続き、CRMを開くのは夕方5時。見積は明日に回り、A社の担当者は一日、返事を待っていました。
+朝8時、営業は客先に直行します。昨日の帰り際、顧客管理システムに「A社へ見積を送る」を期限「今日」で入れました。商談が2件続き、システムを開くのは夕方5時。見積は明日に回り、A社の担当者は一日、返事を待っていました。
+
+Revenue CRMでは、タスクの期限が、前日と当日の朝10時に、担当者のスマホとPCへ通知で届きます。
 
 ## 失っているのは、約束の日に動ける営業
 
-タスクの期限は、CRMを開いた人にしか見えません。一番の損失は、営業が覚えていなかったことではなく、覚えていなくても動ける仕組みが無かったことです。
+タスクの期限は、顧客管理システムを開いた人にしか見えません。一番の損失は、営業が覚えていなかったことではなく、覚えていなくても動ける仕組みが無かったことです。
 
 仮に営業5人が、週に2件ずつ期限を1日ずらすとします。週10件、月40件の約束が、お客様の側で1日ずつ遅れ、1件ごとに「この会社は返事が遅い」という印象になります。
 

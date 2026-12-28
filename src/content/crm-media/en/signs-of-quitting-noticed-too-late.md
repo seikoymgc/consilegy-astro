@@ -10,12 +10,14 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/homework.ts / src/school-app/lib/homework-reminder.ts / src/school-app/lib/supabase.ts / src/school-app/lib/authz.ts / src/school-app/lib/i18n-data.ts / src/school-app/components/MockShell.tsx / src/app/school/page.tsx / src/app/api/school-app/automation/run/route.ts / src/app/api/school-app/student/status/route.ts / src/app/api/school-app/line/webhook/route.ts / src/lib/demo.ts / src/school-app/lib/lang.ts / src/school-app/lib/html-en.ts"
 date: 2026-10-05
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Late in the month, a message lands on the school's LINE account: "We'd like to stop at the end of this month." The owner asks the teacher, who says, "Come to think of it, there hasn't been any homework for about three weeks." Scroll back through the chat and there is a question from two weeks ago that nobody answered.
 
 The signs were there. They were on one teacher's phone and in one teacher's head, not anywhere the owner would see them. By the time anyone looked, the decision was made.
+
+In Revenue CRM for schools, a student whose homework stops for three business days appears under "Act now" on Home.
 
 ## What you lose is not the tuition. It is the three weeks when you could have done something
 
@@ -33,7 +35,7 @@ Home in the school edition has a list headed 🚨 今すぐ対応 (it reads "�
 
 How the days are counted. Weekends are not counted. Nothing is flagged during a period you have registered under Breaks. A student who has never submitted is counted from their start date, or from the day they were added if no start date is set, and their line says so.
 
-The check runs once a day. Pressing 🔄 今すぐ検知 beside the heading runs the whole nightly job on the spot. Students you have switched to automatic homework reminders get one message for each homework type they have not already been reminded about, and overdue-payment reminders go out to students on LINE as well. Do not press it just to have a look.
+The check runs once a day. Pressing 🔄 今すぐ検知 beside the heading runs the whole daily job on the spot. Students you have switched to automatic homework reminders get one message for each homework type they have not already been reminded about, and overdue-payment reminders go out to students on LINE as well. Do not press it just to have a look.
 
 "Open profile" on a line opens the student's record. Under 📩 課題の提出 you see, for each homework type, the business days since the last submission. Recent submissions are listed underneath, so you can see when the gaps started to widen.
 

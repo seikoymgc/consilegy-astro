@@ -11,12 +11,14 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-06
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Friday, 5 p.m. A sales manager exports the open deals to CSV, pastes the file into ChatGPT, and types: "Summarize the biggest deals and flag anything that looks stuck."
 
 I'm not going to tell anyone to stop using AI for this. It works. But the routine has two holes. The data is stale the moment it is pasted. And nobody at the company can say which AI account, owned by whom, now holds a copy of the pipeline.
+
+In Revenue CRM, ChatGPT or Claude can connect directly and read deals as they are at that moment, and the company keeps the list of connected AI apps and their permissions.
 
 ## The real cost is freshness and a missing record of where the data went
 

@@ -10,10 +10,12 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/supabase.ts / src/school-app/lib/authz.ts / src/school-app/lib/notify.ts / src/school-app/lib/line-push.ts / src/school-app/lib/audit.ts / src/school-app/lib/mock-body.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/demo-seed.ts / src/app/school/page.tsx / src/app/api/school-app/student/coaches/route.ts / src/app/api/school-app/users/coach/route.ts / src/app/api/school-app/student/route.ts / supabase/migrations/194_school_beyonders_copy.sql / src/school-app/lib/html-en.ts / src/lib/school/provision.ts"
 date: 2026-10-13
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 A school with three teachers. One student has not handed in homework for two weeks. All three teachers have noticed. All three assume the student's own teacher will say something. Nobody was ever named as that student's teacher.
+
+In Revenue CRM for schools, once someone is assigned to a student, that student's tasks and homework appear on that person's screen.
 
 ## What you lose is one person who thinks "this student is mine"
 

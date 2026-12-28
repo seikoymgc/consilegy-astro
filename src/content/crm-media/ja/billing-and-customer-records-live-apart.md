@@ -11,10 +11,12 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/stripe/stripe-view.tsx / src/app/(dashboard)/settings/integrations/page.tsx / src/app/(dashboard)/settings/page.tsx / src/app/(dashboard)/contacts/[id]/contact-detail-actions.tsx / src/app/(dashboard)/contacts/[id]/page.tsx / src/app/api/integrations/stripe/route.ts / src/app/api/integrations/stripe/invoice/route.ts / src/app/api/integrations/stripe/payment-link/route.ts / src/app/api/webhooks/stripe/[orgId]/route.ts / src/lib/revops/util.ts / src/components/activity-timeline.tsx / src/app/(dashboard)/activities/page.tsx / src/app/(dashboard)/tasks/tasks-view.tsx / src/lib/i18n/translations.ts / src/lib/demo.ts / src/app/demos/demos-client.tsx"
 date: 2026-10-09
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 月初の午後。営業担当が、既存のお客様に追加提案の電話をかけます。話の途中で、先方が言います。「その前に、先月分のカードが通らなかったという通知が来ていたのですが、そのままで大丈夫ですか」。担当は答えられません。支払いの結果は請求の管理画面にしかなく、営業はそこに入れません。
+
+Revenue CRMでは、Stripeをつなぐと、入金はコンタクトのメモとして、支払いの失敗はタスクとして、同じコンタクトに返ってきます。
 
 ## 失っているのは確認の往復より、お金の話を誰も持っていない時間
 

@@ -13,18 +13,19 @@ help_slug: "card-scan"
 video: "4"
 sources: "supabase/migrations/146_product_help_articles_seed.sql (card-scan) / app/(dashboard)/contacts/scan/card-scan-view.tsx / lib/outbound/draft.ts / lib/consent.ts / components/outbound-draft-editor.tsx / lib/revops/recommend.ts (mkt-05) / src/lib/consent.ts / src/app/(dashboard)/contacts/scan/card-scan-view.tsx / src/lib/cards/consent.ts / src/components/outbound-draft-editor.tsx / supabase/migrations/146_product_help_articles_seed.sql / src/lib/revops/execution.ts / src/lib/revops/catalog.ts / src/lib/revops/recommend.ts / src/app/(dashboard)/automations/diagnosis-card.tsx"
 date: 2026-09-28
-updated: 2026-11-20
+updated: 2026-12-28
 featured: 1
 author: "Revenue CRM CS担当"
 ---
 展示会から戻った営業が、名刺を輪ゴムで束ねて机の引き出しに入れる。40枚。「落ち着いたら入力します」と言って、落ち着く日は来ない。半年後にその人が退職し、後任が引き出しを開けると、会社名と名前しか分からない束が出てくる。どんな話をしたのか、次に何を約束したのかは、辞めた人の頭の中にしかありません。
 
+Revenue CRMでは、名刺を撮って登録すると、相手ごとに1通目のメールの下書きまでできています。
 
 ## 損失は「名刺40枚」ではなく「返事を出さなかった40人」
 
 会社が失うのは紙ではなく、その人と交わした会話です。名刺を交換した相手は、少なくとも一度はこちらの話を聞いてくれた人で、広告で集める見込み客よりずっと近い。それが会社の資産にならず、担当者個人の資産のまま出て行きます。
 
-なぜ入力されないかは単純で、入力する仕事が増えるからです。名刺1枚を手で打ち込むと、会社名、氏名、部署、役職、メール、電話で、仮に2分。40枚で80分です。展示会の翌日にその80分を取れる営業はいません。CRMを入れても、この80分がなくならない限り、名刺は引き出しに戻ります。
+なぜ入力されないかは単純で、入力する仕事が増えるからです。名刺1枚を手で打ち込むと、会社名、氏名、部署、役職、メール、電話で、仮に2分。40枚で80分です。展示会の翌日にその80分を取れる営業はいません。顧客管理システムを入れても、この80分がなくならない限り、名刺は引き出しに戻ります。
 
 もう一つ、数えにくい損失があります。名刺交換のあと、お礼の1通が出るのは何枚に1枚でしょうか。多くの現場では、展示会の翌日は片付けと通常業務で埋まり、週明けには「今さら送るのも」になります。名刺が引き出しに入る本当の理由は、入力が面倒だからだけではなく、入力したあとに何をするかが決まっていないからです。
 

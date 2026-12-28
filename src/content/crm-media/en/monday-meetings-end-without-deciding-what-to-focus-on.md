@@ -11,12 +11,14 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard"]
 date: 2026-11-08
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Monday, 10 a.m. Pipeline meeting. Each rep reads out last week's closed-won and closed-lost, the manager says "great, keep it up," and an hour later the team walks out having decided nothing.
 
 Sharing the numbers matters. But the real question for that hour is which deals deserve the team's attention this week. When that never gets answered, every rep starts the week on their own judgment.
+
+In Revenue CRM, the "This week's plan" page shows last week's numbers first, then lets you pick up to three deals to focus on.
 
 ## The cost isn't the hour. It's that nobody checks next week whether the plan worked
 

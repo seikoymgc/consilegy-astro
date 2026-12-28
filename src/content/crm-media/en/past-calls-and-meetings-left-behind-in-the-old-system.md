@@ -11,7 +11,7 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-10-31
-updated: 2026-12-08
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Migration day went well. Companies, contacts and open deals are all in the new system, and whoever ran the project is finally sleeping properly.
@@ -19,6 +19,8 @@ Migration day went well. Companies, contacts and open deals are all in the new s
 A week later, a rep inherits one of your oldest accounts and opens the main contact. The activity feed is empty. The earliest entry is last week's import. Five years of calls and site visits are still in the old tool, or in a spreadsheet someone exported "just in case."
 
 So the rep does what reps always do. They message the previous owner: "Did we ever have a pricing dispute with these people?"
+
+In Revenue CRM, past calls and meetings import from a CSV of activity history, each at its original date and time.
 
 ## What you lose is the story behind the account
 

@@ -10,10 +10,12 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/coach-calendar.ts / src/school-app/lib/google-calendar.ts / src/school-app/lib/render.ts / src/app/api/school-app/auth/google/start/route.ts / src/app/api/school-app/gcal/sync/route.ts / src/app/api/school-app/calendar/share/route.ts / src/app/api/school-app/automation/run/route.ts / src/app/api/school-app/lesson/reschedule/route.ts / src/app/school/page.tsx"
 date: 2026-10-21
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 日曜の夜。先生からLINEが届きます。「明日、私の担当って何時からでしたっけ」。代表は予約の一覧を開いて答え、ついでに先生のカレンダーにも入れておきます。先生が4人いれば、これが毎週続きます。そして月に一度は、先生の歯医者の予約とレッスンがかぶります。
+
+Revenue CRMのスクール版では、先生が自分のGoogleカレンダーをつなぐと、担当のレッスン予約がそのカレンダーに自動で入ります。
 
 ## 失っているのは、代表の時間と、先生が自分で予定を守れる状態
 

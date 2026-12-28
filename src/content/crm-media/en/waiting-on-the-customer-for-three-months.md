@@ -13,13 +13,15 @@ help_slug: "waiting, pipeline-review"
 video: "3, 9"
 sources: "supabase/migrations/146_product_help_articles_seed.sql (waiting, pipeline-review) / 141_deal_waiting_state.sql / 143_deal_stage_dwell_and_decision.sql / lib/revops/catalog.ts (sal-37) / supabase/migrations/146_product_help_articles_seed.sql / src/app/(dashboard)/pipeline-review/pipeline-review-view.tsx / src/lib/deals/waiting.ts / src/lib/revops/deals.ts / src/lib/editions/index.ts"
 date: 2026-09-28
-updated: 2026-11-20
+updated: 2026-12-28
 featured: 3
 author: "Revenue CRM Customer Support"
 ---
 Monday sales meeting. On the pipeline there is a deal that has sat in the same stage for three months. "The customer is still aligning internally." The rep says it, the manager nods, and the meeting moves on to the next deal.
 
 The rep is not lying. The customer really is running an approval process. But in that same stage sit deals the rep has simply let go quiet, with no reply and no follow-up. On the screen, the two are indistinguishable.
+
+In Revenue CRM, you record why a deal is waiting and when it will resume, so deals waiting on the customer are separated from neglected ones.
 
 ## When they mix, three things break
 

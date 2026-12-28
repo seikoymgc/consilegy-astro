@@ -11,13 +11,14 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/app-sidebar.tsx / src/lib/personas.ts / src/lib/persona-view.tsx / src/lib/editions/index.ts / src/app/onboarding/onboarding-flow.tsx / src/app/(dashboard)/settings/account/account-client.tsx / src/components/app-topbar.tsx / src/app/(dashboard)/agent/page.tsx / src/components/copilot/copilot-launcher.tsx / src/components/copilot/copilot-chat.tsx / src/components/command-palette.tsx / src/components/command-palette-dialog.tsx / src/lib/i18n/translations.ts / src/app/(dashboard)/settings/settings-index.tsx"
 date: 2026-10-07
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 The week after the kickoff training. A rep opens the CRM to log one deal. The left menu shows Lists, Forms, Email, Workflows, Lead Scoring, Surveys: a row of names that have nothing to do with selling. "Where do deals go again?" The person at the next desk does not know either, so they message the admin. After the third time asking, the rep goes back to the spreadsheet.
 
 The admin responds by writing a manual. By the time the screenshots fill a few dozen pages, the screens have changed.
 
+In Revenue CRM, choosing a role at the top of the sidebar cuts the menu down to the items that role uses.
 
 ## What you lose is not learning time. It is people deciding the tool is not theirs
 

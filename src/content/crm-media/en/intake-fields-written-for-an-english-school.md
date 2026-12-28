@@ -10,12 +10,14 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/hearing-labels.ts / src/app/api/school-app/settings/hearing-labels/route.ts / src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/components/TrialForm.tsx / src/app/school/trial/page.tsx / src/app/api/school-app/hearing/extract/route.ts / src/school-app/lib/export.ts / src/school-app/lib/html-en.ts / src/school-app/lib/authz.ts / supabase/migrations/248_school_settings.sql"
 date: 2026-10-28
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 A trial lesson at a piano school has just finished. The teacher opens the new student's profile, and the intake section reads: English level. Trial conversation: strengths. Trial conversation: areas to work on.
 
 So where does "three years of lessons, can play a Clementi sonatina" go? One teacher types it into English level. Another puts it under Background. A third leaves everything blank.
+
+In Revenue CRM for schools, Profile field names lets you rename the six intake fields to your school's own words.
 
 ## What you lose is a fixed place for what the trial lesson told you
 

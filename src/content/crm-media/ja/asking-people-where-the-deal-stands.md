@@ -12,12 +12,14 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 video: "3"
 sources: "components/home/home-workspace.tsx / app/(dashboard)/page.tsx / app/(dashboard)/forecast/forecast-view.tsx / app/(dashboard)/deals/[id]/edit/page.tsx / components/app-sidebar.tsx / lib/editions/context.tsx / lib/i18n/translations.ts / app/demos/demos-client.tsx / lib/demo.ts / docs/product/操作動画_台本.md / src/components/home/home-workspace.tsx / src/lib/home/department-view.ts / src/components/app-sidebar.tsx / src/lib/i18n/translations.ts / src/lib/personas.ts"
 date: 2026-10-04
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 金曜の夕方。経営者が営業責任者にチャットを送ります。「あの案件、どこまで進んだ？」。責任者は担当者に聞き、担当者は移動中の電車から返事を打つ。答えが経営者に届くのは30分後で、内容は「先方の返事待ちです」の一行です。
 
 今期の着地も同じです。責任者が週に一度、各担当に聞いて回り、表計算にまとめて送る。経営者が見ているのは、いつも数日前の数字です。
+
+Revenue CRMでは、ホームに並ぶ4つの数字と「フォーキャスト」で、案件の進み具合と今期の着地を、人に聞く前に確かめられます。
 
 ## 失っているのは、聞く時間より「数字の定義」
 

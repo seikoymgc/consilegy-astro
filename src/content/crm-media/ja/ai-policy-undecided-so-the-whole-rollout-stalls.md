@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/ai-features/page.tsx / src/app/(dashboard)/settings/ai-features/ai-features-view.tsx / src/app/api/org-settings/ai-enabled/route.ts / src/lib/ai-enabled.ts / src/data/crm-updates.ts (consilegy-astro, 2026-10-28, PR #395)"
 date: "2026-11-08"
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 顧客情報を一つにまとめたい。担当が替わっても、商談の経緯をたどれるようにしたい。そこまでは合意できているのに、「AIにどこまで任せるか」の話で導入全体が止まる。こんなときは、顧客管理とAIの利用を別々に決めると、次に進めます。
@@ -37,7 +37,7 @@ AIのオン・オフを変更できるのは、オーナーと管理者です。
 2. 管理者が、「AI機能: オン」と出ている欄の右にあるスイッチをオフにします。その下の「入力データの自動翻訳」は別のスイッチです。
 3. 「AI機能: オフ」と、保存できたことを示すメッセージを確認します。
 
-オフの間は、AIエージェント、下書き、要約、翻訳、名刺や手書きの読み取り、会社の調査などのAI機能が止まります。自社で用意したAIキーでの呼び出しや、夜間処理のAI利用も対象です。保存済みのデータは残り、オンに戻すとAI機能を再び使えます。
+オフの間は、AIエージェント、下書き、要約、翻訳、名刺や手書きの読み取り、会社の調査などのAI機能が止まります。自社で用意したAIキーでの呼び出しや、定期の自動処理でのAI利用も対象です。保存済みのデータは残り、オンに戻すとAI機能を再び使えます。
 
 止まるのはAIの利用です。AIでの読み取りや下書きを前提に仕事を組んでいた場合は、その間、手で登録・作成する担当も決めておきます。「システムを入れたのに記録が増えない」を避けるためです。
 

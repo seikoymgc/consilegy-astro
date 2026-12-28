@@ -10,12 +10,14 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/authz.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/permissions/route.ts / src/app/api/school-app/copilot/route.ts / src/school-app/lib/demo-seed.ts / supabase/migrations/194_school_beyonders_copy.sql / src/app/api/school-app/chat/route.ts / src/app/api/school-app/billing/fee/route.ts / src/app/api/school-app/student/route.ts"
 date: 2026-10-07
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 教室の名簿は、たいてい一つの表です。生徒の名前、連絡先、担当の先生、コース、そして月謝の金額と入金の有無が、同じ行に並んでいます。
 
 新しい先生が入ると、代表は迷います。表を共有すれば、全員の月謝と未入金が見えてしまいます。共有しなければ、先生は自分の生徒の連絡先を代表に聞くことになります。結局、表は代表だけが持ち、先生からの「この生徒さん、今月は入金ありましたか」に、そのつど答えます。
+
+Revenue CRMのスクール版では、生徒とレッスンの記録は全員に見え、月謝の金額だけが最初からマネージャーにしか見えない設定になっています。
 
 ## 損失は「答える手間」ではなく、情報が代表一人に集まること
 

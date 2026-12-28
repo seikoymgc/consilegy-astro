@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/ai-features/page.tsx / src/app/(dashboard)/settings/ai-features/ai-features-view.tsx / src/app/api/org-settings/ai-enabled/route.ts / src/lib/ai-enabled.ts / src/data/crm-updates.ts (consilegy-astro, 2026-10-28, PR #395)"
 date: "2026-11-08"
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 The sales team has agreed to keep customer history in one place. Then someone asks which AI features staff may use, who approves generated emails, and whether the company has finished its review. The customer management rollout stops with the policy discussion.
@@ -35,7 +35,7 @@ Open **Settings → AI features**. The switch next to **AI features: on** applie
 
 To turn AI off, an authorized administrator changes the switch and checks both **AI features: off** and the success message. Do not treat a click alone as confirmation that the setting was saved.
 
-While off, AI assistance such as the agent, drafting, summaries, translation, business-card and handwriting scans, and company research stops. The setting also covers calls using your own AI key and AI use in nightly processing. Existing data remains; turning AI back on allows those features to be used again.
+While off, AI assistance such as the agent, drafting, summaries, translation, business-card and handwriting scans, and company research stops. The setting also covers calls using your own AI key and AI use in scheduled background processing. Existing data remains; turning AI back on allows those features to be used again.
 
 Plan for the change in daily work. If staff expected to scan cards or generate drafts, agree who will enter the information or write the message manually during this period.
 

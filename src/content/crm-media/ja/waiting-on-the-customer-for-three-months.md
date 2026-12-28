@@ -13,13 +13,15 @@ help_slug: "waiting, pipeline-review"
 video: "3, 9"
 sources: "supabase/migrations/146_product_help_articles_seed.sql (waiting, pipeline-review) / 141_deal_waiting_state.sql / 143_deal_stage_dwell_and_decision.sql / lib/revops/catalog.ts (sal-37) / supabase/migrations/182_help_article_video.sql / supabase/migrations/146_product_help_articles_seed.sql / src/lib/deals/waiting.ts / src/lib/revops/deals.ts / src/lib/editions/index.ts"
 date: 2026-09-28
-updated: 2026-11-20
+updated: 2026-12-28
 featured: 3
 author: "Revenue CRM CS担当"
 ---
 月曜の営業会議。画面のパイプラインに、3か月前から同じステージにいる商談があります。「先方の社内調整中です」。担当者はそう言い、上司は頷き、会議は次の案件へ進みます。
 
 担当者は嘘をついていません。先方は本当に稟議を回している。ただ、同じステージには、担当者が返事をもらえないまま放置している商談も並んでいます。画面上では、この2つの見分けがつきません。
+
+Revenue CRMでは、商談に待ち理由と再開予定日を記録し、先方待ちの商談と放置された商談を分けて見られます。
 
 ## 混ざると、3つ壊れる
 

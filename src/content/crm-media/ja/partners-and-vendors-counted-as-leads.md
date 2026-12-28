@@ -4,14 +4,14 @@ slug: "partners-and-vendors-counted-as-leads"
 lang: "ja"
 category: "setup"
 pain: "顧客管理システムには、お客様だけでなく代理店・外注先・仕入先の担当者も入っている。やり取りが多い相手ほど点数が上がって見込み客の段階が進み、ホームのファネルにも数えられるので、会議で見る数字が実態より大きくなる"
-feature: "取引区分（「設定」→「データ構造」→「取引区分」で区分を作り、会社・コンタクトの詳細で選ぶ。お客様以外は、毎晩の点数による段階の自動移動、MQL の引き継ぎ、ホームの「段階ファネル」、流入元の振り分けと紹介経由リードのフォローの自動化から外れる）"
+feature: "取引区分（「設定」→「データ構造」→「取引区分」で区分を作り、会社・コンタクトの詳細で選ぶ。お客様以外は、1日1回の採点による段階の自動移動、MQL の引き継ぎ、ホームの「段階ファネル」、流入元の振り分けと紹介経由リードのフォローの自動化から外れる）"
 screens: "「設定」→「データ構造」→「取引区分」（「お客様」は最初からある区分で名前は変えられない、「区分を追加」「保存」、上へ・下へ・削除、消すと「お客様」に戻る確認）；会社・コンタクトの詳細の名前の下の選択欄（「お客様」と作った区分）；会社・コンタクト一覧の絞り込み「取引区分」とグループ化「取引区分別」；CSVインポートの「取引区分」列；ホームの「段階ファネル」"
 sources: "src/app/(dashboard)/settings/relationship-types/page.tsx / src/app/(dashboard)/settings/relationship-types/relationship-types-view.tsx / src/app/api/relationship-types/route.ts / src/lib/relationship-types.ts / src/components/relationship-type-picker.tsx / src/app/(dashboard)/companies/[id]/page.tsx / src/app/(dashboard)/contacts/[id]/page.tsx / src/app/(dashboard)/companies/companies-view.tsx / src/components/contacts-table.tsx / src/lib/crm/csv-import.ts / src/lib/csv-import.ts / src/lib/lifecycle.ts / src/lib/lead-scoring-run.ts / src/lib/revops/inflow.ts / src/lib/revops/marketing.ts / src/lib/list-criteria.ts / src/app/(dashboard)/settings/settings-index.tsx / supabase/migrations/258_relationship_types.sql（crm #402）"
 segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-01
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 月曜の営業会議。ホームの「段階ファネル」には、今月の見込み客が順調に増えているように見えます。
@@ -19,6 +19,8 @@ author: "Revenue CRM CS担当"
 ところが一覧を開くと、上のほうに並んでいるのは、毎週メールをやり取りしている代理店の担当者や、制作を頼んでいる外注先の人たちです。活動やメールの開封で点数を付けていると、やり取りが多い相手ほど点数が上がります。いつの間にか MQL になって、営業への引き継ぎのタスク（「初回接触:」）まで立っています。
 
 担当の営業は、そのタスクを黙って閉じます。会議の数字のほうは、誰も直しません。
+
+Revenue CRMでは、「取引区分」でお客様以外の区分を付けた相手が、見込み客の集計と段階の自動移動から外れます。
 
 ## 失っているのは、数字への信頼
 
@@ -36,7 +38,7 @@ author: "Revenue CRM CS担当"
 
 区分を1つでも作ると、会社とコンタクトの詳細の名前の下に選択欄が出ます。そこで「代理店」などを選ぶと、その相手は次の4つから外れます。
 
-- 毎晩の採点による、見込み客の段階の自動移動（MQL 判定）
+- 1日1回（毎朝10時ごろ）の採点による、見込み客の段階の自動移動（MQL 判定）
 - MQL になった人の営業への引き継ぎ
 - ホームの「段階ファネル」と見込み客の集計
 - 流入元の振り分けと、紹介経由リードのフォローの自動化

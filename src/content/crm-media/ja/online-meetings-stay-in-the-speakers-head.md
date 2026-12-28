@@ -3,7 +3,7 @@ title: "オンライン商談の中身が、話した人の頭にしか残らな
 slug: "online-meetings-stay-in-the-speakers-head"
 lang: "ja"
 category: "input"
-pain: "ZoomやGoogle Meetで1時間話した商談の中身が、話した担当者の記憶にしか残らず、CRMには「オンライン商談済み」としか入らない"
+pain: "ZoomやGoogle Meetで1時間話した商談の中身が、話した担当者の記憶にしか残らず、顧客管理システムには「オンライン商談済み」としか入らない"
 feature: "会議ツール連携（議事録の取り込み）"
 screens: "設定 → 連携「会議ツール」／「会議ツール連携」「Google Meetを接続」「今すぐ取り込む」「最近の取り込み」「確認して確定」「取り込む」"
 segment: "b2b"
@@ -11,13 +11,14 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/settings/meetings/page.tsx / src/app/(dashboard)/settings/meetings/meetings-view.tsx / src/app/(dashboard)/settings/integrations/page.tsx / src/lib/meetings/ingest.ts / src/lib/meetings/sync.ts / src/lib/meetings/zoom.ts / src/lib/meetings/gemini-notes.ts / src/components/chat-import-dialog.tsx / src/lib/followups/suggest.ts / src/app/(dashboard)/settings/notifications/notifications-view.tsx"
 date: 2026-10-01
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 午後4時、Zoomの商談が終わります。先方は3人、こちらは担当が1人。導入の時期、決裁の順番、「来週金曜までに概算を」という宿題まで出た、中身のある1時間でした。担当は次の会議に5分遅れで入り、そのまま一日が終わります。顧客管理システムの商談に入るのは「オンライン商談済み」の一行です。
 
 録画は残っています。ただ、1時間の録画を見返す上司はいません。文字起こしも会議ツールの中に置かれたまま、誰も開きません。
 
+Revenue CRMでは、会議ツールをつなぐと、会議の後に文字起こしから議事録が取り込まれ、期日が明言されたやることはタスクになります。
 
 ## 失っているのは録画ではなく、顧客の記録とのつながり
 

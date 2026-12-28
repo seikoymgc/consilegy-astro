@@ -10,12 +10,14 @@ sources: "src/school-app/lib/render.ts（integrations） / src/school-app/compon
 segment: "b2c"
 edition: "school"
 date: 2026-11-08
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 教室の代表が、LINE公式アカウントの Channel ID と Channel secret を管理画面に入れて保存した。これで生徒の課題提出も、新しい友だちも入ってくる。そう思って1週間。
 
 ホームの「届いた課題」は空のまま。生徒に聞くと「ちゃんと送りましたよ」。原因は、LINE側の Webhook という設定がOFFだったことでした。この状態だと、LINEは教室のシステムに何も送りません。
+
+Revenue CRMのスクール版では、「連携設定」を開くとシステムがLINEに問い合わせ、「受信中」「Webhook OFF」など、今届く状態かどうかを表示します。
 
 ## 失っているのは、気づくまでの日数ぶんの提出と、最初の印象
 

@@ -10,12 +10,14 @@ segment: "b2c"
 edition: "school"
 sources: "school-app/lib/render.ts / school-app/components/MockShell.tsx / school-app/components/TrialForm.tsx / app/api/school-app/hearing/extract/route.ts / app/api/school-app/trial/route.ts / app/api/school-app/student/route.ts / school-app/lib/authz.ts / src/app/api/school-app/trial/route.ts / src/app/api/school-app/hearing/extract/route.ts"
 date: 2026-09-30
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 体験レッスンの最初の10分は、いちばん濃い会話です。「なぜ習おうと思ったんですか」「前にやっていたことは」「いつまでにどうなりたいですか」。生徒は初対面の先生に、けっこう正直に話します。
 
 その10分の中身は、体験を担当した先生の頭の中に入ります。紙のヒアリングシートがある教室でも、埋まっているのは名前と連絡先と、空欄の目的欄。入会が決まって別の先生が担当になると、初回にまた同じ質問をする。生徒は「体験のときに言ったのに」と思い、言いません。
+
+Revenue CRMのスクール版では、体験で聞いたことを、生徒のカルテの「📝 初回ヒアリング」の6項目に残せます。
 
 ## 損失は「メモが無いこと」ではなく「同じ質問を二度すること」
 
@@ -23,7 +25,7 @@ author: "Revenue CRM CS担当"
 
 ## Revenue CRMでは、体験で聞いたことがカルテの決まった場所に残る
 
-スクール版では、生徒のカルテに「📝 初回ヒアリング」という欄があります。項目は6つです。「きっかけ（どう知ったか）」「基本情報」「英語レベル」「テスト会話：よかった点」「テスト会話：課題」「3か月後の目標（何ができるように）」。入っていない項目は「未入力」と出ます。
+スクール版では、生徒のカルテに「📝 初回ヒアリング」という欄があります。項目は6つです。「きっかけ（どう知ったか）」「基本情報」「英語レベル」「テスト会話：よかった点」「テスト会話：課題」「3ヶ月後の目標（何ができるように）」。入っていない項目は「未入力」と出ます。
 
 埋める方法は3つあります。
 

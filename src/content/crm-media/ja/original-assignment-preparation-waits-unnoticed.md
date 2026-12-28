@@ -3,13 +3,14 @@ title: "オリジナル課題の作成待ちをホームから確認する"
 slug: "original-assignment-preparation-waits-unnoticed"
 lang: "ja"
 category: "operate"
-pain: "オリジナル課題の作成待ちをホームから確認する"
+pain: "生徒の提出は確認したのに、次に渡すオリジナル課題を作る仕事だけが誰の目にも入らず残っている"
 feature: "オリジナル課題の作成待ちの確認とタスク完了"
 screens: "ホーム／オリジナル課題の作成／タスク／対応済みにする"
 segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/homework.ts / src/school-app/lib/supabase.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/task/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/app/school/page.tsx / src/app/api/school-app/line/webhook/route.ts"
 date: "2026-12-28"
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 生徒の提出は確認したのに、次のオリジナル課題を作る仕事だけが残っている。文章課題を使う教室では、提出の確認と、次に渡す課題の準備を分けて追う必要があります。

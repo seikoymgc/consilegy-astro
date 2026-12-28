@@ -3,7 +3,7 @@ title: "他の人の記録が見えないときは、画面上部の表示範囲
 slug: "records-disappear-when-the-view-is-narrowed"
 lang: "ja"
 category: "operate"
-pain: "他の人の記録が見えないときは、画面上部の表示範囲を確認する"
+pain: "他の担当者の記録が急に見えなくなり、削除されたのか表示を絞っているだけなのか分からないまま、登録し直しそうになる"
 feature: "表示範囲を全体に戻す"
 screens: "画面上部の表示範囲／全体を表示する"
 segment: "b2b"
@@ -11,6 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/environment-scope-banner.tsx / src/components/environment-switcher.tsx / src/lib/environments.ts / src/app/api/environments/current/route.ts / supabase/migrations/284_org_environments.sql / src/app/(dashboard)/layout.tsx / src/components/app-topbar.tsx / supabase/migrations/260_rls_view_fast_path.sql"
 date: "2026-12-28"
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 他の担当者の記録が急に見えなくなったときは、削除を疑う前に、画面上部で表示範囲が絞られていないか確認します。Revenue CRMでは、全件を見られる人が特定の環境を選ぶと、その環境の記録だけを表示します。

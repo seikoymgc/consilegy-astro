@@ -12,12 +12,14 @@ b2b_categories: ["standard", "contractor", "services", "reseller"]
 video: "7"
 sources: "src/components/ai-email-panel.tsx / src/app/api/contacts/[id]/send-email/route.ts / src/app/api/contacts/[id]/draft-email/route.ts / src/lib/gmail.ts / src/lib/sending.ts / src/lib/consent.ts / src/app/(dashboard)/settings/google/google-view.tsx / src/app/(dashboard)/settings/page.tsx / src/app/(dashboard)/settings/integrations/page.tsx / src/app/(dashboard)/emails/new/page.tsx / src/app/(dashboard)/emails/[id]/email-detail.tsx / src/app/api/emails/send/route.ts / src/lib/campaign-send.ts / src/components/email-builder.tsx / src/app/(dashboard)/settings/sending-domain/sending-domain-view.tsx / src/app/api/settings/sending-domain/route.ts / src/app/(dashboard)/lists/new/page.tsx / src/components/list-criteria-editor.tsx / src/lib/revops/marketing-ops.ts / src/lib/revops/catalog.ts / src/app/(dashboard)/lists/[id]/list-detail.tsx / src/lib/delivery/hubspot-push.ts / src/app/(dashboard)/settings/crm-sync/crm-sync-view.tsx / src/app/(dashboard)/outbound-drafts/outbound-drafts-view.tsx / src/components/outbound-draft-editor.tsx / src/app/api/outbound-drafts/[id]/route.ts / src/lib/outbound/send.ts / src/app/api/forms/[id]/submit/route.ts / src/app/(dashboard)/contacts/[id]/page.tsx / src/app/(dashboard)/lists/[id]/page.tsx / src/lib/demo.ts / src/lib/personas.ts / src/components/app-sidebar.tsx / src/lib/i18n/translations.ts / src/lib/editions/index.ts"
 date: 2026-10-08
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 It is the week after the trade show. A rep wants to thank the 120 people she met at the booth and send them the deck. She knows the CRM "does email". She does not know where. So she opens her usual mail client, pastes 120 addresses into BCC and hits send.
 
 The same week, the marketer tries to send the monthly update from the CRM, gets an error, and sends it the old way too.
+
+In Revenue CRM, one-to-one email starts in "Drafts waiting to send" and bulk email starts under "Email", and neither sends to someone with no record that they may be contacted.
 
 ## What you lose is not the effort. It is the record of who was sent what
 
@@ -49,7 +51,7 @@ Three things have to be in place first.
 
 One, the sending domain. Under Settings, open "Sending domain", enter your domain and sender name, and click "Register & get DNS records". Add the records shown to your company's DNS and click "Verify". Until the badge reads "Verified", a campaign sends nothing, not even one message. Only an owner or admin can do this.
 
-Two, the list. Under "Lists", create a "New list" and tick "Keep members in sync with criteria". On the next screen, under "List criteria", use "Add condition" and then "Save criteria". Members arrive on the nightly refresh, so save at least a day before the send. That refresh only runs while "Dynamic list management" is switched on under "Automations". Both steps need an owner, admin or manager.
+Two, the list. Under "Lists", create a "New list" and tick "Keep members in sync with criteria". On the next screen, under "List criteria", use "Add condition" and then "Save criteria". Members arrive on the daily refresh, which runs around 10 a.m. Japan time, so save at least a day before the send. That refresh only runs while "Dynamic list management" is switched on under "Automations". Both steps need an owner, admin or manager.
 
 Three, consent. Within the list, a campaign reaches only people with recorded marketing consent who have not unsubscribed. That consent is recorded when someone ticks the consent box on one of your CRM forms, or when you save a scanned card with "Newsletters are OK" ticked (it starts unticked). Contacts imported from a CSV, and cards saved without that box, have none, and if nobody on the list qualifies, the confirmation shows "No one can receive this." and the send button stays disabled. The unsubscribe link is added for you.
 

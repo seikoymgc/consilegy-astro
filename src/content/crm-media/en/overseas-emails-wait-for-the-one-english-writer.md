@@ -11,10 +11,12 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/email-translate.tsx / src/lib/email-translate.ts / src/app/api/ai/translate/route.ts / src/app/(dashboard)/inbox/inbox-view.tsx / src/components/outbound-draft-editor.tsx / src/app/(dashboard)/outbound-drafts/outbound-drafts-view.tsx / src/components/ai-email-panel.tsx / src/app/(dashboard)/sequences/[id]/sequence-detail.tsx / src/lib/email-signature.ts / src/lib/ai-fuel.ts / src/lib/ai-quota.ts / src/components/app-sidebar.tsx / src/components/app-topbar.tsx / src/lib/demo.ts / src/app/(dashboard)/contacts/[id]/page.tsx / src/lib/record-translation.ts"
 date: 2026-10-22
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 The week after an overseas trade show, enquiries arrive from a company in Taiwan and another in the US. On the sales team, exactly one person writes business English with confidence. Every foreign-language email gets forwarded to her, and she writes every reply. She is also out at her own meetings most days, so replies go out in the evening or the next morning. Now and then a rep gets impatient, pastes Japanese into a free translator and sends whatever comes out.
+
+In Revenue CRM, the Translate button lets you read an incoming email in your own language and rewrite your reply as a natural business email.
 
 ## What you lose is speed, and words the other side actually understands
 

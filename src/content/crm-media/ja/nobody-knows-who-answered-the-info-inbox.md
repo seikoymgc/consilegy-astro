@@ -11,10 +11,12 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/app-sidebar.tsx / src/lib/personas.ts / src/app/(dashboard)/inbox/page.tsx / src/app/(dashboard)/inbox/inbox-view.tsx / src/app/api/inboxes/route.ts / src/lib/email-inbox.ts / src/app/api/webhooks/email-inbound/route.ts / src/lib/form-inbox.ts / src/app/api/forms/[id]/submit/route.ts / src/lib/contact-intake.ts / src/app/api/conversations/[id]/route.ts / src/app/api/conversations/[id]/messages/route.ts / src/lib/gmail.ts / src/lib/sending.ts / src/lib/email-log.ts / src/lib/demo/extras.ts / src/lib/i18n/translations.ts / supabase/migrations/018_conversations.sql / supabase/migrations/223_form_inbox_channel.sql / src/lib/mailbox-send.ts / src/lib/outlook-send.ts / src/app/(dashboard)/settings/integrations/page.tsx"
 date: 2026-10-15
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 木曜の午後、info@に「見積りをお願いできますか」というメールが届きます。総務が営業3人に転送し、「どなたか対応お願いします」と添えます。金曜、2人が別々に返信していたことが分かります。同じ週のもう1通は、3人とも「誰かが返したはず」と思ったまま、2週間後に「まだお返事がありません」という電話で見つかります。
+
+Revenue CRMでは、問い合わせが「インボックス」に会話として並び、1件ずつ担当者を付けて、返したら「解決」で閉じられます。
 
 ## 失っているのは、返事の速さではなく「いま誰が持っているか」が見える状態
 

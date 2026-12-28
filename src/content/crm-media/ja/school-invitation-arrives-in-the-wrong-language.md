@@ -3,13 +3,14 @@ title: "英語で招待メールを送るには、発行前にメールの言語
 slug: "school-invitation-arrives-in-the-wrong-language"
 lang: "ja"
 category: "setup"
-pain: "英語で招待メールを送るには、発行前にメールの言語を選ぶ"
+pain: "日本語が読めない講師に日本語の招待メールが届き、どのリンクを開けばよいかを別途説明している"
 feature: "スクール招待メールの言語選択と再送"
 screens: "ユーザー管理 → メール：英語 → ＋ 招待リンクを発行 → 再送信"
 segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/html-en.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/invite/route.ts / src/app/api/school-app/invite/resend/route.ts / src/school-app/lib/invite-email.ts / src/school-app/lib/authz.ts / src/school-app/lib/lang.ts / src/app/api/school-app/invite/link/route.ts / src/school-app/lib/invite-link.ts / src/app/school/page.tsx / src/school-app/lib/mock-body.ts / src/school-app/lib/i18n-data.ts"
 date: "2026-12-08"
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 Revenue CRMのスクール版では、招待を発行する前に「メール：英語」を選ぶと、英語の件名と本文で招待メールを送れます。管理担当者の画面を日本語で使っていても、相手に送るメールだけ英語を選べます。

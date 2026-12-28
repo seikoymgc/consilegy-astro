@@ -10,19 +10,22 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/hearing-labels.ts / src/app/api/school-app/settings/hearing-labels/route.ts / src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/components/TrialForm.tsx / src/app/school/trial/page.tsx / src/app/api/school-app/hearing/extract/route.ts / src/school-app/lib/export.ts / src/school-app/lib/html-en.ts / src/school-app/lib/authz.ts / supabase/migrations/248_school_settings.sql"
 date: 2026-10-28
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 ピアノ教室の体験レッスンが終わったあと、先生が生徒のカルテを開きます。「初回ヒアリング」の欄に並んでいるのは「英語レベル」「テスト会話：よかった点」「テスト会話：課題」。
 
 ピアノ歴はどこに書けばいいのか。先生Aは「英語レベル」の欄に書き、先生Bは「基本情報」に書き、先生Cは空欄のままにしました。
 
+Revenue CRMのスクール版では、「カルテの項目名」で、初回ヒアリング6項目の名前を教室の言葉に書き換えられます。
+
 ## 失っているのは、体験で聞いた話の置き場所
 
 項目の名前が教室の言葉と違うと、聞いた話は人によって違う欄に入るか、どこにも入りません。
 
-体験で聞くことは、教室ごとにだいたい決まっています。ピアノなら、経験年数、弾ける曲、目指す発表会、家で練習できる時間。仮に体験が月に8件あって、そのうち4件で聞いた話がカルテに残らず、その4人が入会すれば、毎月4人について、担当の先生が初回のレッスンで同じことを聞き直します。聞き直された保護者は「前に話したのに」と感じます。入会の最初の印象としては、ちょっともったいない。
+体験で聞くことは、教室ごとにだいたい決まっています。ピアノなら、経験年数、弾ける曲、目指す発表会、家で練習できる時間。仮に体験が月に8件あって、そのうち4件で聞いた話がカルテに残らず、その4人が入会すれば、毎月4人について、担当の先生が初回のレッスンで同じことを聞き直します。聞き直された保護者は「前に話したのに」と感じます。入会の最初の印象としては、もったいないことです。
 
-先生の書き方が悪いわけではありません。欄の名前が、書く内容を指していないんです。
+先生の書き方が悪いわけではありません。欄の名前が、書く内容を指していないのです。
 
 ## Revenue CRMでは、6項目の名前を教室の言葉に変える
 

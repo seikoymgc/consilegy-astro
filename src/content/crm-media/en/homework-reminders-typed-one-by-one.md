@@ -10,12 +10,14 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/homework.ts / src/school-app/lib/homework-reminder.ts / src/school-app/lib/line-push.ts / src/school-app/lib/authz.ts / src/school-app/lib/supabase.ts / src/app/school/page.tsx / src/school-app/components/MockShell.tsx / src/app/api/school-app/student/reminder/route.ts / src/app/api/school-app/lesson-types/route.ts / src/app/api/school-app/automation/run/route.ts / src/app/api/school-app/line/webhook/route.ts / src/app/api/cron/workflows/route.ts / vercel.json / src/school-app/lib/i18n-data.ts / src/school-app/lib/demo-seed.ts / supabase/migrations/194_school_beyonders_copy.sql / src/school-app/lib/html-en.ts / src/app/api/school-app/submission/review/route.ts"
 date: 2026-10-09
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Thursday, ten at night. A teacher opens the messaging app on her phone and tries to remember who has not turned in this week's homework. She types to them one by one: "How is this week's assignment going?" Who she has already messaged, and who has already submitted, is a list she keeps in her head.
 
 The next morning a reply comes in. "I sent it last night." The reminder went to a student who had already done the work.
+
+In Revenue CRM for schools, a student set to receive reminders gets one LINE message per homework type after three business days without a submission.
 
 ## The cost is not the typing. It is that reminders depend on how the teacher's week went
 

@@ -3,7 +3,7 @@ title: "Undo an activity CSV import before closing the results"
 slug: "activity-import-added-the-wrong-records"
 lang: "en"
 category: "operate"
-pain: "Undo an activity CSV import before closing the results"
+pain: "An activity CSV was imported from the wrong file, and the wrong history is now mixed into customer records with no clear way to tell how much to remove"
 feature: "活動履歴CSVの取り込み取り消し"
 screens: "アクティビティ → CSVインポート → この取り込みを取り消す"
 segment: "b2b"
@@ -11,6 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/csv-import-dialog.tsx / src/app/(dashboard)/activities/activities-table.tsx / src/app/(dashboard)/activities/page.tsx / src/app/api/activities/import/[batchId]/route.ts / src/lib/crm/activities.ts / src/lib/crm/csv-import.ts / src/lib/permissions.ts"
 date: "2026-12-08"
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 If you import the wrong activity CSV, **Undo this import** on the results screen removes the activities added by that one import. It is a deletion, not a reversible rollback. Any contacts created during the import are kept.

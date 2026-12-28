@@ -10,9 +10,12 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/mock-body.ts / src/school-app/lib/html-en.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/authz.ts / src/school-app/lib/supabase.ts / src/school-app/lib/homework.ts / src/school-app/lib/homework-reminder.ts / src/school-app/lib/booking-slots.ts / src/school-app/lib/booking-slots-core.ts / src/school-app/lib/line-booking.ts / src/school-app/lib/demo-seed.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/holidays/route.ts / src/app/api/school-app/automation/run/route.ts / src/app/api/cron/workflows/route.ts / supabase/migrations/194_school_beyonders_copy.sql / vercel.json"
 date: 2026-10-15
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 8月17日、お盆明けの月曜。先生がスマホで「レッスン」を開くと、「⚠️ 未記録レッスン」に生徒の名前が並び、どの行にも「記録漏れ」と付いています。先週は教室を閉めていたので、やっていないレッスンの記録が無いのは当たり前です。1件ずつ確かめて消していると、生徒から「LINEで予約しようとしたら、お盆の火曜日が候補に出たので入れました」と連絡が来ます。
+
+Revenue CRMのスクール版では、「休講期間・祝日」に休みの期間を登録すると、その期間が未記録レッスンの検知とLINE予約の候補から外れます。
 
 ## 失っているのは、休み明けの朝と「出てきた警告は本物だ」という信頼
 

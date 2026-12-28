@@ -10,12 +10,14 @@ segment: "b2c"
 edition: "school"
 sources: "school-app/lib/render.ts / school-app/components/MockShell.tsx / school-app/components/TrialForm.tsx / app/school/trial/page.tsx / app/api/school-app/trial/route.ts / app/api/school-app/student/status/route.ts / app/api/school-app/line/webhook/route.ts / school-app/lib/public-paths.ts / src/app/api/school-app/student/status/route.ts / src/lib/school/provision.ts / src/school-app/lib/html-en.ts / src/school-app/components/MockShell.tsx / src/app/school/trial/page.tsx / src/school-app/components/TrialForm.tsx"
 date: 2026-10-03
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Your school's website has a trial lesson form. It was made with a free form builder, and each request arrives as a notification email. The teacher sees it between lessons and thinks "I'll reply later". At night, after tidying up, they open the roster spreadsheet, type in the name and contact details, and write a reply. In a busy week that happens two days later.
 
 The requests are coming in. They are not in the roster. Between the form and the roster sits one manual step, done by a teacher.
+
+In Revenue CRM for schools, a request sent through the trial booking form goes straight into the student list.
 
 ## The loss is not the retyping. It is that requests stop being countable
 

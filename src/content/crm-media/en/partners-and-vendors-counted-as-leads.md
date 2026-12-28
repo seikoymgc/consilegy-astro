@@ -11,7 +11,7 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-01
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Monday pipeline review. The Lifecycle funnel on the home screen says MQLs are up again this month. Good news, apparently.
@@ -19,6 +19,8 @@ Monday pipeline review. The Lifecycle funnel on the home screen says MQLs are up
 Then someone opens the list. Near the top: the account manager at your biggest reseller, the agency that builds your landing pages, the supplier you email every week. If your scoring rules count activities and email opens, they are the most engaged people in your database. So they scored high, got promoted to MQL, and each one now has a first-contact handoff task sitting with a sales rep.
 
 The rep closes those tasks without comment. Nobody fixes the funnel.
+
+In Revenue CRM, contacts and companies given a relationship type other than customer are left out of lead counts and automatic stage changes.
 
 ## What you lose is trust in your own numbers
 
@@ -36,7 +38,7 @@ Go to Settings, then Data model, then Relationship types. Click Add type, name i
 
 Once at least one type exists, a picker appears under the name on every company and contact page. Set someone to Reseller and they drop out of four things:
 
-- Automatic promotion to MQL from the nightly scoring run
+- Automatic promotion to MQL from the daily scoring run (around 10 a.m. Japan time)
 - The MQL handoff to sales
 - The Lifecycle funnel on Home and the lead counts behind it
 - Automatic lead-source tagging and the follow-up tasks for inbound and referral leads

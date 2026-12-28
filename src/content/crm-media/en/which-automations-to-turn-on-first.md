@@ -13,12 +13,13 @@ help_slug: "(no article yet; matches video script 6 \"The first automations to t
 video: "6"
 sources: "lib/revops/recommend.ts / lib/revops/catalog.ts / app/(dashboard)/automations/diagnosis-card.tsx / src/lib/revops/recommend.ts / src/lib/revops/catalog.ts / src/lib/editions/index.ts / src/app/(dashboard)/automations/diagnosis-card.tsx / src/app/(dashboard)/automations/automations-view.tsx"
 date: 2026-09-28
-updated: 2026-11-20
+updated: 2026-12-28
 featured: 2
 author: "Revenue CRM Customer Support"
 ---
 Someone becomes the CRM admin and freezes in front of the workflow list. Everything looks useful, and none of it obviously applies to their company. Two problems to avoid are leaving everything off and enabling so much that checking the notifications becomes another job.
 
+In Revenue CRM, you answer four questions on the automations screen and get back at most eight automations to turn on first.
 
 ## Automations are harder to remove than to add
 

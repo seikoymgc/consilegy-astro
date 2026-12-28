@@ -3,7 +3,7 @@ title: "Check the view scope before treating missing records as deleted"
 slug: "records-disappear-when-the-view-is-narrowed"
 lang: "en"
 category: "operate"
-pain: "Check the view scope before treating missing records as deleted"
+pain: "Another rep's records suddenly stop appearing, and nobody can tell whether they were deleted or the view was simply narrowed"
 feature: "Restore the All view"
 screens: "View scope / Show all"
 segment: "b2b"
@@ -11,6 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/environment-scope-banner.tsx / src/components/environment-switcher.tsx / src/lib/environments.ts / src/app/api/environments/current/route.ts / supabase/migrations/284_org_environments.sql / src/app/(dashboard)/layout.tsx / src/components/app-topbar.tsx / supabase/migrations/260_rls_view_fast_path.sql"
 date: "2026-12-28"
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 When another person’s records seem to have disappeared, check the view scope before assuming they were deleted. In Revenue CRM, people with access to all records can narrow their view to one environment within the workspace.

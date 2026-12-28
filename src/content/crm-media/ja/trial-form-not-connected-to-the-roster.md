@@ -10,12 +10,14 @@ segment: "b2c"
 edition: "school"
 sources: "school-app/lib/render.ts / school-app/components/MockShell.tsx / school-app/components/TrialForm.tsx / app/school/trial/page.tsx / app/api/school-app/trial/route.ts / app/api/school-app/student/status/route.ts / app/api/school-app/line/webhook/route.ts / school-app/lib/public-paths.ts / src/app/api/school-app/student/status/route.ts / src/school-app/lib/authz.ts / src/lib/school/provision.ts / src/school-app/lib/demo-seed.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/student/coaches/route.ts / src/app/school/trial/page.tsx / src/school-app/components/TrialForm.tsx / src/school-app/lib/render.ts"
 date: 2026-10-03
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 教室のサイトに、体験レッスンの申込みフォームがあります。無料のフォーム作成ツールで作ったもので、申込みがあると教室のメールに通知が届きます。先生はレッスンの合間にそれを見て、「あとで返そう」と思います。夜、片付けが終わってから名簿のスプレッドシートを開き、名前と連絡先を打ち込み、返信を書く。忙しい週は、それが2日後になります。
 
 申込みは来ています。でも名簿には入っていません。フォームと名簿の間に、先生の手作業が1つ挟まっています。
+
+Revenue CRMのスクール版では、「体験予約フォーム」からの申込みが、その場で生徒の一覧に登録されます。
 
 ## 損失は「転記の手間」ではなく、申込みが数えられなくなること
 

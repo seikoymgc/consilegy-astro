@@ -11,12 +11,14 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-04
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Tuesday morning, someone downloads your guide. The alert lands in every rep's inbox. Everyone reads it, and everyone assumes someone else will call.
 
 By Friday nobody has. The following week a rep finally gets through, and the first thing they hear is "Sorry, which guide was that?" The reps aren't the problem. The problem is an alert that arrives without an owner.
+
+In Revenue CRM, ticking Use the download follow-up playbook on a form creates an owned task for each person who downloads, and the call outcome decides the next step.
 
 ## What you lose is the lead you already paid for
 

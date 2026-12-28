@@ -3,20 +3,21 @@ title: "打ち合わせのメモが、営業のノートの中で終わる"
 slug: "meeting-notes-stay-in-the-notebook"
 lang: "ja"
 category: "input"
-pain: "訪問先で取った手書きのメモやホワイトボードの写真が、担当者のノートとスマホに残ったまま、CRMには一行も入らない"
+pain: "訪問先で取った手書きのメモやホワイトボードの写真が、担当者のノートとスマホに残ったまま、顧客管理システムには一行も入らない"
 feature: "手書き・ホワイトボードの読み取り"
 segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/data/crm-features.ts (手書き・ホワイトボードの読み取り) / src/data/crm-faq.ts (handwriting-and-voice, mobile) / src/components/notes-panel.tsx / src/components/handwriting-capture.tsx"
 date: 2026-09-30
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 訪問先の会議室。営業はノートを開いて、先方の課題、予算の話、「来週火曜までに見積を」という約束を手書きで取ります。帰りの電車で、ホワイトボードの写真をスマホで撮ったことを思い出しますが、開きません。会社に戻ると別の案件の電話が鳴り、ノートは閉じたまま、翌週になります。
 
 顧客管理システムの商談には「訪問済み」とだけ入っている。何を話したか、次に何をいつやるかは、ノートとスマホの中にしかありません。
 
+Revenue CRMでは、手書きのメモやホワイトボードを写真に撮ると、書き起こしと要約、タスクの候補が出ます。
 
 ## 失っているのは「議事録」ではなく「次の一手の期日」
 

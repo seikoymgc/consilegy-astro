@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/onboarding/onboarding-flow.tsx / src/app/onboarding/workspace-map-step.tsx / src/lib/workspace-map.ts / src/lib/editions/index.ts / src/lib/editions/provision.ts / src/lib/pipelines/provision.ts / src/app/api/orgs/route.ts / src/lib/revops/catalog.ts / src/lib/personas.ts / src/components/deal-list.tsx / src/components/app-sidebar.tsx / src/lib/i18n/translations.ts"
 date: 2026-10-02
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Monday, the week after the contract is signed. The person who runs sales ops on top of their real job opens the admin screen. No deal stages. Fields to define from scratch. Dozens of menu items. So they open Settings and book a meeting to agree on stage names. The first slot everyone can make is two weeks out.
@@ -19,6 +19,8 @@ Monday, the week after the contract is signed. The person who runs sales ops on 
 For those two weeks the reps keep using the spreadsheet. The meeting splits over whether "Proposal" and "Quote" are one stage or two, and the decision gets parked. Three months later the CRM has settings and no deals.
 
 This is not one company. Spending too long on configuration can leave the team without a shared record of deals. Start with the information you need to enter and configure what that work requires.
+
+In Revenue CRM, the pipeline stages and core automations are in place the moment you answer the first questions and press "Get started".
 
 ## What you lose is not setup time. It is every deal that moved while you were setting up
 

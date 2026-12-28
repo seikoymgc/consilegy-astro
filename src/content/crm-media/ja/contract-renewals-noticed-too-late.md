@@ -11,9 +11,12 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/(dashboard)/customer-success/page.tsx / src/app/(dashboard)/customer-success/cockpit-view.tsx / src/app/(dashboard)/customer-success/renewals/page.tsx / src/app/(dashboard)/customer-success/renewals/renewals-view.tsx / src/lib/cs/portfolio.ts / src/app/(dashboard)/deals/new/page.tsx / src/app/(dashboard)/deals/[id]/edit/page.tsx / src/app/(dashboard)/deals/[id]/page.tsx / supabase/migrations/010_deal_complete.sql / src/components/contacts-table.tsx / src/lib/revops/health.ts / src/lib/revops/catalog.ts / src/lib/revops/outcomes.ts / src/lib/revops/execution.ts / src/lib/revops/config.ts / src/lib/revops/util.ts / src/lib/editions/index.ts / src/app/(dashboard)/automations/automations-view.tsx / src/app/api/cron/workflows/route.ts / vercel.json / src/app/(dashboard)/page.tsx / src/components/home/today-actions-panel.tsx / src/components/home/home-workspace.tsx / src/components/app-sidebar.tsx / src/lib/personas.ts / src/lib/i18n/translations.ts"
 date: 2026-10-14
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 月初、経理から営業に短いメールが届きます。「A社の年間ライセンス、来月末で切れますが、今年も請求書を出していいですか」。営業はそこで初めて更新日を知り、担当の方に電話します。返ってきたのは「実は、別のツールに移る話が社内で進んでいまして」。この半年、A社と話したのは障害の問い合わせが1回だけでした。
+
+Revenue CRMでは、受注した商談に「契約終了日」を入れると、「カスタマーサクセス」の「更新」列に残り日数が出て、自動化をONにすれば更新準備のタスクが担当者に作られます。
 
 ## 失っているのは、更新の前に打てる手
 

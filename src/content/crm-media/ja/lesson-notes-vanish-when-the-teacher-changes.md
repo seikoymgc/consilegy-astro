@@ -10,12 +10,14 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/lesson/route.ts / src/school-app/lib/lesson-type.ts / src/app/api/school-app/lesson-types/route.ts / src/app/api/school-app/student/detail/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/supabase.ts / src/school-app/lib/demo-seed.ts / supabase/migrations/194_school_beyonders_copy.sql / src/school-app/lib/jst.ts"
 date: 2026-10-08
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 3月、長く教えていた先生が教室を離れることになりました。担当していた生徒は14人。引き継ぎの日、その先生は自分のノートを開きながら、一人ずつ口頭で説明します。新しい先生は、14人ぶんを1時間では書ききれません。
 
 4月の最初のレッスンで、新しい先生は生徒に聞きます。「前回はどこまでやりましたか」。保護者は、その様子を見ています。
+
+Revenue CRMのスクール版では、生徒のカルテからレッスン記録を残すと、同じカルテの履歴に並び、次の担当がそのまま読めます。
 
 ## 失っているのは引き継ぎの1時間ではなく、生徒が積み上げてきた数か月
 

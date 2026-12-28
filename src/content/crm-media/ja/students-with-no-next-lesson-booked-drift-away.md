@@ -10,10 +10,12 @@ segment: "b2c"
 edition: "school"
 sources: "src/app/api/school-app/automation/run/route.ts / src/app/api/cron/workflows/route.ts / vercel.json / src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/line-templates.ts / src/app/api/school-app/line/send/route.ts / src/app/api/school-app/booking/route.ts / src/app/api/school-app/task/route.ts / src/school-app/lib/line-booking.ts / src/school-app/lib/lesson-type.ts / src/school-app/lib/supabase.ts / src/school-app/lib/google-calendar.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/html-en.ts / src/school-app/lib/demo-seed.ts / src/app/school/page.tsx / src/lib/demo.ts"
 date: 2026-10-23
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 火曜の夕方、レッスンを終えた生徒が「次はまた連絡します」と言って帰ります。担当の先生は次のレッスンの準備に入り、事務の人は先生が予約を取ったと思っています。2週間後、名簿にはその生徒が受講中のまま残っていて、予約は1件もありません。誰も連絡していないことに気づくのは、月謝の確認をするときです。
+
+Revenue CRMのスクール版では、今日以降の予約が1件も無い受講中の生徒が、毎朝ホームの「次回未予約」に並びます。
 
 ## 失っているのは、声をかければ戻ってきた生徒
 

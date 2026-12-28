@@ -11,12 +11,14 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-02
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 One of your reps is working a deal with a founder at her manufacturing company. Another rep met the same founder at a trade show, wearing her other hat as head of a services firm, and scanned that card.
 
 Different domain, different email address, so your CRM now holds two people. Both reps send a proposal the same week. The reply is short: "Do you two talk to each other?"
+
+In Revenue CRM, one contact can hold additional email addresses and companies, so the person stays a single record.
 
 ## What you lose is the whole picture of one person
 

@@ -11,7 +11,7 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/app/onboarding/onboarding-flow.tsx / src/app/onboarding/workspace-map-step.tsx / src/lib/workspace-map.ts / src/lib/editions/index.ts / src/lib/editions/provision.ts / src/lib/pipelines/provision.ts / src/app/api/orgs/route.ts / src/lib/revops/catalog.ts / src/lib/personas.ts / src/components/deal-list.tsx / src/components/app-sidebar.tsx / src/lib/i18n/translations.ts"
 date: 2026-10-02
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 顧客管理システムを契約した翌週の月曜。営業企画を兼ねている担当者が、管理画面を開きます。商談のステージは空、項目は自分で定義、メニューは数十個。まず「設定」を開き、ステージの名前を決める会議を入れます。全員の予定が合うのは2週間後です。
@@ -19,6 +19,8 @@ author: "Revenue CRM CS担当"
 その2週間、営業は今までどおりスプレッドシートに書きます。会議は結論が出ず、持ち帰りになります。3か月後、システムには設定だけがあって、商談は入っていません。
 
 特定の会社の話ではありません。使い始める前の設定に時間をかけすぎると、商談を記録しないまま運用が始まります。まず登録する範囲を決め、必要な設定から進めます。
+
+Revenue CRMでは、初回の質問に答えて「始める」を押した時点で、商談のステージと基本の自動化が入った状態で始まります。
 
 ## 失っているのは設定の時間ではなく、その間に動いた商談の記録
 

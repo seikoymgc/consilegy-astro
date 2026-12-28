@@ -11,12 +11,14 @@ edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 sources: "src/components/csv-import-dialog.tsx / src/app/api/contacts/import/route.ts / src/app/api/companies/import/route.ts / src/app/api/deals/import/route.ts / src/components/contacts-table.tsx / src/app/(dashboard)/companies/companies-view.tsx / src/app/(dashboard)/deals/page.tsx / src/app/(dashboard)/settings/crm-sync/page.tsx / src/app/(dashboard)/settings/integrations/page.tsx / src/app/(dashboard)/settings/page.tsx / src/app/(dashboard)/settings/crm-sync/crm-sync-view.tsx / src/lib/delivery/crm-sync.ts / src/app/(dashboard)/deals/deals-import-button.tsx / src/lib/work-fuel.ts / src/lib/demo.ts / src/lib/i18n/translations.ts / src/lib/crm/csv-import.ts"
 date: 2026-10-05
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 A month after the CRM contract was signed, the sales coordinator still has "customers_FINAL_v3.xlsx" pinned to the taskbar. One tab per year, five tabs. Columns called "Name", "Account", "Tel" and "Comments", and in Comments, three years of history typed by someone who has since left.
 
 "We'll clean it up, then load it." Nobody has started the cleanup. The reps updated the spreadsheet again this morning, and the CRM holds the three test records from onboarding day.
+
+In Revenue CRM, if the column headers match, contacts, companies and deals load from a CSV import.
 
 ## The cost is not the migration. It is every day you keep two systems
 

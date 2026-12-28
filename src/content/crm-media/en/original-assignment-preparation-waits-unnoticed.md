@@ -3,13 +3,14 @@ title: "Find original-assignment preparation work from the school Home screen"
 slug: "original-assignment-preparation-waits-unnoticed"
 lang: "en"
 category: "operate"
-pain: "Find original-assignment preparation work from the school Home screen"
+pain: "Student submissions have been reviewed, but the work of preparing the next original assignments sits where nobody notices it"
 feature: "Review original-assignment preparation tasks"
 screens: "Home / original-assignment preparation / Tasks / Mark as done"
 segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/homework.ts / src/school-app/lib/supabase.ts / src/school-app/components/MockShell.tsx / src/app/api/school-app/task/route.ts / src/school-app/lib/authz.ts / src/school-app/lib/html-en.ts / src/app/school/page.tsx / src/app/api/school-app/line/webhook/route.ts"
 date: "2026-12-28"
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 A student’s submission may have been reviewed while the work of preparing their next set of original topics is still waiting. For a school using writing assignments, those are two separate jobs.

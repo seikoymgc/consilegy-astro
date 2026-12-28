@@ -10,12 +10,14 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/lib/homework.ts / src/school-app/lib/homework-reminder.ts / src/school-app/lib/supabase.ts / src/school-app/lib/authz.ts / src/school-app/lib/i18n-data.ts / src/school-app/components/MockShell.tsx / src/app/school/page.tsx / src/app/api/school-app/automation/run/route.ts / src/app/api/school-app/student/status/route.ts / src/app/api/school-app/line/webhook/route.ts / src/lib/demo.ts"
 date: 2026-10-05
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 月末の夜、スクールのLINEに1通届きます。「今月いっぱいで退会させてください」。代表が担当の先生に聞くと、「そういえば、3週間くらい課題が出ていませんでした」と返ってきます。LINEをさかのぼると、2週間前の質問に、誰も返事をしていませんでした。
 
 兆候はありました。ただ、それは先生のスマホと記憶の中にあって、代表の目に入る場所にはなかった。気づいたのは、決まったあとです。
+
+Revenue CRMのスクール版では、課題が3営業日出ていない生徒が、ホームの「🚨 今すぐ対応」に出ます。
 
 ## 失っているのは月謝ではなく、止められたかもしれない3週間
 

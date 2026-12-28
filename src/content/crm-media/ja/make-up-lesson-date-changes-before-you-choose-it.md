@@ -10,6 +10,7 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts (lessons) / src/school-app/components/MockShell.tsx (data-reschedule, data-cancel) / src/app/api/school-app/lesson/reschedule/route.ts / src/app/api/school-app/lesson/cancel/route.ts / src/school-app/lib/google-calendar.ts / src/app/api/school-app/gcal/sync/route.ts / src/school-app/lib/html-en.ts / src/school-app/lib/authz.ts"
 date: "2026-11-22"
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 先週休んだ生徒の分が「未記録レッスン」に出ている。振替先はまだ決まっていないけれど、先に「振替」を押して日付を選ぼうとする。その操作では、選択画面を開く前に予約が入ります。
@@ -24,7 +25,7 @@ Revenue CRMのスクール版にある「未記録レッスン」の「振替」
 
 ## 「レッスン」の警告から押す前に、元の予約を確認する
 
-操作する場所は「レッスン」の「⚠️ 未記録レッスン」です。週1プランの生徒の記録が足りないときに、毎晩の検知で出る警告です。特定の予約に結びついた行ではありません。対象の行にある「振替」を押すと、確認ダイアログや日付入力を挟まず処理が始まり、成功すると画面が再読み込みされます。レッスンの編集権限と、その生徒を扱える権限が必要です。
+操作する場所は「レッスン」の「⚠️ 未記録レッスン」です。週1プランの生徒の記録が足りないときに、1日1回、毎朝10時ごろの自動検知で出る警告です。特定の予約に結びついた行ではありません。対象の行にある「振替」を押すと、確認ダイアログや日付入力を挟まず処理が始まり、成功すると画面が再読み込みされます。レッスンの編集権限と、その生徒を扱える権限が必要です。
 
 元になる予約の選び方にも注意があります。今日から7日後より前までに予約があれば、その中でいちばん近い1件を選びます。その予約から次週分を作り、元の予約を取り消す処理を行います。警告は過ぎた回について出ますが、取り消されるのはこれからの予約です。1件しかなくても、その次のレッスンが動きます。押す前に「これからの予定」で対象の生徒の次の予約を確かめてください。
 

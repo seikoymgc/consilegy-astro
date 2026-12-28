@@ -10,12 +10,14 @@ segment: "b2c"
 edition: "school"
 sources: "school-app/lib/render.ts / school-app/lib/monthly-fee.ts / school-app/lib/monthly-fee-rollover.ts / school-app/lib/dunning.ts / app/api/school-app/billing/fee/route.ts / app/api/school-app/automation/run/route.ts"
 date: 2026-09-30
-updated: 2026-10-12
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 月末、教室の代表が通帳と生徒名簿を突き合わせる。40名のうち、入金がないのが3名。1名は振込を忘れていて、1名は「次のレッスンで現金で持っていきます」と言ったまま、1名は先月退会したはずなのに名簿に残っていた。3名それぞれに連絡するのは翌月に入ってからで、「先月分と今月分をまとめて」というお願いになります。言うほうも言われるほうも、気まずい。
 
 月謝は毎月同じ金額を同じ日に受け取るものなので、入らなかったことに気づく仕組みがないと、次に気づくのは月末の集計です。
+
+Revenue CRMのスクール版では、月謝を登録しておくと、期日を過ぎた未入金が請求の一覧の上に並びます。
 
 ## 損失は「未納の金額」ではなく「1か月遅れて気まずくなること」
 

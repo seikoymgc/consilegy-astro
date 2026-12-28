@@ -10,10 +10,12 @@ segment: "b2c"
 edition: "school"
 sources: "src/school-app/lib/render.ts / src/school-app/components/MockShell.tsx / src/school-app/lib/supabase.ts / src/school-app/lib/authz.ts / src/school-app/lib/notify.ts / src/school-app/lib/line-push.ts / src/school-app/lib/audit.ts / src/school-app/lib/mock-body.ts / src/school-app/lib/i18n-data.ts / src/school-app/lib/demo-seed.ts / src/app/school/page.tsx / src/app/api/school-app/student/coaches/route.ts / src/app/api/school-app/users/coach/route.ts / src/app/api/school-app/student/route.ts / supabase/migrations/194_school_beyonders_copy.sql / src/lib/school-homework.ts / src/lib/school/provision.ts"
 date: 2026-10-13
-updated: 2026-11-20
+updated: 2026-12-28
 author: "Revenue CRM CS担当"
 ---
 先生が3人の教室。ある生徒の課題が、2週間止まっています。3人とも気づいています。そして3人とも、「担当の先生が声をかけるだろう」と思っています。その生徒の担当は、決まっていませんでした。
+
+Revenue CRMのスクール版では、生徒のカルテで担当を付けると、その生徒のタスクと届いた課題が担当の人の画面に出ます。
 
 ## 失っているのは、「この生徒は自分が見る」という一人分の責任
 

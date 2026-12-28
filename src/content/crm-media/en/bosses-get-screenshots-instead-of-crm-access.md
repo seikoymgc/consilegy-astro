@@ -11,11 +11,14 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-11-05
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 Monday, 8:45. Your sales manager takes a screenshot of the CRM home page and drops it into a chat with the CEO. Then she copies this month's closed deals into a spreadsheet for finance.
 
 Neither the CEO nor finance has a login. Someone decided at rollout that nobody should pay for a seat just to look at things. I understand the instinct. But that saving gets paid back in a different currency.
+
+In Revenue CRM, people who only need to read the numbers can join on a free View-only seat, with no headcount limit.
 
 ## What you lose is the live number, not the seat fee
 

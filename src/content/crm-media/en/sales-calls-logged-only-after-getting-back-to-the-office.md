@@ -11,6 +11,7 @@ segment: "b2b"
 edition: "b2b"
 b2b_categories: ["standard", "contractor", "services", "reseller"]
 date: 2026-10-27
+updated: 2026-12-28
 author: "Revenue CRM Customer Support"
 ---
 One visit in the morning, one after lunch, one late in the afternoon. The rep leaves the third meeting room at 5:30 and gets back to the office after 6. Only then do they open three deals and start typing.
@@ -18,6 +19,8 @@ One visit in the morning, one after lunch, one late in the afternoon. The rep le
 What the first customer's department head said, "next year's budget gets decided in April," has already merged with the second conversation. The third deal gets one line: "Visited. Positive."
 
 If you run a sales team in Japan from an English-speaking seat, this is the log you end up reading on Monday.
+
+In Revenue CRM, a rep can speak the log into the deal's activity right after leaving the room, and it is saved as a tidied note.
 
 ## What you lose is the one sentence you could only catch in the moment
 

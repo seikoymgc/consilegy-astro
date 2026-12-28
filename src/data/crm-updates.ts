@@ -30,6 +30,32 @@ export const EDITION_LABEL: Record<UpdateEdition, { ja: string; en: string }> = 
 
 export const CRM_UPDATES: CrmUpdate[] = [
   {
+    date: '2026-12-26',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '営業メールを送らない会社・アドレスを登録できます',
+      en: 'Keep sales emails from reaching chosen companies and addresses',
+    },
+    body: {
+      ja: '設定の「営業メールを送らない相手」に、ドメインまたはメールアドレスを登録できます。一斉配信・シーケンス・ワークフローの自動メールは、送る直前に外れます。1通ずつ送るメールやフォームへの自動返信は、今までどおり届きます。',
+      en: 'Add a domain or email address to "Do-not-market list" in Settings. Campaigns, sequences and automated workflow emails skip them just before sending. One-to-one emails and form auto-replies are still delivered.',
+    },
+    prs: [621],
+  },
+  {
+    date: '2026-12-23',
+    editions: ['b2b', 'contractor', 'reseller'],
+    title: {
+      ja: '会社一覧を住所で検索できます',
+      en: 'Search the company list by address',
+    },
+    body: {
+      ja: '会社一覧の検索欄に、都道府県・市区町村・番地・郵便番号を入れて会社を探せます。「東京都港区」のように、続けて入力しても見つかります。',
+      en: 'Type a prefecture, city, street address or postal code in the company list search to find companies. Combined input such as "Tokyo Minato" also works.',
+    },
+    prs: [619],
+  },
+  {
     date: '2026-12-22',
     editions: ['b2b', 'contractor', 'reseller'],
     title: {

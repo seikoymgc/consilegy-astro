@@ -2,7 +2,7 @@
 title: "Japan Market Entry: What to Validate Before Setting Up a Local Entity"
 description: "Validate demand and the buyer’s approval process before incorporating. Record where live deals stop and which roles must approve them, then use that evidence to decide what the local entity needs to do."
 publishedAt: 2026-09-16
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: japan-gtm
 principle: "Validate demand and the buyer’s approval process before incorporating. Record where live deals stop and which roles must approve them, then use that evidence to decide what the local entity needs to do."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -28,11 +28,11 @@ What it tells you is that the shortlist your Japanese buyer looks at is getting 
 
 None of this requires an entity. Which means demand is not what the entity buys you information about.
 
-What the entity buys you information about is one thing only: whether the person who wants your product can get it approved inside their own company. That is the variable you cannot read off a slide, and it is the one that decides the first two years.
+What you can only learn by running real Japanese deals is one thing: whether the person who wants your product can get it approved inside their own company. That is the variable you cannot read off a slide, and it is the one that decides the first two years.
 
 ## The Japanese approval route stalls in places that have nothing to do with your product
 
-In the survey by IDEATECH and Hiroyasu Kitagawa of Demagen Research (published 16 April 2026, fielded 23 to 26 March 2026, n=307, restricted to people who took part with at least one colleague in a Japanese purchase of business software worth 3 million yen or more, and run as survey-as-PR, so read it for order of magnitude), 60.9% of purchases required two approval stages, more than 80% required two or more, and roughly 20% required three or more.
+In the survey by IDEATECH and Hiroyasu Kitagawa of Demagen Soken (published 16 April 2026, fielded 23 to 26 March 2026, n=307, restricted to people who took part with at least one colleague in a Japanese purchase of business software worth 3 million yen or more, and run as survey-as-PR, so read it for order of magnitude), 60.9% of purchases required two approval stages, more than 80% required two or more, and roughly 20% required three or more.
 
 Evaluation ran 3 to 8 months in 63.6% of cases, with about 40% taking six months or more.
 
@@ -90,7 +90,7 @@ Decide that before you start, or you will pick the first few accounts on likelih
 
 The selection criterion is not who will buy. It is who you can name in the next meeting: right industry, right headcount band, using the product the way your target segment would.
 
-**Do not validate Japanese demand before you incorporate. Validate whether a Japanese buyer can get you approved internally, by running live deals with no entity and recording where each one stops and who stopped it.**
+**Before you incorporate, validate more than demand. Validate whether a Japanese buyer can get you approved internally, by running live deals with no entity and recording where each one stops and who stopped it.**
 
 ## Common mistakes
 

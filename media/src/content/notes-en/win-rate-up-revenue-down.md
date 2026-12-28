@@ -2,7 +2,7 @@
 title: "Why Sales Win Rates Increase While Revenue Declines"
 description: "Compare deal count, win rate and average deal size on the same period and cohort. A higher win rate alone does not establish revenue growth."
 publishedAt: 2026-08-07
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: data
 principle: "Compare deal count, win rate and average deal size on the same period and cohort. A higher win rate alone does not establish revenue growth."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -48,7 +48,7 @@ A joint study by IDEATECH and Hiroyasu Kitagawa (published April 2026, n=307, co
 
 Approval ran to two stages for 60.9% of respondents and to two or more stages for over 80%.
 
-The deals that closed in Japan this quarter were created two quarters ago, under the enablement, pricing, and messaging you had then. When headquarters credits this quarter's win rate to this quarter's regional initiative, the wrong initiative gets funded and the one that actually worked gets cut before its results arrive.
+The deals that closed in Japan this quarter were created two quarters ago, under the enablement, pricing, and messaging you had then. When headquarters credits this quarter's win rate to this quarter's regional initiative, the wrong initiative can get funded and the one that actually worked can be cut before its results arrive.
 
 ## Do not compare Japan's win rate to another region's
 
@@ -64,7 +64,7 @@ If you keep the column, keep deal count and average deal size beside it, and sto
 
 - **Four columns before the ratio.** Closed deal count, won count, won value, and average deal size, with win rate as a calculated fifth column. Put the ratio first and the ratio is all anyone reads.
 - **A count of close-date changes.** One column showing how many Japan deals had their close date moved in the period tells you whether the win rate rose because the team improved or because the denominator emptied.
-- **A written rule for marking a Japan deal lost.** Without one, Japan's denominator is decided by whoever chooses when to close a deal. A simple rule works: no buyer-side activity and no approval movement for 60 days closes the deal, and it can be reopened if it returns.
+- **A written rule for marking a Japan deal lost.** Without one, Japan's denominator is decided by whoever chooses when to close a deal. A simple rule works: no buyer-side activity, no approval movement and no decision date named by the buyer for 60 days closes the deal. If the buyer returns, open a new deal linked to it, so past numbers stay as reported.
 - **Median as well as mean deal size.** A single large win moves the average and hides a shift toward small deals underneath it.
 
 Reading a region by its structure rather than by one ratio is what [Japan GTM and messaging](https://consilegy.com/en/services-en/japan-market-gtm-messaging/) work starts with.

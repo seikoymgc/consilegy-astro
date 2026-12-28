@@ -1,10 +1,10 @@
 ---
 title: "What to Ask in Your First B2B Sales Meeting in Japan"
-description: "Check what the buyer has already evaluated before restarting discovery. Ask about competing options, budget and the next approval step, and investigate the gaps that remain."
+description: "Check what the buyer has already evaluated before restarting discovery. Ask about competing options, the approval path and the reason for acting now, and investigate the gaps that remain."
 publishedAt: 2026-08-19
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: sales
-principle: "Check what the buyer has already evaluated before restarting discovery. Ask about competing options, budget and the next approval step, and investigate the gaps that remain."
+principle: "Check what the buyer has already evaluated before restarting discovery. Ask about competing options, the approval path and the reason for acting now, and investigate the gaps that remain."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
 canonLabel: Japan Market GTM and Messaging
 draft: false
@@ -16,11 +16,11 @@ The meeting goes well. The notes are thin. The deal is forecast on the rep's con
 
 The playbook is not wrong about selling. It is wrong about when it is being run.
 
-In a large Japanese purchase, the buyer finished the discovery phase before your rep was in the room.
+In a large Japanese purchase, the buyer has often finished much of the discovery phase before your rep is in the room.
 
 ## The buyer arrives with the problem already defined
 
-IDEATECH, a Japanese research firm, and Hiroyasu Kitagawa (Demagen Research Institute, formerly an executive officer at Microsoft Japan) surveyed 307 respondents between 23 and 26 March 2026 and published the results on 16 April 2026.
+IDEATECH, a Japanese research firm, and Hiroyasu Kitagawa (Demagen Soken, formerly an executive officer at Microsoft Japan) surveyed 307 respondents between 23 and 26 March 2026 and published the results on 16 April 2026.
 
 Every respondent had been one of at least two people involved in a B2B purchase worth 3 million yen or more in annual contract value in the previous twelve months.
 
@@ -51,11 +51,11 @@ Discovery questions do not get you onto that table. They tell the buyer you have
 
 The reordering is small and it changes what your CRM knows about the deal.
 
-1. **What would make this hour worth your time?** Fixes the buyer's expectation before you spend it. In Japan a first meeting that ends warmly but without an agreed next step is the most common way a deal dies.
+1. **What would make this hour worth your time?** Fixes the buyer's expectation before you spend it. In Japan a first meeting that ends warmly but without an agreed next step is a common way for a deal to die.
 2. **What is each of you responsible for in this evaluation?** Decision maker, operational owner, or information gathering. Your global playbook asks for the economic buyer, which assumes a person. Here the honest answer is usually a set of departments.
 3. **Which vendors are you comparing, and on what criteria?** The reasons buyers dropped a vendor were insufficient fit to their specific problem (39.1%), a sense that the vendor was wrong for a company of their size (34.5%), and no reference customer resembling them (26.4%). Run the standard demo without asking, and you will never learn which of the three removed you.
 4. **Whose approval is needed internally before this can be signed?** In the same survey, **60.9%** of deals passed through two approval stages, more than 80% through two or more, and roughly 80% involved between two and four departments. This is the question that determines the forecast, and it is the one the global playbook never asks.
-5. **Why now?** The deadline or external event creating urgency. Without one, a Japanese deal does not lose. It stays under consideration indefinitely.
+5. **Why now?** The deadline or external event creating urgency. Without one, a Japanese deal often does not lose. It tends to stay under consideration indefinitely.
 
 Discovery of the pain comes after question five, and it comes as your hypothesis for the buyer to correct rather than as an open question for them to answer from scratch.
 
@@ -83,7 +83,7 @@ They are what should be filled before the deal moves past the first-meeting stag
 
 **Read a thin first-meeting note as a process failure, not a language barrier.** If the record says the buyer is interested and nothing else, the rep ran a script written for a buyer who has not yet started.
 
-**Check what the buyer has already evaluated before restarting discovery. Ask about competing options, budget and the next approval step, and investigate the gaps that remain.**
+**Check what the buyer has already evaluated before restarting discovery. Ask about competing options, the approval path and the reason for acting now, and investigate the gaps that remain.**
 
 ## Related reading
 

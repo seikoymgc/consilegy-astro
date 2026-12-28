@@ -2,7 +2,7 @@
 title: "Why Sales Teams Mark Lost Deals as Price and How to Fix It"
 description: "Give reps a way to record the buyer’s actual reason for stopping. Separate internal approval from price before using the loss report to set discount policy."
 publishedAt: 2026-08-05
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: sales
 principle: "Give reps a way to record the buyer’s actual reason for stopping. Separate internal approval from price before using the loss report to set discount policy."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -66,7 +66,7 @@ The list we implement has five entries.
 4. Lost to a named competitor
 5. The buyer's project itself stopped
 
-Budget is not on the list. In Japan, "no budget" usually means the deal missed the customer's budget cycle, so park it as on hold with the next budget-setting month as the restart date rather than closing it lost; the reasoning is in [“No budget” in Japan: check the amount and the timing](/en/articles/no-budget-means-no-slot/).
+Budget is not on the list. In Japan, "no budget" often means the deal missed the customer's budget cycle, so park it as on hold with the next budget-setting month as the restart date rather than closing it lost; the reasoning is in [“No budget” in Japan: check the amount and the timing](/en/articles/no-budget-means-no-slot/).
 
 If your global list already has a budget value, rename it "budget timing (move to on hold)" and route it to on hold, not closed-lost.
 
@@ -84,7 +84,7 @@ When a rep selects the second value, require one more field: which layer it stop
 
 That single field is what tells you whether Japan needs a security review pack or an ROI worksheet, and it is invisible today.
 
-For the fourth value, require the competitor's name. If your team cannot name one, it belongs in value five. Most "we lost to a competitor" reports in Japan disappear at this step.
+For the fourth value, require the competitor's name. If your team cannot name one, it belongs in value five. In our experience, many "we lost to a competitor" reports in Japan disappear at this step.
 
 ## Switch without breaking last year's numbers
 

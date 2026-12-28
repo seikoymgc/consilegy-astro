@@ -2,7 +2,7 @@
 title: "Japan Sales Forecasting: Approval Progress Matters More Than Rep Confidence"
 description: "Record the buyer’s approval progress separately from the rep’s assessment. Agree which missing approvals exclude a deal from the committed forecast."
 publishedAt: 2026-07-30
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: sales
 principle: "Record the buyer’s approval progress separately from the rep’s assessment. Agree which missing approvals exclude a deal from the committed forecast."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -64,7 +64,7 @@ Ebsta and Pavilion's 2024 benchmark (n=4.2 million opportunities; an internation
 
 Their 2025 study (n=655,000 opportunities, also international) puts the actual win rate at 13% for deals that slip by a month and 8% for deals that slip by three.
 
-A deal held in the forecast while the approval sits still is not deferred revenue. It is revenue that is quietly going away.
+A deal held in the forecast while the approval sits still is not deferred revenue. It is often revenue that is quietly going away.
 
 ## What headquarters should ask instead
 

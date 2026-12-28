@@ -2,7 +2,7 @@
 title: "How to Measure CRM Adoption Beyond Login Rates"
 description: "HQ sees Japan at 90%+ weekly active users and calls the rollout a success, while the regional forecast still has to be collected verbally. Login and active-user metrics count the screen being opened, not what was decided from it. Here is what to measure instead in a Japan entity."
 publishedAt: 2026-08-09
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: adoption
 principle: "Measure Japan adoption by the number of decisions produced from the record and by how stale the record is, not by how often it was opened."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -28,7 +28,7 @@ A survey by Keywalker (fielded 8 to 10 October 2025, published 11 November 2025,
 
 Only 2.2% of managers and 1.9% of frontline staff said they hardly use them at all.
 
-On a usage metric, 98% of the Japanese market passes. That is self-report rather than telemetry, but it behaves the way a login rate does: ask whether the screen gets opened and nearly everyone says yes.
+On a usage metric, about 98% of these respondents pass. That is self-report rather than telemetry, but it behaves the way a login rate does: ask whether the screen gets opened and nearly everyone says yes.
 
 What that 98% is doing is the part HQ does not see. The question allowed multiple answers, so the figures below sum to more than 100%.
 

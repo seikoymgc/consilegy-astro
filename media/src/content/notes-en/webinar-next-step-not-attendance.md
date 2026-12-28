@@ -2,7 +2,7 @@
 title: "Webinar KPIs: How to Measure Success Beyond Attendance"
 description: "Registrations for your localized Japan webinars hit target, and none of it turns into pipeline. The fix is not more webinars or a faster SDR cadence. It is changing what the Japan team is measured on, from attendance to the number of attendees who took a next step on their own. Here is the data and the change."
 publishedAt: 2026-08-04
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: marketing
 principle: "Measure a webinar by the number of attendees who took a next step on their own, not by attendance. The moment attendance is the target, topic selection drifts away from the problem you actually solve."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -12,7 +12,7 @@ draft: false
 
 Your Japan team localized the global webinar program, registrations hit target, and the attendee lists get passed to local sales. Three months later there is still no pipeline from the channel.
 
-The instinct is to run more sessions or tighten the follow-up cadence. Neither will change the outcome.
+The instinct is to run more sessions or tighten the follow-up cadence. Neither is likely to change the outcome while the measure stays the same.
 
 Measure the webinar by the number of attendees who took a next step on their own, not by attendance.
 
@@ -40,7 +40,7 @@ A joint survey by IDEATECH and Hiroyasu Kitagawa (published April 2026, n=307, l
 
 So a single attendee list mixes someone who started looking last week with someone who has already narrowed the field to two or three vendors. Attendance does not separate them.
 
-Second, the attendee is often one of several people involved, gathering material to circulate internally rather than deciding. Passing that list to sales as-is guarantees the "these leads do not land" conversation.
+Second, the attendee is often one of several people involved, gathering material to circulate internally rather than deciding. Passing that list to sales as-is invites the "these leads do not land" conversation.
 
 ## Change the KPI, then the topic rule
 

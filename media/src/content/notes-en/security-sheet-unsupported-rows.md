@@ -2,6 +2,7 @@
 title: "How to Answer the \"No\" Items on a Japanese Security Check Sheet"
 description: "Japan security check sheets are worth fixing from the No rows first. A Japanese IT team reads each No as work it will inherit after go-live. Japanese survey data (n=780 and n=330) on deadlines and who is involved, the three things to write next to every No, and who should write and approve them."
 publishedAt: 2026-11-08
+updatedAt: 2026-12-28
 category: japan-gtm
 principle: "In a Japanese security check sheet, every No is read as work the buyer's IT team will inherit after go-live. For each No, write the compensating control, the task left on the buyer's side, and how often and by whom it is done."
 canonUrl: https://consilegy.com/en/services/japan-market-gtm-messaging/
@@ -25,7 +26,7 @@ This note is for HQ security, sales engineering and Japan sales teams at SaaS co
 
 ## IT is part of the evaluation in roughly four in ten purchases
 
-A joint survey by IDEATECH and Hiroyasu Kitagawa of Demand Generation Research (published 9 June 2026, fielded 25 to 26 May 2026, 330 valid responses from people in Japan who took part, with at least one colleague, in purchasing B2B business software, SaaS or IT infrastructure and security products worth JPY 5 million or more a year) asked which specialist functions were involved in the evaluation. IT was the most cited at 42.2%, followed by finance at 38.2% and security at 37.2% (multiple answers, n=325).
+A joint survey by IDEATECH and Hiroyasu Kitagawa of Demagen Soken (published 9 June 2026, fielded 25 to 26 May 2026, 330 valid responses from people in Japan who took part, with at least one colleague, in purchasing B2B business software, SaaS or IT infrastructure and security products worth JPY 5 million or more a year) asked which specialist functions were involved in the evaluation. IT was the most cited at 42.2%, followed by finance at 38.2% and security at 37.2% (multiple answers, n=325).
 
 IDEATECH sells survey-based PR, so treat the percentages as directional, not precise. The survey does not say when IT joined. It does say IT is more than a final sign-off.
 

@@ -2,7 +2,7 @@
 title: "Marketing Attribution: What to Decide Before Choosing an Attribution Model"
 description: "Decide which budget choice the attribution report must support. Keep a traceable link between campaigns and opportunities and state what the records cannot establish."
 publishedAt: 2026-08-31
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: data
 principle: "Decide which budget choice the attribution report must support. Keep a traceable link between campaigns and opportunities and state what the records cannot establish."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -18,7 +18,7 @@ It is not that. The attribution model was calibrated on buyers who leave a trail
 
 ## Seven people decided, and one of them talked to you
 
-IDEATECH ran a second wave of its large-deal purchasing study with Hiroyasu Kitagawa of Demagen Research (fielded 25 to 26 May 2026, published 9 June 2026, 330 valid responses; respondents had been one of two or more people involved in a software, SaaS or IT infrastructure purchase with an annual contract value above 5 million yen).
+IDEATECH ran a second wave of its large-deal purchasing study with Hiroyasu Kitagawa of Demagen Soken (fielded 25 to 26 May 2026, published 9 June 2026, 330 valid responses; respondents had been one of two or more people involved in a software, SaaS or IT infrastructure purchase with an annual contract value above 5 million yen).
 
 In that sample, 58.5% said seven or more people were involved in the decision (n=325).
 
@@ -28,7 +28,7 @@ IDEATECH sells survey-based PR as a business and this was a panel study, so trea
 
 The order of magnitude is the point.
 
-Seven or more people formed a view, and exactly one of them, the person who took the meeting, generated the cookies, the form fills and the email opens your model runs on. Whatever the finance lead read before deciding the number was affordable is not in your CRM, and no weighting scheme recovers it.
+Seven or more people formed a view, and often only one or two of them, the people who took the meetings, generated the cookies, the form fills and the email opens your model runs on. Whatever the finance lead read before deciding the number was affordable is not in your CRM, and no weighting scheme recovers it.
 
 The same study found 73.5% of purchases ran long (13.2% significantly, 60.3% somewhat), and the leading cause was waiting for executive judgement at 63.6% (n=239).
 
@@ -70,7 +70,7 @@ Three things, all of which the country team can implement without HQ changing th
 
 - **One original source per record, written to a field the rep cannot overwrite.** If the field is editable, the regional roll-up moves every month and Japan gets asked to explain the movement.
 - **One programme credited with creating the opportunity, single-select.** Multi-select fields get fully selected, and the credited total exceeds the deal count, which is the fastest way to lose the number's credibility at HQ.
-- **One question to the rep at closed-won: what first put us on the shortlist?** This is the only place the other six decision-makers leave any trace, and it is worth more than any weighting model you could deploy.
+- **One question to the rep at closed-won: what first put us on the shortlist?** This is the only place the other six decision-makers leave any trace, and it often tells you more than a weighting model would.
 
 With those three in place, Japan can tell you "three closed-won from the March seminar." That sentence is enough to fund or cut the March seminar. It is also the sentence HQ actually wanted when it asked for attribution.
 

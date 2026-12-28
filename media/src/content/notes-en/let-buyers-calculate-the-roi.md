@@ -2,7 +2,7 @@
 title: "How to Present ROI to Japanese Enterprise Buyers"
 description: "In Japan, buyers struggle to estimate ROI before they ever talk to sales, and the content they find most useful is an ROI calculator. Here is why a model the buyer can edit beats a claim your rep makes in the room, and how to build one for the Japan team."
 publishedAt: 2026-10-10
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: marketing
 principle: "Do not hand a Japanese buyer an ROI claim. Hand them a model they can fill with their own numbers, with assumptions visible, so they can defend it to approvers you will never meet."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -20,13 +20,13 @@ Headquarters usually hears this as a weak value proposition.
 
 ## Buyers get stuck on the ROI estimate before they talk to sales
 
-IDEATECH and Hiroyasu Kitagawa (Demagen Research) surveyed people in Japan in May 2026 (fielded May 25-26, 330 valid responses, n varies by question).
+IDEATECH and Hiroyasu Kitagawa (Demagen Soken) surveyed people in Japan in May 2026 (fielded May 25-26, 330 valid responses, n varies by question).
 
 Respondents had been involved, with at least one other person, in buying, replacing or renewing B2B software, SaaS or IT infrastructure and security products worth 5 million yen or more a year in the previous 12 months.
 
 Asked what was hard to judge on their own before contacting a vendor, 56.3% named estimating the operating burden after rollout, 47.1% named feature comparison, and 41.5% named ROI estimation.
 
-Putting numbers on effort and return was harder for buyers than comparing features.
+Putting numbers on operating effort and return sat alongside feature comparison among the hardest things to judge.
 
 The content they found most helpful was an ROI calculator, at 55.4%. Case studies from similar industries and sizes followed at 46.5%, slides for internal explanation at 26.8%, and support material for the approval request at 14.2%.
 

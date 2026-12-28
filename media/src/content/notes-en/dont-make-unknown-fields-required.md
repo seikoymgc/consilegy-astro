@@ -2,7 +2,7 @@
 title: "Which CRM Fields Should Be Required? A Practical Guide"
 description: "HQ sees blank fields in the Japan pipeline and makes them required. Completion goes to 100% and the data gets worse, because in a Japanese deal the answer often does not exist yet at the moment the record is saved. Japanese survey data (n=101, n=1,034), why the economic buyer field fails specifically in Japan, and the two conditions a field must meet before you require it."
 publishedAt: 2026-09-05
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: crm
 principle: "Require a field only when the answer is settled at the moment of entry and a wrong value would be caught within a week. In Japan the approver is often not knowable during the deal, so requiring that field replaces a readable blank with an unreadable guess."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -34,7 +34,7 @@ This is where the global playbook and the Japanese buying process come apart.
 
 In a US deal, the economic buyer is usually a person the rep can meet, and a blank in that field is a reasonable prompt to go and meet them. In a multi-person Japanese purchase, written approval may involve people who do not join the sales calls.
 
-IDEATECH and Hiroyasu Kitagawa of Demagen Research surveyed large B2B purchases in Japan (published April 2026, n=307, respondents involved in buying business software, SaaS, or IT infrastructure) and found that more than 80% of purchases required two or more approval stages, with 60.9% at exactly two, and that two to four functions were involved in around 80% of cases.
+IDEATECH and Hiroyasu Kitagawa of Demagen Soken surveyed large B2B purchases in Japan (published April 2026, n=307, respondents involved in buying business software, SaaS, or IT infrastructure) and found that more than 80% of purchases required two or more approval stages, with 60.9% at exactly two, and that two to four functions were involved in around 80% of cases.
 
 The rep is not being lazy. In many of these deals there is no single person who can be named as the buyer at the point the record is updated, because the approval is still being assembled and the final signatory depends on the amount and the category.
 

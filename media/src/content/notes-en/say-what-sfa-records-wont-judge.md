@@ -2,7 +2,7 @@
 title: "CRM Adoption: Should CRM Data Be Used in Employee Performance Reviews?"
 description: "For a Japan rollout, distinguish deal support from individual evaluation. Late updates alone do not explain why a rep withheld information."
 publishedAt: 2026-10-20
-updatedAt: 2026-11-18
+updatedAt: 2026-12-28
 category: adoption
 principle: "When HQ and Japan managers read the same CRM records, explain their actual uses, including performance evaluation. Do not infer employee motives or trust from update timing alone."
 canonUrl: https://consilegy.com/en/services/japan-market-gtm-messaging/
@@ -16,7 +16,7 @@ The issue matters when a Japan country manager asks for information to help a de
 
 ## A manager survey cannot tell you what an individual rep fears
 
-[Matsurika's survey](https://prtimes.jp/main/html/rd/p/000000172.000015189.html), conducted November 25–28, 2024 and published January 28, 2025, asked 101 sales managers and supervisory staff at companies using sales and customer management systems about possible reasons for missing entries. In a multiple-response question, 27.7% selected reluctance to show one's results to others. The provider's [research page](https://product-senses.mazrica.com/dldocument/sfa-research) identifies the source.
+[Mazrica's survey](https://prtimes.jp/main/html/rd/p/000000172.000015189.html), conducted November 25–28, 2024 and published January 28, 2025, asked 101 sales managers and supervisory staff at companies using sales and customer management systems about possible reasons for missing entries. In a multiple-response question, 27.7% selected reluctance to show one's results to others. The provider's [research page](https://product-senses.mazrica.com/dldocument/sfa-research) identifies the source.
 
 This is a report of managers' explanations, not a measurement of reps' private motives. It does not show the proportion still reluctant after input becomes easier. It offers a reason to ask about data use, not a diagnosis of your Japan team.
 

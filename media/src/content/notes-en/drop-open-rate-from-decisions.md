@@ -2,7 +2,7 @@
 title: "Why Email Open Rates Are Not a Reliable Marketing KPI"
 description: "Your Japan open rate comes back at or above the EMEA number, HQ reads that as engagement, and two quarters later the pipeline still has not moved. The number cannot carry that weight: a recorded open may be a proxy fetching an image on delivery. Here is what Apple and Google actually document, and what to instrument instead."
 publishedAt: 2026-09-15
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: marketing
 principle: "An open rate cannot tell you whether anyone read the email, and a cross-region comparison of open rates compares measurement environments rather than interest. Report one named next step per send, counted in people."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -24,7 +24,7 @@ Apple removed that assumption in 2021. Apple's Mail User Guide, part of its offi
 
 The pixel fires whether or not anyone looks at the message.
 
-The setting has been offered since iOS 15 shipped in September 2021, and the recipient chooses it the first time Mail opens. Senders cannot see who chose it, and there is no way to find out what share of a given list is in that state.
+The setting has been offered since iOS 15 shipped in September 2021, and the recipient chooses it the first time Mail opens. Senders cannot see who chose it, and there is no reliable way to find out what share of a given list is in that state.
 
 ## The comparison HQ is making is between measurement environments, not between markets
 

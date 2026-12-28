@@ -1,8 +1,8 @@
 ---
 title: "Japanese B2B Sales: When Legal Review Really Begins"
-description: "Price agreed, product agreed, then you send the contract and the deal goes quiet. What stalls it is rarely a clause. It is that nobody owns the answer or the date. Japanese survey data (n=330) on when legal joins the evaluation, the five places Japanese counsel always marks up, and the one page to send ahead of the contract."
+description: "Price agreed, product agreed, then you send the contract and the deal goes quiet. What stalls it is rarely a clause. It is that nobody owns the answer or the date. Japanese survey data (n=330) on when legal joins the evaluation, the five places Japanese counsel tends to mark up, and the one page to send ahead of the contract."
 publishedAt: 2026-09-03
-updatedAt: 2026-11-08
+updatedAt: 2026-12-28
 category: japan-gtm
 principle: "Legal review in Japan runs during the evaluation, not after the win. Decide which clauses move and which do not, name an owner and a turnaround for each, and track it as a deal stage."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -22,9 +22,9 @@ A joint survey by IDEATECH and Hiroyasu Kitagawa of Demagen Soken (published 9 J
 
 Legal appeared in 33.2% of evaluations, behind IT at 42.2%, finance at 38.2% and security at 37.2% (multiple response, n=325).
 
-In roughly one deal in three, legal has been looking at you before your contract ever arrives.
+In roughly one evaluation in three, legal took part in the evaluation itself.
 
-That reorders the sequence most foreign vendors assume. Legal review is not the administrative tail of a closed deal. It is running in parallel with your sales process, somewhere you cannot see.
+That reorders the sequence most foreign vendors assume. Legal review is not the administrative tail of a closed deal. It may already be running in parallel with your sales process, somewhere you cannot see.
 
 ## The clause is rarely what stalls the deal. The missing owner is.
 
@@ -64,7 +64,7 @@ Translating the agreement into Japanese makes it readable and removes no points 
 
 Rewriting the whole agreement under Japanese law will not clear your own legal team, and forcing it through takes months.
 
-In practice a short Japan-specific addendum covers what the checklist needs.
+In some cases a short Japan-specific addendum can cover what the checklist needs.
 
 ## Once it is a stage, "waiting on legal" becomes a date
 
@@ -85,7 +85,7 @@ This is the same work as the rest of your [Japan GTM and messaging](https://cons
 - **Treating legal review as a post-close step.** It runs during the evaluation. Scheduling it after verbal agreement guarantees the slip you are trying to avoid.
 - **Sending the master agreement with no position sheet.** The redline that comes back is the buyer guessing at what you will move on, which is a slower way to have the same conversation.
 - **Leaving the turnaround unstated.** Even a slow answer with a committed date lets the champion keep filing. An open-ended one does not.
-- **Assuming your template is complete because it clears other markets.** The anti-organised-crime clause is often absent from foreign templates and is on the checklist of most Japanese reviewers.
+- **Assuming your template is complete because it clears other markets.** The anti-organised-crime clause is often absent from foreign templates and is on the checklist of many Japanese reviewers.
 
 ## Related reading
 

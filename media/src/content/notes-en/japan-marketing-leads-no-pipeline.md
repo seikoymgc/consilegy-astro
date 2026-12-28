@@ -2,7 +2,7 @@
 title: "Generating Leads but No Sales Pipeline? Check Your Lead Handoff"
 description: "Leads go up, pipeline does not move. In the Japan teams we see, the cause is usually not the marketing automation tool or the team's effort. It is that the post-capture handoff between marketing, inside sales, and field sales is never defined. Here is the data and the fix."
 publishedAt: 2026-07-23
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: marketing
 principle: "Marketing automation stalls when the content inventory and the marketing-to-sales handoff criteria are undefined. Switching tools does not fix it."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -77,7 +77,7 @@ That is a design problem, and in Japan it is amplified because the internal buyi
 
 Three things to design, in order.
 
-1. **Timing of first contact.** After a prospect downloads something, is the next move defined as a scenario? Prospects move most easily right after their interest peaks. Wait a few days and the next page they open is a competitor's, not yours. Define who does what, and when, not just "someone follows up."
+1. **Timing of first contact.** After a prospect downloads something, is the next move defined as a scenario? Set it by trigger rather than by speed alone: a prospect who asked for a consultation or viewed pricing has given you a reason to call, while a webinar attendee may not have yet. Define who does what, and when, not just "someone follows up."
 
 2. **Scoring defined by behavior.** Translate "this lead is warm" into behavioral signals any person would score the same way (viewed pricing twice, opened a case study). If the criteria vary by individual, the process is not repeatable, and nothing you report to HQ will hold.
 

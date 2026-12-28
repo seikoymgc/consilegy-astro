@@ -2,7 +2,7 @@
 title: "How to Run an Effective Weekly Sales and Marketing Meeting"
 description: "Headquarters tightens the marketing and sales cadence for Japan, and the numbers stay flat. The problem is not frequency. A rollup of MQLs and SQLs has no field for the thing that actually decides Japanese deals, which is the weeks when nothing visible happens."
 publishedAt: 2026-09-09
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: marketing
 principle: "Change what the meeting opens, from a regional rollup to one live deal neither team can explain on its own. Cadence then follows from whether that deal is still open when you meet."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -22,7 +22,7 @@ A global alignment view is built from events. Form filled, MQL created, meeting 
 
 In Japan the decisive stretches are the ones where no event occurs.
 
-In a survey by IDEATECH and Hiroyasu Kitagawa of Demagen Research (published 16 April 2026, fielded 23 to 26 March 2026, n=307, restricted to people who took part with at least one colleague in a Japanese purchase of business software worth 3 million yen or more, and run as survey-as-PR by a company whose business is survey-as-PR, so read it for order of magnitude), more than 80% of those deals passed through two or more approval layers, and 63.6% ran 3 to 8 months.
+In a survey by IDEATECH and Hiroyasu Kitagawa of Demagen Soken (published 16 April 2026, fielded 23 to 26 March 2026, n=307, restricted to people who took part with at least one colleague in a Japanese purchase of business software worth 3 million yen or more, and run as survey-as-PR by a company whose business is survey-as-PR, so read it for order of magnitude), more than 80% of those deals passed through two or more approval layers, and 63.6% ran 3 to 8 months.
 
 By the time a vendor was properly engaged, the buying process was already about 40% complete.
 
@@ -76,7 +76,7 @@ If at least two deals meeting the rule above build up every week, go weekly. If 
 
 ## Common mistakes
 
-- **Reading a quiet Japanese deal as a stalled one.** Silence in the CRM is the normal shape of an internal approval cycle, not evidence the deal died. The distinction matters for [explaining to headquarters why Japanese deals take longer](/en/articles/why-japan-deals-take-longer/).
+- **Reading a quiet Japanese deal as a stalled one.** Silence in the CRM can be the normal shape of an internal approval cycle; on its own it is not evidence the deal died. The distinction matters for [explaining to headquarters why Japanese deals take longer](/en/articles/why-japan-deals-take-longer/).
 - **Adding the cadence without changing the unit.** More frequent rollups produce more frequent defences of each function's own number, which hardens the split rather than closing it.
 - **Letting the Japan team present, rather than open.** A prepared summary from the region is another rollup. The value is in looking at an unprepared record together.
 

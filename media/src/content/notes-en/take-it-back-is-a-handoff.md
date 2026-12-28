@@ -2,7 +2,7 @@
 title: "What Japanese Buyers Mean When They Say \"We'll Take It Back\""
 description: "Your Japan rep closes the meeting with the buyer saying they will take it back and consider internally. HQ hears a soft yes, or a soft no, and the deal sits in the CRM as 'evaluating' for a quarter. It is neither. It is the moment the deal is handed to seven or more people your team will never meet, with no record of the handoff on either side. What to ask before leaving the room, where to put the follow-up date, and the two fields to add."
 publishedAt: 2026-09-24
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: sales
 principle: "In Japan, 'we'll take it back and consider' is not an answer but a handoff into the buyer's organisation, so the follow-up date belongs the day after the buyer's next internal event, not two weeks out on your rep's calendar, and the question to ask is what came up, not how it felt."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -32,11 +32,11 @@ In Japan the person you met is rarely the one deciding. They are the one carryin
 
 What they carry it into is wide.
 
-IDEATECH, with Hiroyasu Kitagawa of Demagen Research Institute, surveyed 330 people on 25 and 26 May 2026 who had been involved, with at least one colleague, in buying, replacing or renewing B2B software, SaaS or IT infrastructure and security products at annual contract values of 5 million yen or more. Of them, 58.5% said seven or more people took part in the decision (n=325 for that question).
+IDEATECH, with Hiroyasu Kitagawa of Demagen Soken, surveyed 330 people on 25 and 26 May 2026 who had been involved, with at least one colleague, in buying, replacing or renewing B2B software, SaaS or IT infrastructure and security products at annual contract values of 5 million yen or more. Of them, 58.5% said seven or more people took part in the decision (n=325 for that question).
 
 The specialist functions involved were IT 42.2%, finance and accounting 38.2%, security 37.2%, legal 33.2%, procurement 32.0% (multiple answers).
 
-So at the moment your rep hears "we'll take it back," the deal has moved to seven or more people nobody on your side has met.
+So at the moment your rep hears "we'll take it back," the deal has, in more than half of these purchases, moved to seven or more people, most of whom nobody on your side has met.
 
 There is no handoff document. What your CRM holds is one line, "proposal sent," and a task dated fourteen days out.
 
@@ -58,7 +58,7 @@ That pre-document consultation is the Japanese word 根回し (nemawashi), and i
 
 This period appears in no system. Not the buyer's workflow tool, because nothing has been submitted. Not your CRM, because your stage model has "proposal sent" and then "negotiation," and nothing between them that belongs to the buyer.
 
-The longest stretch of a Japanese sales cycle is invisible from both sides. That is the structural reason "evaluating" lasts a quarter, and it has nothing to do with rep discipline.
+A long stretch of a Japanese sales cycle can be invisible from both sides. In our reading, that is a structural reason "evaluating" lasts a quarter, more than rep discipline is.
 
 ## A two-week follow-up fails because it is dated on your calendar, not the buyer's
 

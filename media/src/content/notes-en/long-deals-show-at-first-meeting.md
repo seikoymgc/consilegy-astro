@@ -2,7 +2,7 @@
 title: "How to Predict a Long B2B Sales Cycle in Japan"
 description: "HQ benchmarks a Japan deal against the global average cycle and asks why it is slow. Much of the cycle was likely shaped before your rep walked in. In Japanese large-ticket purchases, the buyer is about 40% of the way through the process by the time they engage a vendor. Record three things at the first meeting, estimate the cycle from them, and check the estimate against your own data three months later."
 publishedAt: 2026-10-01
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: sales
 principle: "Work from the hypothesis that in Japan, deal length depends less on what your rep does than on how far the buyer's organisation had already moved at the first meeting. Record who brought the deal in, whether a budget line exists, and where it must be approved next, estimate the cycle from day one, and check it against your own data after three months."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -18,7 +18,7 @@ Often there is one, and much of it was visible at the first meeting. That is our
 
 ## The buyer is already well into the process when your rep first sits down
 
-A joint survey by IDEATECH and Hiroyasu Kitagawa (Demand Gen Research Institute), fielded 23-26 March 2026 and published 16 April, asked 307 people in Japan who had taken part, with at least one other person, in buying or renewing B2B products costing JPY 3 million or more.
+A joint survey by IDEATECH and Hiroyasu Kitagawa (Demagen Soken), fielded 23-26 March 2026 and published 16 April, asked 307 people in Japan who had taken part, with at least one other person, in buying or renewing B2B products costing JPY 3 million or more.
 
 By the time they began serious exchanges with a vendor's sales rep, the purchase process was on average about 40% complete.
 
@@ -38,7 +38,7 @@ The test for that assumption comes at the end.
 
 In the same survey, the most common consideration period was three to five months, and 63.6% of buyers fell between three and eight. Under one month was 2.3%.
 
-Short cycles are rare in Japan not because reps are slow, but because more than 80% of the companies surveyed have two or more approval stages. The number of rooms sets the floor.
+In our reading, short cycles are rare in Japan not because reps are slow, but because more than 80% of the companies surveyed have two or more approval stages. The number of rooms sets the floor.
 
 What separates a deal near the floor from one that runs well past the ceiling is rarely rep behaviour. When you line up the long ones, at the first meeting one of three things was missing.
 

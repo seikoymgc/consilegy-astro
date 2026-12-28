@@ -2,7 +2,7 @@
 title: "Is Brand Awareness Really Why Your Japan Sales Pipeline Is Stalling?"
 description: "Flat Japan pipeline gets read as low brand awareness, and the budget follows. But two different losses hide inside that one word, and in Japan the second one never reaches your local reps or your CRM. Here is how to tell them apart before you fund the wrong one."
 publishedAt: 2026-08-27
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: marketing
 principle: "Awareness is a hypothesis until you have counted the deals where you made the Japanese shortlist and were cut from it. Split the losses first, then decide whether the problem is reach or resolution."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -14,7 +14,7 @@ Japan pipeline is flat, traffic is up, and someone at headquarters decides the b
 
 Before signing it, ask the Japan team one question. How many deals last quarter reached the buyer's shortlist and were cut from it?
 
-Almost no Japan team can answer. That is the whole problem.
+In our experience, few Japan teams can answer. That gap is the problem.
 
 ## Two different losses, hiding inside one word
 

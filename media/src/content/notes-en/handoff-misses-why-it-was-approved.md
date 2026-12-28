@@ -2,7 +2,7 @@
 title: "Sales-to-Customer Success Handoff: What Most Teams Forget to Share"
 description: "Pass on why the customer approved the purchase, as well as the account facts. Record the result that renewal must justify and who will explain it internally."
 publishedAt: 2026-09-12
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: sales
 principle: "Pass on why the customer approved the purchase, as well as the account facts. Record the result that renewal must justify and who will explain it internally."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -32,7 +32,7 @@ In Japan that assumption does not hold, and it fails for structural reasons rath
 
 ## The sale ended as a Japanese-language document you have never seen
 
-A Japanese enterprise purchase of any size clears a *ringi*, a written circulating approval.
+A sizeable Japanese enterprise purchase usually clears a *ringi*, a written circulating approval.
 
 Someone on the customer side authored a document, in Japanese, stating what this spend is for, which budget line it comes from, what will be stopped or not stopped, and why now.
 
@@ -66,7 +66,7 @@ No competitor has to show up for you to lose this.
 
 ## The room was larger than your CRM ever recorded
 
-IDEATECH and Hiroyasu Kitagawa of Demagen Research Institute surveyed buyers between 25 and 26 May 2026 (an internet panel survey run under IDEATECH's research-PR service, covering people who were one of two or more participants in the purchase, replacement or major renewal of B2B business software or IT infrastructure with an annual contract value of 5 million yen or more; 330 valid responses, this question n=325).
+IDEATECH and Hiroyasu Kitagawa of Demagen Soken surveyed buyers between 25 and 26 May 2026 (an internet panel survey run under IDEATECH's research-PR service, covering people who were one of two or more participants in the purchase, replacement or major renewal of B2B business software or IT infrastructure with an annual contract value of 5 million yen or more; 330 valid responses, this question n=325).
 
 Deals involving seven or more decision participants were 58.5% of the sample.
 

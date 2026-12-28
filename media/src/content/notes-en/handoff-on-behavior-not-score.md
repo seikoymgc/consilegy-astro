@@ -2,7 +2,7 @@
 title: "MQL Handoff: Why Buyer Behavior Matters More Than Lead Scores"
 description: "Your Japan team hits its MQL target, but pipeline does not move and local sales says the leads do not land. Handing off on behavior is not a new idea. What matters in Japan is which behaviors you can actually capture in large multi-stakeholder deals, how to migrate from the score-based MQL rule without breaking your numbers, and how often to change the definition."
 publishedAt: 2026-07-29
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: marketing
 principle: "Define the handoff on the buyer's evaluation behavior, not on attribute score. If your team cannot explain in one line why a lead was passed, the criteria are not yet written down."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -46,7 +46,7 @@ Title and company size do not change as the evaluation progresses. Progress show
 
 The first problem with a behavior-based rule is whether the behavior can actually be recorded.
 
-A separate joint survey by IDEATECH and Hiroyasu Kitagawa of Demagen Research (published 9 June 2026, fielded 25 to 26 May 2026, n=325, limited to people who took part with at least one colleague in a Japanese purchase of business software or IT infrastructure worth 5 million yen or more per year; a vendor-run survey-as-PR exercise) found 58.5% of those deals involved seven or more people.
+A separate joint survey by IDEATECH and Hiroyasu Kitagawa of Demagen Soken (published 9 June 2026, fielded 25 to 26 May 2026, n=325, limited to people who took part with at least one colleague in a Japanese purchase of business software or IT infrastructure worth 5 million yen or more per year; a vendor-run survey-as-PR exercise) found 58.5% of those deals involved seven or more people.
 
 In a seven-person evaluation it is unlikely all seven fill in your form. Most of the people visiting your site will not have a record in your CRM.
 

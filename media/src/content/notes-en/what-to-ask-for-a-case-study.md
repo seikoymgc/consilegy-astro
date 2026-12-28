@@ -2,7 +2,7 @@
 title: "B2B Case Study Interview Questions: What Potential Buyers Want to Know"
 description: "Ask about scale, alternatives, approval and operating responsibilities as well as satisfaction. Let the next buyer judge whether the case applies to their company."
 publishedAt: 2026-08-12
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: marketing
 principle: "Ask about scale, alternatives, approval and operating responsibilities as well as satisfaction. Let the next buyer judge whether the case applies to their company."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -20,7 +20,7 @@ The problem is not the translation. It is that your library was built to answer 
 
 In Japan, a case study is screening material, not persuasion material.
 
-The joint study by IDEATECH and Hiroyasu Kitagawa (Demagen Institute), published 16 April 2026, surveyed 307 employees and executives at Japanese B2B companies who had been involved, with at least one colleague, in a purchase with an annual contract value or one-time implementation cost of 3 million yen or more in the previous 12 months. Fieldwork ran 23–26 March 2026.
+The joint study by IDEATECH and Hiroyasu Kitagawa (Demagen Soken), published 16 April 2026, surveyed 307 employees and executives at Japanese B2B companies who had been involved, with at least one colleague, in a purchase with an annual contract value or one-time implementation cost of 3 million yen or more in the previous 12 months. Fieldwork ran 23–26 March 2026.
 
 It is research PR from IDEATECH, and the screening criteria skew it toward large, multi-stakeholder deals, so read it as data on that segment.
 

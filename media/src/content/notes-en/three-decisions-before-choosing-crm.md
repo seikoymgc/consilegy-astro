@@ -2,7 +2,7 @@
 title: "HubSpot vs Salesforce: 3 Decisions to Make Before Choosing a CRM"
 description: "Before comparing CRM products, agree who enters the data, which system is authoritative and who owns local operations. Assess features and cost against those requirements."
 publishedAt: 2026-08-06
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: crm
 principle: "Before comparing CRM products, agree who enters the data, which system is authoritative and who owns local operations. Assess features and cost against those requirements."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -34,7 +34,7 @@ Your Japan team will ask for fewer screens, not more features.
 
 ## Decision 2: which system holds the master record
 
-A Japanese subsidiary almost always arrives with an incumbent system. A domestic package for order and billing management, kintone for internal workflows, and a set of spreadsheets that finance genuinely relies on.
+A Japanese subsidiary usually arrives with an incumbent system. A domestic package for order and billing management, kintone for internal workflows, and a set of spreadsheets that finance genuinely relies on.
 
 Headquarters treats the global CRM as the master by default. The local finance and operations teams do not, and they are usually right about their own data. Company names, contract terms, and billing entities keep living in the domestic system.
 
@@ -60,7 +60,7 @@ Plan for no local administrator unless you have funded one or a local partner. I
 
 Keep the global instance when headquarters reporting continuity matters, which is most of the time, and fund a local administrator or partner alongside it. If HQ already runs Account Engagement or Marketo connected to that instance, the case for keeping it gets stronger still.
 
-A second tool in Japan buys short-term relief and costs you the regional roll-up permanently.
+A second tool in Japan buys short-term relief and can cost you the regional roll-up for as long as it runs.
 
 Choose a lighter, self-administered CRM when the Japan entity operates largely on its own, has no dedicated operations headcount, and headquarters only consumes a monthly summary. This is the case our own Revenue CRM is built for, so weigh that recommendation with the disclosure above in mind; the test is the same three answers either way.
 
@@ -78,7 +78,7 @@ That is not resistance to your tool. It means the operating rules the tool assum
 
 - **Stop framing this as a tool question.** Ask the Japan lead the three questions above. If any answer is missing, the rollout date is the wrong thing to be discussing.
 - **Stop assuming the CRM is the master record in Japan.** Name the boundary with the domestic system in writing before go-live, not during the first reconciliation.
-- **Stop rolling out without a named local administrator.** Fund the role or the partner. Without one, the instance freezes at its initial configuration within about two quarters.
+- **Stop rolling out without a named local administrator.** Fund the role or the partner. Without one, the instance tends to freeze at its initial configuration.
 
 Designing the operating rules before the tool is part of [Japan GTM and messaging](https://consilegy.com/en/services-en/japan-market-gtm-messaging/), not an IT project.
 

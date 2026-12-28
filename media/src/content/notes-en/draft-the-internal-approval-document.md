@@ -2,7 +2,7 @@
 title: "How to Help Japanese B2B Buyers Build an Internal Business Case"
 description: "Headquarters tells the Japan team to have the champion build the internal business case. In Japan that document is a ringi, it circulates to people your reps will never meet, and your champion has never written one for a product like yours. Here is what to hand over instead, and which CRM fields to add."
 publishedAt: 2026-08-13
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: japan-gtm
 principle: "Many Japanese deals stall because the buyer has nothing to paste into their internal approval document. Ship a Japanese-language draft skeleton the buyer can fill with their own numbers, and track it on the deal record."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -28,7 +28,7 @@ Research by Professional Tech Soken (Bengo4.com), surveying 312 CloudSign users 
 
 The top three: too many people involved in completing the approval (41.0%), time spent on consultation and groundwork before the document is even written (35.9%), and too broad a range of decisions requiring one (31.6%).
 
-Note that these respondents already use an electronic contracting service, so they sit at the digitised end of the market. The typical Japanese buyer's experience is heavier than these numbers suggest.
+Note that these respondents already use an electronic contracting service, so they sit at the digitised end of the market. The typical Japanese buyer's experience is likely heavier than these numbers suggest.
 
 The second figure is the one headquarters never sees. The groundwork happens **before** the document exists. Nothing appears in your CRM during that period, because nothing has been submitted.
 

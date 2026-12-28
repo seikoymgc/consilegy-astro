@@ -2,7 +2,7 @@
 title: "When to Stop an Underperforming Marketing Program"
 description: "Give each programme a review date and a renewal criterion before it starts. Require evidence for continuing it rather than waiting for someone to propose a cancellation."
 publishedAt: 2026-09-21
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: marketing
 principle: "Give each programme a review date and a renewal criterion before it starts. Require evidence for continuing it rather than waiting for someone to propose a cancellation."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -22,7 +22,7 @@ The localised case study series. The Japanese sales deck refresh. A partner semi
 
 Nobody cancelled them. They just did not happen this quarter.
 
-The problem is not that Japan will not make hard calls. It is that the call you asked for, cancel a programme, does not exist as a move in most Japanese organisations.
+The problem is not that Japan will not make hard calls. It is that the call you asked for, cancel a programme, is rarely an available move in the Japanese organisations we have worked with.
 
 ## Japan already knows which programmes do not pay. That knowledge does not change the budget
 
@@ -34,7 +34,7 @@ Asked what would happen to the 2026 budget, 48.5% said unchanged, 32.0% said a s
 
 The remaining 16.6% includes those expecting a cut and may include other answers such as "don't know", so at most fewer than one in five expected a cut.
 
-The programme most often named as not paying back is almost certainly also the programme most often run.
+The programme most often named as not paying back is plausibly also the programme most often run.
 
 A separate survey by IT Communications (fielded 3 to 8 October 2025, published 9 December 2025, 237 B2B marketing, PR and sales-promotion staff; the company sells a lead-generation tool, and the sample and questions differ from ProFuture's, so this is a juxtaposition rather than a cross-tabulation) found trade shows were the most-run programme of the previous year at 52.3%, and also rated among the most effective at 49.1%.
 
@@ -60,7 +60,7 @@ That is not a lack of nerve. It is a system that puts the whole weight of a stop
 
 When we look back at how programmes actually ended in the Japanese organisations we have worked with, it was almost always a staff rotation or the fiscal year boundary. We struggle to recall one that ended because someone looked at the numbers and decided.
 
-So the trade show comes back every year, not because it works, but because the booking for next year is placed each autumn through a routine that never passes through a renewal decision.
+So, in our reading, the trade show comes back every year less because it works than because the booking for next year is placed each autumn through a routine that never passes through a renewal decision.
 
 ## The programmes that do stop are the ones with no budget line, and they sit closest to the deal
 

@@ -2,7 +2,7 @@
 title: "When to Restart a Paused Marketing Program"
 description: "A pause needs a review date, the evidence required to restart and a person responsible for deciding. State what happens if the evidence is still missing on that date."
 publishedAt: 2026-09-07
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: data
 principle: "A pause needs a review date, the evidence required to restart and a person responsible for deciding. State what happens if the evidence is still missing on that date."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -26,7 +26,7 @@ When a Japan programme is held for more numbers, the numbers are rarely the bind
 
 A similar pattern shows up on the buying side, though it is not about internal programmes.
 
-In IDEATECH and Demagen Research's second-wave study of large B2B purchases in Japan (published 9 June 2026, 330 valid responses; an online panel run by a survey-PR company), the leading reason purchases ran long (n=239) was waiting for executive judgement at 63.6%, ahead of information gathering at 45.2%.
+In IDEATECH and Demagen Soken's second-wave study of large B2B purchases in Japan (published 9 June 2026, 330 valid responses; an online panel run by a survey-PR company), the leading reason purchases ran long (n=239) was waiting for executive judgement at 63.6%, ahead of information gathering at 45.2%.
 
 That is a purchasing survey and does not prove anything about paused programmes.
 
@@ -89,7 +89,7 @@ Pull the list of Japan initiatives currently on hold and check how many carry a 
 ## Common mistakes
 
 - **Reading a Japanese "we need more data" as risk aversion.** It usually describes an approval queue with no named owner. Ask who signs, not what else to send.
-- **Setting the restart threshold from a global benchmark.** A number calibrated on single-signer markets will not be crossed in Japan, so the hold becomes permanent by construction.
+- **Setting the restart threshold from a global benchmark.** A number calibrated on single-signer markets may never be crossed in Japan, so the hold can become permanent by construction.
 - **Holding the headcount while holding the programme.** The team stays booked, the pipeline that would have produced the evidence never runs, and next quarter's review has less to look at than this one.
 
 ## Related reading

@@ -2,7 +2,7 @@
 title: "Japanese Ringi Approval: 3 Sales Materials That Help Buyers Get Approval"
 description: "Prepare a comparison, a quote with its conditions, and a draft business case. Make the assumptions visible so the buyer can adapt the materials for internal approval."
 publishedAt: 2026-10-07
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: sales
 principle: "Prepare a comparison, a quote with its conditions, and a draft business case. Make the assumptions visible so the buyer can adapt the materials for internal approval."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -28,7 +28,7 @@ A deal can have an enthusiastic champion and still not move.
 
 The champion is not unconvinced. When the next person up asks a question, the champion has nothing to answer with.
 
-A joint survey by IDEATECH and Hiroyasu Kitagawa of Demagen Research (published 16 April 2026, fielded 23 to 26 March 2026, n=307; respondents had been involved, with at least one colleague, in buying B2B products of 3 million yen or more per year; IDEATECH sells survey PR, so read the percentages as rough magnitudes) found that 60.9% of companies had two approval layers, and over 80% had two or more. About 20% had three or more.
+A joint survey by IDEATECH and Hiroyasu Kitagawa of Demagen Soken (published 16 April 2026, fielded 23 to 26 March 2026, n=307; respondents had been involved, with at least one colleague, in buying B2B products of 3 million yen or more per year; IDEATECH sells survey PR, so read the percentages as rough magnitudes) found that 60.9% of companies had two approval layers, and over 80% had two or more. About 20% had three or more.
 
 The second wave (published 9 June 2026, fielded 25 and 26 May, 330 valid responses; buyers of B2B software or IT infrastructure at 5 million yen or more per year; the base differs by question) found that 58.5% of respondents said seven or more people took part in the decision (n=325).
 

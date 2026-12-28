@@ -2,7 +2,7 @@
 title: "Who Should Own CRM Implementation? Roles and Responsibilities"
 description: "Give the local CRM owner clear authority over the review agenda and operating rules. Separate those responsibilities from administration, and agree how global field changes are approved."
 publishedAt: 2026-08-16
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: adoption
 principle: "Give the local CRM owner clear authority over the review agenda and operating rules. Separate those responsibilities from administration, and agree how global field changes are approved."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -14,7 +14,7 @@ HQ ships the global CRM to the new Japan entity and asks the country manager to 
 
 The nomination goes to whoever is most comfortable with the system. Usually the youngest account executive, or a contractor who set up the sandbox.
 
-Two quarters later, Japan has the worst data of any region, and the review deck for Japan is still built in a spreadsheet. This is not a skill problem, and a second round of training will not change it.
+Two quarters later, Japan has the worst data of any region, and the review deck for Japan is still built in a spreadsheet. This is rarely a skill problem alone, and a second round of training by itself will not change it.
 
 ## The ops function you are assuming does not exist locally
 

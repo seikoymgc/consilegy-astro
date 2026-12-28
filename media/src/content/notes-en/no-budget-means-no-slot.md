@@ -2,7 +2,7 @@
 title: "What to Do When a Japanese B2B Buyer Says They Have No Budget"
 description: "Clarify whether “no budget” refers to affordability, the current allocation or timing. Ask when the next budget is set, which allocation it uses and who submits the request."
 publishedAt: 2026-09-04
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: sales
 principle: "Clarify whether “no budget” refers to affordability, the current allocation or timing. Ask when the next budget is set, which allocation it uses and who submits the request."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -42,7 +42,7 @@ Your product is not sitting in the column marked "investments we chose." It is s
 
 That column does not compete for budget. It gets absorbed, resented, and reviewed at renewal.
 
-So when a buyer says there is no budget, the accurate translation is: the increase for this year is allocated, and this purchase is not in the allocation.
+So when a buyer says there is no budget, a more accurate reading is often: the increase for this year is allocated, and this purchase is not in the allocation.
 
 ## The fiscal year is the part HQ keeps missing
 
@@ -60,7 +60,7 @@ The uncomfortable version: your Japan pipeline probably has deals that were kill
 
 ## The room where the envelope is decided does not contain your rep
 
-IDEATECH and Hiroyasu Kitagawa of Demagen Research published a second-wave study of large B2B purchases in Japan on 9 June 2026 (fieldwork 25 to 26 May 2026, 330 valid responses; respondents had been one of two or more people involved in buying B2B business software, SaaS, or IT infrastructure and security products with annual contract value above 5 million yen).
+IDEATECH and Hiroyasu Kitagawa of Demagen Soken published a second-wave study of large B2B purchases in Japan on 9 June 2026 (fieldwork 25 to 26 May 2026, 330 valid responses; respondents had been one of two or more people involved in buying B2B business software, SaaS, or IT infrastructure and security products with annual contract value above 5 million yen).
 
 IDEATECH runs survey-based PR as a business and this is a panel survey, so read the figures for order of magnitude rather than precision.
 
@@ -102,7 +102,7 @@ A follow-up task three months out with no basis behind the date produces a call 
 
 The wider view of designing revenue around the buyer's internal process sits in [Japan Market GTM and Messaging](https://consilegy.com/en/services-en/japan-market-gtm-messaging/).
 
-**In Japan, "no budget" rarely means the money does not exist. It means this purchase is not in the current envelope. Before approving a discount, get the month the next budget is set, the envelope it comes from, and the name of the person who drafts the request.**
+**In Japan, "no budget" often does not mean the money does not exist. It can mean this purchase is not in the current envelope. Before approving a discount, get the month the next budget is set, the envelope it comes from, and the name of the person who drafts the request.**
 
 ## Common mistakes
 

@@ -2,7 +2,7 @@
 title: "Why Marketing Automation Sends Duplicate Emails and How to Fix It"
 description: "If an automation writes a property used in its own trigger, test re-enrolment and external write-backs. Separate the trigger where needed and verify that repeated updates do not repeat the action."
 publishedAt: 2026-09-11
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: crm
 principle: "If an automation writes a property used in its own trigger, test re-enrolment and external write-backs. Separate the trigger where needed and verify that repeated updates do not repeat the action."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -126,7 +126,7 @@ If all three hold, the loop is closed. If the write-back alone re-enrolls the re
 
 The wider view of designing revenue around the buyer's internal process sits in [Japan Market GTM and Messaging](https://consilegy.com/en/services-en/japan-market-gtm-messaging/).
 
-**Never trigger an automation on a property the same automation writes. Where a local system rewrites fields every night, the loop has a scheduled cause and runs where nobody is watching.**
+**If an automation is triggered by a property it also writes, the design is not closed until re-enrolment and external write-backs have been tested. Where a local system rewrites fields every night, the loop has a scheduled cause and runs where nobody is watching.**
 
 ## Common mistakes
 

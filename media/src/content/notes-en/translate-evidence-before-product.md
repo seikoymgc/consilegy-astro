@@ -2,7 +2,7 @@
 title: "Japan Marketing Localization: Why Case Studies Should Come Before Product Pages"
 description: "The Japan localisation budget goes to the site, the product pages, the datasheets and the UI, in that order. Six months later the Japanese pages exist and inbound is flat. The problem is the order, not the volume. Here is how to sequence what gets localised, using what Japanese buyers say they cannot work out on their own."
 publishedAt: 2026-09-10
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: japan-gtm
 principle: "Localisation is not translating everything. Decide which questions a Japanese buyer has to answer without your rep in the room, and localise those first. The order comes from the reasons you were dropped."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -20,7 +20,7 @@ Volume was not the problem. The queue was ordered by what your global site happe
 
 In Japanese enterprise purchases, the buyer is already well into the process before a vendor is properly engaged.
 
-In the survey by IDEATECH and Hiroyasu Kitagawa of Demagen Research (published 16 April 2026, fielded 23 to 26 March 2026, n=307, restricted to people who took part with at least one colleague in a Japanese purchase of business software worth 3 million yen or more, and run as survey-as-PR, so read it for order of magnitude), the process was on average about 40% complete by the time a vendor was engaged, and roughly 90% of buyers had already assembled a shortlist of multiple vendors.
+In the survey by IDEATECH and Hiroyasu Kitagawa of Demagen Soken (published 16 April 2026, fielded 23 to 26 March 2026, n=307, restricted to people who took part with at least one colleague in a Japanese purchase of business software worth 3 million yen or more, and run as survey-as-PR, so read it for order of magnitude), the process was on average about 40% complete by the time a vendor was engaged, and roughly 90% of buyers had already assembled a shortlist of multiple vendors.
 
 So the Japanese pages are consumed in the stretch where you have no representative present. Whatever was missing there never reaches your rep, because the buyer who found it missing did not contact you.
 
@@ -87,7 +87,7 @@ Reordering usually reduces total translation spend, because the assumption that 
 - **Measuring the launch on meetings booked.** The shortlist forms before that. A flat meeting count tells you the loss happened, not where.
 - **Treating headquarters brand approval as a formality to clear after translation.** Density is the actual decision. Settle it before anyone is paid per word.
 - **Localising the comparison table because it is easy to localise.** Buyers report it as both hard to use and uninfluential. It is the cheapest page to translate and close to the least useful.
-- **Assuming a Japanese-language ROI page needs Japanese-specific numbers you do not have.** A calculator the buyer fills in themselves outperforms a claim you make on their behalf.
+- **Assuming a Japanese-language ROI page needs Japanese-specific numbers you do not have.** In the survey above, a calculator buyers fill in themselves was the content they found most helpful.
 
 ## Related reading
 

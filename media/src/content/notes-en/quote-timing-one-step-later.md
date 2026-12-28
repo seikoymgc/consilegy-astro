@@ -2,7 +2,7 @@
 title: "When to Send a Sales Quote in Japan: Understanding the Approval Cycle"
 description: "Distinguish an indicative price from a formal quote. Confirm configuration and the approval path before issuing the formal version, with validity that fits the buyer’s calendar."
 publishedAt: 2026-09-06
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: sales
 principle: "Distinguish an indicative price from a formal quote. Confirm configuration and the approval path before issuing the formal version, with validity that fits the buyer’s calendar."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -18,7 +18,7 @@ Three months later the same deal needs a revised quote, and the buyer's side goe
 
 ## Price decides the deal, but the buyer cannot yet calculate what price means
 
-IDEATECH and Hiroyasu Kitagawa of Demagen Research published the second wave of their study of large B2B purchases in Japan on 9 June 2026 (fieldwork 25 to 26 May 2026, 330 valid responses, n=325 on most questions).
+IDEATECH and Hiroyasu Kitagawa of Demagen Soken published the second wave of their study of large B2B purchases in Japan on 9 June 2026 (fieldwork 25 to 26 May 2026, 330 valid responses, n=325 on most questions).
 
 Respondents had been one of two or more people involved in buying B2B business software, SaaS, or IT infrastructure and security products with annual contract value above 5 million yen.
 

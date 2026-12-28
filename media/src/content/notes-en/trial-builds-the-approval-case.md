@@ -2,7 +2,7 @@
 title: "Why Free Trials Fail to Convert Japanese Enterprise Buyers"
 description: "Use a trial to test the product and collect the evidence the buyer needs for approval. Agree the evaluation criteria, owner and intended decision before it starts."
 publishedAt: 2026-08-03
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: japan-gtm
 principle: "Use a trial to test the product and collect the evidence the buyer needs for approval. Agree the evaluation criteria, owner and intended decision before it starts."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -13,7 +13,7 @@ A prospect takes the trial, uses the product and gives positive feedback. Three 
 
 Before extending the trial, ask what evidence the buyer still needs for approval.
 
-HQ reads this as a product-market fit problem, or a pricing problem. It is neither.
+HQ reads this as a product-market fit problem, or a pricing problem. Often it is neither.
 
 The trial proves your product works. It does not produce anything the buyer can take into a Japanese approval process.
 
@@ -41,15 +41,15 @@ In a joint study by IDEATECH and Hiroyasu Kitagawa (published 16 April 2026, n=3
 
 Departments involved were IT at 45.6%, the using business unit at 37.5%, and corporate planning at 29.0%. From the start of evaluation to the final vendor decision, 63.6% of deals took three to eight months.
 
-Only one of those parties ever opens your trial. Executives and the IT department do not look at your product screen. They read documents.
+Often only one of those parties opens your trial. Executives, and frequently the IT department, read documents rather than your product screen.
 
 The same study shows what gets vendors dropped: "did not feel it fit our company size" at 34.5%, and "no reference customer similar to us" at 26.4%. The top factor for making the shortlist that ultimately won was "a reference customer of a similar size existed," at 44.3% (this question only, n=298).
 
-What is being judged is fit and precedent, not product behaviour.
+What is being judged is fit and precedent as much as product behaviour.
 
 ## How to redesign the trial for Japan
 
-Do not remove the trial. Change what it is for. In Japan it is not an evaluation stage; it is a manufacturing stage for approval material.
+Do not remove the trial. Change what it is for. In Japan it is not only an evaluation stage; it is also where the approval material gets made.
 
 1. **Agree the deliverable before the trial starts.** Write down who receives what, and on what date. A trial without a named approver and a submission date ends as an opinion, not a document. In the CRM, give the opportunity the approver (a contact associated with an approver role), the submission date, and the trial start and end dates, and make those three the entry condition for the trial stage. Attach the agreed one-pager to the opportunity so rep and buyer work from the same page.
 2. **Bring the IT department in on day one.** IT is the most frequently involved department (45.6%). Deferring integration and security review until after the trial simply starts a second multi-month process.

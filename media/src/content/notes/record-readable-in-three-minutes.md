@@ -2,7 +2,7 @@
 title: "「前の担当者に聞いた方が早い」と言われるCRMの改善方法"
 description: "商談履歴もAI議事録もあるのに、引き継ぎでは前任者に聞いている。後任が困った箇所から、CRMに残す項目と更新の手順を見直します。"
 publishedAt: 2026-10-13
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: crm
 principle: 引き継ぎで前任者に聞いたことを記録し、次の確認事項・承認の状況・未解決の論点を商談の画面に残す。
 canonUrl: https://consilegy.com/revenue-architecture/
@@ -93,7 +93,7 @@ BIツールの導入支援を提供する事業者の自社調査です。
 ## 関連する記事
 
 - [引き継ぎの項目を増やしても、毎回こぼれるのは同じ1か所です](/handoff-misses-why-it-was-approved/)：契約が顧客の社内で何のために承認されたかを、契約後の担当者へ渡す話。
-- [SFAが定着しない理由は、入力の手間ではなく使い道](/why-sfa-adoption-fails/)：入力した情報を商談準備と会議で使うための運用。
+- [SFAが定着しない理由は入力の手間だけではない。入力データの活用方法](/why-sfa-adoption-fails/)：入力した情報を商談準備と会議で使うための運用。
 - [レベニューアーキテクチャとは](https://consilegy.com/revenue-architecture/)：営業から顧客支援までの役割と、収益プロセスを設計する際の考え方。
 
 - [部署間で顧客情報を共有するには？CRMの会社（取引先）画面に置く4項目](/company-record-four-lines/)

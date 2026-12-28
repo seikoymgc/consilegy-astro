@@ -2,7 +2,7 @@
 title: "Single vs Multiple Sales Pipelines: Which CRM Structure Is Better?"
 description: "Compare stage exit criteria before splitting a pipeline. Use fields and views for local approval details where the underlying sales process is shared."
 publishedAt: 2026-08-14
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: crm
 principle: "Compare stage exit criteria before splitting a pipeline. Use fields and views for local approval details where the underlying sales process is shared."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -16,7 +16,7 @@ Headquarters hears this as a localisation request and either approves it to keep
 
 Ask one question first: **do deals in Japan exit each stage on different conditions, or do they sit in the same stages for longer?**
 
-## Almost always, it is the second one
+## In most cases, it is the second one
 
 Global pipelines are named after seller actions. Demo delivered. Proposal sent. Negotiation.
 
@@ -50,7 +50,7 @@ Add these to the deal record, globally or as Japan-visible fields. Each one turn
 
 1. **Approval stage reached.** Not your stage. Theirs. Section head, division head, executive, board. Blank means your rep has not asked, which is itself the finding.
 2. **Number of approvers remaining.** With more than 80% of purchases requiring two or more stages, this is the cheapest field to collect that tells you how much of the route is left.
-3. **Customer decision deadline.** The date driven by the buyer's budget cycle and their internal submission cut-off, not by your fiscal quarter. Reps almost never ask for this, and it is usually the date that decides the outcome.
+3. **Customer decision deadline.** The date driven by the buyer's budget cycle and their internal submission cut-off, not by your fiscal quarter. Reps rarely ask for this, and it is often the date that decides the outcome.
 4. **Internal document handed over: yes or no.** Whether your team has given the champion Japanese-language text they can paste into their own approval document.
 
 Four fields cost an afternoon of configuration. A second pipeline costs you the comparison forever.

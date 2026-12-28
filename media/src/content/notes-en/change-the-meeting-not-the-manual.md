@@ -2,7 +2,7 @@
 title: "How to Improve CRM Adoption Through Weekly Sales Meetings"
 description: "When the Japan team stops updating the CRM, HQ ships a localised guide and another training session. Adoption does not move, because nothing in the local week depends on the record. Here is the change that does work: rebuild the agenda of the meetings that already exist so they can only be built from the CRM, down to which lists to open and how to handle exceptions."
 publishedAt: 2026-08-02
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: adoption
 principle: "Do not add process to make a Japan team adopt a system. Change the input source of the meetings they already hold, so the agenda can only be built from the record."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -18,7 +18,7 @@ The place to intervene is not the documentation. It is the weekly sales meeting 
 
 ## In Japan, the status is collected verbally, so the record is optional
 
-Ask how the local weekly meeting runs. In most Japan offices, the manager asks each rep where a deal stands and the reps answer out loud. The information is gathered in the room.
+Ask how the local weekly meeting runs. In many Japan offices, the manager asks each rep where a deal stands and the reps answer out loud. The information is gathered in the room.
 
 Once that is true, the CRM is a system that no one has to open in order to get through the week, and updating it becomes a favour to HQ rather than part of the job.
 

@@ -2,7 +2,7 @@
 title: "商談数を増やしても受注が伸びない原因と、確認すべきポイント"
 description: "商談件数だけでは、売上が伸びない原因は分からない。次の行動を誰が担い、何が未完了かを確認し、営業の処理能力と買い手の判断支援を分けて考える。"
 publishedAt: 2026-09-18
-updatedAt: 2026-11-26
+updatedAt: 2026-12-28
 category: sales
 principle: 商談数を増やす前に、案件を進めるために残っている仕事を確かめる。自社の処理能力が制約なら増員を、買い手の判断材料が不足しているならその支援を検討する。
 canonUrl: https://consilegy.com/revenue-architecture/
@@ -52,6 +52,6 @@ draft: false
 
 ## 関連する記事
 
-- [初回商談のヒアリングで「課題は何ですか」の次に聞く4つのこと](/first-meeting-five-questions/)
+- [初回商談のヒアリングで「課題は何ですか」より先に聞く5つの質問](/first-meeting-five-questions/)
 - [営業パイプラインを部署別に分けると、全社の売上予測が難しくなる理由](/split-pipeline-by-department/)
 - [日本企業の商談期間はなぜ長い？海外本社への説明で押さえるポイント](/japan-decision-speed-explained-to-hq/)

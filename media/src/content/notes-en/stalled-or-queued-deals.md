@@ -2,6 +2,7 @@
 title: "How to Tell If a Stalled Sales Deal in Japan Is Still Active"
 description: "A Japan deal 95 days in Negotiation with a next touch in April may be dead or simply waiting for the buyer's budget year. Ask who decides next, on what date and whether the deal is on the agenda. Keep the answer in its own date field, send material before that date, and treat any passed date as stalled until confirmed."
 publishedAt: 2026-11-03
+updatedAt: 2026-12-28
 category: sales
 principle: "Sort quiet Japan deals by whether the buyer can name who decides next, on what date and whether the deal is on the agenda. If they can, the deal is queued, so prepare that decision. If they cannot, treat it as stalled and find out. Once the date passes, a queued deal goes back to stalled."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -33,7 +34,7 @@ That is not a reason to call every quiet Japan deal queued. It is a reason to ch
 
 ## The published numbers do not separate the two
 
-In a May 2026 survey by IDEATECH and Hiroyasu Kitagawa of Demagen Research Institute (330 people who took part, with at least one colleague, in a B2B software or IT infrastructure purchase of ¥5 million or more a year), 73.5% said the evaluation ran longer than planned (n=325).
+In a May 2026 survey by IDEATECH and Hiroyasu Kitagawa of Demagen Soken (330 people who took part, with at least one colleague, in a B2B software or IT infrastructure purchase of ¥5 million or more a year), 73.5% said the evaluation ran longer than planned (n=325).
 
 The top cause was waiting for senior management's decision, at 63.6%, and budget approval came in at 31.0% (n=239, multiple answers). IDEATECH sells survey-based PR and this was an online panel, so read the ranking and the rough scale. These answers alone do not show whether those deals were waiting or stalled.
 

@@ -2,7 +2,7 @@
 title: "Why Sales Rejects Marketing Leads: 4 Reasons to Track"
 description: "Your Japan sales team does not follow up on the leads marketing passes over, and nobody records why. 'Low quality' does not say what to fix. Have sales pick one of four reasons when they decline a lead, and HQ can see whether the problem is targeting, timing, interest or the handoff itself."
 publishedAt: 2026-10-14
-updatedAt: 2026-10-17
+updatedAt: 2026-12-28
 category: marketing
 principle: "'Low quality' does not tell you where to fix. If sales records why a lead was not chased, as one of four reasons (wrong target, too early, shallow interest, not explained), you can see whether to change the MQL criteria or the handoff."
 canonUrl: https://consilegy.com/en/services-en/japan-market-gtm-messaging/
@@ -63,7 +63,7 @@ Our hypothesis is that a good share of what gets labelled "low quality" is actua
 
 "Why this person, now" matters because the buyer is further along than the dashboard suggests.
 
-In a survey by IDEATECH and Hiroyasu Kitagawa of Demagen Research (23 to 26 March 2026, office workers and executives who had been involved with two or more people in introducing, reviewing, switching or renewing B2B products with annual contract value of 3 million yen or more, n=307), the purchasing process was on average about 40% complete by the time the buyer first engaged seriously with sales. About 90% had already shortlisted several vendors.
+In a survey by IDEATECH and Hiroyasu Kitagawa of Demagen Soken (23 to 26 March 2026, office workers and executives who had been involved with two or more people in introducing, reviewing, switching or renewing B2B products with annual contract value of 3 million yen or more, n=307), the purchasing process was on average about 40% complete by the time the buyer first engaged seriously with sales. About 90% had already shortlisted several vendors.
 
 The survey is run by a company that sells survey PR, uses a panel, and covers large, multi-person purchases only. Do not read it as all of Japanese B2B.
 

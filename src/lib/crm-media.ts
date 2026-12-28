@@ -209,6 +209,8 @@ export function fmtDate(d: Date, lang: Lang): string {
  * 無い記事は scripts/generate-eyecatches.mjs が出す文字の SVG に落ちる（写真ができたら差し替える）。
  */
 const HERO_FILENAMES: Record<string, string> = {
+  'original-assignment-preparation-waits-unnoticed': 'original-assignment-preparation-waits-unnoticed-recraft-api-20261209',
+  'records-disappear-when-the-view-is-narrowed': 'records-disappear-when-the-view-is-narrowed-recraft-api-20261209',
   'school-invitation-arrives-in-the-wrong-language': 'school-invitation-arrives-in-the-wrong-language-recraft-api-20261208',
   'activity-import-added-the-wrong-records': 'activity-import-added-the-wrong-records-recraft-api-20261208',
   'homework-reminders-for-lessons-with-no-homework': 'homework-reminders-for-lessons-with-no-homework-recraft-api-20261207',

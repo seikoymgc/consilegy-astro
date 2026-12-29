@@ -157,3 +157,4 @@ Seikoの判断は「AIクローラーを止めない」。これに沿って次�
 - `media.consilegy.com/robots.txt` と `consilegy.com/robots.txt` を取得し、Cloudflare の managed ブロックも `Disallow` 行も入っていないことを確認した。AIクローラー16種はすべて `Allow: /`。
 - `consilegy.com` は GPTBot / ClaudeBot / PerplexityBot / OAI-SearchBot / CCBot の User-Agent でページ取得が 200。`media.consilegy.com` の同じテストは作業環境から接続できず未実施。
 - 第1回の警告コメント（2026-09-08 時点）は現状と合わないため `media/public/robots.txt` から削除した。
+- 同日、Cloudflare 管理画面（consilegy.com ゾーン。media サブドメインも同じゾーン）で確認：AI Crawler and Agent access policies は Search / Training / Agents すべて「Allow (do not block)」、Bot Preference Sync（robots.txt の先頭に設定を差し込む機能）はオフ、Bot fight mode と AI Labyrinth はオフ、Custom rules は 0 件。エッジ側で AI クローラーを止める設定は入っていない。

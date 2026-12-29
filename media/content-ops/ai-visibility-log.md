@@ -151,3 +151,9 @@ Seikoの判断は「AIクローラーを止めない」。これに沿って次�
 
 第2回は 2026-10-06 めやす（4週間後）。同じクエリで比較する。
 比較のために、上の表のクエリ文字列は変えないこと。
+
+## 2026-12-29 本番 robots.txt の確認
+
+- `media.consilegy.com/robots.txt` と `consilegy.com/robots.txt` を取得し、Cloudflare の managed ブロックも `Disallow` 行も入っていないことを確認した。AIクローラー16種はすべて `Allow: /`。
+- `consilegy.com` は GPTBot / ClaudeBot / PerplexityBot / OAI-SearchBot / CCBot の User-Agent でページ取得が 200。`media.consilegy.com` の同じテストは作業環境から接続できず未実施。
+- 第1回の警告コメント（2026-09-08 時点）は現状と合わないため `media/public/robots.txt` から削除した。

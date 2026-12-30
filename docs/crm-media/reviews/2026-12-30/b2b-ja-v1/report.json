@@ -1,0 +1,807 @@
+{
+  "created_at": "2026-12-30T04:59:00.905989+00:00",
+  "provider": "Claude Code",
+  "article": {
+    "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261230/src/content/crm-media/ja/overdue-invoices-get-buried-among-drafts.md",
+    "sha256": "d8b77f767f41f5f1b9ac1db5092166bef669885fc675fdd35d7170c1446c5340"
+  },
+  "article_url": "https://consilegy.com/crm/media/b2b/overdue-invoices-get-buried-among-drafts/",
+  "checklist": {
+    "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261230/media/content-ops/claude-review/checklist.md",
+    "sha256": "1fbedfaefb2ef3305071671fb1023963064b8646bbda4846f09277004e40f33c"
+  },
+  "evidence": [
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/b2b-evidence.md",
+      "sha256": "bb067f8c8a2e75c879ac8ee8d0f1028272d149672b40130b09bc19a9119f5000"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/review-context.md",
+      "sha256": "ba182c15b105fc466667d093a589314d9aa4701f385a5a3bd2c36e9efedd016b"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261230/docs/crm-media/article-quality-checklist.md",
+      "sha256": "e55fe5fe440325b4d890741afdc48e0d0e98146d154f8a6baf511b062e199ab2"
+    }
+  ],
+  "images": [
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/covers/overdue-invoices-get-buried-among-drafts.webp",
+      "sha256": "3ff4cecbb8f31ec166967a386e19e3f3cfab0d68c0fecfc80de380390b7c52ae"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261230/public/images/crm/media/thumb/ja/overdue-invoices-get-buried-among-drafts-2026a.webp",
+      "sha256": "e9e1c2295cee1412793dbcadf1d9bb3a2a2a2325e0c1a951011c65e1fe0cd84f"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/preview-b2b-ja.jpg",
+      "sha256": "7febff3b275f8ca89f9cdca31f0728f321ec28b376470ab8cf15209c669867f9"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/preview-b2b-ja-cover.jpg",
+      "sha256": "00d2cc2509a4e5100be8ade44cc7cd42d7335e8f3a24fb22d2fbb66d8a590403"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/cover-comparison.jpg",
+      "sha256": "c1aa4a396b2e51261325ade822fedc64c9627e0babd46966df2b1a1ddc4219a5"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/thumb-comparison.jpg",
+      "sha256": "d6717c9b6ee5e5bd84de3d19ac80ff897f3775a0547c2d60e4a643c7c28d7f28"
+    }
+  ],
+  "completed": true,
+  "ai_clear": false,
+  "publication_authorized": false,
+  "phases": {
+    "facts": {
+      "session_id": "560600be-c696-40d3-8ac4-effb0145a53a",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 8,
+          "outputTokens": 9664,
+          "cacheReadInputTokens": 112078,
+          "cacheCreationInputTokens": 65045,
+          "webSearchRequests": 0,
+          "costUSD": 0.3680438,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 4666,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 65045,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 13834,
+          "outputTokens": 931,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.0018489000000000001,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 651,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "総合判定は「要修正」です。未解決のMajorが1件、Minorが2件あります。\n\n**Major**\n詳細の開き方が実装と違います。本文は「行を押す」と案内していますが、添付の実装でリンクになっているのは先頭列（請求書番号、下書きは「（下書き）」）だけです。行のほかの場所を押しても詳細は開きません。\n\n**Minor**\n- スマートフォンでも、請求先と件名は請求書番号の下に表示されます。\n- Stripeの一文は、送った請求書の一覧がどこかにあるように読めます。\n\n**実装原文と一致した内容**\n期限超過の判定（当日は期限内、期限空欄は対象外、下書き・取消・入金済みが優先）、状態ボタンと件数、閲覧権限、PCの列は一致しました。\n\n**確認の範囲**\n- 一次実装は、添付の原文の写し（commit 1f07223、2026-12-30取得、SHA256付き）で照合しました。GitHubからの再取得はしていません。\n- 公開中の更新履歴（12/22の請求書機能と対象エディション）とデモ一覧は、今回Webで開いて確認しました。\n- 画像6点はReadで実物を確認しました。\n- 認証後のCRM操作画面は確認していません。本文は画面の実機確認を済ませたとは述べていません。\n- 公開後の本番反映確認は別工程で、未実施です。\n\n**参考（指摘には数えない）**\n- 一覧の取得クエリには件数の上限指定がありません。Supabase側の最大取得行数の設定は未確認です。請求書が非常に多い会社では、件数と一覧が一部だけになる可能性があるので、製品側で確認することを勧めます。\n- プレビューの見出しは「下／書き」で改行されています。表示調整は任意です。",
+        "assessments": [
+          {
+            "id": "F01",
+            "status": "問題なし",
+            "reason": "本文に統計・割合・金額はありません。件数は「横にある数字」の説明だけで、invoices-view.tsx 54-57行の rows.filter(...).length と一致します。数えているのは取得できた請求書です。サーバー側の最大取得行数の設定は未確認で、summaryに参考として記載しました。"
+          },
+          {
+            "id": "F02",
+            "status": "問題なし",
+            "reason": "製品仕様は一次実装の原文の写し（commit 1f07223、取得日時・方法・SHA256付き）で照合しました。GitHubのWeb再取得はしていません。12/22の機能追加は、公開の更新履歴 https://consilegy.com/crm/updates/ を今回開いて確認しました。"
+          },
+          {
+            "id": "F03",
+            "status": "問題なし",
+            "reason": "Revenue CRM、Stripe、画面の文言（請求書、下書き、入金待ち、期限超過、入金済み、取消、すべて、列名）は、calc.ts 99-105行と invoices-view.tsx に一致します。業態名も、デモ一覧と editions の定義に対応しています。"
+          },
+          {
+            "id": "F04",
+            "status": "問題なし",
+            "reason": "front matterの日付2026-12-30は、プレビューの公開日表示と一致します。期限の当日・過去の説明は、calc.ts 94行の due_date < today と矛盾しません。"
+          },
+          {
+            "id": "F05",
+            "status": "問題あり",
+            "reason": "スマートフォン表示の説明が、invoices-view.tsx 70行の仕様と一部ずれています（F05のfinding、Minor）。ほかの仕様は、2026-12-30取得の原文と一致します。法律・料金の記述はありません。"
+          },
+          {
+            "id": "F06",
+            "status": "該当なし",
+            "reason": "他者の発言や文書の引用文はありません。かぎ括弧は画面の文言で、F03で照合しました。"
+          },
+          {
+            "id": "F07",
+            "status": "問題なし",
+            "reason": "本文のリンクはデモ一覧の1件だけです。https://crm.consilegy.com/demos?edition=demo&lang=ja を今回開き、業態別のデモを選べる一覧であることを確認しました。デモへの登録や入室はしていません。"
+          },
+          {
+            "id": "F08",
+            "status": "該当なし",
+            "reason": "業界順位、導入社数、「多くの企業」などの主張はありません。"
+          },
+          {
+            "id": "F09",
+            "status": "問題あり",
+            "reason": "「行を押して詳細へ進む」という操作が、page-table.tsx 61-82行の実装と違います（F09のfinding、Major）。期限超過の判定、状態の優先順、会社のタイムゾーン、RLSの閲覧権限（304_invoices.sql 212-214行）の説明は正確です。"
+          },
+          {
+            "id": "F10",
+            "status": "該当なし",
+            "reason": "事例、人物、調査結果、実績の記述はありません。末尾の「一件を選んで照合する」は行動の提案です。"
+          },
+          {
+            "id": "F11",
+            "status": "問題なし",
+            "reason": "画面の仕様の説明と、「照合してください」などの運用上の助言は区別されています。表示だけで未入金と断定しないことも明記しています。"
+          },
+          {
+            "id": "F12",
+            "status": "問題あり",
+            "reason": "Stripeで送った請求書に一覧があるかのように読める一文があり、提供資料では裏づけられません（F12のfinding、Minor）。"
+          },
+          {
+            "id": "P01",
+            "status": "問題なし",
+            "reason": "タイトル、見出し、本文に矛盾はありません。サムネイルの「下書きに埋もれている」は、タイトルの「下書きに混ざって見落とされる」の言い換えで、意味は一致します。"
+          },
+          {
+            "id": "P02",
+            "status": "問題なし",
+            "reason": "日付、固有名詞、唯一のURL、件数表示の説明を照合しました。照合で見つかった食い違いは、F09・F05・F12のfindingに記載しました。本記事の公開URLは公開前のため、本番確認の対象外です。"
+          },
+          {
+            "id": "P03",
+            "status": "問題なし",
+            "reason": "仮置き文や未記入欄は、本文とプレビューにありません。確認できないStripe関連の含みは、F12で扱います。"
+          },
+          {
+            "id": "P04",
+            "status": "問題なし",
+            "reason": "他者の文章の転載はありません。写真は資料上、Recraft APIで本日生成した業務イメージです。alt空の装飾扱いで、製品の操作証拠や実社員とは表示していません。生成記録そのものは提供されていません。"
+          },
+          {
+            "id": "P05",
+            "status": "問題なし",
+            "reason": "自社製品の操作説明で、外部の統計や文献に依拠する主張はありません。根拠の実装ファイルはfront matterのsourcesに記録されています。"
+          },
+          {
+            "id": "P06",
+            "status": "問題なし",
+            "reason": "表紙、サムネイル、プレビュー全体、記事冒頭の表示、比較画像2点をReadで確認しました。封筒の棚から1通を扱う女性の構図で、手や顔に目立つ不自然さはありません。文字切れと顔切れはなく、直近の写真と構図は重複していません。画面写真としては使われていません。サムネイルではオレンジの封筒が見切れますが、主題との矛盾はありません。"
+          },
+          {
+            "id": "P07",
+            "status": "問題なし",
+            "reason": "著者名義は「Revenue CRM CS担当」という組織名義で、特定の本人の意図や見解を述べる記述はありません。資料の方針（期限空欄、入金記録と実際の入金の区別）とも一致します。"
+          },
+          {
+            "id": "P08",
+            "status": "問題なし",
+            "reason": "体験談、実績、顧客事例の創作はありません。実機で操作したという記述もありません。"
+          },
+          {
+            "id": "P09",
+            "status": "問題なし",
+            "reason": "冒頭の要約と各章の役割は分かれています。「操作や表示は催促・入金の確定ではない」という注意は、操作の章と確認の章で観点が異なり、過剰な重複ではありません。"
+          },
+          {
+            "id": "P10",
+            "status": "問題なし",
+            "reason": "本人監修や人間レビュー済みとは表示していません。本人の確認は取れておらず、本人確認済みとは扱いません。組織名義の実務解説として、表示と関与に食い違いは見当たりません。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "F09",
+            "severity": "Major",
+            "quote": "該当する行を押して詳細へ進み、どの請求書かを確かめてください。",
+            "reason": "一覧の行全体は押せません。詳細へのリンクは先頭列（請求書番号、下書きは「（下書き）」）だけです。案内どおりに請求先や期限の欄を押しても何も起きず、読者が操作でつまずきます。同じ段落の「行を開いて確認します」も同じ前提になっています。",
+            "proposal": "「該当する請求書の請求書番号を押して詳細へ進み、どの請求書かを確かめてください。」に直します。続くスマートフォンの文の「行を開いて」も「請求書番号を押して詳細を開き」にそろえます。英語版に同じ表現があれば、あわせて直します。",
+            "evidence": "添付原文の src/components/page-table.tsx 61-82行。TableRowにクリック処理はなく、rowHref && j === 0 の場合だけLinkで包んでいます。invoices-view.tsx 50行と64-73行も参照。取得元は https://github.com/seikoymgc/crm/blob/1f0722356e4459bea4d6d32f70c5129e26df68e4/src/components/page-table.tsx（2026-12-30取得の写しで照合、Web再取得はしていない）。実機の画面では未確認です。"
+          },
+          {
+            "id": "F05",
+            "severity": "Minor",
+            "quote": "スマートフォンでは一部の列が隠れるため、期限や請求先の詳細は行を開いて確認します。",
+            "reason": "スマートフォンで隠れるのは請求先・件名・発行日・支払期限の列です。ただし請求先と件名は、請求書番号の下に表示されます。現状の文では、請求先も一覧で見えないように読めます。",
+            "proposal": "「スマートフォンでは支払期限などの列が隠れます。請求先と件名は請求書番号の下に表示され、支払期限は請求書番号を押して詳細で確認します。」に直します。",
+            "evidence": "添付原文の invoices-view.tsx 69-78行。70行の sm:hidden の表示と、74・75・77・78行の hideOnMobile を参照。https://github.com/seikoymgc/crm/blob/1f0722356e4459bea4d6d32f70c5129e26df68e4/src/app/(dashboard)/invoices/invoices-view.tsx（写しで照合、Web再取得はしていない）。"
+          },
+          {
+            "id": "F12",
+            "severity": "Minor",
+            "quote": "コンタクトからStripe経由で送った請求書の一覧を開く手順ではありません。",
+            "reason": "Stripeで送った請求書の一覧がCRMのどこかにある、と読めます。提供資料にそのような一覧は示されていません。既刊記事は、請求書を送ったこと自体は記録に残らないと説明しています。",
+            "proposal": "「コンタクトの画面からStripeで送る請求書は、この記事の対象外です。」のように、一覧の存在を前提にしない文にします。「この一覧に含まれない」と断定する場合は、Stripe送信の実装を確認してからにします。",
+            "evidence": "添付資料の既刊 ja/billing-and-customer-records-live-apart の「請求書を「出した」こと自体は、記録に残りません」。公開URLは https://consilegy.com/crm/media/b2b/billing-and-customer-records-live-apart/（今回は添付の本文で確認し、Webでは開いていない）。api/integrations/stripe/invoice の実装原文は提供されていません。"
+          }
+        ]
+      }
+    },
+    "editorial": {
+      "session_id": "de95137a-a873-4ae2-9661-383b70cfc800",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 6,
+          "outputTokens": 10185,
+          "cacheReadInputTokens": 51544,
+          "cacheCreationInputTokens": 61089,
+          "webSearchRequests": 0,
+          "costUSD": 0.35137240000000003,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 5179,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 61089,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 846,
+          "outputTokens": 832,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.0005005999999999999,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 431,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "判定は「要修正」です。未解決のMajorが1件あります。本文は「行を押して詳細へ進む」と案内していますが、提供された実装では、詳細へのリンクは左端の先頭列（請求書番号）にしかありません。Minorは2件で、スマートフォン表示の説明と、入金確認後の記録方法です。「要確認」の項目はありません。\n\nフィルターの判定条件（期限当日は期限内、期限が空欄なら入金待ち、下書き・取消・入金済みが優先、会社タイムゾーン、閲覧権限）は、提供されたCRM原文の写し（commit 1f07223、2026-12-30取得と記録）と一致しました。GitHubは非公開のためWebでは再取得しておらず、SHA256も自分では再計算していません。デモ一覧のリンクは今回実際に開き、業態を選べることを確認しました。本文に相対リンクはありません。\n\n画像6点はReadで確認しました。目立つ不自然な描写はなく、主題とも整合します。比較画像の範囲で、直近の表紙との大きな構図重複もありません。写真は業務イメージで、操作の証拠としては扱っていません。alt属性は提供資料で確認していません（今回の対象ID外）。\n\n公開を左右しない気づき:\n(1) サムネイルの切り抜きで、元画像の要であるオレンジの封筒が消えています。\n(2) プレビューの記事タイトルは「下／書き」で改行されています。\n(3) プレビューでは「CRM（顧客管理システム）」と表示され、原稿の「CRM」と異なります。ビルド時の自動付記であれば問題ありませんが、意図を確認してください。\n\n英語版は今回の審査対象外です。同じ「行を押す」にあたる記述があれば、あわせて直してください。本番反映の確認は公開後の別工程で、実施していません。",
+        "assessments": [
+          {
+            "id": "S01",
+            "status": "問題なし",
+            "reason": "題は下書きなどに混ざる期限超過の請求書を扱い、本文は「期限超過」フィルターで分けて確認する内容で一致。サムネイルの「埋もれている」も同じ趣旨。"
+          },
+          {
+            "id": "S02",
+            "status": "問題なし",
+            "reason": "第2段落で「期限超過」を押すと絞れると答えを示し、直前の段落で状況も述べている。"
+          },
+          {
+            "id": "S03",
+            "status": "問題なし",
+            "reason": "操作、判定条件、絞った後の確認の順で、読者が知りたい内容が先に来る。"
+          },
+          {
+            "id": "S04",
+            "status": "問題なし",
+            "reason": "4見出しは、押す、判定条件、確認、最初の行動の順につながる。"
+          },
+          {
+            "id": "S05",
+            "status": "問題なし",
+            "reason": "各章の役割は分かれている。末尾の入金担当者との照合は第3章と一部重なるが、最初の一件を選ぶ行動を示す役割がある。"
+          },
+          {
+            "id": "S06",
+            "status": "問題なし",
+            "reason": "誤解しやすい判定条件と確認時の制約に分量を割いており、各章の長さも内容に応じて異なる。"
+          },
+          {
+            "id": "S07",
+            "status": "問題なし",
+            "reason": "操作説明、条件説明、注意点、行動提案で構造が異なる。"
+          },
+          {
+            "id": "S08",
+            "status": "問題なし",
+            "reason": "状態の説明はcalc.tsのinvoiceState（90-95行）と一致。表示だけでは未入金と断定できないという注意も、paid_onの記録に依存する実装から導ける。行を押す操作の誤りはC11のfindingで扱う。"
+          },
+          {
+            "id": "S09",
+            "status": "問題なし",
+            "reason": "期限超過という表示と実際の未入金を区別し、件数差を請求書の消失と結び付けていない。"
+          },
+          {
+            "id": "S10",
+            "status": "問題なし",
+            "reason": "冒頭は具体的な困りごとから入り、一般論の前置きはない。"
+          },
+          {
+            "id": "S11",
+            "status": "問題なし",
+            "reason": "Stripeへの言及は、別経路の請求書との混同を避ける短い注記で、脱線ではない。"
+          },
+          {
+            "id": "S12",
+            "status": "問題なし",
+            "reason": "末尾は要約の反復ではなく、一件を選んで照合するという次の行動を示す。"
+          },
+          {
+            "id": "C01",
+            "status": "問題なし",
+            "reason": "「さまざまな」「多くの」などの曖昧語の多用はない。「一部の列」の不正確さはC08のfindingで扱う。"
+          },
+          {
+            "id": "C02",
+            "status": "問題なし",
+            "reason": "ボタン名、状態名、列名、期限当日や空欄といった具体条件がある。数字の創作はない。"
+          },
+          {
+            "id": "C03",
+            "status": "問題なし",
+            "reason": "期限が空欄の請求書の扱い、入金の記録漏れ、権限による件数差など、実務上の示唆がある。"
+          },
+          {
+            "id": "C04",
+            "status": "問題なし",
+            "reason": "状態判定の実装を読み解き、フィルターに出ないものを「入金待ち」で確認するという分析がある。実体験の創作はない。"
+          },
+          {
+            "id": "C05",
+            "status": "問題なし",
+            "reason": "当日扱い、期限空欄、状態の優先順位は、画面のボタン名だけでは分からない判断材料。"
+          },
+          {
+            "id": "C06",
+            "status": "問題なし",
+            "reason": "支払期限が今日の場合と空欄の場合の例が、判定条件の理解に役立つ。"
+          },
+          {
+            "id": "C07",
+            "status": "該当なし",
+            "reason": "架空の事例や実話として語る例は本文にない。"
+          },
+          {
+            "id": "C08",
+            "status": "問題あり",
+            "reason": "権限、入金記録、再読み込みの制約は示されている。一方、第3章のスマートフォン表示の説明が実装より粗く、期限空欄の確認がしにくい制約も伝わらない（C08のfinding、Minor）。"
+          },
+          {
+            "id": "C09",
+            "status": "問題なし",
+            "reason": "請求管理の担当者向けの水準で、過度な技術用語はない。"
+          },
+          {
+            "id": "C10",
+            "status": "問題なし",
+            "reason": "期限超過になる条件と優先される状態を示し、理由が追える。"
+          },
+          {
+            "id": "C11",
+            "status": "問題あり",
+            "reason": "絞り込みの手順は正しいが、詳細を開く操作の案内が実装と合わない。page-table.tsxでリンクになるのは先頭列だけ（C11のfinding、Major）。"
+          },
+          {
+            "id": "R01",
+            "status": "問題なし",
+            "reason": "第2段落で3業態の請求書管理者を対象と明記。更新履歴#615/#616の対象とも一致する。"
+          },
+          {
+            "id": "R02",
+            "status": "問題なし",
+            "reason": "混在した一覧から期限超過を探すという課題に、フィルター操作で答えている。"
+          },
+          {
+            "id": "R03",
+            "status": "問題なし",
+            "reason": "冒頭2段落で課題と解決の内容が分かる。"
+          },
+          {
+            "id": "R04",
+            "status": "問題なし",
+            "reason": "本文は短く、離脱を招く冗長さはない。"
+          },
+          {
+            "id": "R05",
+            "status": "問題なし",
+            "reason": "状態の条件と制約は説明されている。詳細の開き方はC11、入金確認後の記録方法はR10のfindingで扱う。"
+          },
+          {
+            "id": "R06",
+            "status": "問題なし",
+            "reason": "タイムゾーンや閲覧権限は文脈で理解できる。プレビューではCRMに（顧客管理システム）の説明も付く。"
+          },
+          {
+            "id": "R07",
+            "status": "問題なし",
+            "reason": "期限当日と前日以前、期限空欄、PCとスマートフォンの比較がある。表示説明の精度はC08で扱う。"
+          },
+          {
+            "id": "R08",
+            "status": "問題なし",
+            "reason": "見出しを追うと、操作、当日の扱い、確認項目、最初の行動が分かる。"
+          },
+          {
+            "id": "R09",
+            "status": "問題なし",
+            "reason": "見出しで目的の情報を探せる。プレビューでも階層が明確。"
+          },
+          {
+            "id": "R10",
+            "status": "問題あり",
+            "reason": "一件を照合する行動は明確だが、入金済みと分かった場合に何をするかがない（R10のfinding、Minor）。"
+          },
+          {
+            "id": "R11",
+            "status": "問題なし",
+            "reason": "末尾のデモ一覧リンクを今回WebFetchで開き、業態を選べるページと確認した。導線は自然。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "C11",
+            "severity": "Major",
+            "quote": "該当する行を押して詳細へ進み、どの請求書かを確かめてください。",
+            "reason": "一覧の行全体は押せる作りになっていません。詳細へのリンクは先頭列（請求書番号）だけで、TableRowにクリック処理はありません。請求先や支払期限の欄を押しても詳細に進めず、読者が操作できないと受け取るおそれがあります。",
+            "proposal": "「左端の請求書番号を押して詳細へ進み、どの請求書かを確かめてください。」に直します。あわせて次の文の「行を開いて確認します」も「請求書番号を押して詳細で確認します」にそろえます。",
+            "evidence": "提供原文の写し src/components/page-table.tsx 61-82行（rowHrefがあり j===0 のセルだけをLinkで包む。62行のTableRowにonClickはない）と、invoices-view.tsx 50行・64-73行。取得元 https://github.com/seikoymgc/crm/blob/1f0722356e4459bea4d6d32f70c5129e26df68e4/src/components/page-table.tsx （非公開のためWebでの再取得はしていない。実画面での操作も未実施で、判断は実装の原文による）。"
+          },
+          {
+            "id": "C08",
+            "severity": "Minor",
+            "quote": "スマートフォンでは一部の列が隠れるため、期限や請求先の詳細は行を開いて確認します。",
+            "reason": "実装では、スマートフォンでも請求先名（または担当者名）と件名が請求書番号の下に表示されます。隠れたままになる主な情報は支払期限と発行日です。今の文では請求先が一覧で見えないように読めます。また、第2章で勧める「期限が空欄のものがないか」の確認は、スマートフォンの一覧ではできません。",
+            "proposal": "「スマートフォンでは、請求先と件名は請求書番号の下に表示されますが、支払期限の列は隠れます。期限は請求書番号を押して詳細で確認してください。期限の空欄を一覧で探すときは、PCの画面を使います。」",
+            "evidence": "提供原文の写し invoices-view.tsx 69-70行（sm:hiddenで請求先と件名を先頭列に表示）と74-78行（bill_to_name、name、issue_date、due_dateがhideOnMobile）。https://github.com/seikoymgc/crm/blob/1f0722356e4459bea4d6d32f70c5129e26df68e4/src/app/(dashboard)/invoices/invoices-view.tsx （Webでの再取得はしていない）。"
+          },
+          {
+            "id": "R10",
+            "severity": "Minor",
+            "quote": "連絡が必要なのか、記録を確かめる必要があるのかを分けてから動きます。",
+            "reason": "入金済みなのに記録がない場合、その請求書は期限超過に残ると本文で述べています。しかし、確認後に何をすれば一覧から外れるのかが書かれていません。",
+            "proposal": "第3章か末尾に一文を足します。「入金を確認できたら、編集できる権限のある人が請求書の詳細で「入金日」を入れ、「入金済みにする」を押します。」",
+            "evidence": "提供原文の写し src/app/(dashboard)/invoices/[id]/invoice-detail.tsx 269-279行（発行済みで入金日が未記録の場合に入金日欄と「入金済みにする」を表示）と、304_invoices.sql 219-220行の更新権限。https://github.com/seikoymgc/crm/blob/1f0722356e4459bea4d6d32f70c5129e26df68e4/src/app/(dashboard)/invoices/%5Bid%5D/invoice-detail.tsx （Webでの再取得はしていない）。"
+          }
+        ]
+      }
+    },
+    "copy": {
+      "session_id": "88509438-b27b-451a-b53d-5beceb9a0aff",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 8,
+          "outputTokens": 14283,
+          "cacheReadInputTokens": 112596,
+          "cacheCreationInputTokens": 67205,
+          "webSearchRequests": 0,
+          "costUSD": 0.4229256,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 7084,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 67205,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 17061,
+          "outputTokens": 1651,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.0025316,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 1153,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "判定は「要修正」です。未解決のMajorが2件あり、どちらも添付の実装原文と食い違う操作説明です。\n(1) 一覧でリンクになっているのは先頭列（請求書番号）だけで、行を押す操作は実装されていません。\n(2) スマートフォンでも、請求先と件名は請求書番号の下に表示されます。\nこのほかはMinorで、日本語の言い回し、表記、重複、画像の切り抜きなどです。\n\n確認できたこと:\n- 期限超過の判定（期限当日・期限空欄・下書き・取消・入金済み・会社のタイムゾーン）、絞り込みボタンと件数、閲覧権限は、提出されたCRM実装原文の写し（commit 1f07223、2026-12-30取得）と一致しました。GitHubは非公開のため、Webでは再取得していません。\n- デモ一覧のURLは今回開けました。業態カードが表示されます。\n- 公開中の更新履歴で、2026-12-22の請求書の絞り込み追加も確認しました。\n- 画像6点はすべて開いて確認しました。\n\n確認の範囲外:\n- 認証済みの操作画面とスマートフォン表示の実画面は確認していません。該当の指摘は実装原文に基づきます。\n- 画像のalt属性は提出資料の説明のみで、DOMでは確認していません。\n- プレビュー画像では本文が「CRM（顧客管理システム）内」と表示され、原稿の「CRM内」と異なるように読めます。ビルド時の自動注記であれば問題ありません。再審査の前に確認してください。\n- 公開後の本番反映確認は別工程で、未実施です。",
+        "assessments": [
+          {
+            "id": "J01",
+            "status": "問題なし",
+            "reason": "全文に「ではないでしょうか」「と言えるでしょう」はありません。"
+          },
+          {
+            "id": "J02",
+            "status": "問題なし",
+            "reason": "末尾は次の行動とデモへの導線で、定型の締めはありません。"
+          },
+          {
+            "id": "J03",
+            "status": "問題なし",
+            "reason": "冒頭は読者の状況から始まり、「近年」などの導入はありません。"
+          },
+          {
+            "id": "J04",
+            "status": "問題なし",
+            "reason": "「また」「さらに」「加えて」の連続使用はありません。"
+          },
+          {
+            "id": "J05",
+            "status": "問題なし",
+            "reason": "「重要です」「大切です」「ポイントです」の反復はありません。"
+          },
+          {
+            "id": "J06",
+            "status": "問題なし",
+            "reason": "過剰な丁寧表現や共感はありません。"
+          },
+          {
+            "id": "J07",
+            "status": "問題なし",
+            "reason": "根拠のない誇張表現はありません。"
+          },
+          {
+            "id": "J08",
+            "status": "問題あり",
+            "reason": "冒頭の「確認が終わってしまいます」と、第2章の「先に別の状態へ分けられ」が不自然です。J08のfindingを参照してください。"
+          },
+          {
+            "id": "J09",
+            "status": "問題あり",
+            "reason": "「〜ではありません」で否定する注意書きが、第1章と第3章で繰り返されます。J09のfindingを参照してください。"
+          },
+          {
+            "id": "J10",
+            "status": "問題なし",
+            "reason": "各段落の語尾を確認し、同じ語尾が不自然に3回以上続く箇所はありませんでした。"
+          },
+          {
+            "id": "J11",
+            "status": "問題なし",
+            "reason": "長めの文は第2章冒頭の条件文などですが、条件の関係は追えます。"
+          },
+          {
+            "id": "J12",
+            "status": "問題なし",
+            "reason": "一文の主張が過度に重なる箇所はありません。"
+          },
+          {
+            "id": "J13",
+            "status": "問題あり",
+            "reason": "第2章の「決めつけないでください」の文と、第3章の「断定するためのものではありません」の文で、係り受けがねじれています。J13のfindingを参照してください。"
+          },
+          {
+            "id": "J14",
+            "status": "問題あり",
+            "reason": "第1章の見出し「「請求書」の上にある」が、ボタンの位置を正しく指していません。J14のfindingを参照してください。"
+          },
+          {
+            "id": "J15",
+            "status": "問題なし",
+            "reason": "目立つ冗長表現はありません。文の分かりにくさはJ13、重複はJ16で扱います。"
+          },
+          {
+            "id": "J16",
+            "status": "問題あり",
+            "reason": "最終章の2段落が、同じ内容を繰り返しています。J16のfindingを参照してください（P09も同じ指摘です）。"
+          },
+          {
+            "id": "J17",
+            "status": "問題なし",
+            "reason": "体言止めや疑問形の多用はありません。"
+          },
+          {
+            "id": "J18",
+            "status": "問題なし",
+            "reason": "原稿に、一文ごとの機械的な改行はありません。"
+          },
+          {
+            "id": "J19",
+            "status": "問題なし",
+            "reason": "段落は意味のまとまりで分かれています。"
+          },
+          {
+            "id": "J20",
+            "status": "問題なし",
+            "reason": "箇条書きは使っておらず、本文量から見て支障ありません。"
+          },
+          {
+            "id": "J21",
+            "status": "問題なし",
+            "reason": "本文、見出し、画像内の見出しに、誤字や変換ミスは見当たりません。"
+          },
+          {
+            "id": "J22",
+            "status": "問題あり",
+            "reason": "敬体の記事で、冒頭の一文だけが常体です。J22のfindingを参照してください。"
+          },
+          {
+            "id": "J23",
+            "status": "問題あり",
+            "reason": "「支払期限」と「期日」、「無かった」と「ない」が混在しています。J23のfindingを参照してください。"
+          },
+          {
+            "id": "J24",
+            "status": "問題なし",
+            "reason": "本文の数の表記は「一件」でそろっています。"
+          },
+          {
+            "id": "J25",
+            "status": "問題なし",
+            "reason": "Revenue CRM、Stripe、PCの大文字・小文字は正しい表記です。"
+          },
+          {
+            "id": "J26",
+            "status": "問題なし",
+            "reason": "タイムゾーン、フィルター、閲覧権限は、請求書を管理する読者に通じる水準です。"
+          },
+          {
+            "id": "J27",
+            "status": "問題なし",
+            "reason": "二重表現は見当たりません。内容の重複はJ16で扱います。"
+          },
+          {
+            "id": "J28",
+            "status": "問題なし",
+            "reason": "かぎ括弧、丸括弧、句読点はそろっています。"
+          },
+          {
+            "id": "P01",
+            "status": "問題なし",
+            "reason": "タイトル、見出し、本文は、期限超過で絞って確認する内容で一致しています。画像内の「下書きに埋もれている」も同じ趣旨です。プレビューの「CRM（顧客管理システム）」という表示は意味を変えないため指摘にせず、summaryに記録しました。"
+          },
+          {
+            "id": "P02",
+            "status": "問題なし",
+            "reason": "確認作業は実施できました。デモURLは今回開けました。画面の文言は実装原文の写しと照合し、公開日2026-12-30はプレビューと一致します。照合で見つかった仕様の誤りはP08に記載します。"
+          },
+          {
+            "id": "P03",
+            "status": "問題なし",
+            "reason": "仮置きの文章はなく、未確認の数値や実績の記載もありません。"
+          },
+          {
+            "id": "P04",
+            "status": "問題なし",
+            "reason": "外部の引用や転載はありません。画像は資料上、Recraftで生成した業務イメージで、本文では実在の人物や画面として扱っていません。"
+          },
+          {
+            "id": "P05",
+            "status": "問題なし",
+            "reason": "根拠は製品の実装で、frontmatterのsourcesに主なファイルがあります。外部の統計や文献は使っていません。"
+          },
+          {
+            "id": "P06",
+            "status": "問題あり",
+            "reason": "提供画像6点をReadで確認し、不自然な人体描写は見当たりませんでした。サムネイルでは主題を示す橙色の封筒がほぼ切れています。プレビューではタイトルが「下書き」の途中で折り返されています。P06のfindingを参照してください。altは提出資料の説明のみで、DOMでは未確認です。"
+          },
+          {
+            "id": "P07",
+            "status": "問題なし",
+            "reason": "本人の発言や見解として足された主張はありません。著者はCS担当の表示です。"
+          },
+          {
+            "id": "P08",
+            "status": "問題あり",
+            "reason": "「該当する行を押して詳細へ進み」と、スマートフォンで請求先を見るには行を開くという説明が、実装原文と一致しません。P08のfinding 2件を参照してください。架空の体験や実績はありません。"
+          },
+          {
+            "id": "P09",
+            "status": "問題あり",
+            "reason": "最終章で同じ行動の提案が繰り返されています。対応するfindingはJ16です。"
+          },
+          {
+            "id": "P10",
+            "status": "問題なし",
+            "reason": "著者表示は「Revenue CRM CS担当」で、本人監修や人間レビュー済みとは表示していません。本人の確認は取れていないため、本人確認済みとは扱いません。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "P08",
+            "severity": "Major",
+            "quote": "該当する行を押して詳細へ進み、どの請求書かを確かめてください。",
+            "reason": "詳細へのリンクは先頭列（請求書番号、下書きは「（下書き）」）にだけ付いています。行全体にはクリック処理がありません。請求先や支払期限の欄を押しても詳細は開かず、読者が操作に迷います。",
+            "proposal": "「該当する請求書の請求書番号を押して詳細へ進み、どの請求書かを確かめてください。」に直します。次の文の「行を開いて」も、同じ操作の表現にそろえます。",
+            "evidence": "添付の実装原文 src/components/page-table.tsx 62〜82行。TableRowにonClickはなく、rowHrefのLinkは j === 0 のセルだけです。invoices-view.tsx 64〜73行で先頭列は請求書番号です。取得元: https://github.com/seikoymgc/crm/blob/1f0722356e4459bea4d6d32f70c5129e26df68e4/src/components/page-table.tsx （原文の写しで確認。Webでの再取得はしていません）"
+          },
+          {
+            "id": "P08",
+            "severity": "Major",
+            "quote": "スマートフォンでは一部の列が隠れるため、期限や請求先の詳細は行を開いて確認します。",
+            "reason": "スマートフォンで隠れるのは請求先、件名、発行日、支払期限の列です。ただし請求先（会社名か担当者名）と件名は、請求書番号の下に表示されます。請求先を見るのに詳細を開く必要があるように読め、実際の画面と違います。",
+            "proposal": "「スマートフォンでは、請求先と件名は請求書番号の下に表示されます。支払期限は一覧に出ないため、請求書番号を押して詳細で確認します。」",
+            "evidence": "添付の実装原文 invoices-view.tsx 70行（sm:hiddenで bill_to_name または bill_to_person と name を先頭列に表示）と、74〜78行のhideOnMobile。取得元: https://github.com/seikoymgc/crm/blob/1f0722356e4459bea4d6d32f70c5129e26df68e4/src/app/(dashboard)/invoices/invoices-view.tsx （原文の写しで確認）"
+          },
+          {
+            "id": "J14",
+            "severity": "Minor",
+            "quote": "## 「請求書」の上にある「期限超過」を押す",
+            "reason": "絞り込みボタンは、画面の見出し「請求書」より下、一覧の上部にあります。「「請求書」の上」では位置を誤解する可能性があります。本文の「一覧上部」とも合っていません。",
+            "proposal": "「「請求書」の一覧の上部にある「期限超過」を押す」",
+            "evidence": "添付の実装原文 page-table.tsx 36〜53行。h1の見出しの後にtoolbarが表示されます。"
+          },
+          {
+            "id": "J08",
+            "severity": "Minor",
+            "quote": "上から一件ずつ支払期限を読み直すと、探すだけで確認が終わってしまいます。",
+            "reason": "「確認が終わってしまう」は「確認が完了する」とも読め、探すことに時間を取られるという意味が伝わりにくい表現です。第2章の「下書きと取消は先に別の状態へ分けられ」も翻訳調です。",
+            "proposal": "「上から一件ずつ支払期限を読み直していると、探すだけで時間が過ぎてしまいます。」第2章は「下書きと取消の請求書は、期限に関係なく「下書き」「取消」になります。」とします。",
+            "evidence": "本文の読解による指摘です。第2章の言い換えは calc.ts 90〜94行の判定順と一致します。"
+          },
+          {
+            "id": "J22",
+            "severity": "Minor",
+            "quote": "請求の状況を確かめたいのに、一覧には作成途中の下書きも、すでに入金を記録した請求書も並んでいる。",
+            "reason": "本文は敬体ですが、この一文だけ常体で、直後の文は敬体です。状況描写の演出とも読めるため、改善任意とします。",
+            "proposal": "文末を「並んでいます。」にします。",
+            "evidence": "本文内の文体比較です。"
+          },
+          {
+            "id": "J13",
+            "severity": "Minor",
+            "quote": "そのため、期限の欄だけを見て期限超過に入ると決めつけないでください。",
+            "reason": "「見て」の主語は読者ですが、「期限超過に入る」の主語は請求書で、書かれていません。一度で意味が取りにくい文です。",
+            "proposal": "「そのため、支払期限を過ぎていても、期限超過に表示されない請求書があります。」",
+            "evidence": "calc.ts 91〜93行。draft、void、paid_onの判定が期限より先です。"
+          },
+          {
+            "id": "J13",
+            "severity": "Minor",
+            "quote": "表示だけで、銀行への入金が無かったと断定するためのものではありません。",
+            "reason": "主語の「表示」と述部「ためのものではありません」の対応が不自然です。",
+            "proposal": "「表示だけでは、銀行への入金がなかったとは断定できません。」",
+            "evidence": "本文の読解による指摘です。期限超過はpaid_onの未記録と期限で決まります（calc.ts 93〜94行）。"
+          },
+          {
+            "id": "J23",
+            "severity": "Minor",
+            "quote": "期日を過ぎた請求書を探した後は、「入金待ち」も開き、期限が空欄のものがないかを見ます。",
+            "reason": "画面の語は「支払期限」ですが、「期日」と「期限」が同じ文に混在しています。第3章の「金額や期日」も同様です。また「無かった」と「ない」の漢字・かな表記がそろっていません。",
+            "proposal": "「期日」は「支払期限」または「期限」に、「無かった」は「なかった」にそろえます。",
+            "evidence": "invoices-view.tsx 78行の列名は「支払期限」です。"
+          },
+          {
+            "id": "J09",
+            "severity": "Minor",
+            "quote": "相手へ催促を送ったり、入金済みにしたりする操作ではありません。",
+            "reason": "この文のほか、「手順ではありません」「ためのものではありません」と、同じ型の否定の注意書きが繰り返されます。",
+            "proposal": "一部を肯定文にします。例:「催促の送信や入金の記録は、このボタンでは行いません。」",
+            "evidence": "本文の第1章と第3章の比較です。"
+          },
+          {
+            "id": "J16",
+            "severity": "Minor",
+            "quote": "一覧を全部読むことより、確認の必要な一件について、誰が何を確かめるかを決めるところから始めます。",
+            "reason": "直前の段落の「一件選び、担当者と照合してください」と、ほぼ同じ行動の提案を繰り返しています。P09にも当たります。",
+            "proposal": "この段落を削ります。または直前の段落に「誰が何を確かめるかまで決めます」とまとめます。",
+            "evidence": "本文の最終章の2段落の比較です。"
+          },
+          {
+            "id": "J14",
+            "severity": "Minor",
+            "quote": "コンタクトからStripe経由で送った請求書の一覧を開く手順ではありません。",
+            "reason": "Stripeで送った請求書の一覧が別にあるようにも読めます。公開中の既刊記事は「請求書を出したこと自体は記録に残りません」としています。Stripeで請求している読者には、その請求書がこのフィルターの対象かどうかが分かりにくい文です。",
+            "proposal": "Stripeの請求書作成処理の実装を確認できた場合は、「コンタクトの画面からStripeで送った請求書は、この一覧には載りません。」と明記します。確認前は断定せず、「このフィルターは「請求書」の画面で作成した請求書を確認するものです。」にとどめます。",
+            "evidence": "https://consilegy.com/crm/media/b2b/billing-and-customer-records-live-apart/ （今回取得）。src/app/api/integrations/stripe/invoice/route.ts の原文は未提供のため、一覧に載らないことは未確認です。"
+          },
+          {
+            "id": "P06",
+            "severity": "Minor",
+            "quote": "title: \"期限を過ぎた請求書が、下書きに混ざって見落とされる\"",
+            "reason": "元画像の中心は橙色の封筒を1通見分ける動作です。見出し入りサムネイルではその封筒がほぼ切れ、主題とのつながりが弱くなっています。また、今回の記事プレビューではタイトルが「下／書き」で折り返され、読みにくくなっています。どちらも意味の誤りではないため改善任意です。新規の学校向け写真とは構図が似ています。",
+            "proposal": "写真の切り抜き位置を左へ寄せ、橙色の封筒と手が見えるようにします。タイトルの折り返しは、テンプレートの文節改行の指定で調整できるか確認します。",
+            "evidence": "提供画像の covers/overdue-invoices-get-buried-among-drafts.webp、thumb の ja/overdue-invoices-get-buried-among-drafts-2026a.webp、preview-b2b-ja.jpg、cover-comparison.jpg をReadで確認しました。"
+          }
+        ]
+      }
+    }
+  }
+}

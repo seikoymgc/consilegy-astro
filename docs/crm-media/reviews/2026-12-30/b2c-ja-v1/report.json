@@ -1,0 +1,768 @@
+{
+  "created_at": "2026-12-30T04:59:00.905986+00:00",
+  "provider": "Claude Code",
+  "article": {
+    "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261230/src/content/crm-media/ja/booking-a-lesson-does-not-increase-the-profile-count.md",
+    "sha256": "7b2b3a5ac524faa571ddb760d807bbdc64e4c7f7309aa5444a44c65a392b30e8"
+  },
+  "article_url": "https://consilegy.com/crm/media/b2c/booking-a-lesson-does-not-increase-the-profile-count/",
+  "checklist": {
+    "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261230/media/content-ops/claude-review/checklist.md",
+    "sha256": "1fbedfaefb2ef3305071671fb1023963064b8646bbda4846f09277004e40f33c"
+  },
+  "evidence": [
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/b2c-evidence.md",
+      "sha256": "bd8b3baea6d199e9d7bac5db7f95a637989fc5358b060cb740a43f1e8d107a16"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/review-context.md",
+      "sha256": "ba182c15b105fc466667d093a589314d9aa4701f385a5a3bd2c36e9efedd016b"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261230/docs/crm-media/article-quality-checklist.md",
+      "sha256": "e55fe5fe440325b4d890741afdc48e0d0e98146d154f8a6baf511b062e199ab2"
+    }
+  ],
+  "images": [
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/covers/booking-a-lesson-does-not-increase-the-profile-count.webp",
+      "sha256": "adabfb6d391f606bab1d83d447ff45aed7010047333493797ae355cd56b15049"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261230/public/images/crm/media/thumb/ja/booking-a-lesson-does-not-increase-the-profile-count-2026a.webp",
+      "sha256": "1754ca4de4d841e214d5c266094bdbc46cfb9721e617812799d8a2bf6d6f3701"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/preview-b2c-ja.jpg",
+      "sha256": "eb39a008826140ecebf8cd982fb0a999b79b0e376524c017ff405d2cfca4ff22"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/preview-b2c-ja-cover.jpg",
+      "sha256": "d79f6ec1962cd4c7260f26d3f58f11c2afdbf3a08eb75e4325792d1f85bb7736"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/cover-comparison.jpg",
+      "sha256": "c1aa4a396b2e51261325ade822fedc64c9627e0babd46966df2b1a1ddc4219a5"
+    },
+    {
+      "path": "/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/outputs/daily-2026-12-30/thumb-comparison.jpg",
+      "sha256": "d6717c9b6ee5e5bd84de3d19ac80ff897f3775a0547c2d60e4a643c7c28d7f28"
+    }
+  ],
+  "completed": true,
+  "ai_clear": false,
+  "publication_authorized": false,
+  "phases": {
+    "facts": {
+      "session_id": "104319af-b366-4326-b4ee-8a9b8473909b",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 8,
+          "outputTokens": 9599,
+          "cacheReadInputTokens": 129480,
+          "cacheCreationInputTokens": 74135,
+          "webSearchRequests": 0,
+          "costUSD": 0.405494,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 4857,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 74135,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 15101,
+          "outputTokens": 2434,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 1,
+          "costUSD": 0.012727100000000002,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 1171,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要確認",
+        "summary": "総合判定は「要確認」です。現状のままでは公開可にできません。\n\n**原文の写しで確認できたこと**（commit 1f07223、2026-12-30取得）\n- 回数表示は、bey_lessonsの件数と登録されたlesson_countから作られます。\n- 分母が0の場合と、分母・記録がともに無い場合の表示は本文どおりです。\n- カルテAPIの取得は40件までです。\n- 再読み込みで、カルテの画面内キャッシュが消えます。\n\n**Webで今回確認できたこと**\n- 既刊への相対リンク先は開けました。\n- デモ一覧には「オンラインスクール」の選択肢があります。\n- 非公開のGitHubは404でした。ソースのWeb再取得はしていません。\n\n**未解決の点**\n- 記事の中心である「予約を追加しても数字は増えない」は、予約を保存する処理の原文が無く確認できません（F09、Major）。\n- レッスン記録テーブルに行を追加する経路の全体も確認できません。\n- 予約処理と書き込み経路の原文を追加して、再審査してください。\n\nほかにMinorが2件あります（分母の入力元の範囲、冒頭の重複説明）。画像と実ビルドのプレビューに、本文との明らかな矛盾はありません。公開後の本番反映確認は別工程で、今回は実施していません。",
+        "assessments": [
+          {
+            "id": "F01",
+            "status": "問題なし",
+            "reason": "「12回中3回目」は本文で読み方の例と明記され、実績ではありません。「40件」はdetail/route.tsの.limit(40)を原文の写しで照合しました。分母0の表示はrender.tsのlessonProgressと一致します。"
+          },
+          {
+            "id": "F02",
+            "status": "問題なし",
+            "reason": "製品の一次実装（render.ts、student/detail/route.ts、student/route.ts、MockShell.tsx）の原文の写しに、取得元URL・commit・日時・SHA256が付いています。予約処理の原文が無い点はF09で扱います。Webでの再取得は404で、できていません。"
+          },
+          {
+            "id": "F03",
+            "status": "問題なし",
+            "reason": "「生徒」「📖 レッスン・対応履歴」「＋ レッスン記録」「レッスン回数」はrender.tsの表記と一致します。「オンラインスクール」はデモ一覧を今回取得して確認しました。"
+          },
+          {
+            "id": "F04",
+            "status": "問題なし",
+            "reason": "公開日2026-12-30は実装の取得日、プレビューの表示と一致します。本文に時系列の主張はありません。"
+          },
+          {
+            "id": "F05",
+            "status": "要確認",
+            "reason": "表示の計算と40件の上限は本日取得の原文で確認しました。予約追加時の挙動という現行仕様は、原文が無く未確認です（finding F09）。"
+          },
+          {
+            "id": "F06",
+            "status": "該当なし",
+            "reason": "文献や発言の引用はありません。かぎ括弧内の画面表記はF03で照合しました。"
+          },
+          {
+            "id": "F07",
+            "status": "問題なし",
+            "reason": "公開URLを基準にした既刊記事リンクは今回開け、記録の残し方の説明がありました。デモ一覧URLも開け、「オンラインスクール」の選択肢を確認しました。"
+          },
+          {
+            "id": "F08",
+            "status": "該当なし",
+            "reason": "業界順位、導入数などの訴求はありません。"
+          },
+          {
+            "id": "F09",
+            "status": "要確認",
+            "reason": "「予約を追加しても、この数字は増えません」などは、予約を保存する処理とbey_lessonsへの書き込み経路が提出されていないため確認できません（finding F09）。"
+          },
+          {
+            "id": "F10",
+            "status": "問題なし",
+            "reason": "冒頭は想定場面の描写で、実在の人物や事例とは称していません。数字の例も実績ではないと明記しています。"
+          },
+          {
+            "id": "F11",
+            "status": "問題なし",
+            "reason": "製品の挙動の説明と、「確かめてください」などの運用上の助言は文面で区別できます。"
+          },
+          {
+            "id": "F12",
+            "status": "要確認",
+            "reason": "予約と件数の関係を根拠未提出のまま断定しています（finding F09）。分母の入力元の説明も、登録画面以外の経路は未確認です（finding F12）。"
+          },
+          {
+            "id": "P01",
+            "status": "問題なし",
+            "reason": "タイトル、見出し、本文は「予約しても回数表示は増えない」という同じ主張で一貫し、プレビューも原稿と一致します。主張そのものの事実確認はF09で扱います。"
+          },
+          {
+            "id": "P02",
+            "status": "要確認",
+            "reason": "URL、日付、40件、画面名称は確認しました。中心となる予約時の挙動の確認が終わっていません（finding F09）。"
+          },
+          {
+            "id": "P03",
+            "status": "要確認",
+            "reason": "仮置きの文章はありませんが、未確認の仕様の断定が残っています（finding F09、F12）。"
+          },
+          {
+            "id": "P04",
+            "status": "問題なし",
+            "reason": "他者の文章の引用や転載はありません。画像は本日Recraftで生成したとの記録があり、製品画面や実在の社員・顧客とは表示していません。生成元は記録に基づくもので、独自の再確認はしていません。"
+          },
+          {
+            "id": "P05",
+            "status": "問題なし",
+            "reason": "製品の使い方の記事で、frontmatterに参照した実装を記録し、本文には関連手順とデモ一覧へのリンクがあります。外部の統計や文献に依拠した記述はありません。"
+          },
+          {
+            "id": "P06",
+            "status": "問題なし",
+            "reason": "cover、thumb、プレビュー2点、比較画像2点をReadで確認しました。見出し入り画像はタイトルの要旨と一致し、文字や顔の欠けはありません。coverの青いブロックを並べる写真は回数を数える主題と矛盾せず、操作画面とは称していません。thumbとプレビューの冒頭画像も一致します。"
+          },
+          {
+            "id": "P07",
+            "status": "問題なし",
+            "reason": "著者はCS担当という組織名義で、本人の体験、見解、監修を称する記述はありません。"
+          },
+          {
+            "id": "P08",
+            "status": "問題なし",
+            "reason": "体験、実績、顧客事例の記述はありません。数字は例と明記しています。"
+          },
+          {
+            "id": "P09",
+            "status": "問題あり",
+            "reason": "導入で述べた「記録の件数であって予約数ではない」を、第1章の冒頭でほぼそのまま繰り返しています（finding P09、Minor）。"
+          },
+          {
+            "id": "P10",
+            "status": "問題なし",
+            "reason": "組織名義の実務案内の文体で一貫しています。特定の個人の本人確認済みとはしていません。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "F09",
+            "severity": "Major",
+            "quote": "「◯回目」は、そのカルテに読み込まれたレッスン記録の件数から数えます。予約を追加しても、この数字は増えません。",
+            "reason": "件数をbey_lessonsの行数から出すことは確認できます。しかし「📅 次回予約を登録」やLINEからの予約を保存する処理が、bey_lessonsに行を作らないことを示す原文がありません。\n\nrender.tsのコメントは「＋レッスン記録」で1行入ると述べるだけで、他の書き込み経路を否定していません。履歴は「レッスン・対応履歴」で、node_kindによる区別もあるため、自動で追加される行が無いかも確認が必要です。記事の中心の主張で、誤っていれば読者は件数と記録漏れを読み違えます。",
+            "proposal": "予約を作るAPI（カルテの次回予約、LINE予約、振替を含む）と、bey_lessonsへinsertする全箇所の検索結果を、原文、commit、行番号付きで証拠に追加して再審査してください。予約で行が作られないと確認できれば、本文の変更は不要です。作られる経路があれば、その条件に合わせて、タイトル、導入、第1章を直してください。",
+            "evidence": "提出された証拠のrender.ts 998〜1009行（件数と分母）、student/detail/route.ts 57行（取得）を照合しました。予約保存の処理は提出されていません。https://github.com/seikoymgc/crm/tree/1f0722356e4459bea4d6d32f70c5129e26df68e4/src/app/api/school-app は今回404で、非公開のため再取得できません。Web検索でも該当仕様の公開資料は見つかりませんでした。"
+          },
+          {
+            "id": "F12",
+            "severity": "Minor",
+            "quote": "分母は、新規生徒の登録時に入れる「レッスン回数」が元です。",
+            "reason": "新規登録画面の値がlesson_countに保存されることは確認できます。ただし生徒一覧には「CSV取込」と体験予約フォームという別の登録経路もあります。これらで分母がどう入るかは、提出資料では確認できません。該当する生徒の担当者は、登録時に回数を入れた覚えがなく戸惑う可能性があります。",
+            "proposal": "「分母は、生徒の記録に登録された「レッスン回数」です。「＋ 新規生徒」で登録する場合は、その画面で入力します。」のように、確認できた範囲に限って書いてください。または、他の登録経路の原文を追加して確認してください。",
+            "evidence": "render.ts 390〜397行（CSV取込、体験予約フォーム）、421行、student/route.ts 29〜31行と64行。CSV取込と体験予約フォームの保存処理は提出されていません。"
+          },
+          {
+            "id": "P09",
+            "severity": "Minor",
+            "quote": "カルテの回数表示は、予約済みの回数ではなく、読み込んだ記録の件数です。予定が増えたかどうかを確かめるために使う数字ではありません。",
+            "reason": "直前の導入の第2段落と、ほぼ同じ説明の繰り返しです。公開を妨げる問題ではありません。",
+            "proposal": "この段落を削り、第1章を「「生徒」から対象の生徒を開き…」から始めることを検討してください。",
+            "evidence": "本文の導入第2段落と第1章冒頭を比較しました。プレビュー画像（preview-b2c-ja.jpg）でも連続して表示されています。"
+          }
+        ]
+      }
+    },
+    "editorial": {
+      "session_id": "56157a78-9df3-41d1-ad43-e80f0ecd47ce",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 10,
+          "outputTokens": 11818,
+          "cacheReadInputTokens": 207704,
+          "cacheCreationInputTokens": 73237,
+          "webSearchRequests": 0,
+          "costUSD": 0.4319184,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 5233,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 73237,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 18689,
+          "outputTokens": 7421,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.0055794,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 4912,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "判定は要修正です。未解決のMajorが4件、Minorが1件あります。\n\n**確認できたこと**（添付の一次実装の原文写しによる照合。非公開GitHubはWebで再取得していません）\n- 回数は、生徒に紐づくレッスン行の件数です。\n- 表示形式は、分母があるときとないときの2通りです。\n- カルテ詳細APIの読み込みは40件までです。\n- 分母は登録時の「レッスン回数」です。\n\n**Web再取得**\n- 引き継ぎ記事のリンクとデモ一覧は、今回開いて確認しました。\n- 公開済みの振替の記事に、「振替」でも今日の日付の「休講」レッスン記録が作られるとあります。\n\n**主な問題**\n1. 休講の記録が回数に入りうることが書かれていません。振替では、予約操作でも数字が増えることになります。\n2. 読者が最も知りたい「予約が保存されたか」を、どこで確かめるかがありません。\n3. 履歴の行はすべて数に入るのに、「どの記録が数に入っているか」を見分けるように読めます。\n4. 二重の記録を見つけても削除できないことが書かれていません。\n\n**画像**\n提供の6枚を確認しました。目立つ不自然な描写はなく、見出し入りサムネイルの文字や顔の切れもありません。サムネイルでは手と積み木が切れて人物だけになりますが、公開を妨げる指摘にはしていません。画像内の人物は、実社員や顧客とは表示されていません。\n\n公開後の本番反映は未実施で、公開後の別工程です。",
+        "assessments": [
+          {
+            "id": "S01",
+            "status": "問題なし",
+            "reason": "タイトルの「予約しても回数が増えない」に、冒頭と第1章が理由を答えている。振替の例外はC08で扱う。"
+          },
+          {
+            "id": "S02",
+            "status": "問題なし",
+            "reason": "第2段落で、予約件数と回数表示は別だと早く答えている。予約の確認先の欠落はR02で扱う。"
+          },
+          {
+            "id": "S03",
+            "status": "問題なし",
+            "reason": "数字の意味、照合、制約の順で、優先順位は妥当。欠けている情報はR02とC08で指摘した。"
+          },
+          {
+            "id": "S04",
+            "status": "問題なし",
+            "reason": "数える対象、履歴との照合、分母と上限、最初の行動という順につながっている。"
+          },
+          {
+            "id": "S05",
+            "status": "問題あり",
+            "reason": "第1章の冒頭がリードの答えをほぼ繰り返している（S05の指摘、Minor）。"
+          },
+          {
+            "id": "S06",
+            "status": "問題なし",
+            "reason": "照合と制約の章に十分な分量がある。内容の欠落は別項目で扱う。"
+          },
+          {
+            "id": "S07",
+            "status": "問題なし",
+            "reason": "各章は読み方、照合、例外、行動と構造が異なる。"
+          },
+          {
+            "id": "S08",
+            "status": "問題あり",
+            "reason": "履歴から数に入る記録を選び分けるような説明は、実装（同じ抽出条件）と合わない（S08の指摘）。"
+          },
+          {
+            "id": "S09",
+            "status": "問題なし",
+            "reason": "予約、出席、契約上の消化を区別しており、相関と因果の混同はない。"
+          },
+          {
+            "id": "S10",
+            "status": "問題なし",
+            "reason": "一般論の前置きはなく、具体的な場面から始まる。"
+          },
+          {
+            "id": "S11",
+            "status": "問題なし",
+            "reason": "40件の上限や分母の説明は、回数の読み違いに直接関係する。"
+          },
+          {
+            "id": "S12",
+            "status": "問題なし",
+            "reason": "最終章は本文の要約ではなく、一人分を照合する行動を示している。"
+          },
+          {
+            "id": "C01",
+            "status": "問題なし",
+            "reason": "「さまざまな」などの曖昧語の多用はない。「面談などの記録」の曖昧さはS08で扱う。"
+          },
+          {
+            "id": "C02",
+            "status": "問題なし",
+            "reason": "「12回中3回目」「3回目」「40件」と画面名を示し、例は実績ではないと明記している。"
+          },
+          {
+            "id": "C03",
+            "status": "問題なし",
+            "reason": "分母0の表示、40件の上限、二重記録など、実装に基づく実務上の示唆がある。"
+          },
+          {
+            "id": "C04",
+            "status": "問題なし",
+            "reason": "一次実装に基づく「予約数・記録数・消化回数」の区別という分析がある。本人の体験は装っていない。"
+          },
+          {
+            "id": "C05",
+            "status": "問題なし",
+            "reason": "40件の上限や分母の扱いは、この製品固有の判断材料。既刊の登録・引き継ぎ記事とは切り口が違う。"
+          },
+          {
+            "id": "C06",
+            "status": "問題なし",
+            "reason": "12回中3回目の読み方の例が理解を助ける。"
+          },
+          {
+            "id": "C07",
+            "status": "問題なし",
+            "reason": "数字の例を「特定の生徒やデモの実績ではありません」と明記している。"
+          },
+          {
+            "id": "C08",
+            "status": "問題あり",
+            "reason": "休講と振替で作られる記録も回数に関わるという、重要な適用条件がない（C08の指摘）。"
+          },
+          {
+            "id": "C09",
+            "status": "問題なし",
+            "reason": "教室の事務担当や先生に合う水準で、内部用語を使っていない。"
+          },
+          {
+            "id": "C10",
+            "status": "問題なし",
+            "reason": "数字が増えない理由を「レッスン記録の件数だから」と説明している。添付render.ts 1005〜1008行と一致する。"
+          },
+          {
+            "id": "C11",
+            "status": "問題あり",
+            "reason": "予約が保存されたかを判断する手順がない。対応する指摘はR02。"
+          },
+          {
+            "id": "R01",
+            "status": "問題なし",
+            "reason": "スクール版でカルテを見る教室スタッフが対象だと分かる。"
+          },
+          {
+            "id": "R02",
+            "status": "問題あり",
+            "reason": "「保存されなかったのか」という疑問に、予約の確認先を示していない（R02の指摘）。"
+          },
+          {
+            "id": "R03",
+            "status": "問題なし",
+            "reason": "冒頭2段落で、場面と答えが伝わる。"
+          },
+          {
+            "id": "R04",
+            "status": "問題なし",
+            "reason": "全体は短い。軽い重複はS05のMinorで扱う。"
+          },
+          {
+            "id": "R05",
+            "status": "問題あり",
+            "reason": "予約の確認先、休講記録、削除できないことの説明が欠けている。対応する指摘はR02、C08、R10。"
+          },
+          {
+            "id": "R06",
+            "status": "問題なし",
+            "reason": "分母は「12回中3回目」の例の文脈で理解できる。ほかに説明の要る専門用語はない。"
+          },
+          {
+            "id": "R07",
+            "status": "問題なし",
+            "reason": "予約件数と記録件数の対比や、表示例が理解を助ける。"
+          },
+          {
+            "id": "R08",
+            "status": "問題なし",
+            "reason": "見出しから、数える対象、照合先、例外、行動が分かる。"
+          },
+          {
+            "id": "R09",
+            "status": "問題なし",
+            "reason": "3〜4段落ごとの見出しで探しやすい。実プレビューでも確認した。"
+          },
+          {
+            "id": "R10",
+            "status": "問題あり",
+            "reason": "二重記録を見つけた後に何ができるかが分からない（R10の指摘）。"
+          },
+          {
+            "id": "R11",
+            "status": "問題なし",
+            "reason": "引き継ぎ記事とデモ一覧への導線は自然。2件とも今回開いて確認した。デモにはメール入力が必要で、ページ下のCTAにもその旨がある。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "C08",
+            "severity": "Major",
+            "quote": "予約を追加しても、この数字は増えません。",
+            "reason": "公開済みの振替の記事によると、「振替」では新しい予約の操作と同時に、今日の日付の「休講」レッスン記録が作られる。「休講」ボタンも記録を残す。回数は種別を問わずレッスン行を数えるため、実施していない回でも数字が増えうる。予約の操作（振替）で数字が動く例外があるのに、本文は休講にも振替にも触れていない。読者が回数を実施回数や消化回数と読み違える恐れがある。",
+            "proposal": "この文の後か第2章に、次の趣旨を加える。「ただし『振替』を押すと、今日の日付の『休講』の記録が作られます。休講の記録もレッスンの記録なので、回数の計算に入ります。実施した回数とは限りません。」あわせて、休講の操作がbey_lessonsに行を追加することを、一次実装（振替・休講の処理）で確認して根拠に加える。",
+            "evidence": "https://consilegy.com/crm/media/b2c/make-up-lesson-date-changes-before-you-choose-it/ （今回取得。「この操作では、今日の日付で「休講」のレッスン記録も作られます。」「「休講」ボタンは記録を残すだけで、予約は取り消しません。」）。添付render.ts 1005〜1008行とstudent/detail/route.ts 57行は、種別で絞っていない。振替・休講の処理コード自体は添付になく未照合。"
+          },
+          {
+            "id": "R02",
+            "severity": "Major",
+            "quote": "予定は入っているはずなのに、保存されなかったのかと予約を入れ直したくなる。",
+            "reason": "読者の最初の疑問は、予約が保存されたかどうか。本文は回数が確認手段ではないと述べるが、どこで確かめるかを示していない。第2章の照合先の「レッスン・対応履歴」はレッスン記録の一覧で、予約の確認には使えない。公開済みの記事によると、カルテからの予約登録は空き状況を確認せず、この画面からは変更も取り消しもできない。確認せずに入れ直すと、重複予約が残る恐れがある。",
+            "proposal": "冒頭の答えの直後に、次の趣旨を加える。「予約が入ったかどうかは、下のナビの『レッスン』の『📅 これからの予定』で確かめます。入れ直す前に、ここを見てください。」公開前に、画面名を現行の実装と照合する。",
+            "evidence": "https://consilegy.com/crm/media/b2c/next-lesson-booked-over-line-back-and-forth/ （今回取得。予約はカレンダーの月表示と「レッスン」の「📅 これからの予定」に表示され、カルテからの登録は空きを確認しない）。https://consilegy.com/crm/media/b2c/students-with-no-next-lesson-booked-drift-away/ （今回取得。予約の変更や取り消しはこの画面からできない）。https://consilegy.com/crm/media/b2c/make-up-lesson-date-changes-before-you-choose-it/ 。いずれも取得ツールの要約を含む。"
+          },
+          {
+            "id": "S08",
+            "severity": "Major",
+            "quote": "どの記録が数に入っているかを、日付と種別で確かめてください。",
+            "reason": "実装では、履歴の一覧、見出しの「最新◯件」、「◯回目」は、すべて同じ条件（その生徒の読み込んだ全レッスン行）で作られる。つまり、履歴に出ている行はすべて数に入る。この文は、数に入る行と入らない行があり、日付や種別で見分けられるように読める。後の「面談などの記録をどう扱っているかも、担当者と確かめます」も、システムが除外するかもしれないという誤解を招く。",
+            "proposal": "「履歴に表示される行は、種別を問わず、すべて数に入ります（見出しの『最新◯件』と『◯回目』の◯は同じ件数です）。二重の記録や、面談・休講などレッスン実施以外の行がないかを、日付と種別で確かめてください。」に改める。面談の一文は、「契約上の回数に数えるかどうかは、教室の決まりとして担当者と確認します」の趣旨にする。",
+            "evidence": "添付render.ts 815〜817行（履歴）、855行（最新件数）、1005〜1008行（回数）が、いずれも d.lessons.filter(l => l.student_id === …) を使う。student/detail/route.ts 57行で40件まで読み込む。原文の写しで照合し、Webでは再取得していない。"
+          },
+          {
+            "id": "R10",
+            "severity": "Major",
+            "quote": "数字だけを合わせるより、何の記録が残っているかをそろえることから始めます。",
+            "reason": "公開済みの引き継ぎ記事では、保存した記録は画面から修正も削除もできず、日付は記録した日が入る。本稿は二重記録や記録漏れを確かめて「そろえる」よう勧めるが、二重記録は消せないことを伝えていない。引き継ぎ記事の案内どおり訂正のために再記録すると、回数はさらに増える。後から記録した回は、実施日ではなく記録日で並ぶため、日付での照合にも注意が要る。",
+            "proposal": "次の趣旨を加える。「保存した記録は、画面からは消したり直したりできません。二重の記録を見つけたら、そのままにして、回数との差を担当者の間で確認してください。訂正のための記録を足すと、回数も1つ増えます。履歴の日付は実施日ではなく、記録した日のことがあります。」",
+            "evidence": "https://consilegy.com/crm/media/b2c/lesson-notes-vanish-when-the-teacher-changes/ （今回開いて確認。保存後の書き換え・削除は不可、日付は記録日で変更不可、訂正は記録し直す）。添付render.ts 1006行は全行を数える。"
+          },
+          {
+            "id": "S05",
+            "severity": "Minor",
+            "quote": "カルテの回数表示は、予約済みの回数ではなく、読み込んだ記録の件数です。",
+            "reason": "直前のリード第2段落と、ほぼ同じ内容を繰り返している。",
+            "proposal": "この文を削るか、「予定が増えたかどうかは、この数字では確かめられません」の一文にまとめる。そこに予約の確認先（R02）を続ける。",
+            "evidence": "本文のリード第2段落と第1章の冒頭を比較した。"
+          }
+        ]
+      }
+    },
+    "copy": {
+      "session_id": "a0eddee4-4c46-4a12-9baa-9f1157d3760d",
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "inputTokens": 8,
+          "outputTokens": 12604,
+          "cacheReadInputTokens": 132964,
+          "cacheCreationInputTokens": 73445,
+          "webSearchRequests": 0,
+          "costUSD": 0.4331324,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 6808,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 73445,
+          "canonicalModel": "claude-sonnet-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 10007,
+          "outputTokens": 3394,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.0026977,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 1995,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "review": {
+        "verdict": "要修正",
+        "summary": "公開はOKにできません。未解決のMajorが2件、Minorが3件です。\n1. 公開済みの振替の記事には、「振替」を押すと「休講」のレッスン記録が作られるとあります。一次実装の回数計算は種別を分けないため、休講も「◯回目」に入ると読めますが、本稿に注意がありません。\n2. 中核の主張「予約を追加しても数字は増えない」を裏づける予約保存処理の原文が、添付にありません。\nMinorは、同じ説明の反復、冒頭の常体混在、「何の記録が残っているかをそろえる」の不自然さです。Minorだけなら公開の妨げにはなりません。\n\n確認の範囲:\n- 回数の計算、40件の上限、分母の表示は、添付された一次実装の写し（commit 1f07223、2026-12-30取得）と照合しました。GitHubは今回の再取得で404でした。\n- デモ一覧と内部リンク先は今回開けました。\n- 画像6点は実物を確認しました。公開後の本番反映は別工程で、未確認です。",
+        "assessments": [
+          {
+            "id": "J01",
+            "status": "問題なし",
+            "reason": "全文に「ではないでしょうか」「と言えるでしょう」はない。"
+          },
+          {
+            "id": "J02",
+            "status": "問題なし",
+            "reason": "締めはデモ一覧の案内で、定型の締め句はない。"
+          },
+          {
+            "id": "J03",
+            "status": "問題なし",
+            "reason": "冒頭は読者の場面から始まり、「近年」などの導入はない。"
+          },
+          {
+            "id": "J04",
+            "status": "問題なし",
+            "reason": "「また」は第1章の1か所だけで、接続語は連続しない。"
+          },
+          {
+            "id": "J05",
+            "status": "問題なし",
+            "reason": "「重要です」「大切です」「ポイントです」の反復はない。"
+          },
+          {
+            "id": "J06",
+            "status": "問題なし",
+            "reason": "過剰な敬語や共感表現はない。"
+          },
+          {
+            "id": "J07",
+            "status": "問題なし",
+            "reason": "根拠のない誇張語はない。"
+          },
+          {
+            "id": "J08",
+            "status": "問題あり",
+            "reason": "末尾の「何の記録が残っているかをそろえる」が不自然。J08のfinding参照。"
+          },
+          {
+            "id": "J09",
+            "status": "問題なし",
+            "reason": "「〜ではありません」はやや多いが、誤読を打ち消す役割がある。意味の反復はJ16で指摘した。"
+          },
+          {
+            "id": "J10",
+            "status": "問題なし",
+            "reason": "末尾の章で「ます」が続くが、敬体の説明文として不自然さはない。他の章は語尾が交替している。"
+          },
+          {
+            "id": "J11",
+            "status": "問題なし",
+            "reason": "各文は読み切れる長さ。"
+          },
+          {
+            "id": "J12",
+            "status": "問題なし",
+            "reason": "一文に過度な主張の詰め込みはない。"
+          },
+          {
+            "id": "J13",
+            "status": "問題なし",
+            "reason": "主語と述語の対応に誤解を生む箇所はない。末尾の目的語の不自然さはJ08で扱う。"
+          },
+          {
+            "id": "J14",
+            "status": "問題なし",
+            "reason": "「この数字」「この3」「この計算」は直前の文脈で特定できる。"
+          },
+          {
+            "id": "J15",
+            "status": "問題なし",
+            "reason": "「することができます」などの冗長表現はない。"
+          },
+          {
+            "id": "J16",
+            "status": "問題あり",
+            "reason": "冒頭と第1章で同じ説明が繰り返される。J16のfinding参照。"
+          },
+          {
+            "id": "J17",
+            "status": "問題なし",
+            "reason": "不自然な体言止めや疑問形はない。"
+          },
+          {
+            "id": "J18",
+            "status": "問題なし",
+            "reason": "一文ごとの機械的な改行はない。プレビューでも段落単位。"
+          },
+          {
+            "id": "J19",
+            "status": "問題なし",
+            "reason": "段落は意味のまとまりで区切られている。"
+          },
+          {
+            "id": "J20",
+            "status": "問題なし",
+            "reason": "箇条書きは使っていない。"
+          },
+          {
+            "id": "J21",
+            "status": "問題なし",
+            "reason": "本文、見出し、見出し画像の文字に誤字脱字や変換ミスは見当たらない。"
+          },
+          {
+            "id": "J22",
+            "status": "問題あり",
+            "reason": "冒頭段落だけが常体で、以降は敬体。J22のfinding参照。"
+          },
+          {
+            "id": "J23",
+            "status": "問題なし",
+            "reason": "「レッスン記録」「回数」などの表記は揃っている。「回数表示」と「回数の表示」は意味の差も誤解もない。UI名の絵文字の有無も許容範囲。"
+          },
+          {
+            "id": "J24",
+            "status": "問題なし",
+            "reason": "「12回中3回目」「40件」「0」は半角で、単位も一貫している。"
+          },
+          {
+            "id": "J25",
+            "status": "問題なし",
+            "reason": "「Revenue CRM」の大文字小文字は正しい。"
+          },
+          {
+            "id": "J26",
+            "status": "問題なし",
+            "reason": "「分母」「種別」「カルテ」はスクール運営の読者に通じる。"
+          },
+          {
+            "id": "J27",
+            "status": "問題なし",
+            "reason": "語句単位の二重表現はない。文単位の重複はJ16で扱う。"
+          },
+          {
+            "id": "J28",
+            "status": "問題なし",
+            "reason": "句読点とかぎ括弧の使い方は統一されている。"
+          },
+          {
+            "id": "P01",
+            "status": "問題なし",
+            "reason": "タイトル、見出し、本文の主旨は「予約数と記録件数は別」で一致している。仕様の抜けはP02で扱う。"
+          },
+          {
+            "id": "P02",
+            "status": "問題あり",
+            "reason": "40件、分母0の表示、12と3の読み方は添付の一次実装の写しと一致し、リンク2件も今回開けた。ただし「振替」で作られる休講記録が数に入る点が抜けている。P02のfinding参照。"
+          },
+          {
+            "id": "P03",
+            "status": "要確認",
+            "reason": "仮置き文はない。予約の保存処理がレッスン記録を作らないこと、分母の設定経路が新規登録だけかは、一次情報で未確認。P03のfinding参照。"
+          },
+          {
+            "id": "P04",
+            "status": "問題なし",
+            "reason": "外部の文章の引用や転載はない。かぎ括弧はUI名と表示例。"
+          },
+          {
+            "id": "P05",
+            "status": "問題なし",
+            "reason": "外部統計などの出典表示が必要な記述はない。一次実装はfront matterのsourcesに記録され、関連記事とデモのリンクがある。予約処理の根拠不足はP03で扱う。"
+          },
+          {
+            "id": "P06",
+            "status": "問題なし",
+            "reason": "原画像、見出し入り画像、全体と冒頭のプレビュー、比較画像2点を確認した。手や顔に目立つ不自然さはなく、見出し画像の文字はタイトルと整合し、顔切れもない。見出し画像では右側の切り抜きで青いブロックが見えないが、製品画面を装ってはいない。altの扱いは提出情報（空・aria-hidden）によるもので、DOMでは未検証。公開後の配信確認は別工程。"
+          },
+          {
+            "id": "P07",
+            "status": "問題なし",
+            "reason": "本人の体験や見解として示した主張はなく、組織名義の操作案内の範囲。本人監修済みとの表示もない。"
+          },
+          {
+            "id": "P08",
+            "status": "問題なし",
+            "reason": "「12回中3回目」は読み方の例と本文で明記され、架空の事例や実績はない。"
+          },
+          {
+            "id": "P09",
+            "status": "問題あり",
+            "reason": "予約数ではなく記録件数だという説明が近接して反復する。J16のfinding参照。"
+          },
+          {
+            "id": "P10",
+            "status": "問題なし",
+            "reason": "著者表示は「Revenue CRM CS担当」で、実体験や本人の監修を装っていない。本人確認済みとは扱わない。"
+          }
+        ],
+        "findings": [
+          {
+            "id": "P02",
+            "severity": "Major",
+            "quote": "記録を残していないレッスンは入りませんし、同じ回を二度記録すれば、その分も数えます。",
+            "reason": "公開済みの振替の記事は、「振替」の操作で今日の日付の「休講」のレッスン記録も作られると説明している。本稿の回数はレッスン記録を種別で分けずに数えるため、実施していない休講の回も「◯回目」に入ると読める。本稿は自分で記録した場合しか示していない。読者は、予約まわりの操作で数字が増えた理由が分からず、休講を受講済みと読み違えるおそれがある。",
+            "proposal": "振替の実装を一次情報で確認したうえで、引用した文の後に次を追記する。「また、「振替」を押すと、今日の日付で「休講」のレッスン記録が作られます。回数は種別を分けずに数えるため、この記録も数に入ります。」",
+            "evidence": "https://consilegy.com/crm/media/b2c/make-up-lesson-date-changes-before-you-choose-it/ を今回WebFetchで取得し、「この操作では、今日の日付で「休講」のレッスン記録も作られます。」を確認した。添付のrender.ts lessonProgress（1005-1009行）は、student_idだけで件数を数える。振替APIの原文は添付がなく未確認。"
+          },
+          {
+            "id": "P03",
+            "severity": "Major",
+            "quote": "予約を追加しても、この数字は増えません。",
+            "reason": "記事の中核の主張だが、添付の原文は回数の数え方を示すだけで、予約の保存処理がbey_lessonsに行を追加しないことまでは示していない。振替では記録が作られるとの公開記事があるため、予約操作は記録を作らないと推定で済ませられない。あわせて、分母の元を新規登録時の値とする記述も、CSV取込で設定されるかが確認できない。",
+            "proposal": "「📅 次回予約を登録」、予約パネル、LINE予約の保存APIの原文（commitと取得日時つき）を添付して照合する。記録を作る経路があれば、本文を該当する操作に限定する。CSV取込の実装も確認し、回数を取り込めるなら「分母は、生徒の登録時やCSV取込で設定した「レッスン回数」が元です」のように直す。",
+            "evidence": "添付のrender.ts（998-1009行、CSV取込ボタンは390行）、student/route.ts。予約保存APIとCSV取込APIの原文は添付にない。GitHubのrender.tsは今回HTTP 404。公開記事 https://consilegy.com/crm/media/b2c/next-lesson-booked-over-line-back-and-forth/ の今回の取得結果にも、カルテの回数への反映の記述はなかった。"
+          },
+          {
+            "id": "J16",
+            "severity": "Minor",
+            "quote": "カルテの回数表示は、予約済みの回数ではなく、読み込んだ記録の件数です。予定が増えたかどうかを確かめるために使う数字ではありません。",
+            "reason": "直前の冒頭第2段落「予約の件数と、カルテ上部の回数表示は別のものです」と同じ内容を言い直している。後の「これから3回目の予約がある」の打ち消しでも繰り返される（P09にも該当）。",
+            "proposal": "この段落の1文目を削り、「予定が入ったかどうかは、この数字では確かめられません。」だけを残す。",
+            "evidence": "本文の冒頭第2段落と第1章の照合。外部確認は不要。"
+          },
+          {
+            "id": "J22",
+            "severity": "Minor",
+            "quote": "次のレッスンを予約したのに、カルテの「12回中3回目」が変わらない。予定は入っているはずなのに、保存されなかったのかと予約を入れ直したくなる。",
+            "reason": "冒頭の2文だけが常体で、直後から敬体になる。場面描写としては読めるが、文体が切り替わって見える。",
+            "proposal": "「次のレッスンを予約したのに、カルテの「12回中3回目」が変わりません。予定は入っているはずなのに、保存されなかったのかと、予約を入れ直したくなるかもしれません。」",
+            "evidence": "本文内の文末の比較。外部確認は不要。"
+          },
+          {
+            "id": "J08",
+            "severity": "Minor",
+            "quote": "数字だけを合わせるより、何の記録が残っているかをそろえることから始めます。",
+            "reason": "「何の記録が残っているか」という問いは「そろえる」の目的語にならず、意味が取りにくい。記録を消したり足したりして揃える操作とも読める。",
+            "proposal": "「数字を合わせようとする前に、どの記録が残っているかを担当の先生と確かめます。」",
+            "evidence": "本文の語の対応を確認。関連する公開記事 https://consilegy.com/crm/media/b2c/lesson-notes-vanish-when-the-teacher-changes/ は、保存した記録は画面から編集・削除できないと説明している（今回取得）。"
+          }
+        ]
+      }
+    }
+  },
+  "error": "[Errno 2] No such file or directory: '/Users/seikoyamaguchi/Documents/Codex/2026-11-08/new-chat/work/consilegy-astro-daily-20261230/src/content/crm-media/ja/booking-a-lesson-does-not-increase-the-profile-count.md'"
+}

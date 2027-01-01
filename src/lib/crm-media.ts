@@ -209,6 +209,9 @@ export function fmtDate(d: Date, lang: Lang): string {
  * 無い記事は scripts/generate-eyecatches.mjs が出す文字の SVG に落ちる（写真ができたら差し替える）。
  */
 const HERO_FILENAMES: Record<string, string> = {
+  'assigned-sales-tasks-have-not-been-accepted': 'assigned-sales-tasks-have-not-been-accepted-recraft-api-20270101',
+  'graduating-students-are-missing-from-the-active-list': 'graduating-students-are-missing-from-the-active-list-recraft-api-20270101',
+
   'bank-details-retyped-on-every-invoice': 'bank-details-retyped-on-every-invoice-recraft-api-20261231',
   'overdue-invoices-get-buried-among-drafts': 'overdue-invoices-get-buried-among-drafts-recraft-api-20261230',
   'profile-lesson-count-does-not-match-attendance': 'profile-lesson-count-does-not-match-attendance-recraft-api-20261230',
